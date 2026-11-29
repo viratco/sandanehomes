@@ -7,23 +7,14 @@ export const OWNER_PHONE_DISPLAY = '+91 97117 22273';
 
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 
-// Thank-you email FormSubmit sends to the owner (its auto-response). FormSubmit only sends
-// it to a field named exactly "email", so the owner's address is also sent as `email`.
-// Replies go to residences@.
-export const OWNER_AUTORESPONSE =
-  'Thank you for submitting your enquiry to Residences by Sandane Homes. We\'ve received your property details.\n\n' +
-  'Warm regards,\n' +
-  'Sidhant Kapoor\n' +
-  'Founder, Residences by Sandane Homes\n' +
-  'residences@sandanehomes.com | +91 97117 22273';
-const OWNER_REPLY_TO = 'residences@sandanehomes.com';
-
-// The same thank-you, shown on the page after a form is sent.
+// Shown on the page after a form is sent. The owner also gets a thank-you email, sent from
+// our own Google account by the Apps Script behind OWNER_LEAD_WEBHOOK
+// (scripts/owner-leads-sheet.gs), when they gave an email address.
 export const OWNER_THANK_YOU = 'Thank you for submitting your enquiry. We\'ve received your property details.';
 
-// Optional second copy of every owner lead, e.g. a Google Apps Script web app that appends
-// a row to a Google Sheet (see scripts/owner-leads-sheet.gs). Set in Vercel env vars.
-const SHEET_WEBHOOK = import.meta.env.VITE_OWNER_LEAD_WEBHOOK;
+// Google Apps Script web app (scripts/owner-leads-sheet.gs) that emails the owner a thank-you
+// and can also keep a sheet of leads. Set VITE_OWNER_LEAD_WEBHOOK in Vercel env vars.
+const OWNER_LEAD_WEBHOOK = import.meta.env.VITE_OWNER_LEAD_WEBHOOK;
 
 // Optional Google Ads conversion for owner leads, as 'AW-18351401616/<label>'. Create a
 // separate "Owner lead" conversion action in Google Ads and paste its send_to value here.
@@ -75,7 +66,7 @@ export const listenForOwnerContactClicks = ({ onOwnerPage = true } = {}) => {
 };
 
 /**
- * Sends an owner lead to the acquisitions inbox (and the optional Sheet webhook), then
+ * Sends an owner lead to the acquisitions inbox (and the Apps Script webhook, if set), then
  * fires the owner-lead event. Resolves to true only when FormSubmit confirms delivery.
  */
 export const submitOwnerLead = async (fields, { form, city, property_type, email } = {}) => {
@@ -86,13 +77,14 @@ export const submitOwnerLead = async (fields, { form, city, property_type, email
     'Submission Timestamp': new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
   };
 
-  if (SHEET_WEBHOOK) {
+  if (OWNER_LEAD_WEBHOOK) {
     // no-cors + text/plain avoids a CORS preflight to Apps Script; the response is opaque.
-    fetch(SHEET_WEBHOOK, {
+    // _ownerEmail is where the script sends the thank-you; it never goes to FormSubmit.
+    fetch(OWNER_LEAD_WEBHOOK, {
       method: 'POST',
       mode: 'no-cors',
       headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(payload),
+      body: JSON.stringify({ ...payload, _ownerEmail: ownerEmail }),
     }).catch(() => {});
   }
 
@@ -101,15 +93,7 @@ export const submitOwnerLead = async (fields, { form, city, property_type, email
     const response = await fetch(FORM_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({
-        _captcha: 'false',
-        _template: 'table',
-        _autoresponse: OWNER_AUTORESPONSE,
-        _replyto: OWNER_REPLY_TO,
-        ...payload,
-        // Only when the owner gave an address: FormSubmit sends the auto-response to it.
-        ...(ownerEmail && { email: ownerEmail }),
-      }),
+      body: JSON.stringify({ _captcha: 'false', _template: 'table', ...payload }),
     });
     const data = await response.json().catch(() => ({}));
     delivered = response.ok && String(data.success) === 'true';
