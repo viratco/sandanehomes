@@ -251,7 +251,7 @@ const GurugramHomeOwnersPartner = () => {
 
             {formSubmitted ? (
               <div style={{ textAlign: 'center', padding: '40px', background: 'rgba(37, 211, 102, 0.08)', border: '1px solid #25D366', borderRadius: '14px' }}>
-                <FaCircleCheck size={48} color="#25D366" />
+                <FaCheckCircle size={48} color="#25D366" />
                 <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '24px', margin: '16px 0 8px 0', color: '#FFF' }}>Proposal Requested!</h3>
                 <p style={{ fontSize: '14px', color: '#94A3B8' }}>{OWNER_THANK_YOU}</p>
                 <OwnerContactLine dark deliveryFailed={deliveryFailed} form="gurugram_home_owners" />
