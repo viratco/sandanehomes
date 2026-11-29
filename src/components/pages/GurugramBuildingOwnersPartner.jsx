@@ -13,7 +13,7 @@ import {
 } from 'react-icons/fa';
 import './SandaneHomes.css';
 import OwnerContactLine from '../OwnerContactLine';
-import { submitOwnerLead } from '../../utils/ownerLeads';
+import { submitOwnerLead, OWNER_THANK_YOU } from '../../utils/ownerLeads';
 
 import buildingHeroImg from '../../assets/building-partner-hero.jpg';
 import interiorImg from '../../assets/abstract_luxury_interior.jpg';
@@ -58,7 +58,7 @@ const GurugramBuildingOwnersPartner = () => {
       "Total Units": totalUnits,
       "Locality / Sector": locality,
       "Notes": message || 'None'
-    }, { form: 'gurugram_building_owners', city: 'Gurugram', property_type: buildingType })
+    }, { form: 'gurugram_building_owners', city: 'Gurugram', property_type: buildingType, email })
       .then((delivered) => {
         setDeliveryFailed(!delivered);
         setIsSubmitting(false);
@@ -422,7 +422,7 @@ const GurugramBuildingOwnersPartner = () => {
               <div style={{ textAlign: 'center', padding: '40px', background: 'rgba(37, 211, 102, 0.08)', border: '1px solid #25D366', borderRadius: '14px' }}>
                 <FaCircleCheck size={48} color="#25D366" />
                 <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '24px', margin: '16px 0 8px 0', color: '#FFF' }}>Building Proposal Submitted!</h3>
-                <p style={{ fontSize: '14px', color: '#94A3B8' }}>Our corporate master lease team will review your asset and reach out via WhatsApp / Email shortly.</p>
+                <p style={{ fontSize: '14px', color: '#94A3B8' }}>{OWNER_THANK_YOU}</p>
                 <OwnerContactLine dark deliveryFailed={deliveryFailed} form="gurugram_building_owners" />
               </div>
             ) : (

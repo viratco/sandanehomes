@@ -12,7 +12,7 @@ import {
 } from 'react-icons/fa';
 import './SandaneHomes.css';
 import OwnerContactLine from '../OwnerContactLine';
-import { submitOwnerLead } from '../../utils/ownerLeads';
+import { submitOwnerLead, OWNER_THANK_YOU } from '../../utils/ownerLeads';
 
 import livingImg from '../../assets/livingroom.jpeg';
 import interiorImg from '../../assets/abstract_luxury_interior.jpg';
@@ -57,7 +57,7 @@ const GurugramHomeOwnersPartner = () => {
       "Locality": locality,
       "Society": society,
       "Notes": message || 'None'
-    }, { form: 'gurugram_home_owners', city: 'Gurugram', property_type: bhk })
+    }, { form: 'gurugram_home_owners', city: 'Gurugram', property_type: bhk, email })
       .then((delivered) => {
         setDeliveryFailed(!delivered);
         setIsSubmitting(false);
@@ -253,7 +253,7 @@ const GurugramHomeOwnersPartner = () => {
               <div style={{ textAlign: 'center', padding: '40px', background: 'rgba(37, 211, 102, 0.08)', border: '1px solid #25D366', borderRadius: '14px' }}>
                 <FaCircleCheck size={48} color="#25D366" />
                 <h3 style={{ fontFamily: "'Playfair Display', serif", fontSize: '24px', margin: '16px 0 8px 0', color: '#FFF' }}>Proposal Requested!</h3>
-                <p style={{ fontSize: '14px', color: '#94A3B8' }}>We have received your Gurugram apartment details and will connect via WhatsApp shortly.</p>
+                <p style={{ fontSize: '14px', color: '#94A3B8' }}>{OWNER_THANK_YOU}</p>
                 <OwnerContactLine dark deliveryFailed={deliveryFailed} form="gurugram_home_owners" />
               </div>
             ) : (

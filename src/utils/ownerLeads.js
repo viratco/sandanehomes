@@ -7,6 +7,20 @@ export const OWNER_PHONE_DISPLAY = '+91 97117 22273';
 
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 
+// Thank-you email FormSubmit sends to the owner (its auto-response). FormSubmit only sends
+// it to a field named exactly "email", so the owner's address is also sent as `email`.
+// Replies go to residences@.
+export const OWNER_AUTORESPONSE =
+  'Thank you for submitting your enquiry to Residences by Sandane Homes. We\'ve received your property details.\n\n' +
+  'Warm regards,\n' +
+  'Sidhant Kapoor\n' +
+  'Founder, Residences by Sandane Homes\n' +
+  'residences@sandanehomes.com | +91 97117 22273';
+const OWNER_REPLY_TO = 'residences@sandanehomes.com';
+
+// The same thank-you, shown on the page after a form is sent.
+export const OWNER_THANK_YOU = 'Thank you for submitting your enquiry. We\'ve received your property details.';
+
 // Optional second copy of every owner lead, e.g. a Google Apps Script web app that appends
 // a row to a Google Sheet (see scripts/owner-leads-sheet.gs). Set in Vercel env vars.
 const SHEET_WEBHOOK = import.meta.env.VITE_OWNER_LEAD_WEBHOOK;
@@ -64,7 +78,8 @@ export const listenForOwnerContactClicks = ({ onOwnerPage = true } = {}) => {
  * Sends an owner lead to the acquisitions inbox (and the optional Sheet webhook), then
  * fires the owner-lead event. Resolves to true only when FormSubmit confirms delivery.
  */
-export const submitOwnerLead = async (fields, { form, city, property_type } = {}) => {
+export const submitOwnerLead = async (fields, { form, city, property_type, email } = {}) => {
+  const ownerEmail = typeof email === 'string' ? email.trim() : '';
   const payload = {
     ...fields,
     'Page': typeof window !== 'undefined' ? window.location.pathname : '',
@@ -86,7 +101,15 @@ export const submitOwnerLead = async (fields, { form, city, property_type } = {}
     const response = await fetch(FORM_ENDPOINT, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ _captcha: 'false', _template: 'table', ...payload }),
+      body: JSON.stringify({
+        _captcha: 'false',
+        _template: 'table',
+        _autoresponse: OWNER_AUTORESPONSE,
+        _replyto: OWNER_REPLY_TO,
+        ...payload,
+        // Only when the owner gave an address: FormSubmit sends the auto-response to it.
+        ...(ownerEmail && { email: ownerEmail }),
+      }),
     });
     const data = await response.json().catch(() => ({}));
     delivered = response.ok && String(data.success) === 'true';

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { FaCheckCircle, FaWhatsapp, FaInfoCircle } from 'react-icons/fa';
 import OwnerContactLine from './OwnerContactLine';
-import { submitOwnerLead } from '../utils/ownerLeads';
+import { submitOwnerLead, OWNER_THANK_YOU } from '../utils/ownerLeads';
 
 const apartmentTypes = [
   { id: '1bhk', label: '1 BHK', desc: 'Executive Suite' },
@@ -91,7 +91,7 @@ const PartnerApplicationForm = ({
       "Preferred Model": formattedModel,
       "Additional Notes": notes || 'None',
       "Company Decision Policy Acknowledged": "Yes, partner understands final model (Revenue Share vs Corporate Sublease) is evaluated & decided by Sandane Homes"
-    }, { form: 'partner_application', city: selectedCity, property_type: selectedApartmentType })
+    }, { form: 'partner_application', city: selectedCity, property_type: selectedApartmentType, email })
       .then((delivered) => {
         setDeliveryFailed(!delivered);
         setIsSubmitting(false);
@@ -137,7 +137,7 @@ const PartnerApplicationForm = ({
               Application Received Successfully!
             </h3>
             <p style={{ fontSize: '15px', color: '#555', maxWidth: '560px', margin: '0 auto 24px', lineHeight: '1.6' }}>
-              Thank you, <strong>{name}</strong>. Your property information has been sent directly to our acquisitions desk. We will review your property details and contact you via Phone / WhatsApp shortly.
+              {OWNER_THANK_YOU}
             </p>
             <a
               href="https://wa.me/919711722273?text=Hi%20Sandane%20Homes,%20I%20just%20submitted%20my%20property%20partner%20form%20online."
@@ -233,6 +233,7 @@ const PartnerApplicationForm = ({
                   </label>
                   <input
                     type="email"
+                    name="email"
                     placeholder="e.g. vikram@example.com"
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
