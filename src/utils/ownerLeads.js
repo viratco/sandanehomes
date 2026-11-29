@@ -13,8 +13,10 @@ const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail
 export const OWNER_THANK_YOU = 'Thank you for submitting your enquiry. We\'ve received your property details.';
 
 // Google Apps Script web app (scripts/owner-leads-sheet.gs) that emails the owner a thank-you
-// and can also keep a sheet of leads. Set VITE_OWNER_LEAD_WEBHOOK in Vercel env vars.
-const OWNER_LEAD_WEBHOOK = import.meta.env.VITE_OWNER_LEAD_WEBHOOK;
+// and can also keep a sheet of leads. Deployed from residences@sandanehomes.com; a
+// VITE_OWNER_LEAD_WEBHOOK env var in Vercel overrides it.
+const OWNER_LEAD_WEBHOOK = import.meta.env.VITE_OWNER_LEAD_WEBHOOK
+  || 'https://script.google.com/macros/s/AKfycbx4Fhv0jXm8gKNFY_6Bmo5iuJpwBFU9cQrM9Gwk5BPSJsNmhWI0iPn92wbEuwvNKH3p9w/exec';
 
 // Optional Google Ads conversion for owner leads, as 'AW-18351401616/<label>'. Create a
 // separate "Owner lead" conversion action in Google Ads and paste its send_to value here.
