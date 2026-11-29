@@ -18,13 +18,15 @@ FormSubmit's documentation says the auto-response is not sent for forms that sub
   > residences@sandanehomes.com | +91 97117 22273
 - On-page thank-you after a successful submit, on all three forms: "Thank you for submitting your enquiry. We've received your property details." (no `alert()`).
 - The partner application form's email input now has `name="email"`. Its visible label is unchanged, and it stays optional.
+- The two Gurugram owner forms get a new optional "Email Address (Optional)" field (they had none). It fills the existing "Email" row in their enquiry email, which used to always say "Not provided".
+- The Gurugram home owners button now says "GET LEASE PROPOSAL" instead of "GET GUARANTEED LEASE PROPOSAL".
 
 ## Partner forms (all send through `submitOwnerLead`)
 | Form | Pages | Email field | Thank-you email |
 |---|---|---|---|
 | `PartnerApplicationForm` | /partner-with-us, /partner, /partner/apply, /partner-form, /property-partner, /partner/building-owners, /partner/greater-noida-building-owners (and their /partner-with-us/… aliases) | Yes, optional | Yes, when filled |
-| `GurugramHomeOwnersPartner` | /partner/gurugram-home-owners | No | No (the form has no email field; not added, per the brief) |
-| `GurugramBuildingOwnersPartner` | /partner/gurugram-building-owners | No | No (same) |
+| `GurugramHomeOwnersPartner` | /partner/gurugram-home-owners | Yes, optional (new) | Yes, when filled |
+| `GurugramBuildingOwnersPartner` | /partner/gurugram-building-owners | Yes, optional (new) | Yes, when filled |
 
 ## Also fixed
 `/partner/gurugram-home-owners`: the page went blank right after a successful submit. The success screen used the `FaCircleCheck` icon, which was never imported. The enquiry was still delivered. This is live on main today.
@@ -36,6 +38,7 @@ On a local build, with "test" names, sent to the business inbox:
 | /partner-with-us | Arrived: "New Partner Application: Test Autoreply Check - 3 BHK (Luxury Family Suite) in Gurugram"; labels Owner Full Name, Contact Number / WhatsApp, Email Address, City, Locality / Society, Apartment Type, Furnishing Status, Preferred Model, Additional Notes unchanged | Sent with the first version (FormSubmit auto-response), so it also had an extra `email` row. The final version sends FormSubmit the original fields only. |
 | /partner/apply | Arrived, same format | FormSubmit auto-response not sent (see above) |
 | /partner/gurugram-home-owners | Arrived: "New Apartment Partner Inquiry: Test Autoreply Check 3 (3BHK) in TEST - please ignore" | Page then went blank (the bug fixed here) |
+| /partner/gurugram-building-owners (final version, new email field filled) | Arrived: "New Building Master Lease Proposal: Test Autoreply Check 4 (15-30 Units) in Gurugram"; the "Email" row shows the address; no extra rows | On-page thank-you shown |
 
 Final version, checked without sending more enquiries:
 - A unit check of `submitOwnerLead` with stubbed fetch: FormSubmit receives exactly `_captcha, _template, _subject`, the form fields, `Page` and `Submission Timestamp` (the same as main), and the webhook additionally receives `_ownerEmail`.

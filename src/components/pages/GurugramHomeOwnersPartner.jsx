@@ -269,6 +269,11 @@ const GurugramHomeOwnersPartner = () => {
                   </div>
                 </div>
 
+                <div style={{ marginBottom: '20px' }}>
+                  <label htmlFor="owner-email" style={{ display: 'block', fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', color: '#C5A572', marginBottom: '8px' }}>Email Address (Optional)</label>
+                  <input id="owner-email" type="email" name="email" autoComplete="email" placeholder="e.g. vikram@example.com" value={email} onChange={(e) => setEmail(e.target.value)} style={{ width: '100%', padding: '14px', borderRadius: '8px', border: '1px solid #334155', backgroundColor: '#0F172A', color: '#FFF' }} />
+                </div>
+
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '20px', marginBottom: '20px' }}>
                   <div>
                     <label style={{ display: 'block', fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', color: '#C5A572', marginBottom: '8px' }}>Apartment Config *</label>
@@ -302,7 +307,7 @@ const GurugramHomeOwnersPartner = () => {
                 </div>
 
                 <button type="submit" style={{ width: '100%', backgroundColor: '#C5A572', color: '#0F172A', padding: '18px', borderRadius: '30px', fontWeight: '800', border: 'none', cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '10px' }}>
-                  <FaWhatsapp size={20} color="#0F172A" /> GET GUARANTEED LEASE PROPOSAL
+                  <FaWhatsapp size={20} color="#0F172A" /> GET LEASE PROPOSAL
                 </button>
                 <OwnerContactLine dark form="gurugram_home_owners" />
               </form>

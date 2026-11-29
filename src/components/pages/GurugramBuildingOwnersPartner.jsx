@@ -438,6 +438,11 @@ const GurugramBuildingOwnersPartner = () => {
                   </div>
                 </div>
 
+                <div style={{ marginBottom: '20px' }}>
+                  <label htmlFor="owner-email" style={{ display: 'block', fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '1px', color: '#C5A572', marginBottom: '8px' }}>Email Address (Optional)</label>
+                  <input id="owner-email" type="email" name="email" autoComplete="email" placeholder="e.g. vikram@example.com" value={email} onChange={(e) => setEmail(e.target.value)} style={{ width: '100%', padding: '14px', borderRadius: '8px', border: '1px solid #334155', backgroundColor: '#1E293B', color: '#FFF', outline: 'none' }} />
+                </div>
+
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '20px', marginBottom: '20px' }}>
                   <div>
                     <label style={{ display: 'block', fontSize: '12px', fontWeight: '700', textTransform: 'uppercase', letterSpacing: '1px', color: '#C5A572', marginBottom: '8px' }}>Asset Category *</label>
