@@ -47,11 +47,11 @@ export const gurugramResidences = [
     ],
   },
   {
-    slug: 'sushant-lok-block-b-sector-27-gurgaon',
-    name: 'Sushant Lok Block B',
+    slug: 'sushant-lok-block-a-sector-27-gurgaon',
+    name: 'Sushant Lok Block A',
     sector: 'Sector 27',
     neighbourhood: 'Sushant Lok 1',
-    streetAddress: 'Block B, Sushant Lok 1, Sector 27',
+    streetAddress: 'Block A, Sushant Lok 1, Sector 27',
     propertyType: 'Independent builder floor',
     configuration: '4BHK private floor',
     size: '300 sq.yd. (~2,700 sq.ft.)',
@@ -66,17 +66,39 @@ export const gurugramResidences = [
       'Turnkey furnished by Sandane',
     ],
   },
+  {
+    slug: 'catarina-villa-sushant-lok-3-gurgaon',
+    name: 'Catarina by Sandane Homes',
+    sector: 'Sector 57',
+    neighbourhood: 'Sushant Lok 3',
+    streetAddress: 'Sushant Lok 3, Sector 57',
+    propertyType: 'Private villa',
+    configuration: '5BHK villa',
+    // 418 sq.yd. as given by the owner (3 Dec 2026). Commute times not confirmed yet:
+    // pages leave them out until they are.
+    size: '418 sq.yd. (~3,762 sq.ft.)',
+    sqft: [3762, 3762],
+    bedrooms: 5,
+    metro: null,
+    cyberCity: null,
+    bestFor: 'Expat families, senior executives and companies who want a whole house with a garden and a private lift',
+    highlights: [
+      'Entire 5 BHK villa with a private lift',
+      'Private garden and an open terrace',
+      'Car parking at the villa',
+    ],
+  },
 ];
 
 // FAQs for the /residences/gurgaon hub (rendered on the page and as FAQPage JSON-LD)
 export const gurugramHubFaqs = [
   {
     q: 'Where are Residences by Sandane Homes located in Gurgaon?',
-    a: "Close to where you'll work. Our Gurugram residences are in Sector 58 on Golf Course Extension Road (Conscient Hines Elevate, about 18 minutes to Cyber City) and in Sector 27 near MG Road (Green Meadows and Sushant Lok Block B, 10–12 minutes to Cyber City, with Millennium City Centre metro a short walk or drive away). We also have residences in Greater Noida.",
+    a: "Close to where you'll work. Our Gurugram residences are in Sector 58 on Golf Course Extension Road (Conscient Hines Elevate, about 18 minutes to Cyber City) and in Sector 27 near MG Road (Green Meadows and Sushant Lok Block A, 10–12 minutes to Cyber City, with Millennium City Centre metro a short walk or drive away). Catarina by Sandane Homes is a 5 BHK villa with a private garden and lift in Sushant Lok 3 (Sector 57). We also have residences in Greater Noida.",
   },
   {
     q: 'What is included in the monthly rent?',
-    a: 'Everything needed to live normally from the first night: a fully furnished 3- or 4-bedroom home, daily housekeeping with linen changes twice a week, Wi-Fi, electricity, water, 100% power backup, and society maintenance charges, and repairs handled by our team. One monthly amount, no broker fees.',
+    a: 'Everything needed to live normally from the first night: a fully furnished home with 3 to 5 bedrooms, daily housekeeping with linen changes twice a week, Wi-Fi, electricity, water, 100% power backup, and society maintenance charges, and repairs handled by our team. One monthly amount, no broker fees.',
   },
   {
     q: 'Can our company pay directly and receive a GST invoice?',
@@ -96,11 +118,14 @@ export const isGurugramResidence = (slug) => gurugramResidences.some((r) => r.sl
 
 // Home sizes in plain numbers, so pages and schema.org data always agree.
 const sqftText = (n) => n.toLocaleString('en-US');
-export const residenceSqftLabel = (r) => (
-  r.sqft[0] === r.sqft[1] ? `${sqftText(r.sqft[0])} sq ft` : `${sqftText(r.sqft[0])}–${sqftText(r.sqft[1])} sq ft`
-);
-const GURUGRAM_SQFT_MIN = Math.min(...gurugramResidences.map((r) => r.sqft[0]));
-const GURUGRAM_SQFT_MAX = Math.max(...gurugramResidences.map((r) => r.sqft[1]));
+// null when a home's size isn't confirmed yet.
+export const residenceSqftLabel = (r) => {
+  if (!r.sqft) return null;
+  return r.sqft[0] === r.sqft[1] ? `${sqftText(r.sqft[0])} sq ft` : `${sqftText(r.sqft[0])}–${sqftText(r.sqft[1])} sq ft`;
+};
+const SIZED = gurugramResidences.filter((r) => r.sqft);
+const GURUGRAM_SQFT_MIN = Math.min(...SIZED.map((r) => r.sqft[0]));
+const GURUGRAM_SQFT_MAX = Math.max(...SIZED.map((r) => r.sqft[1]));
 const GURUGRAM_BED_MIN = Math.min(...gurugramResidences.map((r) => r.bedrooms));
 const GURUGRAM_BED_MAX = Math.max(...gurugramResidences.map((r) => r.bedrooms));
 export const GURUGRAM_SIZE_LABEL = `${sqftText(GURUGRAM_SQFT_MIN)}–${sqftText(GURUGRAM_SQFT_MAX)} sq ft`;
@@ -108,7 +133,7 @@ export const GURUGRAM_SIZE_LABEL = `${sqftText(GURUGRAM_SQFT_MIN)}–${sqftText(
 // One Gurugram home, as a range across the residences we run. unitCode FTK = square foot.
 export const gurugramHomeSpecSchema = {
   '@type': 'Apartment',
-  name: 'Entire furnished 3–4 BHK serviced home in Gurugram',
+  name: `Entire furnished ${GURUGRAM_BED_MIN}–${GURUGRAM_BED_MAX} BHK serviced home in Gurugram`,
   accommodationCategory: 'Serviced apartment for long corporate stays',
   floorSize: { '@type': 'QuantitativeValue', minValue: GURUGRAM_SQFT_MIN, maxValue: GURUGRAM_SQFT_MAX, unitCode: 'FTK' },
   numberOfBedrooms: { '@type': 'QuantitativeValue', minValue: GURUGRAM_BED_MIN, maxValue: GURUGRAM_BED_MAX },
@@ -120,11 +145,15 @@ export const gurugramResidenceSchema = (r, baseUrl = 'https://www.sandanehomes.c
   // A home we have delivered: the building and locality only, no street address.
   name: `${r.name}, ${r.sector}, Gurugram`,
   url: `${baseUrl}/${r.slug}`,
-  accommodationCategory: 'Serviced apartment for long corporate stays',
+  accommodationCategory: r.propertyType === 'Private villa'
+    ? 'Serviced villa for long corporate stays'
+    : 'Serviced apartment for long corporate stays',
   numberOfBedrooms: r.bedrooms,
-  floorSize: r.sqft[0] === r.sqft[1]
-    ? { '@type': 'QuantitativeValue', value: r.sqft[0], unitCode: 'FTK' }
-    : { '@type': 'QuantitativeValue', minValue: r.sqft[0], maxValue: r.sqft[1], unitCode: 'FTK' },
+  ...(r.sqft && {
+    floorSize: r.sqft[0] === r.sqft[1]
+      ? { '@type': 'QuantitativeValue', value: r.sqft[0], unitCode: 'FTK' }
+      : { '@type': 'QuantitativeValue', minValue: r.sqft[0], maxValue: r.sqft[1], unitCode: 'FTK' },
+  }),
   // Minimum stay is one month (see gurugramHubFaqs). unitCode MON = month.
   leaseLength: { '@type': 'QuantitativeValue', minValue: 1, unitCode: 'MON' },
   address: {

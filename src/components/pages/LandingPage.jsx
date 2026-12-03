@@ -29,7 +29,8 @@ import imgLivingRoom from '../../assets/livingroom.jpeg';
 // Photos of the homes we run in Gurugram (same ones as the residence cards)
 import imgElevate from '../../assets/gurugram-elevate-sector-58.webp';
 import imgGreenMeadows from '../../assets/gurugram-green-meadows-sector-27.webp';
-import imgSushantLokB from '../../assets/gurugram-sushant-lok-block-b.webp';
+import imgSushantLokB from '../../assets/gurugram-sushant-lok-block-a.webp';
+import imgCatarina from '../../assets/gurugram-catarina-villa-sushant-lok-3.webp';
 
 const getHeroImage = (slug) => {
     switch (slug) {
@@ -47,9 +48,10 @@ const getHeroImage = (slug) => {
             return imgJaypee;
         case 'green-meadows-sector-27-gurgaon':
             return imgGreenMeadows;
-        case 'sushant-lok-block-b-sector-27-gurgaon':
-            return imgSushantLokB;
         case 'sushant-lok-block-a-sector-27-gurgaon':
+            return imgSushantLokB;
+        case 'catarina-villa-sushant-lok-3-gurgaon':
+            return imgCatarina;
         case 'dlf-phase-4-sector-27-gurgaon':
         case 'green-avenue-sector-27-gurgaon':
             return imgFurnished;

@@ -137,7 +137,7 @@ const newGurugramBlogs = [
     faqs: [
       {
         question: "How far are the apartments from One Horizon Center?",
-        answer: "Our serviced apartments in Sushant Lok Block B (Sector 27) and along Golf Course Road are just 4 to 8 minutes away, offering effortless commutes to One & Two Horizon Center."
+        answer: "Our serviced apartments in Sushant Lok Block A (Sector 27) and along Golf Course Road are just 4 to 8 minutes away, offering effortless commutes to One & Two Horizon Center."
       },
       {
         question: "Do you offer official corporate GST billing?",
@@ -157,7 +157,7 @@ const newGurugramBlogs = [
   <li><strong>Rapid Metro & Airport Transit:</strong> Direct access to Sector 42-43 and Sector 53-54 Rapid Metro stations and signal-free connectivity to IGI Airport via the Golf Course Road underpass network.</li>
 </ul>
 
-<p>Explore our premium units at <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B Sector 27</a> and <a href="/elevate-hines-sector-58-gurgaon">Conscient Hines Elevate Sector 58</a>, or contact our corporate leasing team at <strong>+91 97117 22273</strong>.</p>`
+<p>Explore our premium units at <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A Sector 27</a> and <a href="/elevate-hines-sector-58-gurgaon">Conscient Hines Elevate Sector 58</a>, or contact our corporate leasing team at <strong>+91 97117 22273</strong>.</p>`
   },
 
   // 4. Serviced Apartments near Cyber Hub and DLF Phase 2
@@ -194,7 +194,7 @@ const newGurugramBlogs = [
   <li><strong>Comprehensive B2B Invoicing:</strong> Direct master-leasing contracts, transparent company invoicing, and zero broker commissions.</li>
 </ul>
 
-<p>Check out our nearby residences in <a href="/dlf-phase-4-sector-27-gurgaon">DLF Phase 4</a> and <a href="/sushant-lok-block-b-sector-27-gurgaon">Sector 27 Gurgaon</a>, or speak directly to our enterprise booking desk at <strong><a href="tel:+919711722273">+91 97117 22273</a></strong>.</p>`
+<p>Check out our nearby residences in <a href="/dlf-phase-4-sector-27-gurgaon">DLF Phase 4</a> and <a href="/sushant-lok-block-a-sector-27-gurgaon">Sector 27 Gurgaon</a>, or speak directly to our enterprise booking desk at <strong><a href="tel:+919711722273">+91 97117 22273</a></strong>.</p>`
   },
 
   // 5. Showcase: Conscient Hines Elevate Sector 58
@@ -244,14 +244,14 @@ const newGurugramBlogs = [
 <p>Learn more and explore availability at <a href="/elevate-hines-sector-58-gurgaon">Conscient Hines Elevate Sector 58 Gurgaon</a> or connect with our corporate reservations team on WhatsApp at <strong>+91 97117 22273</strong>.</p>`
   },
 
-  // 6. Showcase: 4BHK Serviced Builder Floor Sushant Lok Block B
+  // 6. Showcase: 4BHK Serviced Builder Floor Sushant Lok Block A
   {
-    id: "4bhk-serviced-builder-floor-sushant-lok-block-b-sector-27-gurgaon",
-    slug: "4bhk-serviced-builder-floor-sushant-lok-block-b-sector-27-gurgaon",
-    title: "4BHK Luxury Serviced Builder Floor in Sushant Lok Block B Sector 27 Gurgaon | Sandane Homes",
-    metaTitle: "4BHK Serviced Builder Floor Sushant Lok Block B Sector 27 Gurgaon",
-    metaDescription: "Tour our luxury 4BHK independent serviced builder floor (300 sq.yd.) in Sushant Lok Block B, Sector 27 Gurgaon near Galleria Market. Private elevator, modular kitchen & full housekeeping.",
-    excerpt: "Step inside Sandane Homes' prestigious 4BHK serviced builder floor in Sushant Lok Block B, Sector 27 Gurgaon. 300 sq.yd. of refined luxury, private elevator access, and walking distance to Galleria Market.",
+    id: "4bhk-serviced-builder-floor-sushant-lok-block-a-sector-27-gurgaon",
+    slug: "4bhk-serviced-builder-floor-sushant-lok-block-a-sector-27-gurgaon",
+    title: "4BHK Luxury Serviced Builder Floor in Sushant Lok Block A Sector 27 Gurgaon | Sandane Homes",
+    metaTitle: "4BHK Serviced Builder Floor Sushant Lok Block A Sector 27 Gurgaon",
+    metaDescription: "Tour our luxury 4BHK independent serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Galleria Market. Private elevator, modular kitchen & full housekeeping.",
+    excerpt: "Step inside Sandane Homes' prestigious 4BHK serviced builder floor in Sushant Lok Block A, Sector 27 Gurgaon. 300 sq.yd. of refined luxury, private elevator access, and walking distance to Galleria Market.",
     category: "Residences Showcase",
     readTime: "8 min read",
     date: "October 15, 2026",
@@ -259,7 +259,7 @@ const newGurugramBlogs = [
     author: "Sandane Editorial Team",
     coverImage: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1200&auto=format&fit=crop&q=80",
     tags: [
-      "Sushant Lok Block B",
+      "Sushant Lok Block A",
       "Sector 27 Gurgaon",
       "4BHK Serviced Floor",
       "Galleria Market Gurgaon",
@@ -267,8 +267,8 @@ const newGurugramBlogs = [
     ],
     faqs: [
       {
-        question: "Where is Sushant Lok Block B located in Sector 27?",
-        answer: "Sushant Lok Block B is situated in prime Sector 27 Gurugram, just 3 minutes from Galleria Market, Cross Point Mall, and the Millennium City Centre (Huda City Centre) Metro station."
+        question: "Where is Sushant Lok Block A located in Sector 27?",
+        answer: "Sushant Lok Block A is situated in prime Sector 27 Gurugram, just 3 minutes from Galleria Market, Cross Point Mall, and the Millennium City Centre (Huda City Centre) Metro station."
       },
       {
         question: "What is included with this 4BHK serviced floor?",
@@ -276,7 +276,7 @@ const newGurugramBlogs = [
       }
     ],
     content: `<h2>Bespoke Independent Luxury in Central Gurugram</h2>
-<p>While high-rise apartments have their appeal, many senior executives, diplomatic families, and visiting corporate leadership groups prefer the privacy, spaciousness, and exclusivity of an independent builder floor. In central Gurugram’s most coveted residential pocket, <strong>Sushant Lok Block B (Sector 27)</strong>, Sandane Homes operates a signature <strong>300 sq.yd. 4BHK luxury serviced floor</strong>.</p>
+<p>While high-rise apartments have their appeal, many senior executives, diplomatic families, and visiting corporate leadership groups prefer the privacy, spaciousness, and exclusivity of an independent builder floor. In central Gurugram’s most coveted residential pocket, <strong>Sushant Lok Block A (Sector 27)</strong>, Sandane Homes operates a signature <strong>300 sq.yd. 4BHK luxury serviced floor</strong>.</p>
 
 <p>Located just moments from Galleria Market and Golf Course Road, this residence delivers an unmatched blend of residential exclusivity and five-star hospitality.</p>
 
@@ -288,7 +288,7 @@ const newGurugramBlogs = [
   <li><strong>Balcony Views:</strong> Wide, tree-lined street views from front and rear private balconies, offering a tranquil sanctuary in the heart of the city.</li>
 </ul>
 
-<p>Experience the ultimate in private executive living at <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B Sector 27 Gurgaon</a> or explore our neighboring suites at <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27</a>.</p>`
+<p>Experience the ultimate in private executive living at <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A Sector 27 Gurgaon</a> or explore our neighboring suites at <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27</a>.</p>`
   },
 
   // 7. Builder Floors vs High-Rise Apartments Comparison
@@ -315,7 +315,7 @@ const newGurugramBlogs = [
     content: `<h2>The Housing Dilemma for Foreign Corporate Expats in Gurugram</h2>
 <p>When international executives from Japan, South Korea, Europe, and the United States relocate to Gurugram, they encounter two primary residential formats: <strong>independent luxury builder floors</strong> (common in DLF Phase 1–4 and Sushant Lok) and <strong>gated high-rise condominium towers</strong> (prevalent along Golf Course Road and Golf Course Extension Road). Both options offer distinct lifestyle advantages.</p>
 
-<p>As the leading corporate housing and master-leasing operator in NCR, <strong><a href="/residences">Residences by Sandane Homes</a></strong> operates flagship properties in both formats—such as our <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B 4BHK builder floor</a> and our luxury suites at <a href="/elevate-hines-sector-58-gurgaon">Conscient Hines Elevate Sector 58</a>.</p>
+<p>As the leading corporate housing and master-leasing operator in NCR, <strong><a href="/residences">Residences by Sandane Homes</a></strong> operates flagship properties in both formats—such as our <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A 4BHK builder floor</a> and our luxury suites at <a href="/elevate-hines-sector-58-gurgaon">Conscient Hines Elevate Sector 58</a>.</p>
 
 <h2>1. Space, Privacy & Density</h2>
 <ul>
@@ -491,7 +491,7 @@ const newGurugramBlogs = [
 <p>World-class healthcare centers like <strong>Max Healthcare</strong> (Sector 43) and <strong>Fortis Memorial Research Institute</strong> (Sector 44) are only 3 to 5 minutes away. Premier schools like The Shri Ram School, Heritage Xperiential, and DPS Sushant Lok are located nearby.</p>
 
 <h2>Luxury Serviced Living in Sector 27</h2>
-<p>Experience the finest hospitality-serviced stays at our signature properties: the <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B 4BHK Serviced Floor</a> and <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27</a>. Inquire at <strong>+91 97117 22273</strong>.</p>`
+<p>Experience the finest hospitality-serviced stays at our signature properties: the <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A 4BHK Serviced Floor</a> and <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27</a>. Inquire at <strong>+91 97117 22273</strong>.</p>`
   },
 
   // 12. Serviced Apartments for Big 4 Consultants

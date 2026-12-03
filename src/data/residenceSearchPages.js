@@ -9,7 +9,7 @@
 //
 //  Rules for this file (from the owner):
 //  - No prices. No client or competitor names.
-//  - Only the three Gurugram homes in gurugramResidences.js are ours there.
+//  - Only the Gurugram homes in gurugramResidences.js are ours there.
 //    Don't claim homes in an area we don't operate in; say what's nearest.
 //  - Plain JS only (generate-seo.js imports it with Node): no asset imports.
 //
@@ -63,10 +63,11 @@ export const residenceSearchPages = [
       { q: 'What is the minimum stay for a long stay serviced apartment?', a: '30 days. From there, stays run month by month up to multi-year corporate postings, and can be extended as the assignment changes.' },
       { q: 'What is included in the monthly amount?', a: 'The furnished home, daily housekeeping with linen changes twice a week, Wi-Fi, electricity, water, 100% power backup, society maintenance and repairs. There are no broker fees.' },
       { q: 'Can our company pay and get a GST invoice?', a: 'Yes. We invoice your company directly every month with a GST invoice, so your employee never deals with rent, deposits or landlords.' },
-      { q: 'Where in Gurgaon are your long stay homes?', a: 'In Sector 27 (Green Meadows and Sushant Lok Block B, about 10–12 minutes from Cyber City) and in Sector 58 on Golf Course Extension Road (Conscient Hines Elevate).' },
+      { q: 'Where in Gurgaon are your long stay homes?', a: 'In Sector 27 (Green Meadows and Sushant Lok Block A, about 10–12 minutes from Cyber City) and in Sector 58 on Golf Course Extension Road (Conscient Hines Elevate).' },
       { q: 'Why are prices not shown on the website?', a: 'The monthly amount depends on the home, the length of stay and the services you choose, so we share a quote once we know your dates, the number of people and where they will work.' },
     ],
     related: [
+      { text: 'Housing an expat for 1–3 years: HR guide', href: '/blog/expat-housing-1-3-year-posting-gurugram-hr-guide' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
       { text: 'Corporate guest house in Gurgaon', href: '/corporate-guest-house-gurgaon' },
@@ -100,7 +101,7 @@ export const residenceSearchPages = [
       {
         heading: 'Independent floor or apartment?',
         paragraphs: [
-          'Green Meadows and Sushant Lok Block B in Sector 27 are independent builder floors: you get an entire floor with four bedrooms, which suits families and teams who want privacy and space. Both are close to Millennium City Centre metro and about 10–12 minutes from Cyber City.',
+          'Green Meadows and Sushant Lok Block A in Sector 27 are independent builder floors: you get an entire floor with four bedrooms, which suits families and teams who want privacy and space. Both are close to Millennium City Centre metro and about 10–12 minutes from Cyber City.',
           'Conscient Hines Elevate in Sector 58 is a 3 BHK in a high-rise on Golf Course Extension Road, with a clubhouse that has a pool and squash courts. It suits people who prefer a gated tower with facilities on site.',
         ],
       },
@@ -117,14 +118,16 @@ export const residenceSearchPages = [
       { q: 'Is the whole house mine, or is it shared?', a: 'The whole home is yours. Each residence is let to one family or one company team, never by the room.' },
       { q: 'What is the minimum rental period?', a: 'One month (30 days). Stays can run for as long as you need, including multi-year postings.' },
       { q: 'Do you charge brokerage?', a: 'No. You deal with us directly and there are no broker fees.' },
-      { q: 'How big are the houses?', a: 'Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block B a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
+      { q: 'How big are the houses?', a: 'Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block A a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
     ],
     related: [
+      { text: 'Catarina: 5 BHK villa in Sushant Lok 3', href: '/catarina-villa-sushant-lok-3-gurgaon' },
+      { text: '5 BHK furnished villa for rent in Gurgaon', href: '/blog/5-bhk-furnished-villa-for-rent-gurgaon' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Long stay serviced apartments in Gurgaon', href: '/long-stay-serviced-apartments-gurgaon' },
       { text: '3 BHK & 4 BHK fully furnished flats in Gurgaon', href: '/3-bhk-4-bhk-fully-furnished-flat-for-rent-gurgaon' },
       { text: 'Green Meadows, Sector 27', href: '/green-meadows-sector-27-gurgaon' },
-      { text: 'Sushant Lok Block B, Sector 27', href: '/sushant-lok-block-b-sector-27-gurgaon' },
+      { text: 'Sushant Lok Block A, Sector 27', href: '/sushant-lok-block-a-sector-27-gurgaon' },
       { text: 'Conscient Hines Elevate, Sector 58', href: '/elevate-hines-sector-58-gurgaon' },
       { text: 'Company lease apartments', href: '/company-lease-apartments-delhi-ncr' },
     ],
@@ -143,7 +146,7 @@ export const residenceSearchPages = [
         points: [
           '3 BHK · Conscient Hines Elevate, Sector 58: 2,095–2,595 sq ft in a high-rise with a clubhouse, pool and squash courts. About 18 minutes to Cyber City; Sector 55-56 Rapid Metro is an 8-minute drive.',
           '4 BHK · Green Meadows, Sector 27: an entire 2,230 sq ft floor with 4 bedrooms and 4 bathrooms and a private lift landing. Millennium City Centre metro is an 8-minute walk; Cyber City about 10 minutes.',
-          '4 BHK · Sushant Lok Block B, Sector 27 (Sushant Lok 1): an entire floor of about 2,700 sq ft on a quiet, tree-lined street near Galleria Market and Max Hospital. Cyber City about 12 minutes.',
+          '4 BHK · Sushant Lok Block A, Sector 27 (Sushant Lok 1): an entire floor of about 2,700 sq ft on a quiet, tree-lined street near Galleria Market and Max Hospital. Cyber City about 12 minutes.',
         ],
       },
       {
@@ -178,13 +181,15 @@ export const residenceSearchPages = [
       { q: 'Can two or three colleagues share a 4 BHK?', a: 'Yes. Each of our 4 BHK floors has four bedrooms, so colleagues from the same company can share one home with a bedroom each.' },
       { q: 'Why are rents not shown on the website?', a: 'The monthly amount depends on the flat, the length of stay and the services you choose, so we send a quote once we know your dates and needs.' },
     ],
+    // 3 and 4 BHK only: Catarina (5 BHK villa) doesn't belong on this page.
+    homes: ['elevate-hines-sector-58-gurgaon', 'green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon'],
     related: [
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
       { text: 'Long stay serviced apartments in Gurgaon', href: '/long-stay-serviced-apartments-gurgaon' },
       { text: 'Conscient Hines Elevate, Sector 58 (3 BHK)', href: '/elevate-hines-sector-58-gurgaon' },
       { text: 'Green Meadows, Sector 27 (4 BHK)', href: '/green-meadows-sector-27-gurgaon' },
-      { text: 'Sushant Lok Block B, Sector 27 (4 BHK)', href: '/sushant-lok-block-b-sector-27-gurgaon' },
+      { text: 'Sushant Lok Block A, Sector 27 (4 BHK)', href: '/sushant-lok-block-a-sector-27-gurgaon' },
     ],
   },
   {
@@ -229,6 +234,7 @@ export const residenceSearchPages = [
       { q: 'How is it billed?', a: 'One monthly GST invoice to your company, covering the home, housekeeping, Wi-Fi, utilities and maintenance.' },
     ],
     related: [
+      { text: 'Housing a project team for 6–18 months', href: '/blog/project-team-accommodation-gurugram-shared-4bhk-homes' },
       { text: 'Gurugram corporate housing', href: '/gurugram-corporate-housing' },
       { text: 'Company lease apartments', href: '/company-lease-apartments-delhi-ncr' },
       { text: 'Long stay serviced apartments in Gurgaon', href: '/long-stay-serviced-apartments-gurgaon' },
@@ -239,7 +245,7 @@ export const residenceSearchPages = [
   {
     slug: 'serviced-apartments-dlf-cyber-city-gurgaon',
     city: 'gurugram',
-    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-b-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
+    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
     metaTitle: 'Serviced Apartments near DLF Cyber City Gurgaon | 10–12 Min Drive | Residences by Sandane Homes',
     metaDescription: 'Serviced apartments near DLF Cyber City and Cyber Hub: entire furnished 4 BHK floors in Sector 27, about 10–12 minutes by car, and 3 BHK apartments in Sector 58. For company expats and teams on long stays, with GST billing.',
     eyebrow: 'Gurgaon · Near Cyber City & Cyber Hub',
@@ -257,7 +263,7 @@ export const residenceSearchPages = [
         heading: 'Getting to work',
         points: [
           'Green Meadows, Sector 27: about 10 minutes by car to Cyber City, 8 minutes\' walk to Millennium City Centre metro',
-          'Sushant Lok Block B, Sector 27: about 12 minutes by car to Cyber City, 4 minutes\' drive to the metro',
+          'Sushant Lok Block A, Sector 27: about 12 minutes by car to Cyber City, 4 minutes\' drive to the metro',
           'Conscient Hines Elevate, Sector 58: about 18 minutes by car to Cyber City',
           'The Yellow Line connects with the Rapid Metro at Sikanderpur for Cyber City',
           'A car to and from the office can be arranged with the stay',
@@ -272,7 +278,7 @@ export const residenceSearchPages = [
     ],
     faqs: [
       { q: 'Do you have serviced apartments inside DLF Cyber City?', a: 'No. Cyber City is an office district. Our nearest homes are in Sector 27, about 10–12 minutes away by car.' },
-      { q: 'How far are your apartments from Cyber Hub?', a: 'Green Meadows is about 10 minutes and Sushant Lok Block B about 12 minutes by car from Cyber City and Cyber Hub. Elevate in Sector 58 is about 18 minutes.' },
+      { q: 'How far are your apartments from Cyber Hub?', a: 'Green Meadows is about 10 minutes and Sushant Lok Block A about 12 minutes by car from Cyber City and Cyber Hub. Elevate in Sector 58 is about 18 minutes.' },
       { q: 'Can you arrange daily transport to the office?', a: 'Yes, a car to and from the office can be arranged as part of the stay.' },
       { q: 'What sizes are available?', a: '4 BHK independent floors in Sector 27 (2,230 sq ft and about 2,700 sq ft) and 3 BHK apartments of 2,095–2,595 sq ft in Sector 58.' },
     ],
@@ -318,7 +324,7 @@ export const residenceSearchPages = [
     faqs: [
       { q: 'Is the clubhouse included?', a: 'Yes. Guests at Elevate can use the clubhouse, which has a pool and squash courts.' },
       { q: 'How many bedrooms do the apartments have?', a: 'Three bedrooms, in apartments of 2,095–2,595 sq ft.' },
-      { q: 'Do you also have homes on Golf Course Road itself?', a: 'Our nearest homes to Golf Course Road are in Sector 27 (Green Meadows and Sushant Lok Block B). Elevate is on Golf Course Extension Road in Sector 58.' },
+      { q: 'Do you also have homes on Golf Course Road itself?', a: 'Our nearest homes to Golf Course Road are in Sector 27 (Green Meadows and Sushant Lok Block A). Elevate is on Golf Course Extension Road in Sector 58.' },
       { q: 'What is the minimum stay?', a: 'One month (30 days), up to multi-year postings.' },
     ],
     related: [
@@ -334,7 +340,7 @@ export const residenceSearchPages = [
     slug: 'serviced-apartments-dlf-phase-5-gurgaon',
     city: 'gurugram',
     canonicalPath: '/gurugram/golf-course-road',
-    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-b-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
+    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
     metaTitle: 'Serviced Apartments near DLF Phase 5 Gurgaon | Entire 3–4 BHK Homes | Residences by Sandane Homes',
     metaDescription: 'Looking for a serviced apartment near DLF Phase 5? We don\'t have homes inside Phase 5; our nearest are entire furnished 4 BHK floors in Sector 27 and 3 BHK apartments in Sector 58, for long company stays.',
     eyebrow: 'Gurgaon · Near DLF Phase 5',
@@ -344,12 +350,12 @@ export const residenceSearchPages = [
       {
         heading: 'The nearest homes we run',
         paragraphs: [
-          'In Sector 27, Green Meadows and Sushant Lok Block B are entire 4 BHK independent floors near Millennium City Centre metro. In Sector 58, Conscient Hines Elevate has 3 BHK apartments with a clubhouse. All are furnished, cleaned daily and leased by the month.',
+          'In Sector 27, Green Meadows and Sushant Lok Block A are entire 4 BHK independent floors near Millennium City Centre metro. In Sector 58, Conscient Hines Elevate has 3 BHK apartments with a clubhouse. All are furnished, cleaned daily and leased by the month.',
         ],
       },
     ],
     faqs: [
-      { q: 'Do you have serviced apartments in DLF Phase 5?', a: 'No. Our nearest homes are in Sector 27 (Green Meadows and Sushant Lok Block B) and Sector 58 (Conscient Hines Elevate).' },
+      { q: 'Do you have serviced apartments in DLF Phase 5?', a: 'No. Our nearest homes are in Sector 27 (Green Meadows and Sushant Lok Block A) and Sector 58 (Conscient Hines Elevate).' },
     ],
     related: [
       { text: 'Serviced apartments on Golf Course Road', href: '/gurugram/golf-course-road' },
@@ -360,7 +366,7 @@ export const residenceSearchPages = [
     slug: 'serviced-apartments-one-horizon-center-gurgaon',
     city: 'gurugram',
     canonicalPath: '/gurugram/golf-course-road',
-    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-b-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
+    homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
     metaTitle: 'Serviced Apartments near One Horizon Center Gurgaon | Residences by Sandane Homes',
     metaDescription: 'Serviced apartments for people working at One Horizon Center on Golf Course Road: entire furnished 4 BHK floors in Sector 27 and 3 BHK apartments in Sector 58, for long company stays with GST billing.',
     eyebrow: 'Gurgaon · Golf Course Road offices',
@@ -370,7 +376,7 @@ export const residenceSearchPages = [
       {
         heading: 'The nearest homes we run',
         paragraphs: [
-          'Green Meadows and Sushant Lok Block B in Sector 27 are entire 4 BHK independent floors. Conscient Hines Elevate in Sector 58 has 3 BHK apartments with a clubhouse. Each is furnished, cleaned daily and leased by the month, and a car to and from the office can be arranged.',
+          'Green Meadows and Sushant Lok Block A in Sector 27 are entire 4 BHK independent floors. Conscient Hines Elevate in Sector 58 has 3 BHK apartments with a clubhouse. Each is furnished, cleaned daily and leased by the month, and a car to and from the office can be arranged.',
         ],
       },
     ],
@@ -386,7 +392,7 @@ export const residenceSearchPages = [
     slug: 'serviced-apartments-sohna-road-gurgaon',
     city: 'gurugram',
     canonicalPath: '/residences/gurgaon',
-    homes: ['elevate-hines-sector-58-gurgaon', 'green-meadows-sector-27-gurgaon', 'sushant-lok-block-b-sector-27-gurgaon'],
+    homes: ['elevate-hines-sector-58-gurgaon', 'green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon'],
     metaTitle: 'Serviced Apartments for Sohna Road Gurgaon | Residences by Sandane Homes',
     metaDescription: 'We don\'t have homes on Sohna Road. Our Gurgaon homes are entire furnished 3–4 BHK apartments and floors in Sector 58 and Sector 27, for long company stays.',
     eyebrow: 'Gurgaon · Sohna Road',
@@ -396,7 +402,7 @@ export const residenceSearchPages = [
       {
         heading: 'Our homes in Gurgaon',
         paragraphs: [
-          'Conscient Hines Elevate in Sector 58 has 3 BHK apartments with a clubhouse. Green Meadows and Sushant Lok Block B in Sector 27 are entire 4 BHK independent floors. All are furnished, cleaned daily and leased by the month.',
+          'Conscient Hines Elevate in Sector 58 has 3 BHK apartments with a clubhouse. Green Meadows and Sushant Lok Block A in Sector 27 are entire 4 BHK independent floors. All are furnished, cleaned daily and leased by the month.',
         ],
       },
     ],
@@ -529,7 +535,7 @@ export const residenceSearchPages = [
       {
         heading: 'Where are the homes?',
         paragraphs: [
-          'In Gurugram (Gurgaon): Green Meadows and Sushant Lok Block B in Sector 27, and Conscient Hines Elevate in Sector 58 on Golf Course Extension Road. In Greater Noida: Jaypee Greens, Ansal Golf Links and Godrej Golf Link.',
+          'In Gurugram (Gurgaon): Green Meadows and Sushant Lok Block A in Sector 27, and Conscient Hines Elevate in Sector 58 on Golf Course Extension Road. In Greater Noida: Jaypee Greens, Ansal Golf Links and Godrej Golf Link.',
         ],
       },
       {
@@ -583,7 +589,7 @@ export const residenceSearchPages = [
     ],
     faqs: [
       { q: 'Is Residences by Sandane Homes a hotel?', a: 'No. It leases entire furnished homes by the month. Sandane Homes runs its hotels separately, in Greater Noida, for short stays.' },
-      { q: 'Does Residences by Sandane Homes have homes in Gurgaon?', a: 'Yes, three: Green Meadows and Sushant Lok Block B in Sector 27, and Conscient Hines Elevate in Sector 58.' },
+      { q: 'Does Residences by Sandane Homes have homes in Gurgaon?', a: 'Yes, three: Green Meadows and Sushant Lok Block A in Sector 27, and Conscient Hines Elevate in Sector 58.' },
       { q: 'Can individuals rent, or only companies?', a: 'Both. Most guests are placed by their company, but individuals and families can rent directly.' },
       { q: 'Do you serve Japanese and Korean guests?', a: 'Yes. Much of our work is housing Japanese and Korean professionals, and Korean and Japanese breakfast and dinner can be arranged.' },
     ],
@@ -656,6 +662,8 @@ export const residenceSearchPages = [
       { q: 'Can one serviced home be used by different employees over time?', a: 'With a company lease, yes. When one posting ends, the next employee can move into the same home.' },
     ],
     related: [
+      { text: 'The one-page housing brief for HR', href: '/blog/expat-housing-brief-template-gurugram' },
+      { text: 'Housing an expat for 1–3 years: HR guide', href: '/blog/expat-housing-1-3-year-posting-gurugram-hr-guide' },
       { text: 'Company lease apartments', href: '/company-lease-apartments-delhi-ncr' },
       { text: 'Corporate guest house in Gurgaon', href: '/corporate-guest-house-gurgaon' },
       { text: 'Long stay serviced apartments in Gurgaon', href: '/long-stay-serviced-apartments-gurgaon' },

@@ -107,7 +107,7 @@ function App() {
           <Route path="/m3m-golfestate-sector-65-gurgaon" element={<LandingPage slug="m3m-golfestate-sector-65-gurgaon" />} />
           <Route path="/green-meadows-sector-27-gurgaon" element={<LandingPage slug="green-meadows-sector-27-gurgaon" />} />
           <Route path="/sushant-lok-block-a-sector-27-gurgaon" element={<LandingPage slug="sushant-lok-block-a-sector-27-gurgaon" />} />
-          <Route path="/sushant-lok-block-b-sector-27-gurgaon" element={<LandingPage slug="sushant-lok-block-b-sector-27-gurgaon" />} />
+          <Route path="/catarina-villa-sushant-lok-3-gurgaon" element={<LandingPage slug="catarina-villa-sushant-lok-3-gurgaon" />} />
           <Route path="/dlf-phase-4-sector-27-gurgaon" element={<LandingPage slug="dlf-phase-4-sector-27-gurgaon" />} />
           <Route path="/green-avenue-sector-27-gurgaon" element={<LandingPage slug="green-avenue-sector-27-gurgaon" />} />
 

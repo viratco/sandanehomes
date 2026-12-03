@@ -217,7 +217,7 @@ const propertyBlogs = [
   <li><strong>Minutes to Galleria Market:</strong> Walk or take a 3-minute cab ride to Galleria Market for gourmet grocers, cafes, bakeries, and pharmacies.</li>
 </ul>
 
-<p>Experience expansive privacy at <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27 Gurgaon</a> or compare it with our neighboring property at <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B Sector 27</a>.</p>`
+<p>Experience expansive privacy at <a href="/green-meadows-sector-27-gurgaon">Green Meadows Sector 27 Gurgaon</a> or compare it with our neighboring property at <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A Sector 27</a>.</p>`
   },
 
   // 6. Green Avenue Sector 27
@@ -288,7 +288,7 @@ const propertyBlogs = [
   <li><strong>Premier Healthcare:</strong> 3 minutes to Max Healthcare in Sector 43 and Fortis Memorial Research Institute in Sector 44.</li>
 </ul>
 
-<p>Explore Sandane Homes' serviced accommodations in this prime enclave at <a href="/dlf-phase-4-sector-27-gurgaon">DLF Phase 4 Sector 27 Gurgaon</a> or check out <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B</a>.</p>`
+<p>Explore Sandane Homes' serviced accommodations in this prime enclave at <a href="/dlf-phase-4-sector-27-gurgaon">DLF Phase 4 Sector 27 Gurgaon</a> or check out <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A</a>.</p>`
   },
 
   // 8. M3M Heights Sector 65
@@ -362,7 +362,7 @@ const propertyBlogs = [
   <li><strong>Daily Housekeeping:</strong> Comprehensive daily cleaning, fresh linens, and high-speed fiber broadband.</li>
 </ul>
 
-<p>Book your stay at <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A Sector 27 Gurgaon</a> or explore <a href="/sushant-lok-block-b-sector-27-gurgaon">Sushant Lok Block B</a>.</p>`
+<p>Book your stay at <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A Sector 27 Gurgaon</a> or explore <a href="/sushant-lok-block-a-sector-27-gurgaon">Sushant Lok Block A</a>.</p>`
   },
 
   // 10. DLF Phase 5 Golf Course Road Guide

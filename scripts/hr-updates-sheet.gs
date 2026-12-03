@@ -146,7 +146,7 @@ function ensureSheets_() {
       'These homes are free in the next 60 days:',
       '- Conscient Hines Elevate, Sector 58 (3 BHK): from [date]',
       '- Green Meadows, Sector 27 (4 BHK): from [date]',
-      '- Sushant Lok Block B, Sector 27 (4 BHK): from [date]',
+      '- Sushant Lok Block A, Sector 27 (4 BHK): from [date]',
       'If someone from your company is joining soon, just reply to this email and we will send photos and details.',
       'Warm regards,\nResidences by Sandane Homes\nWhatsApp +91 88262 69690',
     ].join('\n\n'));

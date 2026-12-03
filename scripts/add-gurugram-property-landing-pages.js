@@ -378,65 +378,17 @@ const gurugramProperties = [
     ],
     related: [
       { text: "Sushant Lok Block A Sector 27", link: "/sushant-lok-block-a-sector-27-gurgaon" },
-      { text: "Sushant Lok Block B Sector 27", link: "/sushant-lok-block-b-sector-27-gurgaon" },
       { text: "DLF Phase 4 Sector 27", link: "/dlf-phase-4-sector-27-gurgaon" }
     ]
   },
   {
     slug: "sushant-lok-block-a-sector-27-gurgaon",
     metaTitle: "Sushant Lok Block A Sector 27 Gurgaon | 4BHK Serviced Floor | Sandane Homes",
-    metaDescription: "Spacious 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Huda City Centre. Managed by Sandane Homes with full expat services.",
+    metaDescription: "Luxury 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Huda City Centre Metro. Managed by Sandane Homes with full housekeeping.",
     canonical: "https://www.sandanehomes.com/sushant-lok-block-a-sector-27-gurgaon",
     h1: "Sushant Lok Block A, Sector 27, Gurgaon",
-    subtitle: "Spacious 4BHK Luxury Serviced Builder Floor (300 sq.yd.) by Sandane Homes — Near Metro",
-    intro: "Sushant Lok Block A in Sector 27 is one of Gurugram's most well-established and green residential neighborhoods. Positioned minutes from Huda City Centre Metro Station and adjacent to DLF Phase 4, Sushant Lok Block A offers tree-lined streets, quiet surroundings, and instant access to premier markets. Residences by Sandane Homes manages a grand 4BHK serviced builder floor (Unit A-877B, 1st Floor, 300 sq.yd.), customized with turnkey modern furnishings, high-speed fiber internet, and full hotel services.",
-    propertyType: "Luxury Independent Builder Floor",
-    location: "Sector 27, Gurgaon (Close to Huda City Centre Metro)",
-    access: "Close to Huda City Centre Metro Station & Galleria Market",
-    buildingAge: "2+ Years (Modern Construction)",
-    clubhouse: "Private Independent Floor",
-    servicesIncluded: "Maintenance, Parking, Daily Housekeeping, Periodic Maintenance, 24/7 Concierge",
-    depositTerms: "2 Months Security Deposit | 1 Month Advance",
-    availableUnits: [
-      { tower: "Floor Unit A-877B", floor: "1st Floor", bhk: "4BHK", area: "300 sq.yd. (~2,700 sq.ft.)", furnishing: "Turnkey Furnished by Sandane", monthlyRent: "₹245,000", maintenance: "₹6,500 Quarterly", status: "Furnished by Sandane" }
-    ],
-    whyChooseTitle: "Why Sushant Lok Block A with Sandane Homes",
-    whyChooseItems: [
-      { title: "Central Gurugram Hub", text: "Immediate connectivity to Golf Course Road, MG Road, and Delhi via NH-48." },
-      { title: "Massive 300 Sq.Yd. Floor Plan", text: "Four spacious bedrooms, private sit-out balconies, and expansive dining room." },
-      { title: "Complete Sandane Serviced Hospitality", text: "Daily housekeeping, dedicated maintenance staff, and 24/7 corporate concierge support." }
-    ],
-    commuteTable: [
-      { destination: "Huda City Centre Metro Station", time: "4 minutes drive" },
-      { destination: "Galleria Market", time: "5 minutes drive" },
-      { destination: "One Horizon Center", time: "8 minutes drive" },
-      { destination: "DLF Cyber City", time: "12 minutes drive" }
-    ],
-    inclusions: [
-      "Palatial 4BHK independent floor (300 sq.yd.) with 4 ensuite bathrooms",
-      "Full turnkey furnishings by Sandane Homes with plush beds and executive desk",
-      "Equipped kitchen with cooktop, microwave, refrigerator, and dinnerware",
-      "Daily housekeeping and periodic deep cleaning",
-      "300 Mbps Wi-Fi and 100% power backup",
-      "Reserved parking slot and corporate GST billing"
-    ],
-    faqs: [
-      { question: "What is the monthly rent for Sushant Lok Block A through Sandane Homes?", answer: "Our 4BHK (300 sq.yd.) residence is available at ₹245,000/month including housekeeping and management." }
-    ],
-    related: [
-      { text: "Sushant Lok Block B Sector 27", link: "/sushant-lok-block-b-sector-27-gurgaon" },
-      { text: "Green Meadows Sector 27", link: "/green-meadows-sector-27-gurgaon" },
-      { text: "DLF Phase 4 Sector 27", link: "/dlf-phase-4-sector-27-gurgaon" }
-    ]
-  },
-  {
-    slug: "sushant-lok-block-b-sector-27-gurgaon",
-    metaTitle: "Sushant Lok Block B Sector 27 Gurgaon | 4BHK Serviced Floor | Sandane Homes",
-    metaDescription: "Luxury 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block B, Sector 27 Gurgaon near Huda City Centre Metro. Managed by Sandane Homes with full housekeeping.",
-    canonical: "https://www.sandanehomes.com/sushant-lok-block-b-sector-27-gurgaon",
-    h1: "Sushant Lok Block B, Sector 27, Gurgaon",
     subtitle: "High-End 4BHK Serviced Builder Floor (300 sq.yd.) by Sandane Homes — Near Metro",
-    intro: "Sushant Lok Block B in Sector 27 is a sought-after executive enclave situated right near Huda City Centre Metro Station and Max Super Speciality Hospital. Offering quiet residential charm combined with unbeatable urban transit convenience, Sushant Lok Block B is ideal for expat leaders and relocating corporate families. Residences by Sandane Homes operates a luxury 4BHK serviced builder floor (Unit B-782, 1st Floor, 300 sq.yd.) complete with custom furnishings, daily housekeeping, and 5-star hospitality.",
+    intro: "Sushant Lok Block A in Sector 27 is a sought-after executive enclave situated right near Huda City Centre Metro Station and Max Super Speciality Hospital. Offering quiet residential charm combined with unbeatable urban transit convenience, Sushant Lok Block A is ideal for expat leaders and relocating corporate families. Residences by Sandane Homes operates a luxury 4BHK serviced builder floor (Unit B-782, 1st Floor, 300 sq.yd.) complete with custom furnishings, daily housekeeping, and 5-star hospitality.",
     propertyType: "Luxury Independent Builder Floor",
     location: "Sector 27, Gurgaon (Close to Huda City Centre Metro)",
     access: "Close to Huda City Centre Metro Station & Max Hospital",
@@ -447,7 +399,7 @@ const gurugramProperties = [
     availableUnits: [
       { tower: "Floor Unit B-782", floor: "1st Floor", bhk: "4BHK", area: "300 sq.yd. (~2,700 sq.ft.)", furnishing: "Turnkey Furnished by Sandane", monthlyRent: "₹260,000", maintenance: "₹6,500 Quarterly", status: "Furnished by Sandane" }
     ],
-    whyChooseTitle: "Why Sushant Lok Block B with Sandane Homes",
+    whyChooseTitle: "Why Sushant Lok Block A with Sandane Homes",
     whyChooseItems: [
       { title: "Walk to Millennium City Centre Metro", text: "Effortless access to the Delhi Metro Yellow Line network." },
       { title: "Generous 300 Sq.Yd. Layout", text: "Ample room for relaxation, home office setups, and family living." },
@@ -468,10 +420,9 @@ const gurugramProperties = [
       "Corporate GST invoicing and FRRO assistance"
     ],
     faqs: [
-      { question: "What is the monthly rent for Sushant Lok Block B through Sandane Homes?", answer: "Our 4BHK unit at Sushant Lok Block B is available at ₹260,000/month." }
+      { question: "What is the monthly rent for Sushant Lok Block A through Sandane Homes?", answer: "Our 4BHK unit at Sushant Lok Block A is available at ₹260,000/month." }
     ],
     related: [
-      { text: "Sushant Lok Block A Sector 27", link: "/sushant-lok-block-a-sector-27-gurgaon" },
       { text: "Green Meadows Sector 27", link: "/green-meadows-sector-27-gurgaon" },
       { text: "Green Avenue Sector 27", link: "/green-avenue-sector-27-gurgaon" }
     ]
@@ -567,7 +518,7 @@ const gurugramProperties = [
     related: [
       { text: "DLF Phase 4 Sector 27", link: "/dlf-phase-4-sector-27-gurgaon" },
       { text: "Green Meadows Sector 27", link: "/green-meadows-sector-27-gurgaon" },
-      { text: "Sushant Lok Block B Sector 27", link: "/sushant-lok-block-b-sector-27-gurgaon" }
+      { text: "Sushant Lok Block A Sector 27", link: "/sushant-lok-block-a-sector-27-gurgaon" }
     ]
   }
 ];

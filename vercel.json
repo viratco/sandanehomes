@@ -3,6 +3,16 @@
     "trailingSlash": false,
     "redirects": [
         {
+            "source": "/sushant-lok-block-b-sector-27-gurgaon",
+            "destination": "/sushant-lok-block-a-sector-27-gurgaon",
+            "permanent": true
+        },
+        {
+            "source": "/blog/4bhk-serviced-builder-floor-sushant-lok-block-b-sector-27-gurgaon",
+            "destination": "/blog/4bhk-serviced-builder-floor-sushant-lok-block-a-sector-27-gurgaon",
+            "permanent": true
+        },
+        {
             "source": "/best-serviced-apartments-greater-noida",
             "destination": "/serviced-apartments-greater-noida",
             "permanent": true

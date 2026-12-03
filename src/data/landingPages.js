@@ -1898,10 +1898,6 @@ export const landingPages = [
                 "link": "/sushant-lok-block-a-sector-27-gurgaon"
             },
             {
-                "text": "Sushant Lok Block B Sector 27",
-                "link": "/sushant-lok-block-b-sector-27-gurgaon"
-            },
-            {
                 "text": "DLF Phase 4 Sector 27",
                 "link": "/dlf-phase-4-sector-27-gurgaon"
             }
@@ -1910,100 +1906,11 @@ export const landingPages = [
     {
         "slug": "sushant-lok-block-a-sector-27-gurgaon",
         "metaTitle": "Sushant Lok Block A Sector 27 Gurgaon | 4BHK Serviced Floor | Residences by Sandane Homes",
-        "metaDescription": "Spacious 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Huda City Centre. Managed by Sandane Homes with full expat services.",
+        "metaDescription": "Luxury 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Huda City Centre Metro. Managed by Sandane Homes with full housekeeping.",
         "canonical": "https://www.sandanehomes.com/sushant-lok-block-a-sector-27-gurgaon",
         "h1": "Sushant Lok Block A, Sector 27, Gurgaon",
-        "subtitle": "Spacious 4BHK Luxury Serviced Builder Floor (300 sq.yd.) by Sandane Homes — Near Metro",
-        "intro": "Sushant Lok Block A in Sector 27 is one of Gurugram's most well-established and green residential neighborhoods. Positioned minutes from Huda City Centre Metro Station and adjacent to DLF Phase 4, Sushant Lok Block A offers tree-lined streets, quiet surroundings, and instant access to premier markets. Residences by Sandane Homes manages a grand 4BHK serviced builder floor (Unit A-877B, 1st Floor, 300 sq.yd.), customized with turnkey modern furnishings, high-speed fiber internet, and full hotel services.",
-        "propertyType": "Luxury Independent Builder Floor",
-        "location": "Sector 27, Gurgaon (Close to Huda City Centre Metro)",
-        "access": "Close to Huda City Centre Metro Station & Galleria Market",
-        "buildingAge": "2+ Years (Modern Construction)",
-        "clubhouse": "Private Independent Floor",
-        "servicesIncluded": "Maintenance, Parking, Daily Housekeeping, Periodic Maintenance, 24/7 Concierge",
-        "depositTerms": "2 Months Security Deposit | 1 Month Advance",
-        "availableUnits": [
-            {
-                "tower": "Independent Builder Floor",
-                "floor": "1st Floor",
-                "bhk": "4BHK",
-                "area": "300 sq.yd. (~2,700 sq.ft.)",
-                "furnishing": "Turnkey Furnished by Sandane",
-                "monthlyRent": "available on corporate request (B2B tariff)",
-                "maintenance": "available on corporate request (B2B tariff) Quarterly",
-                "status": "Furnished by Sandane"
-            }
-        ],
-        "whyChooseTitle": "Why Sushant Lok Block A with Sandane Homes",
-        "whyChooseItems": [
-            {
-                "title": "Central Gurugram Hub",
-                "text": "Immediate connectivity to Golf Course Road, MG Road, and Delhi via NH-48."
-            },
-            {
-                "title": "Massive 300 Sq.Yd. Floor Plan",
-                "text": "Four spacious bedrooms, private sit-out balconies, and expansive dining room."
-            },
-            {
-                "title": "Complete Sandane Serviced Hospitality",
-                "text": "Daily housekeeping, dedicated maintenance staff, and 24/7 corporate concierge support."
-            }
-        ],
-        "commuteTable": [
-            {
-                "destination": "Huda City Centre Metro Station",
-                "time": "4 minutes drive"
-            },
-            {
-                "destination": "Galleria Market",
-                "time": "5 minutes drive"
-            },
-            {
-                "destination": "One Horizon Center",
-                "time": "8 minutes drive"
-            },
-            {
-                "destination": "DLF Cyber City",
-                "time": "12 minutes drive"
-            }
-        ],
-        "inclusions": [
-            "Palatial 4BHK independent floor (300 sq.yd.) with 4 ensuite bathrooms",
-            "Full turnkey furnishings by Sandane Homes with plush beds and executive desk",
-            "Equipped kitchen with cooktop, microwave, refrigerator, and dinnerware",
-            "Daily housekeeping and periodic deep cleaning",
-            "300 Mbps Wi-Fi and 100% power backup",
-            "Reserved parking slot and corporate GST billing"
-        ],
-        "faqs": [
-            {
-                "question": "What is the monthly rent for Sushant Lok Block A through Sandane Homes?",
-                "answer": "Our 4BHK (300 sq.yd.) residence is available on corporate request (B2B tariff) including housekeeping and management."
-            }
-        ],
-        "related": [
-            {
-                "text": "Sushant Lok Block B Sector 27",
-                "link": "/sushant-lok-block-b-sector-27-gurgaon"
-            },
-            {
-                "text": "Green Meadows Sector 27",
-                "link": "/green-meadows-sector-27-gurgaon"
-            },
-            {
-                "text": "DLF Phase 4 Sector 27",
-                "link": "/dlf-phase-4-sector-27-gurgaon"
-            }
-        ]
-    },
-    {
-        "slug": "sushant-lok-block-b-sector-27-gurgaon",
-        "metaTitle": "Sushant Lok Block B Sector 27 Gurgaon | 4BHK Serviced Floor | Residences by Sandane Homes",
-        "metaDescription": "Luxury 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block B, Sector 27 Gurgaon near Huda City Centre Metro. Managed by Sandane Homes with full housekeeping.",
-        "canonical": "https://www.sandanehomes.com/sushant-lok-block-b-sector-27-gurgaon",
-        "h1": "Sushant Lok Block B, Sector 27, Gurgaon",
         "subtitle": "High-End 4BHK Serviced Builder Floor (300 sq.yd.) by Sandane Homes — Near Metro",
-        "intro": "Sushant Lok Block B in Sector 27 is a sought-after executive enclave situated right near Huda City Centre Metro Station and Max Super Speciality Hospital. Offering quiet residential charm combined with unbeatable urban transit convenience, Sushant Lok Block B is ideal for expat leaders and relocating corporate families. Residences by Sandane Homes operates a luxury 4BHK serviced builder floor (Unit B-782, 1st Floor, 300 sq.yd.) complete with custom furnishings, daily housekeeping, and 5-star hospitality.",
+        "intro": "Sushant Lok Block A in Sector 27 is a sought-after executive enclave situated right near Huda City Centre Metro Station and Max Super Speciality Hospital. Offering quiet residential charm combined with unbeatable urban transit convenience, Sushant Lok Block A is ideal for expat leaders and relocating corporate families. Residences by Sandane Homes operates a luxury 4BHK serviced builder floor (Unit B-782, 1st Floor, 300 sq.yd.) complete with custom furnishings, daily housekeeping, and 5-star hospitality.",
         "propertyType": "Luxury Independent Builder Floor",
         "location": "Sector 27, Gurgaon (Close to Huda City Centre Metro)",
         "access": "Close to Huda City Centre Metro Station & Max Hospital",
@@ -2023,7 +1930,7 @@ export const landingPages = [
                 "status": "Furnished by Sandane"
             }
         ],
-        "whyChooseTitle": "Why Sushant Lok Block B with Sandane Homes",
+        "whyChooseTitle": "Why Sushant Lok Block A with Sandane Homes",
         "whyChooseItems": [
             {
                 "title": "Walk to Millennium City Centre Metro",
@@ -2066,15 +1973,11 @@ export const landingPages = [
         ],
         "faqs": [
             {
-                "question": "What is the monthly rent for Sushant Lok Block B through Sandane Homes?",
-                "answer": "Our 4BHK unit at Sushant Lok Block B is available on corporate request (B2B tariff)."
+                "question": "What is the monthly rent for Sushant Lok Block A through Sandane Homes?",
+                "answer": "Our 4BHK unit at Sushant Lok Block A is available on corporate request (B2B tariff)."
             }
         ],
         "related": [
-            {
-                "text": "Sushant Lok Block A Sector 27",
-                "link": "/sushant-lok-block-a-sector-27-gurgaon"
-            },
             {
                 "text": "Green Meadows Sector 27",
                 "link": "/green-meadows-sector-27-gurgaon"
@@ -2082,6 +1985,91 @@ export const landingPages = [
             {
                 "text": "Green Avenue Sector 27",
                 "link": "/green-avenue-sector-27-gurgaon"
+            }
+        ]
+    },
+    {
+        "slug": "catarina-villa-sushant-lok-3-gurgaon",
+        "metaTitle": "Catarina by Sandane Homes | 5 BHK Villa in Sushant Lok 3, Gurgaon",
+        "metaDescription": "Catarina by Sandane Homes: an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, Gurgaon, with a private garden, private lift, terrace and parking. For expat families, companies and long stays from 30 days.",
+        "canonical": "https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon",
+        "h1": "Catarina by Sandane Homes, Sushant Lok 3, Gurgaon",
+        "subtitle": "An Entire Furnished 5 BHK Villa with a Private Garden, Lift and Terrace",
+        "intro": "Catarina by Sandane Homes is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft) in Sushant Lok 3 (Sector 57), Gurugram, furnished and run by Residences by Sandane Homes. It has a private garden, a private lift, an open terrace and car parking. Expat families, companies housing senior employees, and individuals on long stays can book the whole villa by the month, from 30 days up to multi-year postings. Companies sign the lease and receive one monthly GST invoice.",
+        "propertyType": "Private 5 BHK Villa",
+        "location": "Sushant Lok 3, Sector 57, Gurugram",
+        "access": "Private lift · Car parking at the villa",
+        "availableUnits": [
+            {
+                "tower": "Entire Villa",
+                "floor": "All floors",
+                "bhk": "5BHK",
+                "area": "418 sq.yd. (~3,762 sq.ft.)",
+                "furnishing": "Furnished by Sandane",
+                "monthlyRent": "available on request",
+                "maintenance": "included",
+                "status": "Furnished by Sandane"
+            }
+        ],
+        "whyChooseTitle": "Why Catarina",
+        "whyChooseItems": [
+            {
+                "title": "A Whole House",
+                "text": "Five bedrooms, a private garden and a terrace: room for a family, visiting parents or a home office."
+            },
+            {
+                "title": "Private Lift",
+                "text": "Every floor is easy to reach, for children, older parents and luggage alike."
+            },
+            {
+                "title": "Run by Our Team",
+                "text": "Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by Residences by Sandane Homes."
+            }
+        ],
+        "inclusions": [
+            "Entire 5 BHK villa with a private lift",
+            "Private garden and an open terrace",
+            "Car parking at the villa",
+            "Furnished home with kitchenware",
+            "Housekeeping, with linen changed twice a week",
+            "300 Mbps Wi-Fi and 100% power backup",
+            "Utilities and maintenance included",
+            "One monthly GST invoice for companies"
+        ],
+        "faqs": [
+            {
+                "question": "Where is Catarina by Sandane Homes?",
+                "answer": "Catarina is a villa in Sushant Lok 3, Sector 57, Gurugram (Gurgaon)."
+            },
+            {
+                "question": "How many bedrooms does Catarina have?",
+                "answer": "Five. Catarina is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft) with a private garden, a private lift, an open terrace and car parking."
+            },
+            {
+                "question": "Who can stay at Catarina?",
+                "answer": "Expat families, companies housing their employees, and individuals on long stays. The whole villa is booked by one guest or company."
+            },
+            {
+                "question": "What is the minimum stay?",
+                "answer": "30 days. Stays run from a month to multi-year postings and can be extended."
+            },
+            {
+                "question": "Do you publish the price?",
+                "answer": "No. The monthly amount depends on the dates and the services you choose. Message us with your dates and we will send a quote."
+            }
+        ],
+        "related": [
+            {
+                "text": "Conscient Hines Elevate Sector 58",
+                "link": "/elevate-hines-sector-58-gurgaon"
+            },
+            {
+                "text": "Sushant Lok Block A Sector 27",
+                "link": "/sushant-lok-block-a-sector-27-gurgaon"
+            },
+            {
+                "text": "Green Meadows Sector 27",
+                "link": "/green-meadows-sector-27-gurgaon"
             }
         ]
     },
@@ -2258,8 +2246,8 @@ export const landingPages = [
                 "link": "/green-meadows-sector-27-gurgaon"
             },
             {
-                "text": "Sushant Lok Block B Sector 27",
-                "link": "/sushant-lok-block-b-sector-27-gurgaon"
+                "text": "Sushant Lok Block A Sector 27",
+                "link": "/sushant-lok-block-a-sector-27-gurgaon"
             }
         ]
     }

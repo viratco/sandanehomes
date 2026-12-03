@@ -16,7 +16,7 @@ export const RESIDENCES_FAQS = [
   },
   {
     q: 'Where are your homes in Gurgaon?',
-    a: 'Green Meadows and Sushant Lok Block B are private 4 BHK floors in Sector 27, about 10–12 minutes by car from DLF Cyber City. Conscient Hines Elevate is a 3 BHK in a gated high-rise in Sector 58 on Golf Course Extension Road, about 18 minutes from Cyber City. In Greater Noida, our homes are in Jaypee Greens, Ansal Golf Links and Godrej Golf Links.',
+    a: 'Green Meadows and Sushant Lok Block A are private 4 BHK floors in Sector 27, about 10–12 minutes by car from DLF Cyber City. Conscient Hines Elevate is a 3 BHK in a gated high-rise in Sector 58 on Golf Course Extension Road, about 18 minutes from Cyber City. Catarina by Sandane Homes is a 5 BHK villa with a private garden, lift and terrace in Sushant Lok 3 (Sector 57). In Greater Noida, our homes are in Jaypee Greens, Ansal Golf Links and Godrej Golf Links.',
   },
   {
     q: 'What is the minimum stay?',
@@ -51,7 +51,7 @@ export const JAPANESE_GURGAON_FAQS = [
   },
   {
     q: 'Are the homes safe for families and for women living alone?',
-    a: 'Conscient Hines Elevate (Sector 58) is a gated high-rise community with round-the-clock security. Green Meadows and Sushant Lok Block B (Sector 27) are private 4 BHK floors on residential streets close to the metro. We are a message away on LINE or WhatsApp.',
+    a: 'Conscient Hines Elevate (Sector 58) is a gated high-rise community with round-the-clock security. Green Meadows and Sushant Lok Block A (Sector 27) are private 4 BHK floors on residential streets close to the metro. We are a message away on LINE or WhatsApp.',
   },
   {
     q: 'Can you accommodate Japanese food preferences?',
@@ -74,7 +74,7 @@ export const KOREAN_GURGAON_FAQS = [
   },
   {
     q: 'How far are the homes from the main office areas?',
-    a: 'Green Meadows and Sushant Lok Block B (Sector 27) are about 10–12 minutes by car from DLF Cyber City, and Conscient Hines Elevate (Sector 58) is about 18 minutes. Tell us where the office is and we will suggest the best-placed home.',
+    a: 'Green Meadows and Sushant Lok Block A (Sector 27) are about 10–12 minutes by car from DLF Cyber City, and Conscient Hines Elevate (Sector 58) is about 18 minutes. Tell us where the office is and we will suggest the best-placed home.',
   },
   {
     q: 'Can you house several Korean employees arriving together?',

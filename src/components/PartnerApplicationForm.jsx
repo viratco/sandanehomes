@@ -299,7 +299,7 @@ const PartnerApplicationForm = ({
                 </label>
                 <input
                   type="text"
-                  placeholder="e.g. Conscient Hines Elevate Sector 58 / Sushant Lok Block B / Jaypee Greens Augusta"
+                  placeholder="e.g. Conscient Hines Elevate Sector 58 / Sushant Lok Block A / Jaypee Greens Augusta"
                   value={locality}
                   onChange={(e) => setLocality(e.target.value)}
                   style={{

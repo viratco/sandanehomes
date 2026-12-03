@@ -12,7 +12,8 @@ import { residenceSearchSchemas } from '../../utils/residenceSearchSchemas';
 import { whatsappUrl, CALL_NUMBER, CALL_DISPLAY, showCallHelp } from '../../utils/contact';
 import imgElevate from '../../assets/gurugram-elevate-sector-58.webp';
 import imgGreenMeadows from '../../assets/gurugram-green-meadows-sector-27.webp';
-import imgSushantLokB from '../../assets/gurugram-sushant-lok-block-b.webp';
+import imgSushantLokB from '../../assets/gurugram-sushant-lok-block-a.webp';
+import imgCatarina from '../../assets/gurugram-catarina-villa-sushant-lok-3.webp';
 import imgGreaterNoida from '../../assets/e8cd7b2a-95fc-418d-9ca2-357008d2aa61.JPG';
 import './ResidenceSearchPage.css';
 
@@ -21,7 +22,8 @@ const BASE_URL = 'https://www.sandanehomes.com';
 const HOME_PHOTOS = {
   'elevate-hines-sector-58-gurgaon': imgElevate,
   'green-meadows-sector-27-gurgaon': imgGreenMeadows,
-  'sushant-lok-block-b-sector-27-gurgaon': imgSushantLokB,
+  'sushant-lok-block-a-sector-27-gurgaon': imgSushantLokB,
+  'catarina-villa-sushant-lok-3-gurgaon': imgCatarina,
 };
 
 const GREATER_NOIDA_AREAS = [
@@ -54,9 +56,9 @@ const GurugramHomes = ({ slugs }) => {
             <h3>{r.name}</h3>
             <ul>
               <li><FaBed aria-hidden="true" /> {r.configuration}</li>
-              <li><FaRulerCombined aria-hidden="true" /> {residenceSqftLabel(r)}</li>
-              <li><FaTrainSubway aria-hidden="true" /> {r.metro}</li>
-              <li><FaBuilding aria-hidden="true" /> Cyber City · {r.cyberCity}</li>
+              {r.sqft && <li><FaRulerCombined aria-hidden="true" /> {residenceSqftLabel(r)}</li>}
+              {r.metro && <li><FaTrainSubway aria-hidden="true" /> {r.metro}</li>}
+              {r.cyberCity && <li><FaBuilding aria-hidden="true" /> Cyber City · {r.cyberCity}</li>}
             </ul>
             <span className="rsp-home-link">See this home <FaArrowRight aria-hidden="true" /></span>
           </div>

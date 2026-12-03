@@ -4,12 +4,14 @@ import { FaMapMarkerAlt, FaArrowRight, FaTrain, FaBuilding } from 'react-icons/f
 import { gurugramResidences, GURUGRAM_HUB_PATH } from '../data/gurugramResidences';
 import imgElevate from '../assets/gurugram-elevate-sector-58.webp';
 import imgGreenMeadows from '../assets/gurugram-green-meadows-sector-27.webp';
-import imgSushantLok from '../assets/gurugram-sushant-lok-block-b.webp';
+import imgSushantLok from '../assets/gurugram-sushant-lok-block-a.webp';
+import imgCatarina from '../assets/gurugram-catarina-villa-sushant-lok-3.webp';
 
 const IMAGES = {
   'elevate-hines-sector-58-gurgaon': imgElevate,
   'green-meadows-sector-27-gurgaon': imgGreenMeadows,
-  'sushant-lok-block-b-sector-27-gurgaon': imgSushantLok,
+  'sushant-lok-block-a-sector-27-gurgaon': imgSushantLok,
+  'catarina-villa-sushant-lok-3-gurgaon': imgCatarina,
 };
 
 export const GurugramResidenceCard = ({ r }) => (
@@ -17,7 +19,7 @@ export const GurugramResidenceCard = ({ r }) => (
     <Link to={`/${r.slug}`} style={{ display: 'block', height: '220px', overflow: 'hidden' }}>
       <img
         src={IMAGES[r.slug]}
-        alt={`${r.configuration} serviced apartment at ${r.name}, ${r.sector}, Gurgaon — Residences by Sandane Homes`}
+        alt={`${r.propertyType === 'Private villa' ? `serviced ${r.configuration}` : `${r.configuration} serviced apartment`} at ${r.name}, ${r.sector}, Gurgaon — Residences by Sandane Homes`}
         loading="lazy"
         style={{ width: '100%', height: '100%', objectFit: 'cover' }}
       />
@@ -29,10 +31,10 @@ export const GurugramResidenceCard = ({ r }) => (
       <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '24px', color: '#1A3C34', margin: '0 0 6px', lineHeight: 1.25 }}>
         <Link to={`/${r.slug}`} style={{ color: 'inherit', textDecoration: 'none' }}>{r.name}</Link>
       </h3>
-      <p style={{ color: '#8B7355', fontSize: '15px', margin: '0 0 16px' }}>{r.configuration} · {r.size}</p>
+      <p style={{ color: '#8B7355', fontSize: '15px', margin: '0 0 16px' }}>{r.configuration}{r.size ? ` · ${r.size}` : ''}</p>
       <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 18px', display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '14px', color: '#555', lineHeight: 1.5 }}>
         <li style={{ display: 'flex', gap: '8px' }}><FaBuilding size={13} color="#C5A572" style={{ flexShrink: 0, marginTop: '3px' }} />{r.propertyType}</li>
-        <li style={{ display: 'flex', gap: '8px' }}><FaTrain size={13} color="#C5A572" style={{ flexShrink: 0, marginTop: '3px' }} />{r.metro}</li>
+        {r.metro && <li style={{ display: 'flex', gap: '8px' }}><FaTrain size={13} color="#C5A572" style={{ flexShrink: 0, marginTop: '3px' }} />{r.metro}</li>}
       </ul>
       <p style={{ color: '#555', fontSize: '14px', lineHeight: 1.7, margin: '0 0 22px', flex: 1 }}>{r.bestFor}.</p>
       <Link to={`/${r.slug}`} style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', color: '#1A3C34', fontWeight: '700', fontSize: '14px', letterSpacing: '1px', textDecoration: 'none', textTransform: 'uppercase' }}>

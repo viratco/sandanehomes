@@ -483,7 +483,7 @@ SEO_MAP['/gurugram/korean-expat-housing'] = {
 // Adding a post there automatically produces a static, crawlable page here
 // plus a sitemap.xml entry below — no manual edits needed per post.
 SEO_MAP[GURUGRAM_HUB_PATH] = {
-  title: 'Serviced Apartments in Gurgaon | Entire 3–4 BHK Homes for Expats',
+  title: 'Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats',
   description: 'Entire furnished 3 & 4 BHK homes at Hines Elevate (Sector 58), Green Meadows and Sushant Lok (Sector 27), Gurgaon, for company expats. Housekeeping, GST invoice.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [

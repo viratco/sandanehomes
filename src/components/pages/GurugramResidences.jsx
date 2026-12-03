@@ -87,7 +87,7 @@ export default function GurugramResidences() {
   return (
     <div className="sandane-homes-page">
       <SEO
-        title="Serviced Apartments in Gurgaon | Entire 3–4 BHK Homes for Expats"
+        title="Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats"
         description="Entire furnished 3 & 4 BHK homes at Hines Elevate (Sector 58), Green Meadows and Sushant Lok (Sector 27), Gurgaon, for company expats. Housekeeping, GST invoice."
         canonical={HUB_URL}
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
@@ -107,14 +107,14 @@ export default function GurugramResidences() {
             <span style={{ color: '#C5A572', fontWeight: '600' }}>Gurgaon</span>
           </nav>
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '8px', backgroundColor: 'rgba(197,165,114,0.15)', border: '1px solid rgba(197,165,114,0.5)', borderRadius: '30px', padding: '7px 20px', color: '#C5A572', fontSize: '12px', letterSpacing: '2px', textTransform: 'uppercase', fontWeight: '700', marginBottom: '24px' }}>
-            <FaMapMarkerAlt size={11} /> Sector 27 · Sector 58 · Gurugram
+            <FaMapMarkerAlt size={11} /> Sector 27 · Sector 57 · Sector 58 · Gurugram
           </div>
           <h1 style={{ fontFamily: 'Playfair Display, serif', fontSize: 'clamp(32px, 5.5vw, 62px)', color: '#fff', margin: '0 auto 20px', lineHeight: '1.1', maxWidth: '880px' }}>
             Serviced Apartments in Gurgaon<br />
             <span style={{ color: '#C5A572' }}>Residences by Sandane Homes</span>
           </h1>
           <p style={{ fontSize: 'clamp(16px, 2vw, 19px)', color: '#D0C5B0', maxWidth: '720px', margin: '0 auto 36px', lineHeight: '1.8' }}>
-            {gurugramResidences.length} fully serviced 3BHK and 4BHK homes on Golf Course Extension Road and near HUDA City Centre — run by our own team for expats, relocating families and corporate guests.
+            {gurugramResidences.length} fully serviced homes, from 3BHK apartments to a 5BHK villa, on Golf Course Extension Road, in Sushant Lok 3 and near HUDA City Centre — run by our own team for expats, relocating families and corporate guests.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', justifyContent: 'center' }}>
             <a href="#gurugram-residences-title" style={{ display: 'inline-flex', alignItems: 'center', gap: '9px', backgroundColor: '#C5A572', color: '#1A3C34', padding: '16px 36px', borderRadius: '40px', textDecoration: 'none', fontSize: '16px', fontWeight: '700' }}>
@@ -151,9 +151,9 @@ export default function GurugramResidences() {
                   <tr key={r.slug}>
                     <td style={td}><Link to={`/${r.slug}`} style={{ color: '#1A3C34', fontWeight: '700', textDecoration: 'none' }}>{r.name}</Link><br /><span style={{ fontSize: '13px', color: '#8B7355' }}>{r.sector}, {r.neighbourhood}</span></td>
                     <td style={td}>{r.configuration}<br /><span style={{ fontSize: '13px', color: '#8B7355' }}>{r.propertyType}</span></td>
-                    <td style={td}>{r.size}</td>
-                    <td style={td}>{r.metro}</td>
-                    <td style={td}>{r.cyberCity}</td>
+                    <td style={td}>{r.size || 'Ask us'}</td>
+                    <td style={td}>{r.metro || '—'}</td>
+                    <td style={td}>{r.cyberCity || '—'}</td>
                   </tr>
                 ))}
               </tbody>
