@@ -6,7 +6,7 @@ import Residences from './components/pages/Residences';
 import SandaneHomes from './components/pages/SandaneHomes';
 import Amara from './components/pages/Amara';
 import Amaaltash from './components/pages/Amaaltash';
-import Saffron from './components/pages/Saffron';
+import Catarina from './components/pages/Catarina';
 import PineTales from './components/pages/PineTales';
 import Glam from './components/pages/Glam';
 import CocoHouse from './components/pages/CocoHouse';
@@ -69,7 +69,6 @@ function App() {
           <Route path="/sandane-homes" element={<SandaneHomes />} />
           <Route path="/amara" element={<Amara />} />
           <Route path="/amaaltash" element={<Amaaltash />} />
-          <Route path="/saffron" element={<Saffron />} />
           <Route path="/pine-tales" element={<PineTales />} />
           <Route path="/glam" element={<Glam />} />
           <Route path="/coco-house" element={<CocoHouse />} />
@@ -107,7 +106,7 @@ function App() {
           <Route path="/m3m-golfestate-sector-65-gurgaon" element={<LandingPage slug="m3m-golfestate-sector-65-gurgaon" />} />
           <Route path="/green-meadows-sector-27-gurgaon" element={<LandingPage slug="green-meadows-sector-27-gurgaon" />} />
           <Route path="/sushant-lok-block-a-sector-27-gurgaon" element={<LandingPage slug="sushant-lok-block-a-sector-27-gurgaon" />} />
-          <Route path="/catarina-villa-sushant-lok-3-gurgaon" element={<LandingPage slug="catarina-villa-sushant-lok-3-gurgaon" />} />
+          <Route path="/catarina-villa-sushant-lok-3-gurgaon" element={<Catarina />} />
           <Route path="/dlf-phase-4-sector-27-gurgaon" element={<LandingPage slug="dlf-phase-4-sector-27-gurgaon" />} />
           <Route path="/green-avenue-sector-27-gurgaon" element={<LandingPage slug="green-avenue-sector-27-gurgaon" />} />
 

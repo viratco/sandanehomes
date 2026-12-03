@@ -210,6 +210,11 @@
     cursor: pointer;
 }
 
+.rooms-grid.rooms-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+    max-width: 1200px;
+}
+
 .room-image-container {
     height: 280px;
     overflow: hidden;
@@ -460,7 +465,8 @@
         margin-bottom: 40px;
     }
 
-    .rooms-grid {
+    .rooms-grid,
+    .rooms-grid.rooms-grid-3 {
         grid-template-columns: 1fr;
     }
 

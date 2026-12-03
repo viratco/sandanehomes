@@ -11,7 +11,7 @@ export const getBlogRedirect = (slug) => {
     if (s.includes('amaaltash')) return '/amaaltash';
     if (s.includes('glam')) return '/glam';
     if (s.includes('coco')) return '/coco-house';
-    if (s.includes('saffron')) return '/saffron';
+    if (s.includes('saffron')) return '/catarina-villa-sushant-lok-3-gurgaon';
     if (s.includes('amara')) return '/amara';
     if (s.includes('pine')) return '/pine-tales';
     if (

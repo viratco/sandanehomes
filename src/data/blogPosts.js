@@ -47,7 +47,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Corporate Mobility Desk",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-bar-lounge.webp",
     "tags": [
       "Executive Housing Gurgaon",
       "CXO Housing Gurgaon",
@@ -79,7 +79,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-terrace-garden.webp",
     "tags": [
       "Villa vs Apartment Gurgaon",
       "Long Stay Gurgaon",
@@ -111,7 +111,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-dining.webp",
     "tags": [
       "Japanese Expat Housing Gurgaon",
       "Korean Expat Housing Gurgaon",
@@ -143,7 +143,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-staircase.webp",
     "tags": [
       "Villa with Lift Gurgaon",
       "Family Home Gurgaon",
@@ -211,7 +211,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Corporate Mobility Desk",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-dining.webp",
     "tags": [
       "India Office Setup",
       "Team Accommodation Gurgaon",
@@ -243,7 +243,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-bar-lounge.webp",
     "tags": [
       "Work from Home Gurgaon",
       "Home Office Gurgaon",
@@ -275,7 +275,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-terrace-garden.webp",
     "tags": [
       "Moving to Gurgaon with Kids",
       "Expat Family Gurgaon",
@@ -307,7 +307,7 @@ export const blogPosts = [
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
-    "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
+    "coverImage": "/blog/covers/catarina-staircase.webp",
     "tags": [
       "5 BHK for Rent Gurgaon",
       "Furnished House for Rent Gurgaon",

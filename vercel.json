@@ -3,6 +3,16 @@
     "trailingSlash": false,
     "redirects": [
         {
+            "source": "/saffron",
+            "destination": "/catarina-villa-sushant-lok-3-gurgaon",
+            "permanent": true
+        },
+        {
+            "source": "/saffron-inn",
+            "destination": "/catarina-villa-sushant-lok-3-gurgaon",
+            "permanent": true
+        },
+        {
             "source": "/sushant-lok-block-b-sector-27-gurgaon",
             "destination": "/sushant-lok-block-a-sector-27-gurgaon",
             "permanent": true

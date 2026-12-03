@@ -6,7 +6,7 @@ import sandaneHomeImg from '../assets/sandane-night-facade.jpg';
 import pineTalesImg from '../assets/IMG_6598.JPG';
 import glamMainImg from '../assets/glam_main.jpg'; // New Glam image
 import amaraImg from '../assets/amara_facade.jpg';
-import saffronImg from '../assets/saffron_bedroom.png'; // Saffron image
+import catarinaImg from '../assets/catarina-living-foyer.webp'; // Catarina villa, Sushant Lok 3
 import cocoFacadeImg from '../assets/coco_facade.jpg'; // CoCo House facade image
 import './ApartmentTypes.css'; // Import the new CSS
 
@@ -70,10 +70,10 @@ const ApartmentTypes = () => {
             link: "/amara"
         },
         {
-            title: "Saffron Inn by Sandane Homes",
-            image: saffronImg,
+            title: "Catarina by Sandane Homes",
+            image: catarinaImg,
             sizeClass: "card-tier-1",
-            link: "/saffron"
+            link: "/catarina-villa-sushant-lok-3-gurgaon"
         }
     ];
 
