@@ -58,10 +58,10 @@ const ApartmentTypes = () => {
             link: "/sandane-homes"
         },
         {
-            title: "The Glam by Sandane Homes",
-            image: glamMainImg,
+            title: "Catarina by Sandane Homes",
+            image: catarinaImg,
             sizeClass: "card-tier-3",
-            link: "/glam"
+            link: "/catarina-villa-sushant-lok-3-gurgaon"
         },
         {
             title: "Amara Inn by Sandane Homes",
@@ -70,10 +70,10 @@ const ApartmentTypes = () => {
             link: "/amara"
         },
         {
-            title: "Catarina by Sandane Homes",
-            image: catarinaImg,
+            title: "The Glam by Sandane Homes",
+            image: glamMainImg,
             sizeClass: "card-tier-1",
-            link: "/catarina-villa-sushant-lok-3-gurgaon"
+            link: "/glam"
         }
     ];
 
