@@ -1990,8 +1990,9 @@ export const landingPages = [
     },
     {
         "slug": "catarina-villa-sushant-lok-3-gurgaon",
-        "metaTitle": "Catarina by Sandane Homes | 5 BHK Villa in Sushant Lok 3, Gurgaon",
-        "metaDescription": "Catarina by Sandane Homes: an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, Gurgaon, with a private garden, private lift, terrace and parking. For expat families, companies and long stays from 30 days.",
+        "metaTitle": "5 BHK Furnished Villa for Rent in Gurgaon | Catarina, Sushant Lok 3",
+        "metaDescription": "Catarina: a furnished 5 BHK villa (418 sq yd) for rent in Sushant Lok 3, Gurgaon, with a private garden, lift, terrace and parking. Monthly stays for expats and companies.",
+        "ogImage": "/images/catarina/catarina-villa-gurgaon-living-foyer.webp",
         "canonical": "https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon",
         "h1": "Catarina by Sandane Homes, Sushant Lok 3, Gurgaon",
         "subtitle": "An Entire Furnished 5 BHK Villa with a Private Garden, Lift and Terrace",
@@ -2039,23 +2040,43 @@ export const landingPages = [
         "faqs": [
             {
                 "question": "Where is Catarina by Sandane Homes?",
-                "answer": "Catarina is a villa in Sushant Lok 3, Sector 57, Gurugram (Gurgaon)."
+                "answer": "Catarina is a villa in Sushant Lok 3 (Sector 57), Gurugram (Gurgaon). It is run by Residences by Sandane Homes."
             },
             {
-                "question": "How many bedrooms does Catarina have?",
-                "answer": "Five. Catarina is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft) with a private garden, a private lift, an open terrace and car parking."
+                "question": "How big is Catarina, and how many bedrooms does it have?",
+                "answer": "Catarina is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft), with a private garden, a private lift, an open terrace and car parking."
+            },
+            {
+                "question": "Is Catarina furnished?",
+                "answer": "Yes. The villa is fully furnished, with a kitchen and kitchenware, and is ready to move into. Housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance are included in the monthly amount."
             },
             {
                 "question": "Who can stay at Catarina?",
-                "answer": "Expat families, companies housing their employees, and individuals on long stays. The whole villa is booked by one guest or company."
+                "answer": "Expat families, companies housing their employees, and individuals on long stays. The whole villa is booked by one guest or company; it is not shared."
             },
             {
                 "question": "What is the minimum stay?",
                 "answer": "30 days. Stays run from a month to multi-year postings and can be extended."
             },
             {
+                "question": "Can a company lease Catarina for an employee?",
+                "answer": "Yes. The company signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage."
+            },
+            {
+                "question": "Is Catarina suitable for families with children or older parents?",
+                "answer": "Catarina has five bedrooms, a private garden and an open terrace for children to play at home, and a private lift that makes every floor easy to reach for older family members."
+            },
+            {
+                "question": "Can Japanese and Korean residents contact you in their own apps?",
+                "answer": "Yes. Residents can reach us on LINE, KakaoTalk or WhatsApp."
+            },
+            {
                 "question": "Do you publish the price?",
                 "answer": "No. The monthly amount depends on the dates and the services you choose. Message us with your dates and we will send a quote."
+            },
+            {
+                "question": "How do I book or visit Catarina?",
+                "answer": "WhatsApp +91 88262 69690 or email residences@sandanehomes.com with your dates and who is moving. We will confirm availability, send a quote and arrange a visit."
             }
         ],
         "related": [

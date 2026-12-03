@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../SEO';
+import CatarinaCallout from '../CatarinaCallout';
 import EntireHomeStrip from '../EntireHomeStrip';
 import Header from '../Header';
 import Footer from '../Footer';
@@ -161,6 +162,8 @@ export default function GurugramSushantLok() {
           <div style={{ borderTop: '1px solid #E8E0D0' }}>{faqs.map((f, i) => <FAQItem key={i} q={f.q} a={f.a} />)}</div>
         </div>
       </div>
+
+      <CatarinaCallout eyebrow="Also in Sushant Lok: our villa" />
 
       {/* CTA */}
       <div style={{ background: 'linear-gradient(135deg, #0F1F1A 0%, #1A3C34 100%)', padding: '90px 20px', textAlign: 'center', color: '#fff' }}>

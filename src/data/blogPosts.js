@@ -1,7 +1,109 @@
 export const blogPosts = [
   {
+    "id": "catarina-5bhk-villa-gurgaon-ja",
+    "slug": "catarina-5bhk-villa-gurgaon-ja",
+    "lang": "ja",
+    "translations": {
+      "en": "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+      "ko": "catarina-5bhk-villa-gurgaon-ko"
+    },
+    "title": "グルガオンの5BHKヴィラ「カタリナ（Catarina by Sandane Homes）」：日本人ご家族・駐在員の方へ",
+    "metaTitle": "グルガオン 5BHK ヴィラ 賃貸｜Catarina（スシャント・ロク3）",
+    "metaDescription": "グルガオン（グルグラム）スシャント・ロク3の家具付き5BHKヴィラ「Catarina」。専用庭・専用エレベーター・テラス・駐車場付き。30日から、法人契約・GST請求書に対応。LINEでご相談ください。",
+    "excerpt": "グルガオンのスシャント・ロク3にある、家具付きの5BHKヴィラ「カタリナ」。専用の庭とエレベーター、テラスを備えた一戸建てを、一つのご家族・一つの企業様に丸ごとお貸しします。",
+    "category": "Expat Housing",
+    "readTime": "4 min read",
+    "date": "December 3, 2026",
+    "publishDate": "2026-12-03",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/blog/covers/catarina-dining.webp",
+    "tags": [
+      "グルガオン ヴィラ",
+      "グルガオン 日本人 住居",
+      "駐在員 住宅 グルガオン",
+      "Catarina by Sandane Homes",
+      "Residences by Sandane Homes"
+    ],
+    "content": "<h2>カタリナ（Catarina）とは</h2>\n<p><strong>Catarina by Sandane Homes</strong> は、グルガオン（グルグラム）のスシャント・ロク3（Sector 57）にある、家具付きの5BHKヴィラです。広さは418平方ヤード（約3,762平方フィート）。専用の庭、専用エレベーター、屋外テラス、駐車場を備えた一戸建てを、一つのご家族・一つの企業様に丸ごとお貸しします。他の入居者と共有することはありません。</p>\n<p>運営は、グルガオンで企業様の駐在員とそのご家族の住まいを手がける <a href=\"/residences\">Residences by Sandane Homes</a> です。写真と詳細は <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina のページ</a>をご覧ください。</p>\n\n<h2>こんな方におすすめです</h2>\n<ul>\n  <li>日本からご家族で赴任される方</li>\n  <li>お子様の多いご家族、ご両親が同居・長期滞在されるご家族（専用エレベーターで全フロアに移動できます）</li>\n  <li>在宅勤務や来客の多い経営幹部の方</li>\n  <li>少人数のプロジェクトチーム（5つの寝室があります）</li>\n</ul>\n\n<h2>月額に含まれるもの</h2>\n<ul>\n  <li>家具一式と、キッチン用品のそろったキッチン</li>\n  <li>ハウスキーピング（リネン交換は週2回）</li>\n  <li>300 Mbps の Wi-Fi</li>\n  <li>100% のバックアップ電源</li>\n  <li>光熱費とメンテナンス</li>\n</ul>\n<p>キッチンが整っているので、ご自宅での食事作りにも便利です。グルガオンの日本食品店や日本食レストランもご案内します。</p>\n\n<h2>ご契約について</h2>\n<p>最短30日から数年の赴任まで、月単位でご利用いただけます（延長可）。法人様がご契約の場合は会社名義でご契約いただき、毎月1通のGST請求書を発行します。社員の方に家賃・敷金・仲介手数料のご負担はありません。個人名義でのご契約も可能です。</p>\n<p>料金は公開しておりません。ご希望の期間とサービス内容に応じてお見積りします。</p>\n\n<h2>ご連絡方法</h2>\n<p>ご入居予定日、ご家族の人数、勤務先の場所をお知らせください。空き状況とお見積りをお送りします。</p>\n<p>LINE（<a href=\"https://line.me/ti/p/hrUpm82UQu\">こちら</a>）、WhatsApp（<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>）、メール（<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>）でご連絡いただけます。</p>\n<p>グルガオンでの住まい選び全般については、<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住居</a>のページもご覧ください。</p>",
+    "faqs": [
+      {
+        "question": "Catarina はどこにありますか？",
+        "answer": "グルガオン（グルグラム）のスシャント・ロク3（Sector 57）にあるヴィラです。"
+      },
+      {
+        "question": "広さと寝室の数は？",
+        "answer": "418平方ヤード（約3,762平方フィート）の5BHKヴィラで、専用の庭、専用エレベーター、屋外テラス、駐車場があります。"
+      },
+      {
+        "question": "最短の契約期間は？",
+        "answer": "30日です。数年の赴任まで、月単位でご利用・延長いただけます。"
+      },
+      {
+        "question": "会社名義で契約できますか？",
+        "answer": "はい。会社名義でご契約いただき、毎月1通のGST請求書を発行します。社員の方に家賃・敷金・仲介手数料のご負担はありません。"
+      },
+      {
+        "question": "LINEで問い合わせできますか？",
+        "answer": "はい。LINE、WhatsApp、メールでご連絡いただけます。"
+      }
+    ]
+  },
+  {
+    "id": "catarina-5bhk-villa-gurgaon-ko",
+    "slug": "catarina-5bhk-villa-gurgaon-ko",
+    "lang": "ko",
+    "translations": {
+      "en": "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+      "ja": "catarina-5bhk-villa-gurgaon-ja"
+    },
+    "title": "구르가온 5BHK 빌라 '카타리나(Catarina by Sandane Homes)': 한국인 주재원 가족을 위한 단독 빌라",
+    "metaTitle": "구르가온 5BHK 빌라 임대 | Catarina, 수샨트 록 3",
+    "metaDescription": "구르가온(구루그람) 수샨트 록 3의 가구 완비 5BHK 빌라 Catarina. 전용 정원, 전용 엘리베이터, 테라스, 주차 공간. 30일부터, 법인 계약과 GST 인보이스, 카카오톡 상담 가능.",
+    "excerpt": "구르가온 수샨트 록 3에 있는 가구 완비 5BHK 빌라 '카타리나'. 전용 정원과 엘리베이터, 테라스를 갖춘 단독 주택을 한 가족 또는 한 기업에 통째로 임대합니다.",
+    "category": "Expat Housing",
+    "readTime": "4 min read",
+    "date": "December 3, 2026",
+    "publishDate": "2026-12-03",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/blog/covers/catarina-terrace-garden.webp",
+    "tags": [
+      "구르가온 빌라",
+      "구르가온 주재원 숙소",
+      "구르가온 한국인 숙소",
+      "Catarina by Sandane Homes",
+      "Residences by Sandane Homes"
+    ],
+    "content": "<h2>카타리나(Catarina)는 어떤 곳인가요</h2>\n<p><strong>Catarina by Sandane Homes</strong>는 구르가온(구루그람) 수샨트 록 3(Sector 57)에 있는 가구 완비 5BHK 빌라입니다. 면적은 418평방야드(약 3,762평방피트)이며, 전용 정원, 전용 엘리베이터, 야외 테라스, 주차 공간을 갖춘 단독 주택을 한 가족 또는 한 기업에 통째로 임대합니다. 다른 입주자와 공유하지 않습니다.</p>\n<p>운영은 구르가온에서 기업 주재원과 가족의 주거를 담당하는 <a href=\"/residences\">Residences by Sandane Homes</a>가 맡고 있습니다. 사진과 자세한 정보는 <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina 페이지</a>에서 확인하세요.</p>\n\n<h2>이런 분께 추천합니다</h2>\n<ul>\n  <li>한국에서 가족과 함께 부임하시는 분</li>\n  <li>자녀가 많거나 부모님이 함께 지내시는 가족 (전용 엘리베이터로 모든 층을 편하게 이동할 수 있습니다)</li>\n  <li>재택근무나 손님 접대가 많은 임원</li>\n  <li>소규모 프로젝트 팀 (침실이 5개입니다)</li>\n</ul>\n\n<h2>월 요금에 포함된 것</h2>\n<ul>\n  <li>가구 일체와 주방용품을 갖춘 주방</li>\n  <li>하우스키핑 (린넨 교체 주 2회)</li>\n  <li>300 Mbps Wi-Fi</li>\n  <li>100% 백업 전원</li>\n  <li>공과금과 유지보수</li>\n</ul>\n<p>주방이 갖춰져 있어 집에서 한식을 요리하기에도 좋습니다. 구르가온에는 한국 식료품을 파는 마트와 한식당이 있으며, 가까운 곳을 안내해 드립니다.</p>\n\n<h2>계약 안내</h2>\n<p>최소 30일부터 수년간의 부임 기간까지 월 단위로 이용할 수 있으며, 연장도 가능합니다. 기업이 계약하는 경우 회사 명의로 계약하고 매월 1건의 GST 인보이스를 발행합니다. 직원은 월세, 보증금, 중개 수수료를 부담하지 않습니다. 개인 명의 계약도 가능합니다.</p>\n<p>요금은 공개하지 않습니다. 희망 기간과 서비스에 따라 견적을 드립니다.</p>\n\n<h2>문의 방법</h2>\n<p>입주 예정일, 가족 인원, 근무지를 알려 주시면 이용 가능 여부와 견적을 보내 드립니다.</p>\n<p>카카오톡(<a href=\"https://qr.kakao.com/talk/c2qbkrfJEP2YU5LqoffN7IeOuWU-\">여기</a>), WhatsApp(<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>), 이메일(<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>)로 문의하실 수 있습니다.</p>\n<p>구르가온 주거 전반에 대해서는 <a href=\"/gurugram/korean-expat-housing\">구르가온 한국인 주재원 숙소</a> 페이지도 참고하세요.</p>",
+    "faqs": [
+      {
+        "question": "Catarina는 어디에 있나요?",
+        "answer": "구르가온(구루그람) 수샨트 록 3(Sector 57)에 있는 빌라입니다."
+      },
+      {
+        "question": "면적과 침실 수는 어떻게 되나요?",
+        "answer": "418평방야드(약 3,762평방피트)의 5BHK 빌라로, 전용 정원, 전용 엘리베이터, 야외 테라스, 주차 공간이 있습니다."
+      },
+      {
+        "question": "최소 계약 기간은 얼마인가요?",
+        "answer": "30일입니다. 수년간의 부임 기간까지 월 단위로 이용하고 연장할 수 있습니다."
+      },
+      {
+        "question": "회사 명의로 계약할 수 있나요?",
+        "answer": "네. 회사 명의로 계약하고 매월 1건의 GST 인보이스를 발행합니다. 직원은 월세, 보증금, 중개 수수료를 부담하지 않습니다."
+      },
+      {
+        "question": "카카오톡으로 문의할 수 있나요?",
+        "answer": "네. 카카오톡, WhatsApp, 이메일로 문의하실 수 있습니다."
+      }
+    ]
+  },
+  {
     "id": "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
     "slug": "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+    "translations": {
+      "ja": "catarina-5bhk-villa-gurgaon-ja",
+      "ko": "catarina-5bhk-villa-gurgaon-ko"
+    },
     "title": "Introducing Catarina by Sandane Homes: A 5 BHK Villa in Sushant Lok 3, Gurgaon",
     "metaTitle": "Catarina by Sandane Homes | 5 BHK Villa, Sushant Lok 3 Gurgaon",
     "metaDescription": "Meet Catarina by Sandane Homes, an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, Gurgaon, with a private garden, private lift, terrace and parking, for monthly stays from 30 days.",

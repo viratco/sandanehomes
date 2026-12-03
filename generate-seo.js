@@ -4,6 +4,7 @@ import { fileURLToPath } from 'url';
 import { blogPosts } from './src/data/blogPosts.js';
 import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
+import { CATARINA_SLUG, CATARINA_PHOTOS, catarinaHouseSchema } from './src/data/catarina.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
 import { PROPERTY_REDIRECTS, getBlogRedirect } from './src/data/blogRedirects.js';
@@ -689,10 +690,13 @@ landingPages.forEach((page) => {
     });
   }
 
+  // Catarina is a villa, not an apartment: describe the house itself (photos, amenities, size).
+  if (page.slug === CATARINA_SLUG) schemas.unshift(catarinaHouseSchema(BASE_URL));
+
   SEO_MAP[`/${page.slug}`] = {
     title: page.metaTitle,
     description: page.metaDescription,
-    ogImage: `${BASE_URL}/residences-og.jpg`,
+    ogImage: page.ogImage ? `${BASE_URL}${page.ogImage}` : `${BASE_URL}/residences-og.jpg`,
     schemas
   };
 });
@@ -1235,11 +1239,16 @@ const highPrioritySlugs = [
   'residences'
 ];
 
+// Photos of a page, for Google Images (only Catarina has stable public photo URLs so far).
+const sitemapImages = (slug) => (slug === CATARINA_SLUG
+  ? CATARINA_PHOTOS.map((p) => `    <image:image>\n      <image:loc>${BASE_URL}${p.src}</image:loc>\n    </image:image>\n`).join('')
+  : '');
+
 function buildSitemapXml() {
   const currentDate = new Date().toISOString().split('T')[0];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
 
   // 1. Homepage & Flagship Portals (Priority 1.0)
   xml += `  <url>\n    <loc>${BASE_URL}/</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>1.0</priority>\n  </url>\n`;
@@ -1251,7 +1260,7 @@ function buildSitemapXml() {
   landingPages.forEach((page) => {
     const isGurgaon = /gurgaon|gurugram/.test(page.slug);
     if (isGurgaon) {
-      xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n  </url>\n`;
+      xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n${sitemapImages(page.slug)}  </url>\n`;
     }
   });
 
@@ -1325,7 +1334,7 @@ function buildResidencesSitemapXml() {
   const currentDate = new Date().toISOString().split('T')[0];
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n`;
-  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
+  xml += `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
 
   // Core Flagship Portals
   const corePages = [
@@ -1356,7 +1365,7 @@ function buildResidencesSitemapXml() {
   landingPages.forEach((page) => {
     const isGurgaon = /gurgaon|gurugram/.test(page.slug);
     if (isGurgaon) {
-      xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n  </url>\n`;
+      xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n${sitemapImages(page.slug)}  </url>\n`;
     }
   });
 

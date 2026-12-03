@@ -1,24 +1,22 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import SEO from '../SEO';
 import Header from '../Header';
 import SubpageNav from '../SubpageNav';
 import Footer from '../Footer';
-import heroImg from '../../assets/catarina-living-foyer.webp';
-import diningImg from '../../assets/catarina-dining.webp';
-import barImg from '../../assets/catarina-bar-lounge.webp';
-import staircaseImg from '../../assets/catarina-staircase.webp';
-import prayerImg from '../../assets/catarina-prayer-room.webp';
-import terraceImg from '../../assets/catarina-terrace-garden.webp';
 import './SandaneHomes.css';
 import { getLandingPage } from '../../data/landingPages';
+import {
+    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_HERO, CATARINA_GUIDES, catarinaPhotoAlt,
+} from '../../data/catarina';
+import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import { FaParking, FaWifi, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFileInvoice } from 'react-icons/fa';
 import { MdElevator } from 'react-icons/md';
 
 // Catarina by Sandane Homes: a 5 BHK villa in Sushant Lok 3, Gurugram, run by Residences by
-// Sandane Homes. Same layout as the hotel pages. Title, description, FAQs and structured data
-// come from its entry in landingPages.js (also used by generate-seo.js), so they never drift.
-// Only confirmed facts: 5 BHK, 418 sq yd, private garden/lawn, private lift, terrace, parking.
-const SLUG = 'catarina-villa-sushant-lok-3-gurgaon';
+// Sandane Homes. Same layout as the hotel pages. Title, description, FAQs and the breadcrumb come
+// from its entry in landingPages.js; photos, guides and the villa's structured data from
+// src/data/catarina.js. generate-seo.js reads the same files, so the page and its SEO never drift.
 const WHATSAPP = 'https://wa.me/918826269690?text=' + encodeURIComponent(
     'Hi, I would like to check availability at Catarina by Sandane Homes (5 BHK villa, Sushant Lok 3, Gurugram).'
 );
@@ -30,17 +28,11 @@ const ServiceCard = ({ icon: Icon, desc }) => (
     </div>
 );
 
-const Catarina = () => {
-    const page = getLandingPage(SLUG);
+const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
+const linkStyle = { color: '#8B7355', fontWeight: 600 };
 
-    const rooms = [
-        { title: 'Living Room', desc: 'A marble-floored living area with a backlit feature wall and lounge seating.', image: heroImg },
-        { title: 'Dining Room', desc: 'An eight-seat dining table under a lit, coved ceiling, open to the living room and kitchen.', image: diningImg },
-        { title: 'Bar Lounge', desc: 'A bar counter with four stools and arched, lit display shelves.', image: barImg },
-        { title: 'Staircase', desc: 'A double-height stairwell with a curved glass balustrade and a cascading chandelier.', image: staircaseImg },
-        { title: 'Prayer Room', desc: 'A dedicated prayer room with a backlit carved panel.', image: prayerImg },
-        { title: 'Terrace Garden', desc: 'An open terrace with a lawn and an outdoor seating area under a pergola.', image: terraceImg },
-    ];
+const Catarina = () => {
+    const page = getLandingPage(CATARINA_SLUG);
 
     const services = [
         { icon: MdElevator, desc: 'A private lift inside the villa, to every floor.' },
@@ -59,7 +51,7 @@ const Catarina = () => {
                 title={page.metaTitle}
                 description={page.metaDescription}
                 canonical={page.canonical}
-                ogImage="https://www.sandanehomes.com/blog/covers/catarina-villa-sushant-lok-3-living.webp"
+                ogImage={`https://www.sandanehomes.com${page.ogImage}`}
             />
             <Header showTopBar={false} />
             <SubpageNav />
@@ -67,7 +59,11 @@ const Catarina = () => {
             {/* Split Section */}
             <div className="sandane-hero-split">
                 <div className="sandane-hero-text">
-                    <h1 className="sandane-hero-title">
+                    {/* Lifted so the keyword line above the name doesn't push it into the stats card. */}
+                    <h1 className="sandane-hero-title" style={{ marginTop: '-48px' }}>
+                        <span style={{ display: 'block', fontFamily: "'Montserrat', sans-serif", fontSize: '12px', letterSpacing: '1.5px', lineHeight: 1.6, textTransform: 'uppercase', color: '#8B7355', fontWeight: 600, marginBottom: '12px' }}>
+                            5 BHK Villa for Rent · Sushant Lok 3, Gurgaon
+                        </span>
                         Catarina<br />
                         <span style={{ fontSize: '32px', fontWeight: '400' }}>by Sandane Homes</span>
                     </h1>
@@ -75,9 +71,12 @@ const Catarina = () => {
 
                 <div className="sandane-hero-image">
                     <img
-                        src={heroImg}
-                        alt="Living room and foyer at Catarina by Sandane Homes, a 5 BHK villa in Sushant Lok 3, Gurugram"
+                        src={CATARINA_HERO}
+                        alt={catarinaPhotoAlt(CATARINA_PHOTOS[0])}
                         className="sandane-hero-img-el"
+                        width="2000"
+                        height="1500"
+                        fetchpriority="high"
                     />
                 </div>
 
@@ -109,29 +108,47 @@ const Catarina = () => {
                 </div>
             </div>
 
+            {/* About */}
+            <div className="sandane-rooms-section">
+                <h4 className="section-subtitle">About the Villa</h4>
+                <h2 className="section-title">
+                    A Furnished 5 BHK Villa <br /> in Sushant Lok 3, Gurgaon
+                </h2>
+                <div style={{ maxWidth: '820px', margin: '0 auto', textAlign: 'left' }}>
+                    <p style={prose}>
+                        <strong>Catarina by Sandane Homes</strong> is an entire 5 BHK villa for rent in Sushant Lok 3 (Sector 57), Gurugram: a whole house of 418 sq yd (about 3,762 sq ft) with a private garden, a private lift, an open terrace and car parking. It is furnished and run by <Link to="/residences" style={linkStyle}>Residences by Sandane Homes</Link>, the team that houses expat employees and their families in Gurugram for companies.
+                    </p>
+                    <p style={prose}>
+                        It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, senior executives who host at home or work from home, Japanese and Korean families on postings, and small company teams. The whole villa goes to one family or company, and is never shared.
+                    </p>
+                    <p style={prose}>
+                        Stays are by the month, from 30 days to multi-year postings, and can be extended. When a company books, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
+                    </p>
+                </div>
+            </div>
+
             {/* Rooms Section */}
             <div className="sandane-rooms-section">
                 <h4 className="section-subtitle">Inside the Villa</h4>
                 <h2 className="section-title">
                     A Whole House to Yourself <br /> Explore Catarina
                 </h2>
-                <p style={{ fontSize: '17px', color: '#555', lineHeight: 1.7, maxWidth: '720px', margin: '-10px auto 40px' }}>
-                    An entire furnished 5 BHK villa in Sushant Lok 3, Gurugram, with a private garden, lift and terrace. For expat families, companies and long stays from 30 days.
-                </p>
 
                 <div className="rooms-grid rooms-grid-3">
-                    {rooms.map((room) => (
-                        <div key={room.title} className="room-card">
+                    {CATARINA_PHOTOS.map((photo) => (
+                        <div key={photo.title} className="room-card">
                             <div className="room-image-container">
                                 <img
-                                    src={room.image}
-                                    alt={`${room.title} at Catarina by Sandane Homes, Sushant Lok 3, Gurugram`}
+                                    src={photo.src}
+                                    alt={catarinaPhotoAlt(photo)}
                                     className="room-image"
                                     loading="lazy"
+                                    width="600"
+                                    height="450"
                                 />
                             </div>
-                            <h3 className="room-title">{room.title}</h3>
-                            <p className="room-desc">{room.desc}</p>
+                            <h3 className="room-title">{photo.title}</h3>
+                            <p className="room-desc">{photo.desc}</p>
                         </div>
                     ))}
                 </div>
@@ -163,6 +180,19 @@ const Catarina = () => {
                         </details>
                     ))}
                 </div>
+            </div>
+
+            {/* Guides */}
+            <div className="sandane-rooms-section" style={{ paddingTop: 0 }}>
+                <h4 className="section-subtitle">Guides</h4>
+                <h2 className="section-title">Living at Catarina</h2>
+                <ul style={{ maxWidth: '820px', margin: '0 auto', padding: 0, listStyle: 'none', textAlign: 'left', columns: '2 280px', columnGap: '40px' }}>
+                    {CATARINA_GUIDES.map(([slug, title]) => (
+                        <li key={slug} style={{ breakInside: 'avoid', padding: '8px 0', fontSize: '16px', lineHeight: 1.5 }}>
+                            <Link to={`/blog/${slug}`} style={{ color: '#1A3C34', textDecoration: 'none', borderBottom: '1px solid #C5A572' }}>{title}</Link>
+                        </li>
+                    ))}
+                </ul>
             </div>
 
             <Footer />
