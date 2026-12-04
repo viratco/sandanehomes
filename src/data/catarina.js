@@ -2,11 +2,13 @@
 // its structured data and image sitemap entries (generate-seo.js).
 // Plain data only (no asset imports): generate-seo.js imports this file with plain Node.
 //
-// Confirmed by the owner (3 Dec 2026): 5 BHK villa of 418 sq yd in Sushant Lok 3 (Sector 57),
-// Gurugram; private garden/lawn, private lift, terrace, car parking; for expats, companies and
-// individuals. Standard Residences terms apply (30-day minimum, GST invoice, housekeeping,
+// Confirmed by the owner (3 Dec 2026) and the owner's brochure (4 Dec 2026): newly built 5 BHK
+// villa, about 6,000 sq ft built-up on a 418 sq yd plot, in a gated community in Sushant Lok 3
+// (Sector 57), Gurugram, near Golf Course Road; 5 ensuite bedrooms with walk-in closets, private
+// lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for 6 cars, servant
+// quarters, private temple, modular island kitchen; for expats, companies and individuals. Standard Residences terms apply (30-day minimum, GST invoice, housekeeping,
 // 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance). Not confirmed, so not stated:
-// commute times, built-up area, prices, ratings.
+// commute times, prices, ratings.
 
 export const CATARINA_SLUG = 'catarina-villa-sushant-lok-3-gurgaon';
 export const CATARINA_PATH = `/${CATARINA_SLUG}`;
@@ -14,14 +16,24 @@ export const CATARINA_PATH = `/${CATARINA_SLUG}`;
 // Stable public URLs (not hashed build assets) so Google Images and structured data can use them.
 const IMG = '/images/catarina/catarina-villa-gurgaon-';
 export const CATARINA_PHOTOS = [
-  { src: `${IMG}living-foyer.webp`, title: 'Living Room', desc: 'A marble-floored living area with a backlit feature wall and lounge seating.' },
-  { src: `${IMG}dining.webp`, title: 'Dining Room', desc: 'An eight-seat dining table under a lit, coved ceiling, open to the living room and kitchen.' },
-  { src: `${IMG}bar-lounge.webp`, title: 'Bar Lounge', desc: 'A bar counter with four stools and arched, lit display shelves.' },
-  { src: `${IMG}staircase.webp`, title: 'Staircase', desc: 'A double-height stairwell with a curved glass balustrade and a cascading chandelier.' },
-  { src: `${IMG}prayer-room.webp`, title: 'Prayer Room', desc: 'A dedicated prayer room with a backlit carved panel.' },
-  { src: `${IMG}terrace-garden.webp`, title: 'Terrace Garden', desc: 'An open terrace with a lawn and an outdoor seating area under a pergola.' },
+  { key: 'living-foyer', src: `${IMG}living-foyer.webp`, title: 'Marble Lobby', desc: 'A marble lobby with a backlit feature wall and designer lighting.' },
+  { key: 'exterior', src: `${IMG}exterior.webp`, title: 'Exterior', desc: 'A newly built, contemporary facade with expansive balconies.' },
+  { key: 'living-room', src: `${IMG}living-room.webp`, title: 'Living Room', desc: 'A light-filled formal living room with marble floors and a statement stone wall.' },
+  { key: 'dining', src: `${IMG}dining.webp`, title: 'Dining Room', desc: 'An eight-seat dining table under a lit, coved ceiling, open to the living room and kitchen.' },
+  { key: 'kitchen', src: `${IMG}kitchen.webp`, title: 'Island Kitchen', desc: 'A modular kitchen with a central island, open to the dining area.' },
+  { key: 'bar-lounge', src: `${IMG}bar-lounge.webp`, title: 'Bar Lounge', desc: 'A bar counter with four stools and arched, lit display shelves.' },
+  { key: 'bedroom-suite', src: `${IMG}bedroom-suite.webp`, title: 'Ensuite Bedroom', desc: 'One of five ensuite bedroom suites, with a sculpted feature wall.' },
+  { key: 'bedroom-study', src: `${IMG}bedroom-study.webp`, title: 'Bedroom with Study', desc: 'A suite with a built-in study desk and its own bathroom.' },
+  { key: 'ensuite-bathroom', src: `${IMG}ensuite-bathroom.webp`, title: 'Ensuite Bathroom', desc: 'A spa-style bathroom with a glass shower and marble walls.' },
+  { key: 'walk-in-closet', src: `${IMG}walk-in-closet.webp`, title: 'Walk-in Closet', desc: 'Floor-to-ceiling wardrobes with built-in drawers and shelving.' },
+  { key: 'staircase', src: `${IMG}staircase.webp`, title: 'Staircase', desc: 'A double-height stairwell with a curved glass balustrade and a cascading chandelier.' },
+  { key: 'prayer-room', src: `${IMG}prayer-room.webp`, title: 'Private Temple', desc: 'A dedicated prayer room with a backlit carved panel.' },
+  { key: 'courtyard', src: `${IMG}courtyard.webp`, title: 'Courtyard', desc: 'A landscaped private courtyard with a lawn.' },
+  { key: 'terrace-garden', src: `${IMG}terrace-garden.webp`, title: 'Rooftop Terrace', desc: 'A rooftop terrace with a lawn and seating under a pergola.' },
+  { key: 'stilt-parking', src: `${IMG}stilt-parking.webp`, title: 'Stilt Parking', desc: 'Covered stilt parking for six cars.' },
 ];
 export const CATARINA_HERO = CATARINA_PHOTOS[0].src;
+export const catarinaPhoto = (key) => CATARINA_PHOTOS.find((p) => p.key === key);
 // Smaller copies (made with sharp: -800 and -1200 widths) so phones don't download the 2000px
 // originals. The originals stay for structured data and the image sitemap.
 export const catarinaSized = (photo, w) => photo.src.replace('.webp', `-${w}.webp`);
@@ -46,10 +58,15 @@ export const CATARINA_GUIDES = [
 ];
 
 const AMENITIES = [
+  'Five ensuite bedrooms',
+  'Walk-in closets',
   'Private lift',
-  'Private garden',
-  'Open terrace',
-  'Car parking',
+  'Rooftop terrace with lawn',
+  'Landscaped courtyard',
+  'Stilt parking for 6 cars',
+  'Servant quarters',
+  'Private temple',
+  'Modular island kitchen',
   'Fully furnished with kitchenware',
   'Housekeeping, linen changed twice a week',
   '300 Mbps Wi-Fi',
@@ -65,14 +82,15 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   '@id': `${baseUrl}${CATARINA_PATH}#villa`,
   name: 'Catarina by Sandane Homes',
   alternateName: 'Catarina Villa, Sushant Lok 3, Gurgaon',
-  description: 'An entire furnished 5 BHK villa of 418 sq yd for rent by the month in Sushant Lok 3 (Sector 57), Gurugram, with a private garden, private lift, open terrace and car parking. Run by Residences by Sandane Homes for expat families, companies and individuals, from 30 days to multi-year stays.',
+  description: 'A newly built, entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) for rent by the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Run by Residences by Sandane Homes for expat families, companies and individuals, from 30 days to multi-year stays.',
   url: `${baseUrl}${CATARINA_PATH}`,
   image: CATARINA_PHOTOS.map((p) => `${baseUrl}${p.src}`),
   accommodationCategory: 'Villa',
   numberOfBedrooms: 5,
-  floorSize: { '@type': 'QuantitativeValue', value: 418, unitCode: 'YDK', unitText: 'sq yd' },
+  floorSize: { '@type': 'QuantitativeValue', value: 6000, unitCode: 'FTK', unitText: 'sq ft' },
   leaseLength: { '@type': 'QuantitativeValue', minValue: 1, unitCode: 'MON' },
   amenityFeature: AMENITIES.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
-  containedInPlace: { '@type': 'Place', name: 'Sushant Lok 3, Sector 57, Gurugram' },
+  numberOfBathroomsTotal: 5,
+  containedInPlace: { '@type': 'Place', name: 'Sushant Lok 3, Sector 57, Gurugram (gated community near Golf Course Road)' },
   address: { '@type': 'PostalAddress', addressLocality: 'Gurugram', addressRegion: 'Haryana', addressCountry: 'IN' },
 });

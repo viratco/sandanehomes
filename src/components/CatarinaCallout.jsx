@@ -1,14 +1,14 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaArrowRight } from 'react-icons/fa';
-import { CATARINA_PATH, CATARINA_PHOTOS, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../data/catarina';
+import { CATARINA_PATH, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../data/catarina';
 
 // A short "our villa" feature linking to Catarina, for Gurugram pages whose readers may need
 // more space than an apartment (area pages, expat pages). Confirmed facts only.
 const CatarinaCallout = ({
     eyebrow = 'Need more space? Our villa in Gurugram',
-    text = 'Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, with a private garden, private lift, open terrace and parking. Booked by the month, from 30 days, by families and companies.',
-    photo = CATARINA_PHOTOS[5],
+    text = 'Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private lift, open terrace and parking. Booked by the month, from 30 days, by families and companies.',
+    photo = catarinaPhoto('terrace-garden'),
 }) => (
     <section style={{ backgroundColor: '#F7F4EF', padding: '70px 20px' }} aria-labelledby="catarina-callout-title">
         <div style={{ maxWidth: '1050px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '36px', alignItems: 'center' }}>

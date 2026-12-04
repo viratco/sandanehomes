@@ -101,7 +101,7 @@ export const residenceSearchPages = [
       {
         heading: 'Villa, independent floor or apartment?',
         paragraphs: [
-          'Catarina by Sandane Homes in Sushant Lok 3 (Sector 57) is a whole house: an entire 5 BHK villa of 418 sq yd with a private garden, a private lift, an open terrace and car parking. It suits larger families, families with parents visiting, and executives who work from home or host at home.',
+          'Catarina by Sandane Homes in Sushant Lok 3 (Sector 57) is a whole house: an entire 5 BHK villa of 6,000 sq ft with a private garden, a private lift, an open terrace and car parking. It suits larger families, families with parents visiting, and executives who work from home or host at home.',
           'Green Meadows and Sushant Lok Block A in Sector 27 are independent builder floors: you get an entire floor with four bedrooms, which suits families and teams who want privacy and space. Both are close to Millennium City Centre metro and about 10–12 minutes from Cyber City.',
           'Conscient Hines Elevate in Sector 58 is a 3 BHK in a high-rise on Golf Course Extension Road, with a clubhouse that has a pool and squash courts. It suits people who prefer a gated tower with facilities on site.',
         ],
@@ -119,8 +119,8 @@ export const residenceSearchPages = [
       { q: 'Is the whole house mine, or is it shared?', a: 'The whole home is yours. Each residence is let to one family or one company team, never by the room.' },
       { q: 'What is the minimum rental period?', a: 'One month (30 days). Stays can run for as long as you need, including multi-year postings.' },
       { q: 'Do you charge brokerage?', a: 'No. You deal with us directly and there are no broker fees.' },
-      { q: 'Do you have a villa for rent in Gurgaon?', a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking, rented by the month from 30 days.' },
-      { q: 'How big are the houses?', a: 'Catarina is a 5 BHK villa of 418 sq yd, Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block A a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
+      { q: 'Do you have a villa for rent in Gurgaon?', a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking, rented by the month from 30 days.' },
+      { q: 'How big are the houses?', a: 'Catarina is a 5 BHK villa of 6,000 sq ft, Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block A a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
     ],
     homes: ['catarina-villa-sushant-lok-3-gurgaon', 'green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
     related: [

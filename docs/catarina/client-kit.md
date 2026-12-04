@@ -1,8 +1,10 @@
 # Catarina by Sandane Homes: client kit
 
 Ready-to-paste copy for getting Catarina in front of clients outside the website.
-All of it uses only confirmed facts: 5 BHK villa, 418 sq yd, Sushant Lok 3 (Sector 57),
-Gurugram, private garden, private lift, terrace, car parking, furnished, 30-day minimum,
+All of it uses only confirmed facts: 5 BHK villa, 6,000 sq ft built-up on a 418 sq yd plot, Sushant Lok 3 (Sector 57),
+Gurugram, gated community near Golf Course Road, 5 ensuite bedrooms with walk-in closets,
+private lift, rooftop terrace and lawn, courtyard, stilt parking for 6 cars, servant quarters,
+furnished, 30-day minimum,
 company lease with GST invoice, housekeeping, 300 Mbps Wi-Fi, 100% power backup.
 No prices, ratings or commute times (none are confirmed). Add them only once they are true.
 
@@ -30,7 +32,7 @@ The single biggest lever for "villa in Gurgaon" searches and Google Maps.
 - **Website:** https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon?utm_source=google&utm_medium=organic&utm_campaign=catarina_gbp
 - **Description (under 750 characters):**
 
-  > Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3,
+  > Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3,
   > Gurugram, with a private garden, private lift, open terrace and car parking. It is rented by
   > the month, from 30 days to multi-year stays, to expat families, companies and individuals.
   > The whole villa goes to one family or company. Housekeeping with linen changed twice a week,
@@ -62,7 +64,7 @@ no price.
 - **Title:** Furnished 5 BHK villa for rent, Sushant Lok 3, Gurgaon: garden, private lift, terrace
 - **Description:**
 
-  > Entire furnished 5 BHK villa (418 sq yd) in Sushant Lok 3, Sector 57, Gurgaon. Private
+  > Entire furnished 5 BHK villa (6,000 sq ft) in Sushant Lok 3, Sector 57, Gurgaon. Private
   > garden, private lift, open terrace, car parking. Marble-floored living room, eight-seat dining
   > room, bar lounge, prayer room. Monthly stays from 30 days; long leases welcome. Housekeeping,
   > 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included. Ideal for expat
@@ -91,7 +93,7 @@ no price.
 > Hello [name],
 >
 > If your company houses senior executives or expat families in Gurgaon, Catarina may be useful:
-> an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, with a private garden, private
+> an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private
 > lift, open terrace and parking.
 >
 > - Monthly, from 30 days to multi-year postings

@@ -183,7 +183,7 @@ export default function GurugramKoreanExpatHousing() {
         </div>
       </div>
 
-      <CatarinaCallout eyebrow="For Korean families who need more space" text="Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3, with a private garden, private lift, open terrace and parking: room for children, visiting parents and a home office. Residents can reach us on KakaoTalk." />
+      <CatarinaCallout eyebrow="For Korean families who need more space" text="Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private lift, open terrace and parking: room for children, visiting parents and a home office. Residents can reach us on KakaoTalk." />
 
       {/* CTA */}
       <div style={{ background: 'linear-gradient(135deg, #0F1F1A 0%, #1A3C34 100%)', padding: '90px 20px', textAlign: 'center', color: '#fff' }}>

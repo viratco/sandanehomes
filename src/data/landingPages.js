@@ -1991,12 +1991,12 @@ export const landingPages = [
     {
         "slug": "catarina-villa-sushant-lok-3-gurgaon",
         "metaTitle": "5 BHK Furnished Villa for Rent in Gurgaon | Catarina, Sushant Lok 3",
-        "metaDescription": "Catarina: a furnished 5 BHK villa (418 sq yd) for rent in Sushant Lok 3, Gurgaon, with a private garden, lift, terrace and parking. Monthly stays for expats and companies.",
+        "metaDescription": "Catarina: a newly built 6,000 sq ft, 5 BHK furnished villa for rent in Sushant Lok 3, Gurgaon. Five ensuite bedrooms, private lift, rooftop terrace and 6-car parking.",
         "ogImage": "/images/catarina/catarina-villa-gurgaon-living-foyer.webp",
         "canonical": "https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon",
         "h1": "Catarina by Sandane Homes, Sushant Lok 3, Gurgaon",
         "subtitle": "An Entire Furnished 5 BHK Villa with a Private Garden, Lift and Terrace",
-        "intro": "Catarina by Sandane Homes is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft) in Sushant Lok 3 (Sector 57), Gurugram, furnished and run by Residences by Sandane Homes. It has a private garden, a private lift, an open terrace and car parking. Expat families, companies housing senior employees, and individuals on long stays can book the whole villa by the month, from 30 days up to multi-year postings. Companies sign the lease and receive one monthly GST invoice.",
+        "intro": "Catarina by Sandane Homes is an entire 5 BHK villa of 6,000 sq ft (built-up, on a 418 sq yd plot) in Sushant Lok 3 (Sector 57), Gurugram, furnished and run by Residences by Sandane Homes. It has a private garden, a private lift, an open terrace and car parking. Expat families, companies housing senior employees, and individuals on long stays can book the whole villa by the month, from 30 days up to multi-year postings. Companies sign the lease and receive one monthly GST invoice.",
         "propertyType": "Private 5 BHK Villa",
         "location": "Sushant Lok 3, Sector 57, Gurugram",
         "access": "Private lift · Car parking at the villa",
@@ -2005,7 +2005,7 @@ export const landingPages = [
                 "tower": "Entire Villa",
                 "floor": "All floors",
                 "bhk": "5BHK",
-                "area": "418 sq.yd. (~3,762 sq.ft.)",
+                "area": "6,000 sq.ft. built-up (418 sq.yd. plot)",
                 "furnishing": "Furnished by Sandane",
                 "monthlyRent": "available on request",
                 "maintenance": "included",
@@ -2044,11 +2044,19 @@ export const landingPages = [
             },
             {
                 "question": "How big is Catarina, and how many bedrooms does it have?",
-                "answer": "Catarina is an entire 5 BHK villa of 418 sq yd (about 3,762 sq ft), with a private garden, a private lift, an open terrace and car parking."
+                "answer": "Catarina is an entire 5 BHK villa of 6,000 sq ft (built-up, on a 418 sq yd plot), with a private garden, a private lift, an open terrace and car parking."
             },
             {
                 "question": "Is Catarina furnished?",
                 "answer": "Yes. The villa is fully furnished, with a kitchen and kitchenware, and is ready to move into. Housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance are included in the monthly amount."
+            },
+            {
+                "question": "Is Catarina in a gated community?",
+                "answer": "Yes. Catarina is an independent villa in a gated community in Sushant Lok 3, near Golf Course Road, with restricted access at night."
+            },
+            {
+                "question": "Is there parking and staff accommodation?",
+                "answer": "Yes. The villa has covered stilt parking for six cars and dedicated servant quarters."
             },
             {
                 "question": "Who can stay at Catarina?",

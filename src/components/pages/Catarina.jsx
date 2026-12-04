@@ -39,6 +39,22 @@ const ServiceCard = ({ icon: Icon, desc }) => (
     </div>
 );
 
+// Key facts, shown as a table (easy for search engines and AI answers to quote).
+const CATARINA_FACTS = [
+    ['Location', 'Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road'],
+    ['Setting', 'Independent villa in a gated community, newly built'],
+    ['Built-up area', 'About 6,000 sq ft, on a 418 sq yd plot'],
+    ['Bedrooms', 'Five ensuite bedrooms with walk-in closets'],
+    ['Lift', 'Private lift to every floor'],
+    ['Outdoors', 'Rooftop terrace with lawn and pergola; landscaped courtyard'],
+    ['Parking', 'Covered stilt parking for six cars'],
+    ['Staff', 'Servant quarters'],
+    ['Furnishing', 'Fully furnished, with kitchenware and linen'],
+    ['Included', 'Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance'],
+    ['Minimum stay', '30 days; multi-year stays welcome'],
+    ['Billing', 'One monthly GST invoice for companies'],
+];
+
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
 const linkStyle = { color: '#8B7355', fontWeight: 600 };
 
@@ -47,9 +63,9 @@ const Catarina = () => {
 
     const services = [
         { icon: MdElevator, desc: 'A private lift inside the villa, to every floor.' },
-        { icon: FaLeaf, desc: 'A private garden and an open terrace with outdoor seating.' },
-        { icon: FaParking, desc: 'Car parking at the villa.' },
-        { icon: FaUtensils, desc: 'A furnished home with a fully equipped kitchen and kitchenware.' },
+        { icon: FaLeaf, desc: 'A rooftop terrace with lawn and pergola, and a landscaped courtyard.' },
+        { icon: FaParking, desc: 'Covered stilt parking for six cars.' },
+        { icon: FaUtensils, desc: 'Furnished throughout, with a modular island kitchen and kitchenware.' },
         { icon: FaBroom, desc: 'Housekeeping, with linen changed twice a week.' },
         { icon: FaWifi, desc: '300 Mbps Wi-Fi throughout the house.' },
         { icon: FaBolt, desc: '100% power backup, with utilities and maintenance included.' },
@@ -97,7 +113,7 @@ const Catarina = () => {
                 <div className="sandane-stats-bar">
                     <div className="stat-item">
                         <span className="stat-number">5 BHK</span>
-                        <div className="stat-label">418 sq yd villa</div>
+                        <div className="stat-label">6,000 sq ft villa</div>
                     </div>
                 </div>
 
@@ -130,14 +146,29 @@ const Catarina = () => {
                 </h2>
                 <div style={{ maxWidth: '820px', margin: '0 auto', textAlign: 'left' }}>
                     <p style={prose}>
-                        <strong>Catarina by Sandane Homes</strong> is an entire 5 BHK villa for rent in Sushant Lok 3 (Sector 57), Gurugram: a whole house of 418 sq yd (about 3,762 sq ft) with a private garden, a private lift, an open terrace and car parking. It is furnished and run by <Link to="/residences" style={linkStyle}>Residences by Sandane Homes</Link>, the team that houses expat employees and their families in Gurugram for companies.
+                        <strong>Catarina by Sandane Homes</strong> is a newly built, entire 5 BHK villa for rent in Sushant Lok 3 (Sector 57), Gurugram: about 6,000 sq ft of living space on a 418 sq yd plot, in a gated community near Golf Course Road. It is furnished and run by <Link to="/residences" style={linkStyle}>Residences by Sandane Homes</Link>, the team that houses expat employees and their families in Gurugram for companies.
                     </p>
                     <p style={prose}>
-                        It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, senior executives who host at home or work from home, Japanese and Korean families on postings, and small company teams. The whole villa goes to one family or company, and is never shared.
+                        Inside are five ensuite bedrooms with walk-in closets and spa-style bathrooms, a marble lobby with a double-height curved staircase, a formal living room, an eight-seat dining room, a modular island kitchen, a bar lounge and a private temple. A private lift serves every floor. Outside there is a landscaped courtyard, a rooftop terrace with a lawn and pergola, covered stilt parking for six cars and servant quarters.
+                    </p>
+                    <p style={prose}>
+                        It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, CEOs and senior leaders who host at home, embassy and diplomatic staff, Japanese and Korean families on postings, and small company teams. The whole villa goes to one family or company, and is never shared. Sushant Lok 3 is well connected to Golf Course Road, DLF Cyber City and CyberHub, the Rapid Metro and Udyog Vihar.
                     </p>
                     <p style={prose}>
                         Stays are by the month, from 30 days to multi-year postings, and can be extended. When a company books, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
                     </p>
+
+                    <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '24px', color: '#1A3C34', margin: '34px 0 14px' }}>Catarina at a glance</h3>
+                    <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '16px', color: '#444' }}>
+                        <tbody>
+                            {CATARINA_FACTS.map(([label, value]) => (
+                                <tr key={label} style={{ borderBottom: '1px solid #E6E1D7' }}>
+                                    <th scope="row" style={{ textAlign: 'left', padding: '11px 16px 11px 0', fontWeight: 600, color: '#1A3C34', width: '38%' }}>{label}</th>
+                                    <td style={{ padding: '11px 0' }}>{value}</td>
+                                </tr>
+                            ))}
+                        </tbody>
+                    </table>
                 </div>
             </div>
 
