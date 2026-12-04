@@ -51,7 +51,7 @@ const CATARINA_FACTS = [
     ['Staff', 'Servant quarters'],
     ['Furnishing', 'Fully furnished, with kitchenware and linen'],
     ['Included', 'Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance'],
-    ['Bookings', 'By the night (staycations, parties, events) or by the month (long stays)'],
+    ['Bookings', 'By the day (parties, functions, shoots), by the night (staycations) or by the month (long stays)'],
     ['Entertainment', 'Home theatre and bar lounge'],
     ['Pets', 'Welcome'],
     ['Billing', 'GST invoice for companies'],
@@ -91,7 +91,7 @@ const Catarina = () => {
                     {/* Lifted so the keyword line above the name doesn't push it into the stats card. */}
                     <h1 className="sandane-hero-title" style={{ marginTop: '-48px' }}>
                         <span style={{ display: 'block', fontFamily: "'Montserrat', sans-serif", fontSize: '12px', letterSpacing: '1.5px', lineHeight: 1.6, textTransform: 'uppercase', color: '#8B7355', fontWeight: 600, marginBottom: '12px' }}>
-                            Luxury 5 BHK Villa in Gurgaon · Book by the Night or Month
+                            Luxury 5 BHK Villa in Gurgaon · Book by the Day, Night or Month
                         </span>
                         Catarina<br />
                         <span style={{ fontSize: '32px', fontWeight: '400' }}>by Sandane Homes</span>
@@ -157,7 +157,7 @@ const Catarina = () => {
                         It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, CEOs and senior leaders who host at home, embassy and diplomatic staff, Japanese and Korean families on postings, and small company teams. It is just as good for a staycation, a party, a photoshoot or a small family ceremony. The whole villa goes to one family, group or company, and is never shared. Sushant Lok 3 is well connected to Golf Course Road, DLF Cyber City and CyberHub, the Rapid Metro and Udyog Vihar.
                     </p>
                     <p style={prose}>
-                        Book it by the night for a staycation, a party, a shoot or a small ceremony, or by the month for long stays up to multi-year postings. When a company books a long stay, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
+                        Book it for the day for a party, a shoot or a small function, by the night for a staycation, or by the month for long stays up to multi-year postings. When a company books a long stay, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
                     </p>
 
                     <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '24px', color: '#1A3C34', margin: '34px 0 14px' }}>Catarina at a glance</h3>

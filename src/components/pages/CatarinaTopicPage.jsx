@@ -181,6 +181,20 @@ const CatarinaTopicPage = ({ slug }) => {
                 </div>
             </div>
 
+            {/* Planning guides on the blog */}
+            {page.guides && (
+                <div className="sandane-rooms-section" style={{ paddingTop: 0 }}>
+                    <h4 className="section-subtitle">Planning Guides</h4>
+                    <ul style={{ maxWidth: '820px', margin: '0 auto', padding: 0, listStyle: 'none', textAlign: 'left' }}>
+                        {page.guides.map(([guideSlug, title]) => (
+                            <li key={guideSlug} style={{ padding: '8px 0', fontSize: '16px' }}>
+                                <Link to={`/blog/${guideSlug}`} style={{ color: '#1A3C34', textDecoration: 'none', borderBottom: '1px solid #C5A572' }}>{title}</Link>
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            )}
+
             {/* More ways to book Catarina */}
             <div className="sandane-rooms-section" style={{ paddingTop: 0 }}>
                 <h4 className="section-subtitle">Also at Catarina</h4>

@@ -16,6 +16,10 @@ export const catarinaPages = [
     metaTitle: 'Party Villa in Gurgaon | Catarina by Sandane Homes',
     metaDescription: 'Book Catarina, a private 5 BHK villa in Sushant Lok 3, Gurgaon, for birthdays, anniversaries, kitty parties, Christmas and New Year\'s Eve. Rooftop lawn, bar lounge, home theatre.',
     breadcrumb: 'Party villa',
+    guides: [
+      ['birthday-bachelor-party-villa-gurgaon-friends', 'Planning a birthday, bachelor or bachelorette party'],
+      ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
+    ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Party Villa', sub: 'in Gurgaon' },
     stat: { number: '6,000', label: 'sq ft private villa' },
     heroPhoto: 'rooftop-lawn',
@@ -26,7 +30,7 @@ export const catarinaPages = [
       paragraphs: [
         'Looking for a private party place in Gurgaon? Catarina by Sandane Homes is a newly built 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road, and the whole house is yours: a rooftop terrace with a lawn and pergola, a bar lounge, a formal living and dining room, a home theatre and a landscaped courtyard. No other guests, no shared spaces.',
         'Birthdays, anniversaries, kitty parties, house parties, bachelor and bachelorette nights, surprise parties, Christmas and New Year\'s Eve: tell us the date, the number of guests and the occasion, and we will confirm availability, timings and the price. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book.',
-        'Make a night of it. With five ensuite bedrooms, you and your guests can stay over and book the villa by the night.',
+        'Book it just for the day if everyone is going home, or make a night of it: with five ensuite bedrooms, you and your guests can stay over.',
       ],
     },
     occasions: [
@@ -53,6 +57,7 @@ export const catarinaPages = [
     faqs: [
       { question: 'Can we have a party at Catarina?', answer: 'Yes. Birthdays, anniversaries, kitty parties, house parties and other celebrations are allowed at Catarina. Tell us the date, the number of guests and the occasion, and we will confirm.' },
       { question: 'How many guests can come?', answer: 'Tell us your guest count when you enquire and we will confirm what works for the villa and the gated community\'s house rules on music, timings and parking.' },
+      { question: 'Can we book Catarina just for the day?', answer: 'Yes. Day bookings with no overnight stay are available for birthdays, kitty parties, get-togethers and small functions. Tell us the date and the hours you need.' },
       { question: 'Can we stay overnight after the party?', answer: 'Yes. Catarina has five ensuite bedrooms and can be booked by the night.' },
       { question: 'Is Catarina available for Christmas and New Year\'s Eve 2026?', answer: 'Message us on WhatsApp at +91 88262 69690 with your date to check availability for Christmas and New Year\'s Eve.' },
       { question: 'Is there parking for guests?', answer: 'Yes. The villa has covered stilt parking for six cars.' },
@@ -65,6 +70,10 @@ export const catarinaPages = [
     metaTitle: 'Luxury Staycation Villa in Gurgaon | Catarina by Sandane Homes',
     metaDescription: 'A staycation or weekend getaway near Delhi: book Catarina, a private 5 BHK luxury villa in Sushant Lok 3, Gurgaon, by the night. Home theatre, rooftop lawn, pets welcome.',
     breadcrumb: 'Staycation',
+    guides: [
+      ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
+      ['couple-staycation-gurgaon-private-villa', 'A couple staycation: a whole villa for two'],
+    ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Staycation Villa', sub: 'in Gurgaon' },
     stat: { number: '5', label: 'ensuite bedrooms' },
     heroPhoto: 'living-room',
@@ -88,7 +97,7 @@ export const catarinaPages = [
       ['FaLaptop', 'Workcations', 'Fast Wi-Fi and full power backup if you need to log in.'],
       ['FaMoon', 'One-night stays', 'Book Catarina for a single night, or stay longer.'],
     ],
-    photos: ['living-room', 'bedroom-suite', 'ensuite-bathroom', 'rooftop-lawn', 'dining', 'bar-lounge'],
+    photos: ['living-room', 'bedroom-suite', 'rooftop-lawn', 'dining', 'bar-lounge', 'courtyard'],
     highlights: [
       ['FaBed', 'Five ensuite bedrooms with walk-in closets'],
       ['FaFilm', 'A home theatre'],
@@ -113,6 +122,11 @@ export const catarinaPages = [
     metaTitle: 'Villa for Shoots, Roka & Offsites in Gurgaon | Catarina',
     metaDescription: 'Catarina, a 6,000 sq ft villa in Sushant Lok 3, Gurgaon, for pre-wedding and photo shoots, roka, mehendi and small weddings, and corporate offsites. Tell us your date.',
     breadcrumb: 'Events & shoots',
+    guides: [
+      ['pre-wedding-shoot-roka-content-shoot-villa-gurgaon', 'Pre-wedding shoots, roka and content shoots'],
+      ['corporate-offsite-leadership-day-villa-gurgaon', 'Running a corporate offsite or leadership day'],
+      ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
+    ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Events & Shoots', sub: 'in Gurgaon' },
     stat: { number: '6,000', label: 'sq ft to work with' },
     heroPhoto: 'staircase',
@@ -148,6 +162,7 @@ export const catarinaPages = [
     faqs: [
       { question: 'Can we do a pre-wedding or photo shoot at Catarina?', answer: 'Yes. Photo, video and pre-wedding shoots are allowed. Tell us the date, the crew size and the rooms you would like to use.' },
       { question: 'Can we hold a roka, mehendi or small wedding at Catarina?', answer: 'Yes. Small family ceremonies are welcome. Tell us the date and the number of guests and we will confirm.' },
+      { question: 'Can we book Catarina just for the day?', answer: 'Yes. Shoots, small functions and offsites can be booked for the day, with no overnight stay, or with a night added.' },
       { question: 'Is Catarina available for corporate offsites?', answer: 'Yes. Teams can book it for an offsite or team day, with 300 Mbps Wi-Fi, full power backup and five ensuite bedrooms if people are staying over. Companies receive a GST invoice.' },
       { question: 'How many people can attend?', answer: 'Tell us your numbers when you enquire and we will confirm what works for the villa and the gated community\'s house rules.' },
       { question: 'How much does it cost?', answer: 'We do not publish prices. The rate depends on the date, the length of the booking and the number of people. WhatsApp +91 88262 69690 for a quote.' },

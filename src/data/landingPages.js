@@ -2048,7 +2048,7 @@ export const landingPages = [
             },
             {
                 "question": "Can I book Catarina for one night?",
-                "answer": "Yes. Catarina can be booked by the night for staycations, parties and events, or by the month for long stays up to multi-year postings."
+                "answer": "Yes. Catarina can be booked for the day (parties, functions, shoots, offsites), by the night for staycations, or by the month for long stays up to multi-year postings."
             },
             {
                 "question": "Are parties and events allowed at Catarina?",
