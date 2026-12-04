@@ -25,7 +25,7 @@ const BOOKING_FOR = [
     ['overnight', 'Overnight'],
     ['monthly', 'Monthly'],
 ];
-const GUESTS = ['1–5', '6–10', '11–20', '21–40', '40+'];
+const GUESTS = ['1–5', '6–10', '11–15', '16–20']; // 20 guests is the villa's limit
 const DEFAULT_FOR = { party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
 
 const label = (list, key) => (list.find(([k]) => k === key) || [])[1] || '';

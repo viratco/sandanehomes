@@ -2052,7 +2052,7 @@ export const landingPages = [
             },
             {
                 "question": "Are parties and events allowed at Catarina?",
-                "answer": "Yes. Parties and celebrations, photo and pre-wedding shoots, small ceremonies such as a roka or mehendi, and corporate offsites are allowed. Tell us the date and the number of guests; Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
+                "answer": "Yes. Parties and celebrations, photo and pre-wedding shoots, small ceremonies such as a roka or mehendi, and corporate offsites are allowed, for up to 20 guests. Tell us the date and the number of guests; Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
             },
             {
                 "question": "Is Catarina furnished?",

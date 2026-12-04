@@ -57,7 +57,7 @@ export const catarinaPages = [
     ],
     faqs: [
       { question: 'Can we have a party at Catarina?', answer: 'Yes. Birthdays, anniversaries, kitty parties, house parties and other celebrations are allowed at Catarina. Tell us the date, the number of guests and the occasion, and we will confirm.' },
-      { question: 'How many guests can come?', answer: 'Tell us your guest count when you enquire and we will confirm what works for the villa and the gated community\'s house rules on music, timings and parking.' },
+      { question: 'How many guests can come?', answer: 'Up to 20 guests. Tell us your guest count when you enquire and we will share the gated community\'s house rules on music, timings and parking.' },
       { question: 'Can we book Catarina just for the day?', answer: 'Yes. Day bookings with no overnight stay are available for birthdays, kitty parties, get-togethers and small functions. Tell us the date and the hours you need.' },
       { question: 'Can we stay overnight after the party?', answer: 'Yes. Catarina has five ensuite bedrooms and can be booked by the night.' },
       { question: 'Is Catarina available for Christmas and New Year\'s Eve 2026?', answer: 'Message us on WhatsApp at +91 88262 69690 with your date to check availability for Christmas and New Year\'s Eve.' },
