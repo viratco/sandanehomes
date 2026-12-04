@@ -3,6 +3,16 @@
     "trailingSlash": false,
     "redirects": [
         {
+            "source": "/blog/pine-tales-by-sandane-homes-cozy-boutique-stay-greater-noida",
+            "destination": "/pine-tales",
+            "permanent": true
+        },
+        {
+            "source": "/blog/pine-tales-hotel-near-india-expo-mart-greater-noida",
+            "destination": "/pine-tales",
+            "permanent": true
+        },
+        {
             "source": "/saffron",
             "destination": "/catarina-villa-sushant-lok-3-gurgaon",
             "permanent": true

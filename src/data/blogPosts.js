@@ -11244,11 +11244,11 @@ export const blogPosts = [
       },
       {
         "type": "heading",
-        "text": "Refined Living at Pine Tales & Sandane Residences"
+        "text": "Refined Living at Sandane Hotels & Residences"
       },
       {
         "type": "paragraph",
-        "text": "<b><a href='/pine-tales'>Pine Tales by Sandane Homes</a></b> and <b><a href='/residences'>Residences by Sandane Homes</a></b> deliver serene, green surroundings paired with high-spec interior finishes, 24/7 dining options, and high-speed working connectivity."
+        "text": "<b><a href='/hotels-greater-noida'>Our Greater Noida hotels</a></b> and <b><a href='/residences'>Residences by Sandane Homes</a></b> deliver serene, green surroundings paired with high-spec interior finishes, 24/7 dining options, and high-speed working connectivity."
       },
       {
         "type": "heading",
@@ -21632,67 +21632,10 @@ export const blogPosts = [
     ]
   },
   {
-    "slug": "pine-tales-by-sandane-homes-cozy-boutique-stay-greater-noida",
-    "title": "Pine Tales by Sandane Homes: Cozy Boutique Stay in Greater Noida",
-    "metaTitle": "Pine Tales by Sandane Homes | Cozy Boutique Stay Greater Noida",
-    "metaDescription": "Book cozy boutique hotel rooms at Pine Tales by Sandane Homes in Greater Noida. Close to Pari Chowk & Knowledge Park with high-speed WiFi & personalized service.",
-    "subtitle": "Charming, warm boutique hospitality tailored for business travelers and weekend visitors.",
-    "category": "Boutique Stays",
-    "date": "November 12, 2026",
-    "readTime": "5 min read",
-    "author": "Sandane Homes Team",
-    "coverImage": "/blog/covers/hotel-room-6106.jpg",
-    "coverGradient": "linear-gradient(135deg, #1a1a2e 0%, #1A3C34 50%, #C5A572 100%)",
-    "excerpt": "Book cozy boutique hotel rooms at Pine Tales by Sandane Homes in Greater Noida. Close to Pari Chowk & Knowledge Park with high-speed WiFi & personalized service.",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Travelers seeking warm, personalized hospitality in Greater Noida will find an inviting retreat at <a href='/pine-tales'>Pine Tales by Sandane Homes</a>."
-      },
-      {
-        "type": "heading",
-        "text": "Highlights of Pine Tales by Sandane Homes"
-      },
-      {
-        "type": "list",
-        "items": [
-          "<strong>Warm Wood Interiors:</strong> Cozy ambiance styled with rich wooden accents and soft lighting.",
-          "<strong>Convenient Location:</strong> Easy access to Knowledge Park institutional campuses and Pari Chowk shopping centers.",
-          "<strong>High-Speed 300 Mbps WiFi:</strong> Seamless streaming, browsing, and work call connectivity.",
-          "<strong>Attentive Staff:</strong> 24/7 front desk support to arrange local transit, dining, or late check-in."
-        ]
-      },
-      {
-        "type": "quote",
-        "text": "Pine Tales by Sandane Homes | Greater Noida | +91 97117 22273 | sandanehomes.com/pine-tales",
-        "attribution": "— Warm Boutique Hospitality"
-      },
-      {
-        "type": "cta"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "Where is Pine Tales by Sandane Homes located?",
-        "answer": "Pine Tales by Sandane Homes is conveniently located in Greater Noida, close to Pari Chowk and Knowledge Park."
-      },
-      {
-        "question": "Is WiFi available at Pine Tales by Sandane Homes?",
-        "answer": "Yes, high-speed 300 Mbps WiFi is included free of charge for all guests."
-      }
-    ],
-    "tags": [
-      "Pine Tales by Sandane Homes",
-      "Cozy Hotel Greater Noida",
-      "Boutique Stay Pari Chowk",
-      "Hotels Knowledge Park"
-    ]
-  },
-  {
     "slug": "sandane-homes-complete-hotel-portfolio-guide-greater-noida",
     "title": "Sandane Homes Hotel Portfolio Guide: Finding Your Perfect Stay in Greater Noida",
     "metaTitle": "Sandane Homes Hotel Portfolio Guide | Stays in Greater Noida",
-    "metaDescription": "Explore the complete Sandane Homes collection — CoCo House, Amaaltash by Sandane Homes, The Glam by Sandane Homes, Residences by Sandane Homes, Amara Inn, Saffron Inn, and Pine Tales.",
+    "metaDescription": "Explore the complete Sandane Homes collection — CoCo House, Amaaltash, The Glam, Amara Inn and Sandane Homes Hotel in Greater Noida, Residences by Sandane Homes, and Pine Tales in the hills.",
     "subtitle": "A comprehensive guide comparing boutique hotel properties and serviced residences across Greater Noida.",
     "category": "Travel Guide",
     "date": "November 11, 2026",
@@ -21700,7 +21643,7 @@ export const blogPosts = [
     "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/hotel-interior-1.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
-    "excerpt": "Explore the complete Sandane Homes collection — CoCo House, Amaaltash by Sandane Homes, The Glam by Sandane Homes, Residences by Sandane Homes, Amara Inn, Saffron Inn, and Pine Tales.",
+    "excerpt": "Explore the complete Sandane Homes collection — CoCo House, Amaaltash, The Glam, Amara Inn and Sandane Homes Hotel in Greater Noida, Residences by Sandane Homes, and Pine Tales in the hills.",
     "content": [
       {
         "type": "paragraph",
@@ -21717,9 +21660,9 @@ export const blogPosts = [
           "<strong>Amaaltash by Sandane Homes:</strong> Serene boutique stay in Ansal Golf Links-1 with executive kitchenette rooms.",
           "<strong>The Glam by Sandane Homes:</strong> High-end luxury boutique suites styled for executive stay elegance.",
           "<strong>Residences by Sandane Homes:</strong> Fully serviced 2BHK and 3BHK apartments and luxury villas for long-stay corporate assignees and expat families.",
-          "<strong>Amara Inn by Sandane Homes:</strong> Work-focused corporate extended-stay hotel near Pari Chowk.",
-          "<strong>Saffron Inn by Sandane Homes:</strong> Peaceful, comfortable hotel stay minutes from India Expo Mart.",
-          "<strong>Pine Tales by Sandane Homes:</strong> Warm, cozy boutique hotel hospitality near Knowledge Park."
+          "<strong>Amara Inn by Sandane Homes:</strong> Work-focused hotel in Ansal Golf Links-1, a short drive from Pari Chowk.",
+          "<strong>Sandane Homes Hotel:</strong> Our flagship in Ansal Golf Links-1, with kitchenette rooms, executive suites and an in-house restaurant.",
+          "<strong><a href='/pine-tales'>Pine Tales by Sandane Homes</a>:</strong> A cozy hill stay with mountain views, away from Greater Noida."
         ]
       },
       {
@@ -21734,7 +21677,7 @@ export const blogPosts = [
     "faqs": [
       {
         "question": "What properties are included in the Sandane Homes collection?",
-        "answer": "Our collection includes CoCo House, Amaaltash by Sandane Homes, The Glam by Sandane Homes, Residences by Sandane Homes, Amara Inn by Sandane Homes, Saffron Inn by Sandane Homes, and Pine Tales by Sandane Homes."
+        "answer": "Our collection includes five hotels in Ansal Golf Links-1, Greater Noida (Sandane Homes Hotel, Amara Inn, Amaaltash, The Glam and CoCo House), Residences by Sandane Homes, and Pine Tales by Sandane Homes, a hill stay."
       },
       {
         "question": "How do I book a stay with Sandane Homes?",
@@ -24538,8 +24481,7 @@ export const blogPosts = [
           "<strong>Amaaltash by Sandane Homes:</strong> AE-183, Block A.",
           "<strong>The Glam by Sandane Homes:</strong> AE-189, Block A (8.5/10 on Booking.com).",
           "<strong>Amara Inn by Sandane Homes:</strong> CE 318, Block C (4.8★ across 179 reviews).",
-          "<strong>CoCo House:</strong> AE-186, Block A (Group booking specialist).",
-          "<strong>Pine Tales by Sandane Homes:</strong> Ansal Golf Link-1."
+          "<strong>CoCo House:</strong> AE-186, Block A (Group booking specialist)."
         ]
       },
       {
@@ -24890,8 +24832,7 @@ export const blogPosts = [
           "<strong><a href='/amaaltash'>Amaltaash by Sandane Homes</a>:</strong> AE-183, Block A, Ansal Golf Link-1 — Premium boutique stay for corporate trade teams.",
           "<strong><a href='/glam'>The Glam by Sandane Homes</a>:</strong> Plot No. AE-189, Block A, Ansal Golf Link-1 (8.5/10 on Booking.com) — Design-led luxury boutique hotel.",
           "<strong><a href='/amara'>Amara Inn by Sandane Homes</a>:</strong> CE 318, Block C, Ansal Golf Link-1 (4.8★ across 179 Google reviews) — Suited for extended multi-day stays.",
-          "<strong><a href='/coco-house'>CoCo House</a>:</strong> AE-186, Block A, Ansal Golf Link-1 (4.9★) — Group-booking property with consolidated B2B GST billing.",
-          "<strong><a href='/pine-tales'>Pine Tales by Sandane Homes</a>:</strong> Ansal Golf Link-1 — Boutique accommodation in the same quiet green corridor."
+          "<strong><a href='/coco-house'>CoCo House</a>:</strong> AE-186, Block A, Ansal Golf Link-1 (4.9★) — Group-booking property with consolidated B2B GST billing."
         ]
       },
       {
@@ -25177,7 +25118,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "CoCo House is one of six properties operated by the Sandane Homes group in Greater Noida, alongside Sandane Homes The Luxury Boutique, Amaltaash by Sandane Homes, The Glam by Sandane Homes, Amara Inn by Sandane Homes, and Pine Tales by Sandane Homes."
+        "text": "CoCo House is one of five hotels the Sandane Homes group runs in Ansal Golf Links-1, Greater Noida, alongside Sandane Homes The Luxury Boutique, Amaltaash by Sandane Homes, The Glam by Sandane Homes and Amara Inn by Sandane Homes."
       },
       {
         "type": "quote",
@@ -25755,66 +25696,6 @@ export const blogPosts = [
     ]
   },
   {
-    "slug": "pine-tales-hotel-near-india-expo-mart-greater-noida",
-    "title": "Pine Tales Hotel Near India Expo Mart Greater Noida",
-    "metaTitle": "Pine Tales Hotel Near India Expo Mart Greater Noida | Sandane Homes",
-    "metaDescription": "Pine Tales by Sandane Homes is a scenic boutique stay near India Expo Mart Greater Noida. Terrace rooms, quiet environment & corporate group bookings.",
-    "subtitle": "Serene boutique nature hotel stay 10 minutes from India Expo Mart — private terrace views, quiet ambience, and corporate amenities.",
-    "category": "Hotel Stays",
-    "date": "August 01, 2026",
-    "readTime": "5 min read",
-    "author": "Sandane Homes Team",
-    "coverImage": "/blog/covers/aesthetic-22.jpg",
-    "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #2c1810 50%, #C5A572 100%)",
-    "excerpt": "Pine Tales by Sandane Homes is a scenic boutique stay near India Expo Mart Greater Noida. Terrace rooms, quiet environment & corporate group bookings.",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "<strong>Pine Tales by Sandane Homes</strong> offers a tranquil green setting for business delegates who prefer rest and relaxation after intensive expo days at <strong>India Expo Mart</strong>."
-      },
-      {
-        "type": "heading",
-        "text": "Peaceful Atmosphere & High-Speed Amenities"
-      },
-      {
-        "type": "paragraph",
-        "text": "Located 10 minutes from venue halls, <a href='/pine-tales'>Pine Tales</a> delivers peaceful surroundings without compromising business connectivity:"
-      },
-      {
-        "type": "list",
-        "items": [
-          "<strong>Terrace & Scenic Views:</strong> Airy rooms with terrace balconies ideal for evening relaxation.",
-          "<strong>Corporate Convenience:</strong> 300 Mbps Wi-Fi, work desks, itemized GST billing, and airport shuttles.",
-          "<strong>Gated Security:</strong> 24/7 security personnel inside a calm, residential enclave."
-        ]
-      },
-      {
-        "type": "quote",
-        "text": "After long 10-hour days at the trade booth, coming back to the quiet terrace at Pine Tales was fantastic.",
-        "attribution": "— Project Head, European Machinery Supplier"
-      },
-      {
-        "type": "cta"
-      }
-    ],
-    "faqs": [
-      {
-        "question": "How far is Pine Tales from India Expo Mart?",
-        "answer": "Pine Tales is located 10 minutes drive from India Expo Mart & Centre."
-      },
-      {
-        "question": "Is Pine Tales suitable for corporate group bookings?",
-        "answer": "Yes, full room blocks can be reserved for visiting delegations."
-      }
-    ],
-    "tags": [
-      "Pine Tales Hotel",
-      "Expo Mart Hotels",
-      "Boutique Stays Greater Noida",
-      "Sandane Homes"
-    ]
-  },
-  {
     "slug": "glam-hotel-near-india-expo-mart-greater-noida",
     "title": "The Glam Hotel Near India Expo Mart Greater Noida",
     "metaTitle": "The Glam Hotel Near India Expo Mart Greater Noida | Sandane Homes",
@@ -25962,7 +25843,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "<a href=\"/\">Sandane Homes</a> solves these logistics challenges with dedicated business hotel packages across <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/saffron\">Saffron Inn</a>, <a href=\"/pine-tales\">Pine Tales</a>, <a href=\"/coco-house\">CoCo House</a>, and <a href=\"/glam\">The Glam</a> — positioned minutes from <a href=\"/blog/hotels-near-india-expo-mart-greater-noida\">India Expo Mart</a> and <a href=\"/blog/hotels-near-pari-chowk-greater-noida\">Pari Chowk</a>."
+        "text": "<a href=\"/\">Sandane Homes</a> solves these logistics challenges with dedicated business hotel packages across <a href=\"/sandane-homes\">Sandane Homes Hotel</a>, <a href=\"/amara\">Amara Inn</a>, <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/coco-house\">CoCo House</a> and <a href=\"/glam\">The Glam</a> — positioned minutes from <a href=\"/blog/hotels-near-india-expo-mart-greater-noida\">India Expo Mart</a> and <a href=\"/blog/hotels-near-pari-chowk-greater-noida\">Pari Chowk</a>."
       },
       {
         "type": "heading",
@@ -25998,7 +25879,7 @@ export const blogPosts = [
     "faqs": [
       {
         "question": "Can we reserve an entire hotel property for our corporate delegation?",
-        "answer": "Yes, for groups of 10 to 25 guests, Sandane Homes can dedicate full inventory blocks at properties like Amaaltash or Saffron Inn for exclusive team use."
+        "answer": "Yes, for groups of 10 to 25 guests, Sandane Homes can dedicate full inventory blocks at properties like Amaaltash or CoCo House for exclusive team use."
       },
       {
         "question": "Do you provide airport transfer vans for international trade delegations?",
@@ -26021,7 +25902,7 @@ export const blogPosts = [
     "slug": "best-corporate-hotels-greater-noida",
     "title": "Best Corporate Hotels in Greater Noida for Business Travel",
     "metaTitle": "Best Corporate Hotels in Greater Noida for Business Travel | Sandane Homes",
-    "metaDescription": "Corporate hotels in Greater Noida with GST invoicing, group booking consolidation & workspace-ready rooms. Amaltaash, Amara Inn, Saffron Inn & The Glam.",
+    "metaDescription": "Corporate hotels in Greater Noida with GST invoicing, group booking consolidation & workspace-ready rooms. Amaaltash, Amara Inn, CoCo House & The Glam.",
     "subtitle": "A complete guide for corporate travel managers, HR teams, and executive travelers seeking premium business stays in Greater Noida.",
     "category": "Corporate Hotels",
     "date": "July 27, 2026",
@@ -26029,7 +25910,7 @@ export const blogPosts = [
     "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/coco-reception.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #2c1810 50%, #C5A572 100%)",
-    "excerpt": "Corporate hotels in Greater Noida with GST invoicing, group booking consolidation & workspace-ready rooms. Amaltaash, Amara Inn, Saffron Inn & The Glam.",
+    "excerpt": "Corporate hotels in Greater Noida with GST invoicing, group booking consolidation & workspace-ready rooms. Amaaltash, Amara Inn, CoCo House & The Glam.",
     "content": [
       {
         "type": "paragraph",
@@ -26041,13 +25922,13 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Standard tourist hotels often struggle to meet the strict administrative and operational requirements of corporate business travel. <a href=\"/\">Sandane Homes</a> operates boutique business hotels — <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/saffron\">Saffron Inn</a>, <a href=\"/pine-tales\">Pine Tales</a>, <a href=\"/coco-house\">CoCo House</a>, and <a href=\"/glam\">The Glam</a> — tailored specifically for business assignees:"
+        "text": "Standard tourist hotels often struggle to meet the strict administrative and operational requirements of corporate business travel. <a href=\"/\">Sandane Homes</a> operates boutique business hotels — <a href=\"/sandane-homes\">Sandane Homes Hotel</a>, <a href=\"/amara\">Amara Inn</a>, <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/coco-house\">CoCo House</a> and <a href=\"/glam\">The Glam</a> — tailored specifically for business assignees:"
       },
       {
         "type": "list",
         "items": [
           "<strong>Consolidated Corporate GST Invoicing:</strong> Direct B2B invoicing in INR with full GST compliance, simplifying accounting for HR departments and corporate finance teams.",
-          "<strong>Group Booking Consolidation:</strong> Reserve adjacent room blocks across properties like <a href=\"/amaaltash\">Amaaltash</a> or <a href=\"/saffron\">Saffron Inn</a> with a single point of contact.",
+          "<strong>Group Booking Consolidation:</strong> Reserve adjacent room blocks across properties like <a href=\"/amaaltash\">Amaaltash</a> or <a href=\"/coco-house\">CoCo House</a> with a single point of contact.",
           "<strong>High-Speed Executive Workspace:</strong> Dedicated study desks, ergonomic chairs, multi-socket charging stations, and dedicated 300 Mbps fiber Wi-Fi in every room.",
           "<strong>Proximity to Business Hubs:</strong> Located minutes from <a href=\"/blog/hotels-near-india-expo-mart-greater-noida\">India Expo Mart</a>, <a href=\"/blog/hotels-near-knowledge-park-greater-noida\">Knowledge Park</a>, <a href=\"/blog/hotels-near-pari-chowk-greater-noida\">Pari Chowk</a>, and Surajpur Industrial Area."
         ]
@@ -26064,9 +25945,9 @@ export const blogPosts = [
         "type": "list",
         "items": [
           "<a href=\"/amaaltash\"><strong>Amaaltash by Sandane Homes:</strong></a> Ideal for long-term project leaders and auditors needing spacious rooms and shared kitchenette access.",
-          "<a href=\"/saffron\"><strong>Saffron Inn by Sandane Homes:</strong></a> Premium twin and double rooms offering 24/7 room service and central connectivity at Pari Chowk.",
+          "<a href=\"/sandane-homes\"><strong>Sandane Homes Hotel:</strong></a> Our flagship, with kitchenette rooms, executive suites with workspaces and an in-house restaurant.",
           "<a href=\"/coco-house\"><strong>CoCo House:</strong></a> Chic, modern boutique rooms popular among creative agencies, tech executives, and delegation teams.",
-          "<a href=\"/pine-tales\"><strong>Pine Tales by Sandane Homes:</strong></a> Serene, green setting with private balcony and terrace options for post-work relaxation.",
+          "<a href=\"/amara\"><strong>Amara Inn by Sandane Homes:</strong></a> Deluxe and executive rooms, several with a private balcony, and breakfast every day.",
           "<a href=\"/glam\"><strong>The Glam by Sandane Homes:</strong></a> Luxury executive suites featuring smart entertainment setups and dedicated workstations."
         ]
       },
@@ -26125,7 +26006,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Navigating Greater Noida during peak exhibition hours can be stressful if your hotel is miles away in Central Delhi or Gurgaon. <a href=\"/\">Sandane Homes</a> operates a curated collection of boutique hotel properties — including <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/saffron\">Saffron Inn</a>, <a href=\"/pine-tales\">Pine Tales</a>, <a href=\"/coco-house\">CoCo House</a>, and <a href=\"/glam\">The Glam</a> — positioned just minutes from India Expo Mart, Expo Plaza, and <a href=\"/blog/hotels-near-pari-chowk-greater-noida\">Pari Chowk</a>."
+        "text": "Navigating Greater Noida during peak exhibition hours can be stressful if your hotel is miles away in Central Delhi or Gurgaon. <a href=\"/\">Sandane Homes</a> operates a curated collection of boutique hotel properties — including <a href=\"/sandane-homes\">Sandane Homes Hotel</a>, <a href=\"/amara\">Amara Inn</a>, <a href=\"/amaaltash\">Amaaltash</a>, <a href=\"/coco-house\">CoCo House</a> and <a href=\"/glam\">The Glam</a> — positioned just minutes from India Expo Mart, Expo Plaza, and <a href=\"/blog/hotels-near-pari-chowk-greater-noida\">Pari Chowk</a>."
       },
       {
         "type": "list",
@@ -26164,9 +26045,9 @@ export const blogPosts = [
         "type": "list",
         "items": [
           "<a href=\"/amaaltash\"><strong>Amaaltash by Sandane Homes:</strong></a> Elegant, spacious guest rooms with executive workspaces and common kitchenette facilities.",
-          "<a href=\"/saffron\"><strong>Saffron Inn by Sandane Homes:</strong></a> Stylish twin and double executive bedrooms with 24/7 room service near Pari Chowk.",
+          "<a href=\"/sandane-homes\"><strong>Sandane Homes Hotel:</strong></a> Our flagship, with kitchenette rooms, executive suites and an in-house restaurant.",
           "<a href=\"/coco-house\"><strong>CoCo House:</strong></a> Chic boutique hotel atmosphere with modern interiors, aesthetic lounges, and high-speed Wi-Fi.",
-          "<a href=\"/pine-tales\"><strong>Pine Tales by Sandane Homes:</strong></a> Scenic terrace options, tranquil greenery, and complimentary hot breakfast spreads.",
+          "<a href=\"/amara\"><strong>Amara Inn by Sandane Homes:</strong></a> Deluxe and executive rooms, several with a private balcony, and complimentary breakfast.",
           "<a href=\"/glam\"><strong>The Glam by Sandane Homes:</strong></a> Premium executive suites equipped with smart entertainment systems and dedicated workspace tables."
         ]
       },
@@ -26182,7 +26063,7 @@ export const blogPosts = [
     "faqs": [
       {
         "question": "How far are Sandane Homes hotels from India Expo Mart & Centre?",
-        "answer": "Our hotel properties — Amaaltash, Saffron Inn, Pine Tales, CoCo House, and The Glam — are located within 8 to 12 minutes drive from India Expo Mart gates via wide, signal-free roads."
+        "answer": "Our five Greater Noida hotels — Sandane Homes Hotel, Amara Inn, Amaaltash, CoCo House and The Glam — are inside Ansal Golf Links-1, a short drive from India Expo Mart. See all of them on our hotels in Greater Noida page."
       },
       {
         "question": "Can we get consolidated GST billing for corporate group bookings?",
@@ -26229,7 +26110,7 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "Choosing a business hotel right next to Knowledge Park eliminates transit delays and lets you commute between lectures, audits, and venue halls in under 10 minutes. <a href='/'>Sandane Homes</a> operates premier boutique hotels — including <a href='/amaaltash'>Amaaltash</a>, <a href='/saffron'>Saffron Inn</a>, <a href='/coco-house'>CoCo House</a>, <a href='/pine-tales'>Pine Tales</a>, and <a href='/glam'>The Glam</a> — positioned adjacent to Knowledge Park."
+        "text": "Choosing a business hotel right next to Knowledge Park eliminates transit delays and lets you commute between lectures, audits, and venue halls in under 10 minutes. <a href='/'>Sandane Homes</a> operates premier boutique hotels — including <a href='/sandane-homes'>Sandane Homes Hotel</a>, <a href='/amara'>Amara Inn</a>, <a href='/amaaltash'>Amaaltash</a>, <a href='/coco-house'>CoCo House</a> and <a href='/glam'>The Glam</a> — positioned adjacent to Knowledge Park."
       },
       {
         "type": "list",
@@ -26327,21 +26208,16 @@ export const blogPosts = [
       },
       {
         "type": "paragraph",
-        "text": "<a href='/'>Sandane Homes</a> operates premier boutique hotels near Pari Chowk — including <a href='/saffron'>Saffron Inn</a>, <a href='/amaaltash'>Amaaltash</a>, <a href='/coco-house'>CoCo House</a>, <a href='/pine-tales'>Pine Tales</a>, and <a href='/glam'>The Glam</a>. Located inside quiet, secure gated sectors right off Pari Chowk, our guests enjoy central connectivity without city traffic noise."
+        "text": "<a href='/'>Sandane Homes</a> operates premier boutique hotels near Pari Chowk — including <a href='/sandane-homes'>Sandane Homes Hotel</a>, <a href='/amara'>Amara Inn</a>, <a href='/amaaltash'>Amaaltash</a>, <a href='/coco-house'>CoCo House</a> and <a href='/glam'>The Glam</a>. Located inside quiet, secure gated sectors right off Pari Chowk, our guests enjoy central connectivity without city traffic noise."
       },
       {
         "type": "list",
         "items": [
-          "<a href='/saffron'><strong>Saffron Inn by Sandane Homes:</strong></a> Located 2 minutes from Pari Chowk, offering executive bedrooms, 24/7 service, and corporate GST billing.",
+          "<a href='/sandane-homes'><strong>Sandane Homes Hotel:</strong></a> Our flagship in Ansal Golf Links-1, a short drive from Pari Chowk, with kitchenette rooms and executive suites.",
           "<a href='/amaaltash'><strong>Amaaltash by Sandane Homes:</strong></a> Luxury guest rooms with spacious work layouts and common kitchen facilities.",
           "<a href='/coco-house'><strong>CoCo House:</strong></a> Modern aesthetic rooms with high-speed internet and lounge spaces.",
           "<strong>Professional Hospitality:</strong> Daily housekeeping, hot breakfast spreads, 100% DG power backup, and 24/7 security."
         ]
-      },
-      {
-        "type": "quote",
-        "text": "Staying near Pari Chowk at Saffron Inn allowed our sales team to hit meetings in Noida and Expo Mart in under 15 minutes each way.",
-        "attribution": "— Regional Business Head, Logistics MNC"
       },
       {
         "type": "cta"
@@ -26350,7 +26226,7 @@ export const blogPosts = [
     "faqs": [
       {
         "question": "How close are Sandane Homes properties to Pari Chowk Metro Station?",
-        "answer": "Our hotels near Pari Chowk (such as Saffron Inn and Amaaltash) are located just 2 to 5 minutes from Pari Chowk Metro Station."
+        "answer": "Our five Greater Noida hotels are inside Ansal Golf Links-1, a short drive from Pari Chowk and its metro station."
       },
       {
         "question": "Is car parking available at hotels near Pari Chowk?",
