@@ -427,12 +427,14 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                             Boutique Hotels & Stays
                         </h4>
                         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '14px', lineHeight: '1.6' }}>
+                            <li><Link to="/hotels-greater-noida" style={{ color: '#D0C5B0', textDecoration: 'none' }}>All Hotels in Greater Noida</Link></li>
                             <li><Link to="/sandane-homes" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Sandane Homes Flagship</Link></li>
                             <li><Link to="/residences" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Residences by Sandane Homes</Link></li>
                             <li><Link to="/amara" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Amara Inn by Sandane Homes</Link></li>
                             <li><Link to="/amaaltash" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Amaaltash by Sandane Homes</Link></li>
                             <li><Link to="/glam" style={{ color: '#D0C5B0', textDecoration: 'none' }}>The Glam by Sandane Homes</Link></li>
                             <li><Link to="/coco-house" style={{ color: '#D0C5B0', textDecoration: 'none' }}>CoCo House</Link></li>
+                            <li><Link to="/pine-tales" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Pine Tales by Sandane Homes</Link></li>
                             <li><Link to="/residences/relocation" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Corporate Relocation Services</Link></li>
                         </ul>
                     </div>

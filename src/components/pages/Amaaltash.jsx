@@ -11,14 +11,10 @@ import room4 from '../../assets/Copy of IMG_3987.JPG';
 import aboutUsImg from '../../assets/IMG_6094.jpg';
 import soheesLogo from '../../assets/upscaled_image.png';
 import './SandaneHomes.css';
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
-const amaaltashSchema = createHotelSchema({
-    name: "Amaaltash by Sandane Homes",
-    url: "https://www.sandanehomes.com/amaaltash",
-    description: "Experience comfort and elegance at Amaaltash by Sandane Homes. Beautiful rooms with common kitchenette, modern bathrooms, and high-speed WiFi for corporate travellers in Greater Noida.",
-    starRating: 4
-});
+const hotel = hotelBySlug('amaaltash');
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaGamepad, FaBolt, FaBroom, FaStar, FaUserCircle } from 'react-icons/fa';
 
@@ -121,11 +117,11 @@ const Amaaltash = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="Amaaltash by Sandane Homes | Luxury Boutique Hotel in Greater Noida"
-                description="Experience comfort and elegance at Amaaltash by Sandane Homes. Beautiful rooms with common kitchenette, modern bathrooms, and high-speed WiFi for corporate travellers in Greater Noida."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/amaaltash"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={amaaltashSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} />
             <SubpageNav />
@@ -145,7 +141,7 @@ const Amaaltash = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="Amaaltash Luxury"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el"
                     />
                 </div>
@@ -198,7 +194,7 @@ const Amaaltash = () => {
                     Our Rooms
                 </h4>
                 <h2 className="section-title">
-                    Indulge in Luxury Explore <br /> Our Rooms
+                    {hotel.roomsHeading}
                 </h2>
 
                 <div className="rooms-grid">
@@ -207,7 +203,7 @@ const Amaaltash = () => {
                             <div className="room-image-container">
                                 <img
                                     src={room.image}
-                                    alt={room.title}
+                                    alt={`${room.title} at ${hotel.shortName}, Greater Noida`}
                                     className="room-image"
                                 />
                             </div>
@@ -225,7 +221,7 @@ const Amaaltash = () => {
             {/* Services Section */}
             <div className="sandane-services-section">
                 <h2 className="section-title">
-                    Personalized Hospitality Discover <br /> Our Signature Services
+                    Services at {hotel.shortName}
                 </h2>
 
                 <div className="services-grid">
@@ -234,6 +230,8 @@ const Amaaltash = () => {
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">

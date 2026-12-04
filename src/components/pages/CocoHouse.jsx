@@ -9,14 +9,10 @@ import room2 from '../../assets/coco_room_netflix.jpg'; // Smart Studio Workspac
 import room3 from '../../assets/coco_lounge.jpg';
 import room4 from '../../assets/coco_hallway.jpg'; // Guest Corridors
 import './SandaneHomes.css';
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
-const cocoSchema = createHotelSchema({
-    name: "CoCo House",
-    url: "https://www.sandanehomes.com/coco-house",
-    description: "CoCo House — a chic luxury boutique hotel in Greater Noida. Premium rooms, stylish interiors, full housekeeping, and curated hospitality. Book now.",
-    starRating: 4
-}); // Import shared CSS
+const hotel = hotelBySlug('coco-house'); // Import shared CSS
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaBolt, FaBroom, FaStar, FaUserCircle } from 'react-icons/fa';
 
@@ -113,11 +109,11 @@ const CocoHouse = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="CoCo House | Luxury Boutique Hotel in Greater Noida"
-                description="CoCo House — a chic luxury boutique hotel in Greater Noida. Premium rooms, stylish interiors, full housekeeping, and curated hospitality. Book now."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/coco-house"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={cocoSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} />
             <SubpageNav />
@@ -136,7 +132,7 @@ const CocoHouse = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="CoCo House"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el"
                     />
                 </div>
@@ -201,7 +197,7 @@ const CocoHouse = () => {
                     Our Rooms
                 </h4>
                 <h2 className="section-title">
-                    Indulge in Luxury Explore <br /> Our Rooms
+                    {hotel.roomsHeading}
                 </h2>
 
                 <div className="rooms-grid">
@@ -210,7 +206,7 @@ const CocoHouse = () => {
                             <div className="room-image-container">
                                 <img
                                     src={room.image}
-                                    alt={room.title}
+                                    alt={`${room.title} at ${hotel.shortName}, Greater Noida`}
                                     className="room-image"
                                 />
                             </div>
@@ -228,7 +224,7 @@ const CocoHouse = () => {
             {/* Services Section */}
             <div className="sandane-services-section">
                 <h2 className="section-title">
-                    Personalized Hospitality Discover <br /> Our Signature Services
+                    Services at {hotel.shortName}
                 </h2>
 
                 <div className="services-grid">
@@ -237,6 +233,8 @@ const CocoHouse = () => {
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">

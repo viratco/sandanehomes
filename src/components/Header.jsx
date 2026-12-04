@@ -125,6 +125,7 @@ const Header = ({ showTopBar = true, showNav = true, showLogo = true, customPhon
                                             <li><Link to="/pine-tales" onClick={() => setIsMobileMenuOpen(false)}>PINE TALES</Link></li>
                                             <li><Link to="/glam" onClick={() => setIsMobileMenuOpen(false)}>GLAM</Link></li>
                                             <li><Link to="/coco-house" onClick={() => setIsMobileMenuOpen(false)}>COCO HOUSE</Link></li>
+                                            <li><Link to="/hotels-greater-noida" onClick={() => setIsMobileMenuOpen(false)}>ALL GREATER NOIDA HOTELS</Link></li>
                                         </ul>
                                     </div>
                                 )}

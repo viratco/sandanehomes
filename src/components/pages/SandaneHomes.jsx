@@ -14,14 +14,10 @@ import soheesLogo from '../../assets/upscaled_image.png';
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaGamepad, FaBolt, FaBroom, FaStar, FaUserCircle, FaUtensils, FaShieldAlt, FaMapMarkerAlt, FaFileInvoiceDollar, FaBed, FaLeaf } from 'react-icons/fa';
 import './SandaneHomes.css';
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
-const sandaneHomesSchema = createHotelSchema({
-    name: "Sandane Homes Hotel",
-    url: "https://www.sandanehomes.com/sandane-homes",
-    description: "Indulge in luxury at Sandane Homes. Kitchenette rooms, executive suites, in-house café, 24/7 room service, and top-tier amenities for corporate stays in Greater Noida.",
-    starRating: 5
-});
+const hotel = hotelBySlug('sandane-homes');
 
 const ServiceCard = ({ icon: Icon, title, desc }) => {
     return (
@@ -124,11 +120,11 @@ const SandaneHomes = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="Sandane Homes Hotel | Luxury Boutique Hotel & Executive Suites in Greater Noida"
-                description="Indulge in luxury at Sandane Homes Hotel. Kitchenette rooms, executive suites, in-house café, 24/7 room service, and top-tier amenities for corporate stays in Greater Noida."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/sandane-homes"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={sandaneHomesSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} />
             <SubpageNav />
@@ -148,7 +144,7 @@ const SandaneHomes = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="Sandane Homes Luxury"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el"
                     />
                 </div>
@@ -202,7 +198,7 @@ const SandaneHomes = () => {
                     Our Rooms
                 </h4>
                 <h2 className="section-title">
-                    Indulge in Luxury Explore <br /> Our Rooms
+                    {hotel.roomsHeading}
                 </h2>
 
                 <div className="rooms-grid">
@@ -211,7 +207,7 @@ const SandaneHomes = () => {
                             <div className="room-image-container">
                                 <img
                                     src={room.image}
-                                    alt={room.title}
+                                    alt={`${room.title} at ${hotel.shortName}, Greater Noida`}
                                     className="room-image"
                                 />
                             </div>
@@ -366,7 +362,7 @@ const SandaneHomes = () => {
             {/* Services Section */}
             <div className="sandane-services-section">
                 <h2 className="section-title">
-                    Personalized Hospitality Discover <br /> Our Signature Services
+                    Services at {hotel.shortName}
                 </h2>
 
                 <div className="services-grid">
@@ -375,6 +371,8 @@ const SandaneHomes = () => {
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">

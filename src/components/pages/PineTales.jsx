@@ -11,14 +11,10 @@ import room4 from '../../assets/IMG_6108.jpg';
 import aboutUsImg from '../../assets/Copy of IMG_6597.JPG'; // Replaces Sohee's Kitchen Image
 import soheesLogo from '../../assets/upscaled_image.png';
 import './SandaneHomes.css';
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
-const pineTalesSchema = createHotelSchema({
-    name: "Pine Tales by Sandane Homes",
-    url: "https://www.sandanehomes.com/pine-tales",
-    description: "Relax at Pine Tales by Sandane Homes in Greater Noida. Breathtaking scenic views, cozy bedrooms, complimentary breakfast, terrace options, and premium hospitality.",
-    starRating: 4
-});
+const hotel = hotelBySlug('pine-tales');
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaGamepad, FaBolt, FaBroom, FaStar, FaUserCircle } from 'react-icons/fa';
 
@@ -121,11 +117,11 @@ const PineTales = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="Pine Tales by Sandane Homes | Cozy Nature Boutique Hotel in Greater Noida"
-                description="Relax at Pine Tales by Sandane Homes in Greater Noida. Breathtaking scenic views, cozy bedrooms, complimentary breakfast, terrace options, and premium hospitality."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/pine-tales"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={pineTalesSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} />
             <SubpageNav />
@@ -145,7 +141,7 @@ const PineTales = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="Pine Tales Luxury"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el" // Use class
                     />
                 </div>
@@ -198,7 +194,7 @@ const PineTales = () => {
                     Our Rooms
                 </h4>
                 <h2 className="section-title">
-                    Indulge in Luxury Explore <br /> Our Rooms
+                    {hotel.roomsHeading}
                 </h2>
 
                 <div className="rooms-grid">
@@ -207,7 +203,7 @@ const PineTales = () => {
                             <div className="room-image-container">
                                 <img
                                     src={room.image}
-                                    alt={room.title}
+                                    alt={`${room.title} at ${hotel.shortName}`}
                                     className="room-image"
                                 />
                             </div>
@@ -229,7 +225,7 @@ const PineTales = () => {
                 <div className="about-image">
                     <img
                         src={aboutUsImg}
-                        alt="Interior"
+                        alt="Snow-capped mountain view from Pine Tales"
                         className="about-img-el"
                     />
                 </div>
@@ -248,7 +244,7 @@ const PineTales = () => {
             {/* Services Section */}
             <div className="sandane-services-section">
                 <h2 className="section-title">
-                    Personalized Hospitality Discover <br /> Our Signature Services
+                    Services at {hotel.shortName}
                 </h2>
 
                 <div className="services-grid">
@@ -257,6 +253,8 @@ const PineTales = () => {
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">

@@ -6,6 +6,7 @@ import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
 import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
+import { HOTELS, GREATER_NOIDA_HOTELS, HOTELS_HUB, HOTELS_HUB_PATH, hotelSchemas, hotelsHubSchemas, hotelOgImage } from './src/data/hotels.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
 import { PROPERTY_REDIRECTS, getBlogRedirect } from './src/data/blogRedirects.js';
@@ -129,43 +130,6 @@ const SEO_MAP = {
     title: 'Residences by Sandane Homes | Furnished 3–4 BHK Homes for Expats',
     description: 'Entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased monthly to companies for expat staff. Korean & Japanese meals, housekeeping, GST invoice.',
     schemas: [{ "@context": "https://schema.org", "@type": "ApartmentComplex", "name": "Residences by Sandane Homes", "url": "https://www.sandanehomes.com/residences", "telephone": "+919711722273", "email": "residences@sandanehomes.com", "address": { "@type": "PostalAddress", "streetAddress": "Sector 27 / DLF Phase 4", "addressLocality": "Gurugram", "addressRegion": "Haryana", "postalCode": "122002", "addressCountry": "IN" }, "areaServed": ["Gurugram", "Gurgaon", "DLF Cyber City", "Golf Course Road", "Sushant Lok", "Delhi NCR", "Noida", "Greater Noida"], "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "containsPlace": [RESIDENCE_HOME_SPEC], "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Fully Furnished Kitchen", "value": true }, { "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "High-Speed WiFi", "value": true }, { "@type": "LocationFeatureSpecification", "name": "B2B Corporate Invoicing", "value": true }] }, gurugramItemListSchema(BASE_URL)]
-  },
-  '/amara': {
-    title: 'Amara Inn by Sandane Homes | Luxury Boutique Hotel in Greater Noida',
-    description: 'Book Amara Inn by Sandane Homes in Greater Noida. Deluxe rooms, private balconies, daily breakfast, 24/7 housekeeping, and curated corporate hospitality near India Expo Mart.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "Amara Inn by Sandane Homes", "url": "https://www.sandanehomes.com/amara", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "4" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
-  },
-  '/coco-house': {
-    title: 'CoCo House | Luxury Boutique Hotel in Greater Noida',
-    description: 'CoCo House — a chic luxury boutique hotel in Greater Noida. Premium rooms, stylish interiors, full housekeeping, and curated hospitality. Book now.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "CoCo House", "url": "https://www.sandanehomes.com/coco-house", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "4" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
-  },
-
-  '/sandane-homes': {
-    title: 'Sandane Homes Hotel | Luxury Boutique Hotel & Executive Suites in Greater Noida',
-    description: 'Indulge in luxury at Sandane Homes Hotel. Kitchenette rooms, executive suites, in-house café, 24/7 room service, and top-tier amenities for corporate stays in Greater Noida.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "Sandane Homes Hotel", "url": "https://www.sandanehomes.com/sandane-homes", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "5" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Kitchenette", "value": true }, { "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
-  },
-  '/pine-tales': {
-    title: 'Pine Tales by Sandane Homes | Cozy Nature Boutique Hotel in Greater Noida',
-    description: 'Relax at Pine Tales by Sandane Homes in Greater Noida. Breathtaking scenic views, cozy bedrooms, complimentary breakfast, terrace options, and premium hospitality.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "Pine Tales by Sandane Homes", "url": "https://www.sandanehomes.com/pine-tales", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "4" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Complimentary Breakfast", "value": true }, { "@type": "LocationFeatureSpecification", "name": "Terrace", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
-  },
-  '/glam': {
-    title: 'The Glam by Sandane Homes | Luxury Boutique Hotel in Greater Noida',
-    description: 'Luxury boutique hotel stay at The Glam by Sandane Homes in Greater Noida. Stylish rooms, deluxe suites, dedicated workspaces, smart entertainment, and 24/7 hospitality.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "The Glam by Sandane Homes", "url": "https://www.sandanehomes.com/glam", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "4" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
-  },
-  '/amaaltash': {
-    title: 'Amaaltash by Sandane Homes | Luxury Boutique Hotel in Greater Noida',
-    description: 'Experience comfort and elegance at Amaaltash by Sandane Homes. Beautiful rooms with common kitchenette, modern bathrooms, and high-speed WiFi for corporate travellers in Greater Noida.',
-    ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
-    schemas: [{ "@context": "https://schema.org", "@type": "Hotel", "name": "Amaaltash by Sandane Homes", "url": "https://www.sandanehomes.com/amaaltash", "telephone": "+919711722273", "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" }, "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "starRating": { "@type": "Rating", "ratingValue": "4" }, "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Kitchenette", "value": true }, { "@type": "LocationFeatureSpecification", "name": "WiFi", "value": true }] }]
   },
   '/faqs': {
     title: 'FAQs | Sandane Homes Serviced Apartments Greater Noida',
@@ -297,6 +261,14 @@ const SEO_MAP = {
     ]
   }
 };
+
+// The hotels and the Greater Noida hotels hub page: built from src/data/hotels.js, the same
+// data the pages render, so titles, descriptions and schema always match the page.
+HOTELS.forEach((h) => {
+  SEO_MAP[h.path] = { title: h.metaTitle, description: h.metaDescription, ogImage: hotelOgImage(h), schemas: hotelSchemas(h) };
+});
+SEO_MAP[HOTELS_HUB_PATH] = { title: HOTELS_HUB.metaTitle, description: HOTELS_HUB.metaDescription, ogImage: hotelOgImage(GREATER_NOIDA_HOTELS[0]), schemas: hotelsHubSchemas() };
+
 
 // ── Gurugram Neighbourhood Hub Pages ──
 SEO_MAP['/gurugram-corporate-housing'] = {
@@ -1364,11 +1336,18 @@ function buildSitemapXml() {
     '/japanese-expat-housing-delhi-ncr',
     '/chinese-expat-housing-greater-noida',
     '/serviced-apartments-greater-noida',
-    '/sandane-homes', '/amara', '/amaaltash', '/glam', '/pine-tales', '/coco-house', '/blog', '/faqs',
+    '/blog', '/faqs',
     ...koreanStayRoutes.map((r) => r.path)
   ];
   otherMainPages.forEach((route) => {
     xml += `  <url>\n    <loc>${BASE_URL}${route}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+  });
+
+  // 7b. Hotels: hub and the six hotel pages, with their photos for Google Images
+  [{ path: HOTELS_HUB_PATH, photos: GREATER_NOIDA_HOTELS.map((h) => h.photos[0]) }, ...HOTELS].forEach((h) => {
+    xml += `  <url>\n    <loc>${BASE_URL}${h.path}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n`
+      + h.photos.map((p) => `    <image:image>\n      <image:loc>${BASE_URL}${p.src}</image:loc>\n    </image:image>\n`).join('')
+      + `  </url>\n`;
   });
 
   // 8. Blog Posts

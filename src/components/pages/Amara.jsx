@@ -10,16 +10,12 @@ import room4 from '../../assets/IMG_6221.jpg'; // Updated per user request
 import aboutUsImg from '../../assets/IMG_6094.jpg';
 import soheesLogo from '../../assets/upscaled_image.png';
 import './SandaneHomes.css'; // Import shared CSS
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaGamepad, FaBolt, FaBroom, FaStar, FaUserCircle } from 'react-icons/fa';
 
-const amaraSchema = createHotelSchema({
-    name: "Amara Inn by Sandane Homes",
-    url: "https://www.sandanehomes.com/amara",
-    description: "Book Amara Inn by Sandane Homes in Greater Noida. Deluxe rooms, private balconies, daily breakfast, 24/7 housekeeping, and curated corporate hospitality near India Expo Mart.",
-    starRating: 4
-});
+const hotel = hotelBySlug('amara-inn');
 
 const ServiceCard = ({ icon: Icon, title, desc }) => {
     return (
@@ -120,11 +116,11 @@ const Amara = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="Amara Inn | Premium Boutique Hotel in Greater Noida | Sandane Homes"
-                description="Book Amara Inn by Sandane Homes in Greater Noida. Deluxe rooms, private balconies, daily breakfast, 24/7 housekeeping, and curated corporate hospitality near India Expo Mart."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/amara"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={amaraSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} />
 
@@ -143,7 +139,7 @@ const Amara = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="Amara Inn"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el"
                     />
                 </div>
@@ -196,7 +192,7 @@ const Amara = () => {
                     Our Rooms
                 </h4>
                 <h2 className="section-title">
-                    Indulge in Luxury Explore <br /> Our Rooms
+                    {hotel.roomsHeading}
                 </h2>
 
                 <div className="rooms-grid">
@@ -205,7 +201,7 @@ const Amara = () => {
                             <div className="room-image-container">
                                 <img
                                     src={room.image}
-                                    alt={room.title}
+                                    alt={`${room.title} at ${hotel.shortName}, Greater Noida`}
                                     className="room-image"
                                 />
                             </div>
@@ -223,7 +219,7 @@ const Amara = () => {
             {/* Services Section */}
             <div className="sandane-services-section">
                 <h2 className="section-title">
-                    Personalized Hospitality Discover <br /> Our Signature Services
+                    Services at {hotel.shortName}
                 </h2>
 
                 <div className="services-grid">
@@ -232,6 +228,8 @@ const Amara = () => {
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">

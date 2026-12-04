@@ -21,6 +21,7 @@ const CatarinaTopicPage = lazyPage(() => import('./components/pages/CatarinaTopi
 const PineTales = lazyPage(() => import('./components/pages/PineTales'));
 const Glam = lazyPage(() => import('./components/pages/Glam'));
 const CocoHouse = lazyPage(() => import('./components/pages/CocoHouse'));
+const HotelsHub = lazyPage(() => import('./components/pages/HotelsHub'));
 const FaqPage = lazyPage(() => import('./components/pages/FaqPage'));
 const ServicedApartmentsGreaterNoida = lazyPage(() => import('./components/pages/ServicedApartmentsGreaterNoida'));
 const KoreanExpatHousing = lazyPage(() => import('./components/pages/KoreanExpatHousing'));
@@ -77,6 +78,7 @@ function App() {
           <Route path="/pine-tales" element={<PineTales />} />
           <Route path="/glam" element={<Glam />} />
           <Route path="/coco-house" element={<CocoHouse />} />
+          <Route path="/hotels-greater-noida" element={<HotelsHub />} />
           <Route path="/faqs" element={<FaqPage />} />
           <Route path="/serviced-apartments-greater-noida" element={<ServicedApartmentsGreaterNoida />} />
           <Route path="/korean-expat-housing-delhi-ncr" element={<KoreanExpatHousing />} />

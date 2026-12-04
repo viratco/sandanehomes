@@ -11,14 +11,10 @@ import room4 from '../../assets/glam_room4.jpg';
 import aboutUsImg from '../../assets/IMG_6094.jpg';
 import soheesLogo from '../../assets/upscaled_image.png';
 import './SandaneHomes.css';
-import { createHotelSchema } from '../../utils/schemaHelper';
+import HotelDetails from '../HotelDetails';
+import { hotelBySlug, hotelSchemas, hotelOgImage } from '../../data/hotels';
 
-const glamSchema = createHotelSchema({
-    name: "The Glam by Sandane Homes",
-    url: "https://www.sandanehomes.com/glam",
-    description: "Luxury boutique hotel stay at The Glam by Sandane Homes in Greater Noida. Stylish rooms, deluxe suites, dedicated workspaces, smart entertainment, and 24/7 hospitality.",
-    starRating: 4
-});
+const hotel = hotelBySlug('the-glam');
 
 import { FaParking, FaCoffee, FaWifi, FaDesktop, FaConciergeBell, FaGamepad, FaBolt, FaBroom, FaStar, FaUserCircle } from 'react-icons/fa';
 
@@ -121,11 +117,11 @@ const Glam = () => {
     return (
         <div className="sandane-homes-page">
             <SEO
-                title="The Glam by Sandane Homes | Luxury Boutique Hotel in Greater Noida"
-                description="Luxury boutique hotel stay at The Glam by Sandane Homes in Greater Noida. Stylish rooms, deluxe suites, dedicated workspaces, smart entertainment, and 24/7 hospitality."
+                title={hotel.metaTitle}
+                description={hotel.metaDescription}
                 canonical="https://www.sandanehomes.com/glam"
-                ogImage="https://www.sandanehomes.com/residences-og.jpg"
-                schema={glamSchema}
+                ogImage={hotelOgImage(hotel)}
+                schema={hotelSchemas(hotel)}
             />
             <Header showTopBar={false} customPhone="+91 96547 07779" />
             <SubpageNav />
@@ -145,7 +141,7 @@ const Glam = () => {
                 <div className="sandane-hero-image">
                     <img
                         src={heroImg}
-                        alt="The Glam Luxury"
+                        alt={hotel.photos[0].caption}
                         className="sandane-hero-img-el"
                     />
                 </div>
@@ -194,12 +190,12 @@ const Glam = () => {
             {/* Our Rooms Section */}
             <div className="sandane-rooms-section">
                 <h4 className="section-subtitle">Our Rooms</h4>
-                <h2 className="section-title">Indulge in Luxury Explore <br /> Our Rooms</h2>
+                <h2 className="section-title">{hotel.roomsHeading}</h2>
                 <div className="rooms-grid">
                     {rooms.map((room, index) => (
                         <div key={index} className="room-card">
                             <div className="room-image-container">
-                                <img src={room.image} alt={room.title} className="room-image" />
+                                <img src={room.image} alt={`${room.title} at ${hotel.shortName}, Greater Noida`} className="room-image" />
                             </div>
                             <h3 className="room-title">{room.title}</h3>
                             <p className="room-desc">{room.desc}</p>
@@ -210,13 +206,15 @@ const Glam = () => {
 
             {/* Services Section */}
             <div className="sandane-services-section">
-                <h2 className="section-title">Personalized Hospitality Discover <br /> Our Signature Services</h2>
+                <h2 className="section-title">Services at {hotel.shortName}</h2>
                 <div className="services-grid">
                     {services.map((service, index) => (
                         <ServiceCard key={index} icon={service.icon} desc={service.desc} />
                     ))}
                 </div>
             </div>
+
+            <HotelDetails slug={hotel.slug} />
 
             {/* Reviews Section */}
             <div className="sandane-reviews-section">
