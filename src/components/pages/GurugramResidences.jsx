@@ -46,16 +46,16 @@ const FAQItem = ({ q, a, index }) => {
           {open ? <FaChevronUp /> : <FaChevronDown />}
         </span>
       </button>
-      {open && (
-        <div
-          id={panelId}
-          role="region"
-          aria-labelledby={btnId}
-          style={{ marginTop: '14px', color: '#555', fontSize: '16px', lineHeight: '1.9' }}
-        >
-          {a}
-        </div>
-      )}
+      {/* Always in the HTML (hidden when closed) so search engines and AI tools can read every answer. */}
+      <div
+        id={panelId}
+        role="region"
+        aria-labelledby={btnId}
+        hidden={!open}
+        style={{ marginTop: '14px', color: '#555', fontSize: '16px', lineHeight: '1.9' }}
+      >
+        {a}
+      </div>
     </div>
   );
 };

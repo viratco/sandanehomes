@@ -681,8 +681,8 @@ export const landingPages = [
                 "answer": "We issue GST-compliant invoices addressed to the company for all bookings. Monthly billing is standard. Custom billing cycles are available for annual corporate accounts."
             },
             {
-                "question": "Can you accommodate Korean employees who need Korean language support?",
-                "answer": "Yes. Korean language WhatsApp support is available for all our guests. 한국어 문의 환영합니다."
+                "question": "Can Korean employees reach you easily?",
+                "answer": "Yes. Korean employees can message us on KakaoTalk or WhatsApp."
             }
         ],
         "related": [

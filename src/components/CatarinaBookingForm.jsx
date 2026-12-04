@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { FaWhatsapp, FaCheckCircle, FaCheck } from 'react-icons/fa';
 import { catarinaPhoto, catarinaSized, catarinaPhotoAlt } from '../data/catarina';
 
@@ -138,6 +138,10 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
     const [status, setStatus] = useState('idle'); // idle | sending | sent | error
     const [error, setError] = useState('');
     const photo = catarinaPhoto('rooftop-lawn');
+    // Earliest date: today in the visitor's browser. Set after load, not at build time, so the
+    // prerendered page doesn't carry a stale date.
+    const [minDate, setMinDate] = useState(undefined);
+    useEffect(() => { setMinDate(today()); }, []);
 
     const choosePlan = (key) => {
         setPlan(key);
@@ -241,10 +245,10 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
                                 <p className="cbf-step-label"><span className="cbf-num">2</span>When?</p>
                                 <Chips options={BOOKING_FOR} value={bookingFor} onChange={setBookingFor} labelText="Booking for" />
                                 <div className="cbf-row" style={{ marginTop: '14px' }}>
-                                    <DateField caption={bookingFor === 'day' ? 'Date' : 'From'} placeholder="Choose a date" min={today()} value={date} onChange={setDate} />
+                                    <DateField caption={bookingFor === 'day' ? 'Date' : 'From'} placeholder="Choose a date" min={minDate} value={date} onChange={setDate} />
                                     {bookingFor === 'day'
                                         ? <span />
-                                        : <DateField caption="To (optional)" placeholder="Choose a date" min={date || today()} value={endDate} onChange={setEndDate} />}
+                                        : <DateField caption="To (optional)" placeholder="Choose a date" min={date || minDate} value={endDate} onChange={setEndDate} />}
                                 </div>
                             </div>
 

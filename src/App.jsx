@@ -1,47 +1,50 @@
 import ScrollToTop from './components/ScrollToTop';
 import './MobileStyles.css';
 import { Routes, Route } from 'react-router-dom';
-import Home from './components/pages/Home';
-import Residences from './components/pages/Residences';
-import SandaneHomes from './components/pages/SandaneHomes';
-import Amara from './components/pages/Amara';
-import Amaaltash from './components/pages/Amaaltash';
-import Catarina from './components/pages/Catarina';
-import CatarinaTopicPage from './components/pages/CatarinaTopicPage';
+import { lazyPage } from './lazyPage';
 import { catarinaPages } from './data/catarinaPages';
-import PineTales from './components/pages/PineTales';
-import Glam from './components/pages/Glam';
-import CocoHouse from './components/pages/CocoHouse';
-import FaqPage from './components/pages/FaqPage';
-import ServicedApartmentsGreaterNoida from './components/pages/ServicedApartmentsGreaterNoida';
-import KoreanExpatHousing from './components/pages/KoreanExpatHousing';
-import JapaneseExpatHousing from './components/pages/JapaneseExpatHousing';
-import ChineseExpatHousing from './components/pages/ChineseExpatHousing';
 import { BlogListPage, BlogPostPage } from './blogPages';
-import NotFound from './components/pages/NotFound';
-import LandingPage from './components/pages/LandingPage';
-import Relocation from './components/pages/Relocation';
-import PartnershipPage from './components/pages/PartnershipPage';
-import PartnerApplicationPage from './components/pages/PartnerApplicationPage';
-import GurugramHomeOwnersPartner from './components/pages/GurugramHomeOwnersPartner';
-import GurugramBuildingOwnersPartner from './components/pages/GurugramBuildingOwnersPartner';
-import BuildingOwnersPartner from './components/pages/BuildingOwnersPartner';
-import GreaterNoidaBuildingOwnersPartner from './components/pages/GreaterNoidaBuildingOwnersPartner';
-import GurgaonCorporateHousing from './components/pages/GurgaonCorporateHousing';
-import GurugramDLFPhase4 from './components/pages/GurugramDLFPhase4';
-import GurugramGolfCourseRoad from './components/pages/GurugramGolfCourseRoad';
-import GurugramSushantLok from './components/pages/GurugramSushantLok';
-import GurugramJapaneseExpatHousing from './components/pages/GurugramJapaneseExpatHousing';
-import GurugramKoreanExpatHousing from './components/pages/GurugramKoreanExpatHousing';
-import GurugramResidences from './components/pages/GurugramResidences';
-import KoreanStayPage from './components/pages/KoreanStayPage';
 import { koreanStayRoutes } from './data/koreanStays';
-import ResidenceSearchPage from './components/pages/ResidenceSearchPage';
 import { residenceSearchPages } from './data/residenceSearchPages';
 import WhatsAppButton from './components/WhatsAppButton';
 import OwnerClickTracker from './components/OwnerClickTracker';
-
 import { Analytics } from '@vercel/analytics/react';
+
+// Every page loads in its own chunk (see src/lazyPage.jsx).
+const Home = lazyPage(() => import('./components/pages/Home'));
+const Residences = lazyPage(() => import('./components/pages/Residences'));
+const SandaneHomes = lazyPage(() => import('./components/pages/SandaneHomes'));
+const Amara = lazyPage(() => import('./components/pages/Amara'));
+const Amaaltash = lazyPage(() => import('./components/pages/Amaaltash'));
+const Catarina = lazyPage(() => import('./components/pages/Catarina'));
+const CatarinaTopicPage = lazyPage(() => import('./components/pages/CatarinaTopicPage'));
+const PineTales = lazyPage(() => import('./components/pages/PineTales'));
+const Glam = lazyPage(() => import('./components/pages/Glam'));
+const CocoHouse = lazyPage(() => import('./components/pages/CocoHouse'));
+const FaqPage = lazyPage(() => import('./components/pages/FaqPage'));
+const ServicedApartmentsGreaterNoida = lazyPage(() => import('./components/pages/ServicedApartmentsGreaterNoida'));
+const KoreanExpatHousing = lazyPage(() => import('./components/pages/KoreanExpatHousing'));
+const JapaneseExpatHousing = lazyPage(() => import('./components/pages/JapaneseExpatHousing'));
+const ChineseExpatHousing = lazyPage(() => import('./components/pages/ChineseExpatHousing'));
+const NotFound = lazyPage(() => import('./components/pages/NotFound'));
+const LandingPage = lazyPage(() => import('./components/pages/LandingPage'));
+const Relocation = lazyPage(() => import('./components/pages/Relocation'));
+const PartnershipPage = lazyPage(() => import('./components/pages/PartnershipPage'));
+const PartnerApplicationPage = lazyPage(() => import('./components/pages/PartnerApplicationPage'));
+const GurugramHomeOwnersPartner = lazyPage(() => import('./components/pages/GurugramHomeOwnersPartner'));
+const GurugramBuildingOwnersPartner = lazyPage(() => import('./components/pages/GurugramBuildingOwnersPartner'));
+const BuildingOwnersPartner = lazyPage(() => import('./components/pages/BuildingOwnersPartner'));
+const GreaterNoidaBuildingOwnersPartner = lazyPage(() => import('./components/pages/GreaterNoidaBuildingOwnersPartner'));
+const GurgaonCorporateHousing = lazyPage(() => import('./components/pages/GurgaonCorporateHousing'));
+const GurugramDLFPhase4 = lazyPage(() => import('./components/pages/GurugramDLFPhase4'));
+const GurugramGolfCourseRoad = lazyPage(() => import('./components/pages/GurugramGolfCourseRoad'));
+const GurugramSushantLok = lazyPage(() => import('./components/pages/GurugramSushantLok'));
+const GurugramJapaneseExpatHousing = lazyPage(() => import('./components/pages/GurugramJapaneseExpatHousing'));
+const GurugramKoreanExpatHousing = lazyPage(() => import('./components/pages/GurugramKoreanExpatHousing'));
+const GurugramResidences = lazyPage(() => import('./components/pages/GurugramResidences'));
+const KoreanStayPage = lazyPage(() => import('./components/pages/KoreanStayPage'));
+const ResidenceSearchPage = lazyPage(() => import('./components/pages/ResidenceSearchPage'));
+
 
 // The router is supplied by the caller: BrowserRouter in main.jsx, StaticRouter in
 // entry-server.jsx (build-time prerender). The homepage preloader is mounted in main.jsx.

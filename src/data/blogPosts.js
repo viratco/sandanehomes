@@ -953,7 +953,7 @@ export const blogPosts = [
       "Corporate Housing",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>The Billionaire's Mile of Northern India</h2>\n<p><strong>DLF Phase 5</strong> along Golf Course Road in Gurugram represents the gold standard of real estate in India. Home to iconic ultra-luxury communities like The Aralias, The Magnolias, The Camellias, DLF Park Place, and The Crest, DLF Phase 5 is where top corporate chairmen, diplomatic delegations, and global Fortune 500 executives reside.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides corporate serviced apartments in this elite enclave, offering direct corporate master leases with institutional-grade hospitality at <a href=\"/serviced-apartments-dlf-phase-5-gurgaon\">DLF Phase 5 Gurgaon</a>.</p>\n\n<h2>Why Multinationals Choose DLF Phase 5</h2>\n<ul>\n  <li><strong>Instant Commercial Proximity:</strong> Directly adjacent to One Horizon Center, Two Horizon Center, and American Express Campus.</li>\n  <li><strong>World-Class Infrastructure:</strong> 16-lane signal-free Golf Course Road with dedicated underpasses ensuring 15-minute transit to IGI Airport.</li>\n  <li><strong>Expat Friendly:</strong> South Point Mall’s international grocers, fine dining, and Rapid Metro access.</li>\n  <li><strong>Five-Star Hospitality:</strong> Daily housekeeping, laundry handling, private chef kitchens, and high-speed broadband.</li>\n</ul>\n\n<p>Explore our DLF Phase 5 portfolio at <a href=\"/serviced-apartments-dlf-phase-5-gurgaon\">Serviced Apartments in DLF Phase 5 Gurgaon</a> or connect with our corporate relations desk at <strong>+91 97117 22273</strong>.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>The Billionaire's Mile of Northern India</h2>\n<p><strong>DLF Phase 5</strong> along Golf Course Road in Gurugram represents the gold standard of real estate in India. Home to iconic ultra-luxury communities like The Aralias, The Magnolias, The Camellias, DLF Park Place, and The Crest, DLF Phase 5 is where top corporate chairmen, diplomatic delegations, and global Fortune 500 executives reside.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides corporate serviced apartments in this elite enclave, offering direct corporate master leases with institutional-grade hospitality at <a href=\"/serviced-apartments-dlf-phase-5-gurgaon\">DLF Phase 5 Gurgaon</a>.</p>\n\n<h2>Why Multinationals Choose DLF Phase 5</h2>\n<ul>\n  <li><strong>Instant Commercial Proximity:</strong> Directly adjacent to One Horizon Center, Two Horizon Center, and American Express Campus.</li>\n  <li><strong>World-Class Infrastructure:</strong> 16-lane signal-free Golf Course Road with dedicated underpasses ensuring 15-minute transit to IGI Airport.</li>\n  <li><strong>Expat Friendly:</strong> South Point Mall’s international grocers, fine dining, and Rapid Metro access.</li>\n  <li><strong>Five-Star Hospitality:</strong> Daily housekeeping, laundry handling, private chef kitchens, and high-speed broadband.</li>\n</ul>\n\n<p>Explore our DLF Phase 5 portfolio at <a href=\"/serviced-apartments-dlf-phase-5-gurgaon\">Serviced Apartments in DLF Phase 5 Gurgaon</a> or connect with our corporate relations desk at <strong>+91 97117 22273</strong>.</p>"
   },
   {
     "id": "sushant-lok-block-a-sector-27-gurgaon-serviced-apartments",
@@ -1175,7 +1175,7 @@ export const blogPosts = [
         "answer": "Yes, DLF Park Place is a preferred residential enclave for Japanese and Korean corporate leaders due to its 24/7 multi-tier security, calm landscaped podiums, and proximity to South Point Mall and authentic Asian grocers and restaurants."
       }
     ],
-    "content": "<h2>The Benchmark of Luxury Living on Golf Course Road</h2>\n<p>Positioned along the iconic Golf Course Road in DLF Phase 5, <strong>DLF Park Place</strong> in Sector 54 is universally recognized as one of Gurugram's most sought-after luxury condominium communities. Set across 30 sprawling acres with open landscaped central parks, water features, and expansive club facilities, Park Place offers the ideal urban sanctuary for Fortune 500 CXOs, multinational corporate expats, and visiting executive delegations.</p>\n\n<p>Through <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong>, corporate clients can access fully managed, hotel-serviced 3BHK and 4BHK apartments at <a href=\"/dlf-park-place-sector-54-gurgaon\">DLF Park Place Sector 54</a>, combining residential warmth with five-star hotel services.</p>\n\n<h2>Key Highlights of DLF Park Place</h2>\n<ul>\n  <li><strong>Unrivaled Golf Course Road Address:</strong> Positioned in DLF Phase 5, just 2 minutes from One Horizon Center, Two Horizon Center, and American Express corporate headquarters.</li>\n  <li><strong>Seamless Transit:</strong> Direct, signal-free access to the Delhi-Gurgaon Expressway (NH-48) and immediate walking access to the Sector 54 Chowk Rapid Metro station.</li>\n  <li><strong>The Park Place Clubhouse:</strong> Access to a resort-style swimming pool, fully equipped fitness center, tennis courts, squash courts, salon, and private dining rooms.</li>\n  <li><strong>Comprehensive Safety:</strong> 24/7 manned access gates, perimeter CCTV surveillance, smart card elevator security, and dedicated basement car parking.</li>\n</ul>\n\n<h2>Turnkey Serviced Living by Residences by Sandane Homes</h2>\n<p>Every apartment at DLF Park Place operated by Sandane Homes comes fully equipped with a chef-ready modular kitchen (RO water purifier, induction/gas burners, microwave, large refrigerator, and imported cookware), dedicated executive work desk with 300 Mbps WiFi, automatic laundry, and regular housekeeping.</p>\n\n<p>To reserve an executive corporate suite at DLF Park Place or inquire about long-stay corporate tariffs, contact our team at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call/WhatsApp <strong>+91 97117 22273</strong>. Explore our suites at <a href=\"/dlf-park-place-sector-54-gurgaon\">DLF Park Place Sector 54 Gurgaon</a>.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>The Benchmark of Luxury Living on Golf Course Road</h2>\n<p>Positioned along the iconic Golf Course Road in DLF Phase 5, <strong>DLF Park Place</strong> in Sector 54 is universally recognized as one of Gurugram's most sought-after luxury condominium communities. Set across 30 sprawling acres with open landscaped central parks, water features, and expansive club facilities, Park Place offers the ideal urban sanctuary for Fortune 500 CXOs, multinational corporate expats, and visiting executive delegations.</p>\n\n<p>Through <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong>, corporate clients can access fully managed, hotel-serviced 3BHK and 4BHK apartments at <a href=\"/dlf-park-place-sector-54-gurgaon\">DLF Park Place Sector 54</a>, combining residential warmth with five-star hotel services.</p>\n\n<h2>Key Highlights of DLF Park Place</h2>\n<ul>\n  <li><strong>Unrivaled Golf Course Road Address:</strong> Positioned in DLF Phase 5, just 2 minutes from One Horizon Center, Two Horizon Center, and American Express corporate headquarters.</li>\n  <li><strong>Seamless Transit:</strong> Direct, signal-free access to the Delhi-Gurgaon Expressway (NH-48) and immediate walking access to the Sector 54 Chowk Rapid Metro station.</li>\n  <li><strong>The Park Place Clubhouse:</strong> Access to a resort-style swimming pool, fully equipped fitness center, tennis courts, squash courts, salon, and private dining rooms.</li>\n  <li><strong>Comprehensive Safety:</strong> 24/7 manned access gates, perimeter CCTV surveillance, smart card elevator security, and dedicated basement car parking.</li>\n</ul>\n\n<h2>Turnkey Serviced Living by Residences by Sandane Homes</h2>\n<p>Every apartment at DLF Park Place operated by Sandane Homes comes fully equipped with a chef-ready modular kitchen (RO water purifier, induction/gas burners, microwave, large refrigerator, and imported cookware), dedicated executive work desk with 300 Mbps WiFi, automatic laundry, and regular housekeeping.</p>\n\n<p>To reserve an executive corporate suite at DLF Park Place or inquire about long-stay corporate tariffs, contact our team at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call/WhatsApp <strong>+91 97117 22273</strong>. Explore our suites at <a href=\"/dlf-park-place-sector-54-gurgaon\">DLF Park Place Sector 54 Gurgaon</a>.</p>"
   },
   {
     "id": "serviced-apartments-for-consultants-deloitte-kpmg-pwc-ey-gurgaon",
@@ -1273,7 +1273,7 @@ export const blogPosts = [
       "Korean Serviced Apartments",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Living in Gurugram's Vibrant Korean Expat Corridor</h2>\n<p>Golf Course Road in Gurugram—especially the stretch surrounding <strong>South Point Mall</strong>, Sector 53, and Sector 54—is the cultural and culinary center of the Korean expat community in North India. Home to authentic Korean supermarkets, bakeries, hair salons, and acclaimed Korean restaurants like Gung The Palace and Hahn’s Kitchen, this enclave provides familiar comforts for professionals from Samsung, Hyundai, LG, and Korean construction and trading firms.</p>\n\n<p>Relocating Korean staff to Gurugram? Our <a href=\"/gurugram/korean-expat-housing\">Korean expat housing guide for Gurugram</a> covers the residences we operate, FRRO Form C support and corporate invoicing in one place.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> offers fully serviced executive suites within this corridor, delivering seamless living with zero leasing hurdles.</p>\n\n<h2>Why Korean Executives Choose Sandane Residences</h2>\n<ul>\n  <li><strong>Moments from South Point Mall:</strong> Walk or take a 3-minute drive to South Point Mall for fresh Korean produce, kimchis, and home goods.</li>\n  <li><strong>Rapid Metro Access:</strong> Steps from the Sector 53-54 and Sector 54 Chowk Rapid Metro stations, connecting straight into DLF Cyber City.</li>\n  <li><strong>Turnkey Luxury Living:</strong> Daily housekeeping, fresh bedding rotations, fiber broadband, and complete in-suite kitchens.</li>\n  <li><strong>Hassle-Free Master Lease:</strong> No broker negotiations, no rigid 11-month locks, and clean GST corporate invoicing.</li>\n</ul>\n\n<p>Explore our serviced residences at <a href=\"/residences\">Residences by Sandane Homes</a> or contact our Korea Desk on WhatsApp at <strong>+91 97117 22273</strong>.</p>\n\n<p>For the full picture, read our complete guide: <a href=\"/blog/gurgaon-korean-expat-residence-corporate-housing-long-stay\">Korean Expat Housing in Gurugram: A Long-Stay Guide for Korean Companies and Assignees (2026)</a>.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Living in Gurugram's Vibrant Korean Expat Corridor</h2>\n<p>Golf Course Road in Gurugram—especially the stretch surrounding <strong>South Point Mall</strong>, Sector 53, and Sector 54—is the cultural and culinary center of the Korean expat community in North India. Home to authentic Korean supermarkets, bakeries, hair salons, and acclaimed Korean restaurants like Gung The Palace and Hahn’s Kitchen, this enclave provides familiar comforts for professionals from Samsung, Hyundai, LG, and Korean construction and trading firms.</p>\n\n<p>Relocating Korean staff to Gurugram? Our <a href=\"/gurugram/korean-expat-housing\">Korean expat housing guide for Gurugram</a> covers the residences we operate, FRRO Form C support and corporate invoicing in one place.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> offers fully serviced executive suites within this corridor, delivering seamless living with zero leasing hurdles.</p>\n\n<h2>Why Korean Executives Choose Sandane Residences</h2>\n<ul>\n  <li><strong>Moments from South Point Mall:</strong> Walk or take a 3-minute drive to South Point Mall for fresh Korean produce, kimchis, and home goods.</li>\n  <li><strong>Rapid Metro Access:</strong> Steps from the Sector 53-54 and Sector 54 Chowk Rapid Metro stations, connecting straight into DLF Cyber City.</li>\n  <li><strong>Turnkey Luxury Living:</strong> Daily housekeeping, fresh bedding rotations, fiber broadband, and complete in-suite kitchens.</li>\n  <li><strong>Hassle-Free Master Lease:</strong> No broker negotiations, no rigid 11-month locks, and clean GST corporate invoicing.</li>\n</ul>\n\n<p>Explore our serviced residences at <a href=\"/residences\">Residences by Sandane Homes</a> or contact our Korea Desk on WhatsApp at <strong>+91 97117 22273</strong>.</p>\n\n<p>For the full picture, read our complete guide: <a href=\"/blog/gurgaon-korean-expat-residence-corporate-housing-long-stay\">Korean Expat Housing in Gurugram: A Long-Stay Guide for Korean Companies and Assignees (2026)</a>.</p>"
   },
   {
     "id": "japanese-expat-corporate-housing-golf-course-extension-road-gurgaon",
@@ -1435,7 +1435,7 @@ export const blogPosts = [
         "answer": "Yes, we provide itemized corporate B2B tax invoices with full 12% / 18% GST pass-through for enterprise accounting and input tax credit (ITC) claims."
       }
     ],
-    "content": "<h2>Prime Executive Living near One & Two Horizon Center</h2>\n<p><strong>One Horizon Center</strong> and <strong>Two Horizon Center</strong> along Golf Course Road represent the pinnacle of corporate prestige in Gurugram, hosting Fortune 500 multinationals including Apple, McKinsey & Company, Carlyle Group, Samsung, and Vistara. For senior leadership, visiting management consultants, and expatriate directors, staying in standard business hotels often feels impersonal and restrictive.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides high-end corporate serviced apartments located minutes from Horizon Center, combining five-star hospitality services with the privacy, space, and functionality of an executive home.</p>\n\n<h2>Crafted for High-Performance Executives</h2>\n<ul>\n  <li><strong>Ergonomic Private Workstations:</strong> Spacious desks, comfortable executive seating, high-speed fiber internet (up to 300 Mbps), and multiple international power sockets for seamless hybrid work.</li>\n  <li><strong>Chef-Ready Modular Kitchens:</strong> Gas and induction stoves, microwave ovens, large double-door refrigerators, and premium tableware for preparing healthy meals or hosting private executive dinners.</li>\n  <li><strong>Luxury Linen & Housekeeping:</strong> Five-star daily housekeeping with scheduled linen rotations and professional laundry handling.</li>\n  <li><strong>Rapid Metro & Airport Transit:</strong> Direct access to Sector 42-43 and Sector 53-54 Rapid Metro stations and signal-free connectivity to IGI Airport via the Golf Course Road underpass network.</li>\n</ul>\n\n<p>Explore our premium units at <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A Sector 27</a> and <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate Sector 58</a>, or contact our corporate leasing team at <strong>+91 97117 22273</strong>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Prime Executive Living near One & Two Horizon Center</h2>\n<p><strong>One Horizon Center</strong> and <strong>Two Horizon Center</strong> along Golf Course Road represent the pinnacle of corporate prestige in Gurugram, hosting Fortune 500 multinationals including Apple, McKinsey & Company, Carlyle Group, Samsung, and Vistara. For senior leadership, visiting management consultants, and expatriate directors, staying in standard business hotels often feels impersonal and restrictive.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides high-end corporate serviced apartments located minutes from Horizon Center, combining five-star hospitality services with the privacy, space, and functionality of an executive home.</p>\n\n<h2>Crafted for High-Performance Executives</h2>\n<ul>\n  <li><strong>Ergonomic Private Workstations:</strong> Spacious desks, comfortable executive seating, high-speed fiber internet (up to 300 Mbps), and multiple international power sockets for seamless hybrid work.</li>\n  <li><strong>Chef-Ready Modular Kitchens:</strong> Gas and induction stoves, microwave ovens, large double-door refrigerators, and premium tableware for preparing healthy meals or hosting private executive dinners.</li>\n  <li><strong>Luxury Linen & Housekeeping:</strong> Five-star daily housekeeping with scheduled linen rotations and professional laundry handling.</li>\n  <li><strong>Rapid Metro & Airport Transit:</strong> Direct access to Sector 42-43 and Sector 53-54 Rapid Metro stations and signal-free connectivity to IGI Airport via the Golf Course Road underpass network.</li>\n</ul>\n\n<p>Explore our premium units at <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A Sector 27</a> and <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate Sector 58</a>, or contact our corporate leasing team at <strong>+91 97117 22273</strong>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
   },
   {
     "id": "luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon",
@@ -1771,7 +1771,7 @@ export const blogPosts = [
       "Executive Housing Gurgaon",
       "Business Travel"
     ],
-    "content": "<h2>Why Choose a 1 BHK Serviced Apartment over a Hotel Room?</h2>\n      <p>Golf Course Road stands as the quintessential luxury corridor of Millennium City Gurgaon. Flanked by architectural icons like One Horizon Center, DLF The Camellias, and American Express Campus, the corridor attracts top-tier corporate talent and international visitors. However, staying in standard 5-star hotel rooms for weeks on end presents significant friction: cramped quarters, lack of private dining, exorbitant laundry fees, and zero separation between sleep and work zones.</p>\n\n      <p>A designer 1 BHK serviced apartment provided by <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> delivers over 650–850 square feet of impeccably curated living space. You enjoy a distinct private bedroom, an expansive living salon with plush seating, an ergonomic work console, and a gourmet modular kitchen.</p>\n\n      <h2>Amenities Engineered for Discerning Corporate Executives</h2>\n      <ul>\n        <li><strong>Complete Separation of Spaces:</strong> Host visitors or colleagues in your living lounge without compromising personal bedroom privacy.</li>\n        <li><strong>Chef-Ready Kitchen:</strong> Cook wholesome, tailored meals with modern induction cooktops, microwave ovens, high-capacity refrigerators, and full utensil sets.</li>\n        <li><strong>Comprehensive Housekeeping & Laundry:</strong> Regular professional sanitization, scheduled linen changes, and in-apartment automatic washing machines.</li>\n        <li><strong>Rapid Metro Access:</strong> Walking distance or quick drives to Sector 42-43 and Sector 53-54 Rapid Metro stations for effortless commutes across Gurgaon.</li>\n      </ul>\n\n      <h2>Corporate Rates & Flexible Agreements</h2>\n      <p>Residences by Sandane Homes offers transparent per-diem and monthly corporate pricing structures with complete GST invoicing. Contact our corporate reservations desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong> to arrange a private walkthrough or reserve your Golf Course Road residence today.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Why Choose a 1 BHK Serviced Apartment over a Hotel Room?</h2>\n      <p>Golf Course Road stands as the quintessential luxury corridor of Millennium City Gurgaon. Flanked by architectural icons like One Horizon Center, DLF The Camellias, and American Express Campus, the corridor attracts top-tier corporate talent and international visitors. However, staying in standard 5-star hotel rooms for weeks on end presents significant friction: cramped quarters, lack of private dining, exorbitant laundry fees, and zero separation between sleep and work zones.</p>\n\n      <p>A designer 1 BHK serviced apartment provided by <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> delivers over 650–850 square feet of impeccably curated living space. You enjoy a distinct private bedroom, an expansive living salon with plush seating, an ergonomic work console, and a gourmet modular kitchen.</p>\n\n      <h2>Amenities Engineered for Discerning Corporate Executives</h2>\n      <ul>\n        <li><strong>Complete Separation of Spaces:</strong> Host visitors or colleagues in your living lounge without compromising personal bedroom privacy.</li>\n        <li><strong>Chef-Ready Kitchen:</strong> Cook wholesome, tailored meals with modern induction cooktops, microwave ovens, high-capacity refrigerators, and full utensil sets.</li>\n        <li><strong>Comprehensive Housekeeping & Laundry:</strong> Regular professional sanitization, scheduled linen changes, and in-apartment automatic washing machines.</li>\n        <li><strong>Rapid Metro Access:</strong> Walking distance or quick drives to Sector 42-43 and Sector 53-54 Rapid Metro stations for effortless commutes across Gurgaon.</li>\n      </ul>\n\n      <h2>Corporate Rates & Flexible Agreements</h2>\n      <p>Residences by Sandane Homes offers transparent per-diem and monthly corporate pricing structures with complete GST invoicing. Contact our corporate reservations desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong> to arrange a private walkthrough or reserve your Golf Course Road residence today.</p>"
   },
   {
     "id": "pet-friendly-serviced-apartments-gurgaon-expats",
@@ -1923,7 +1923,7 @@ export const blogPosts = [
       "C-Suite Relocation",
       "Golf Course Road Luxury"
     ],
-    "content": "<h2>Uncompromising Grandeur for Global Corporate Leadership</h2>\n      <p>When Managing Directors, Country Heads, and C-Suite executives relocate with their families to Gurgaon, standard serviced accommodations fall short of their expectations. They demand generous architectural proportions, elite residential security, expansive entertaining areas, and an ambiance that reflects their executive stature.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> curates premier 3 BHK luxury residences and penthouses spanning 2,200 to 3,500 square feet across landmark developments along Golf Course Road and DLF Phase 5.</p>\n\n      <h2>Distinctive Highlights of Our 3 BHK Executive Residences</h2>\n      <ul>\n        <li><strong>Expansive Master Suites:</strong> King-size plush beds, walk-in dressing wardrobes, Italian marble en-suite bathrooms with rain showers and jacuzzi fittings.</li>\n        <li><strong>Grand Dining & Living Salons:</strong> Elegant 8-seater dining tables, custom Italian sofas, and dedicated acoustic media lounges ideal for hosting executive dinners.</li>\n        <li><strong>Gourmet Kitchens:</strong> Dual refrigerators, convection ovens, dishwashers, wine chillers, and imported marble counter islands.</li>\n        <li><strong>Bespoke Hospitality:</strong> Dedicated on-demand concierge, private chauffeur coordination, personal chef options, and discreet daily housekeeping.</li>\n      </ul>\n\n      <h2>A Pristine Sanctuary for Executive Families</h2>\n      <p>Surrounded by manicured landscaped gardens, private clubhouse privileges, Olympic-length swimming pools, and tennis courts, these residences provide the ultimate lifestyle foundation while you spearhead enterprise growth in Gurgaon.</p>\n\n      <h2>Private Portfolio Viewings</h2>\n      <p>Due to the exclusive nature of our luxury penthouse portfolio, bookings and viewings are arranged strictly via private appointment. Contact our executive concierge desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong>. Explore our premier residences at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
+    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Uncompromising Grandeur for Global Corporate Leadership</h2>\n      <p>When Managing Directors, Country Heads, and C-Suite executives relocate with their families to Gurgaon, standard serviced accommodations fall short of their expectations. They demand generous architectural proportions, elite residential security, expansive entertaining areas, and an ambiance that reflects their executive stature.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> curates premier 3 BHK luxury residences and penthouses spanning 2,200 to 3,500 square feet across landmark developments along Golf Course Road and DLF Phase 5.</p>\n\n      <h2>Distinctive Highlights of Our 3 BHK Executive Residences</h2>\n      <ul>\n        <li><strong>Expansive Master Suites:</strong> King-size plush beds, walk-in dressing wardrobes, Italian marble en-suite bathrooms with rain showers and jacuzzi fittings.</li>\n        <li><strong>Grand Dining & Living Salons:</strong> Elegant 8-seater dining tables, custom Italian sofas, and dedicated acoustic media lounges ideal for hosting executive dinners.</li>\n        <li><strong>Gourmet Kitchens:</strong> Dual refrigerators, convection ovens, dishwashers, wine chillers, and imported marble counter islands.</li>\n        <li><strong>Bespoke Hospitality:</strong> Dedicated on-demand concierge, private chauffeur coordination, personal chef options, and discreet daily housekeeping.</li>\n      </ul>\n\n      <h2>A Pristine Sanctuary for Executive Families</h2>\n      <p>Surrounded by manicured landscaped gardens, private clubhouse privileges, Olympic-length swimming pools, and tennis courts, these residences provide the ultimate lifestyle foundation while you spearhead enterprise growth in Gurgaon.</p>\n\n      <h2>Private Portfolio Viewings</h2>\n      <p>Due to the exclusive nature of our luxury penthouse portfolio, bookings and viewings are arranged strictly via private appointment. Contact our executive concierge desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong>. Explore our premier residences at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
   },
   {
     "id": "gurgaon-property-owners-lease-to-sandane-homes-guaranteed-rent",
@@ -1978,6 +1978,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "For Japanese corporate families relocating to Gurgaon, living on the official Japanese School bus route is vital. Discover verified family residences managed by Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Relocating a corporate family to India involves delicate lifestyle considerations, especially when children attend school. The <b>Japanese School of Gurgaon</b> (located in Sector 57) is the educational hub for hundreds of Japanese corporate children. Parents prioritize housing located within secure gated communities directly on the school bus route, near Japanese-friendly pediatric clinics, and minutes from Asian grocery markets. <b>Residences by Sandane Homes</b> curates premium family apartments specifically aligned with these requirements."
@@ -2079,6 +2080,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Why German and European corporate managers from BMW, Siemens, and Bosch trust Sandane Homes for executive housing in DLF Phase 5.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "European professionals relocating to Gurgaon for automotive, engineering, or aerospace assignments expect strict standards regarding indoor climate control, acoustic privacy, and energy efficiency. Standard Indian rental flats often suffer from poor insulation, external traffic noise, and inconsistent plumbing. <b>Residences by Sandane Homes</b> delivers European-grade living within DLF Phase 5 and Golf Course Road, designed to meet the expectations of German, French, and British corporate leaders."
@@ -2225,6 +2227,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Discover the height of corporate luxury at DLF The Crest in DLF Phase 5, Gurgaon. Fully serviced executive residences managed by Residences by Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Designed by world-acclaimed architect Hafeez Contractor with interior design by Richmond International of London, <b>The Crest in DLF Phase 5</b> is the ultimate address for global corporate leadership in Gurgaon. Overlooking the DLF Golf and Country Club, The Crest features six stunning residential towers set amidst a private 8.8-acre resort sanctuary. <b>Residences by Sandane Homes</b> operates bespoke serviced residences inside The Crest, offering an unmatched hospitality experience."
@@ -2301,6 +2304,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Discover flexible short-term corporate rentals in DLF Phase 5, Gurgaon. Fully furnished executive residences for 30 to 180-day corporate projects.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Executing a 3-month consulting project or establishing a new regional office in Gurgaon often leaves corporate professionals in a housing dilemma. Traditional landlords refuse leases shorter than 11 months and demand substantial non-refundable deposits, while hotels become stifling and costly over multiple weeks. <b>Sandane Homes</b> specializes in <b>short-term corporate rentals in DLF Phase 5</b>, offering fully serviced luxury apartments on flexible 1 to 6-month terms."
@@ -2339,6 +2343,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Stay in luxury on Golf Course Road with Sandane Homes 30-day extended stay serviced apartments featuring complete hotel hospitality and home comfort.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "When business leaders, auditing teams, and regional managers need to stay in Gurgaon for 30 days or longer, booking hotel rooms quickly becomes inconvenient. Having no space to host colleagues, no private kitchen to cook healthy food, and high laundry fees degrade the travel experience. Sandane Homes provides <b>30-day extended stay apartments on Golf Course Road</b>, offering spacious 2BHK and 3BHK suites with full kitchens, dedicated work desks, and daily housekeeping."
@@ -2552,7 +2557,7 @@ export const blogPosts = [
         "items": [
           "<b>Direct Walk to Horizon Center & Rapid Metro:</b> Sector 42-43 and Sector 53-54 Rapid Metro stations connect directly to Cyber City in under 12 minutes.",
           "<b>Resort-Grade Society Amenities:</b> Multi-court tennis, squash, state-of-the-art gyms, temperature-controlled pools, and private dining lounges.",
-          "<b>Foreign Expat Concierge:</b> English, Japanese, and Korean speaking relation managers to assist with daily lifestyle, transportation, and healthcare needs.",
+          "<b>Foreign Expat Concierge:</b> English and Japanese speaking relation managers, and KakaoTalk support for Korean residents, to assist with daily lifestyle, transportation, and healthcare needs.",
           "<b>Quiet Aravalli Vistas:</b> High-floor luxury penthouses and apartments featuring panoramic views of the Aravalli hills and the lush DLF Golf Course."
         ]
       },
@@ -2615,6 +2620,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "How the best housing agents in Gurgaon connect corporate directors and expats with verified luxury homes along Golf Course Road and DLF Phase 5.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Finding an exceptional apartment along Golf Course Road or in DLF Phase 5 is notoriously difficult through public classified websites. Most listings are either outdated, misleading, or handled by brokers who lack authority to negotiate institutional corporate leases. <b>Sandane Homes</b> is recognized by expatriates and multinational corporations as the <b>best housing agents in Gurgaon for DLF and Golf Course Road</b> because we maintain our own managed, pre-inspected inventory of luxury residences."
@@ -2729,6 +2735,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Experience the convenience of living minutes from One Horizon Center and Cyber City in Sandane Homes luxury serviced apartments in Gurgaon.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "For business executives working in DLF Cyber City, DLF CyberHub, or One Horizon Center, Gurgaon's traffic can steal hours of valuable time each day. Choosing <b>luxury serviced apartments in Gurgaon near DLF Cyber City and Golf Course Road</b> transforms your routine, allowing you to commute via Rapid Metro or a 5-minute cab ride. <b>Sandane Homes</b> operates high-spec serviced residences located in the most strategic societies directly adjacent to these key employment hubs."
@@ -3495,6 +3502,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "How the best real estate agents for expats in Gurgaon guide foreign corporate executives to prime residences along Golf Course Road and DLF Phase 5.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Golf Course Road and DLF Phase 5 are universally recognized as Gurgaon's premier expat corridors. With world-class business towers like One Horizon Center and Two Horizon Center, championship golf courses, upscale international dining, and direct Rapid Metro connectivity, it is the primary destination for foreign diplomats, Japanese directors, and Western corporate leaders. However, finding verified, fully-furnished inventory without dealing with pushy brokers requires working with the <b>best real estate agents for expats in Gurgaon</b>."
@@ -5281,6 +5289,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Seeking luxury serviced apartments near One Horizon Center on Golf Course Road Gurgaon? Experience ultra-spacious suites, private kitchens, and zero commute to DLF Phase 5.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Golf Course Road is Gurugram's undisputed financial boulevard. Landmark commercial addresses like <b>One Horizon Center</b> and <b>Two Horizon Center</b> house global powerhouses including Samsung, American Express, Apple, Blackstone, and top private equity firms. For senior executives and consultants visiting these headquarters, <b><a href='/residences'>Residences by Sandane Homes</a></b> provides opulent <b>serviced apartments near Horizon Center Gurgaon</b>, eliminating peak-hour traffic and delivering tailored residential sophistication."
@@ -5795,6 +5804,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Golf Course Road is Gurugram's ultimate luxury address. Discover why corporate leaders choose the best serviced apartments in Gurugram near One Horizon Center.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Golf Course Road and DLF Phase 5 host Northern India's highest concentration of multinational headquarters, high-end dining, and luxury residential towers. For senior executives and C-suite directors, booking the <b>best serviced apartments in Gurugram</b> along Golf Course Road guarantees a 3-minute commute to One Horizon Center and Horizon Plaza."
@@ -7228,6 +7238,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching Google for 'luxury serviced penthouses in Gurgaon' or 'luxury condos M3M Golfestate Gurgaon'? Experience C-suite living with Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "C-suite executives and foreign country heads require palatial penthouse residences with high-floor panoramic views, private lift lobbies, and white-glove hotel management. Sandane Homes manages <b>luxury serviced penthouses in Gurgaon</b> at M3M Golfestate and Golf Course Road."
@@ -7414,6 +7425,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching Google for 'Korean serviced apartments in Gurgaon' or 'Korean guest house Sector 54 Gurgaon'? Discover Sandane Homes executive suites.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Gurgaon's Golf Course Road corridor is the preferred residential belt for Korean expats. <b><a href='/residences'>Residences by Sandane Homes</a></b> offers <b>Korean serviced apartments in Gurgaon</b> in Sector 53 and Sector 54 with complete lifestyle support."
@@ -7504,6 +7516,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Looking for 'luxury corporate housing in Gurgaon' or 'serviced executive suites in DLF Phase 5'? Explore Sandane Homes flagship properties.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Senior executives relocating to Gurgaon demand uncompromised luxury, private workspaces, and immediate proximity to financial hubs. Sandane Homes manages <b>luxury corporate housing in Gurgaon</b> at DLF Park Place and premier Golf Course Road condominiums."
@@ -7690,6 +7703,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Looking for top-rated 'Korean serviced apartments Gurgaon Golf Course Road' or 'Korean corporate guest house Sector 54'? Discover Sandane Homes executive suites.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Korean corporate professionals relocating to Gurgaon require fully serviced residences with high-speed 300 Mbps Wi-Fi, Korean TV channels, and quiet study spaces. <b><a href='/residences'>Residences by Sandane Homes</a></b> offers elite <b>Korean serviced apartments in Gurgaon</b> along Golf Course Road and Sector 54."
@@ -7781,6 +7795,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'apartments near Cyber City Gurgaon', 'apartments near Golf Course Road Gurgaon', or 'corporate housing near me'? Sandane Homes offers prime locations.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "HR mobility personnel and business assignees search for housing anchored directly to primary commercial districts: <b>apartments near Cyber City Gurgaon</b>, <b>apartments near Golf Course Road Gurgaon</b>, or <b>corporate housing near me</b>. Sandane Homes properties are located within a 5-minute drive of main Gurgaon business towers."
@@ -7818,6 +7833,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching Google for 'luxury apartments downtown Gurgaon', 'serviced penthouses Gurgaon', or 'gated societies Gurgaon'? Experience elite living with Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "C-suite directors and multinational business leaders demand top-tier luxury residences with panoramic skyline views, private lift lobbies, and white-glove hotel management. Google searches like <b>luxury apartments downtown Gurgaon</b>, <b>serviced penthouses Gurgaon</b>, and <b>gated societies Gurgaon</b> lead directly to Sandane Homes."
@@ -7929,6 +7945,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'corporate housing Gurgaon', 'serviced apartments Gurgaon', or 'executive rentals Gurgaon'? Discover 5-star corporate suites by Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "When corporate travel managers search for <b>corporate housing Gurgaon</b>, <b>serviced apartments Gurgaon</b>, or <b>executive rentals Gurgaon</b> on Google, they demand fully managed luxury suites with dedicated housekeeping and corporate invoicing. <b><a href='/residences'>Residences by Sandane Homes</a></b> provides turnkey executive apartments across Golf Course Road and DLF Phase 5."
@@ -8003,6 +8020,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'serviced penthouses Gurugram', 'luxury condos Gurugram', or 'gated communities Golf Course Road'? Experience C-suite luxury with Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Senior C-suite leaders and foreign enterprise directors require spacious penthouse residences with private elevator access, panoramic skyline balconies, and dedicated 5-star concierge services. Sandane Homes manages premier <b>serviced penthouses in Gurugram</b> at DLF Park Place, M3M Golfestate, and Conscient Hines Elevate."
@@ -8279,6 +8297,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Looking for top-rated 'Chinese expat apartments Gurugram' or 'serviced apartments for Chinese corporate assignees in DLF Phase 5'? Explore Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Chinese corporate teams and tech engineers relocating to Gurugram demand fully equipped apartments with private kitchens, ultra-fast 300 Mbps Wi-Fi, and 24/7 security. <b><a href='/residences'>Residences by Sandane Homes</a></b> offers premier <b>Chinese expat apartments in Gurugram</b> across DLF Phase 5 and Golf Course Road."
@@ -8362,6 +8381,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'apartments near DLF Cyber City Gurugram', 'apartments near One Horizon Center', or 'corporate housing near me'? Sandane Homes offers prime locations.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "HR personnel and business travelers often search specifically for proximity to commercial hubs: <b>apartments near DLF Cyber City Gurugram</b>, <b>apartments near One Horizon Center</b>, or <b>corporate housing near me</b>. Sandane Homes properties are strategically located for quick 5-minute commute to primary Gurugram business towers."
@@ -8399,6 +8419,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'luxury apartments downtown Gurugram', 'serviced penthouses Gurugram', or 'luxury condos Gurugram'? Experience elite living with Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "C-suite executives, directors, and senior enterprise leaders demand ultra-luxury residences with top-tier security and hotel service. Queries like <b>luxury apartments downtown Gurugram</b>, <b>serviced penthouses Gurugram</b>, <b>gated communities Gurugram</b>, and <b>luxury condos Gurugram</b> lead to Sandane Homes' flagship residences."
@@ -8933,6 +8954,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for high-end Japanese serviced apartments Gurgaon Sector 53 or 54? Sandane Homes delivers superior luxury residences designed for Japanese company directors and senior engineers.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Gurgaon Sector 53 and Sector 54 along Golf Course Road are preferred residential enclaves for foreign executives. Corporate buyers searching for <b>Japanese serviced apartments Gurgaon</b> choose Sandane Homes for uncompromised privacy, serene surroundings, and premier hospitality services."
@@ -8982,6 +9004,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Looking for top-rated Japanese service apartments Gurgaon Sector 42 or Sector 43? Discover why Sandane Homes is preferred over generic serviced apartments like Lime Tree.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "For Japanese expats deployed along Golf Course Road, finding authentic <b>Japanese service apartments Gurgaon</b> in Sector 42 and Sector 43 is critical. Sandane Homes provides luxury serviced residences with custom Japanese amenities, dedicated workspace, and round-the-clock guest support."
@@ -9036,6 +9059,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Searching for 'Japanese service apartments Gurgaon'? Discover why Residences by Sandane Homes is the premier choice for Japanese corporate expats over basic serviced apartment providers like Lime Tree.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "When Japanese corporate mobility managers and expat executives search for <b>Japanese service apartments Gurgaon</b>, they require more than just a furnished room. True Japanese hospitality in Gurugram demands immaculate cleanliness, quiet residential environments, authentic Japanese culinary arrangements, and complete FRRO registration support."
@@ -9618,7 +9642,7 @@ export const blogPosts = [
     "slug": "serviced-apartments-greater-noida-korean-expats",
     "title": "Best Serviced Apartments in Greater Noida for Korean Expats — Near Samsung, LG, Hyundai Supply Chain",
     "metaTitle": "Serviced Apartments Greater Noida for Korean Expats | Sandane Homes",
-    "metaDescription": "Serviced apartments in Greater Noida for Korean employees at Samsung, LG, Mobase, and the Hyundai supply chain. Korean-language support, real kitchens, Korean restaurant nearby.",
+    "metaDescription": "Serviced apartments in Greater Noida for Korean employees at Samsung, LG, Mobase, and the Hyundai supply chain. KakaoTalk support, real kitchens, Korean restaurant nearby.",
     "subtitle": "Definitive accommodation guide for Korean assignees at Samsung, LG, Mobase, GMC & YEIDA Korean City.",
     "category": "Expat Housing",
     "date": "September 08, 2026",
@@ -9681,7 +9705,7 @@ export const blogPosts = [
           "<b>Kitchens equipped for real home cooking:</b> Full burners, extraction hoods, and large refrigerators.",
           "<b>Daily housekeeping & maintenance:</b> Complete peace of mind.",
           "<b>Quiet, gated premium communities:</b> Strict 24/7 security.",
-          "<b>Korean-language WhatsApp support (한국어 상담 가능):</b> Seamless, prompt communication.",
+          "<b>KakaoTalk and WhatsApp support:</b> Seamless, prompt communication.",
           "<b>Flexible tenancy:</b> From a few months to multi-year corporate assignments."
         ]
       },
@@ -9963,6 +9987,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Turnkey ultra-luxury serviced residences at DLF The Camellias, Golf Course Road, Gurugram for Fortune 500 CXOs, country directors, and Japanese corporate leadership.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "<b>DLF The Camellias</b> along Golf Course Road, Gurugram is globally recognized as India's most prestigious residential address. Hosting global CEOs, Japanese country heads, and senior MNC directors at The Camellias demands an unmatched standard of service, privacy, and hospitality."
@@ -10013,6 +10038,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Dedicated corporate housing solutions for multinational executives, Japanese company directors, and project leaders living in DLF The Magnolias, Gurugram.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Overlooking the lush DLF Golf & Country Club, <b>DLF The Magnolias</b> is a preferred home for foreign corporate leaders working in Cyber City, Horizon Center, and Golf Course Road commercial hubs."
@@ -10111,6 +10137,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Providing luxury serviced residences at DLF The Aralias, Golf Course Road, Gurugram for Fortune 500 leaders, country heads, and Japanese corporate assignees.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "As one of Gurugram's original ultra-luxury condominiums, <b>DLF The Aralias</b> on Golf Course Road offers sprawling golf-facing apartments. Accommodating senior expatriate directors and visiting executive delegations at The Aralias ensures elite residential luxury."
@@ -11680,6 +11707,7 @@ export const blogPosts = [
     "lang": "en",
     "excerpt": "Book Japanease style service apartment DLF Cyber City or グルガオン サービスアパートメント. Luxury residences with full Japanese amenities by Sandane Homes.",
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Looking for a <i>Japanease style service apartment DLF Cyber City</i> or <i>グルガオン サービスアパートメント</i>? <b><a href='/residences'>Residences by Sandane Homes</a></b> and <b><a href='/the-glam'>The Glam by Sandane Homes</a></b> offer state-of-the-art corporate residences tailored to Japanese expat requirements."
@@ -12435,6 +12463,7 @@ export const blogPosts = [
       }
     ],
     "content": [
+      {"type": "note", "text": "<strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>."},
       {
         "type": "paragraph",
         "text": "Many Japanese executives and families in Gurugram look first at Golf Course Road and Golf Course Extension Road. Gated towers, clubhouses and round-the-clock security suit a multi-year family assignment. This guide explains how the two roads differ, how they compare with the low-rise Sector 27 neighbourhood, and what to check before you commit."
@@ -13306,7 +13335,7 @@ export const blogPosts = [
       },
       {
         "type": "quote",
-        "text": "Residences by Sandane Homes | Gurugram Korean Desk | Reservations: +91 97117 22273",
+        "text": "Residences by Sandane Homes | Gurugram Residences | Reservations: +91 97117 22273",
         "attribution": "— Premier Korean Expat Serviced Apartments"
       },
       {
@@ -14680,6 +14709,7 @@ export const blogPosts = [
     "lang": "ja",
     "excerpt": "グルガオン 日本人 宿泊 & サービスアパートメント nearby DLF Cyber City. Discover Residences by Sandane Homes with NHK Premium, Japanese breakfast, Japanese speaking staff, and corporate billing.",
     "content": [
+      {"type": "note", "text": "<strong>当社の物件について：</strong>グルガオンで当社が運営している住居は、Conscient Hines Elevate（Sector 58）、Green Meadows と Sushant Lok Block A（Sector 27）、そして5BHKヴィラ <a href=\"/blog/catarina-5bhk-villa-gurgaon-ja\">Catarina</a>（スシャント・ロク3）です。この記事で紹介しているエリアを含むその他の地域では、ご依頼に応じて家具付きの住居を探し、賃借し、ご用意します（常設の物件はありません）。"},
       {
         "type": "paragraph",
         "text": "デリー首都圏（Delhi NCR）の経済の中心都市グルガオン（Gurugram）には、自動車、電機、IT、金融など多くの日系企業が集積しています。長長期の出張や赴任における住宅選びでは、日本同様の安心感と快適性が求められます。<b><a href='/residences'>Residences by Sandane Homes</a></b> および <b><a href='/the-glam'>The Glam by Sandane Homes</a></b> は、<b>グルガオン 日本人 宿泊</b>・法人向けサービスアパートメントとして、完璧な住環境を提供いたします。"
@@ -16238,7 +16268,7 @@ export const blogPosts = [
     "category": "Expat Housing",
     "date": "August 13, 2026",
     "readTime": "7분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/aesthetic-13.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -16475,7 +16505,7 @@ export const blogPosts = [
     "category": "Expat Housing",
     "date": "August 12, 2026",
     "readTime": "7분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/aesthetic-22.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -16546,7 +16576,7 @@ export const blogPosts = [
     "category": "Expat Housing",
     "date": "August 11, 2026",
     "readTime": "7분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/aesthetic-25.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -17430,7 +17460,7 @@ export const blogPosts = [
     "category": "Boutique Stays",
     "date": "February 25, 2026",
     "readTime": "6분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/amaaltash-room.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -17489,7 +17519,7 @@ export const blogPosts = [
     "category": "Boutique Stays",
     "date": "February 24, 2026",
     "readTime": "6분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/amara-facade.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -17543,7 +17573,7 @@ export const blogPosts = [
     "category": "Boutique Stays",
     "date": "February 23, 2026",
     "readTime": "6분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/amara-suite-1.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -20518,7 +20548,7 @@ export const blogPosts = [
     "slug": "residences-by-sandane-homes-korean-expat-housing-greater-noida",
     "title": "Residences by Sandane Homes: 인도 노이다 주재원 전용 고급 서비스 아파트",
     "metaTitle": "인도 노이다 한국인 주재원 고급 아파트 | Residences by Sandane Homes",
-    "metaDescription": "인도 그레이터 노이다 Ansal Golf Links-1에 위치한 Residences by Sandane Homes. 24시간 철저한 보안, 초고속 300Mbps WiFi, 한국어 지원 및 24시간 이내 FRRO 거주지 증명 발급.",
+    "metaDescription": "인도 그레이터 노이다 Ansal Golf Links-1에 위치한 Residences by Sandane Homes. 24시간 철저한 보안, 초고속 300Mbps WiFi, 카카오톡 상담 및 24시간 이내 FRRO 거주지 증명 발급.",
     "subtitle": "삼성, LG, 현대 신공장 및 수라주푸르 공단 접근성이 뛰어난 최고급 주재원 및 가족 전용 레지던스.",
     "category": "Expat Housing",
     "date": "November 19, 2026",
@@ -20527,7 +20557,7 @@ export const blogPosts = [
     "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/glam-room-3.jpg",
     "coverGradient": "linear-gradient(135deg, #1a1a2e 0%, #1A3C34 50%, #C5A572 100%)",
-    "excerpt": "인도 그레이터 노이다 Ansal Golf Links-1에 위치한 Residences by Sandane Homes. 24시간 철저한 보안, 초고속 300Mbps WiFi, 한국어 지원 및 24시간 이내 FRRO 거주지 증명 발급.",
+    "excerpt": "인도 그레이터 노이다 Ansal Golf Links-1에 위치한 Residences by Sandane Homes. 24시간 철저한 보안, 초고속 300Mbps WiFi, 카카오톡 상담 및 24시간 이내 FRRO 거주지 증명 발급.",
     "content": [
       {
         "type": "paragraph",
@@ -28684,7 +28714,7 @@ export const blogPosts = [
     "category": "Expat Housing",
     "date": "August 18, 2026",
     "readTime": "8분",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/aesthetic-1.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "ko",
@@ -28864,7 +28894,7 @@ export const blogPosts = [
     "category": "Expat Housing",
     "date": "August 18, 2026",
     "readTime": "9 min read",
-    "author": "Sandane Homes Korean Desk",
+    "author": "Sandane Homes Team",
     "coverImage": "/blog/covers/aesthetic-3.jpg",
     "coverGradient": "linear-gradient(135deg, #1A3C34 0%, #112823 50%, #C5A572 100%)",
     "lang": "en",

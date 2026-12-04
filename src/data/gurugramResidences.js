@@ -115,7 +115,7 @@ export const gurugramHubFaqs = [
   },
   {
     q: 'What is the minimum stay?',
-    a: '30 days (1 month). Stays run from there to multi-year corporate postings, and can be extended as assignments change.',
+    a: '30 days (1 month) for the apartments and floors. Stays run from there to multi-year corporate postings, and can be extended as assignments change. Catarina, our 5 BHK villa in Sushant Lok 3, can also be booked for a single day or night, for staycations, parties, shoots and small functions.',
   },
 ];
 

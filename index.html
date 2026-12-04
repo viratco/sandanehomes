@@ -66,7 +66,6 @@
   <title>Sandane Homes | Luxury Boutique Hotels & Stays in Greater Noida & NCR</title>
   
   <meta name="description" content="Discover luxury boutique hotels, designer suites, and corporate stays by Sandane Homes in Greater Noida and Delhi NCR. World-class hospitality and comfort." />
-  <meta name="keywords" content="Sandane Homes, boutique hotels Greater Noida, luxury stays Greater Noida, corporate housing Noida, expat accommodation Gurgaon, Amara, Pine Tales, CoCo House, The Glam, Catarina" />
   <meta name="robots" content="index, follow" />
   
   <!-- Open Graph / Facebook -->
@@ -86,9 +85,10 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=Prata&family=My+Soul&display=swap"
-    rel="stylesheet">
+  <!-- Fonts load without blocking the first paint: text shows at once in a fallback font,
+       then swaps to these (display=swap). Only families the site uses (no Cormorant, Prata). -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=My+Soul&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400&family=My+Soul&display=swap"></noscript>
   
   <style type="text/css">
     /* AGGRESSIVE GOOGLE TRANSLATE BANNER REMOVAL */
@@ -135,7 +135,15 @@
       }, 'google_translate_element');
     }
   </script>
-  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  <!-- Google Translate (~110 KB) loads only for visitors who picked Korean or Japanese: the
+       KR/JP buttons in Header.jsx set the googtrans cookie and reload the page. -->
+  <script type="text/javascript">
+    if (/(^|;\s*)googtrans=\/en\/(ko|ja)/.test(document.cookie)) {
+      var gt = document.createElement('script');
+      gt.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+      document.body.appendChild(gt);
+    }
+  </script>
 </body>
 
 </html>

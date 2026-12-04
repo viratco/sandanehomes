@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { blogPosts } from './src/data/blogPosts.js';
 import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
-import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
+import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
@@ -908,6 +908,18 @@ const normalizeBlock = (route, b) => {
     const slug = route.slice(1);
     const locality = b.address?.addressLocality || 'Gurugram';
     const region = b.address?.addressRegion || (locality === 'Gurugram' ? 'Haryana' : 'Uttar Pradesh');
+    // Catarina's page is about the villa described by its House block: point to it by @id.
+    if (slug === CATARINA_SLUG) {
+      return {
+        '@context': 'https://schema.org',
+        '@type': 'WebPage',
+        url: b.url || `${BASE_URL}${route}`,
+        name: b.name,
+        description: b.description,
+        about: { '@id': `${BASE_URL}${CATARINA_PATH}#villa` },
+        provider: RESIDENCES_REF,
+      };
+    }
     if (BUILDING_PLACE_NAMES[slug]) {
       return {
         '@context': 'https://schema.org',
@@ -1468,5 +1480,27 @@ if (fs.existsSync(path.dirname(publicResidencesSitemapPath))) {
   fs.writeFileSync(publicResidencesSitemapPath, finalResidencesSitemapXml, 'utf8');
 }
 
-console.log(`Generated high-priority sitemap.xml and dedicated sitemap-residences.xml!`);
+// ── Dedicated sitemap for Catarina by Sandane Homes (the villa, its booking pages and guides) ──
+// Written to dist only (regenerated with today's date on every deploy) and listed in robots.txt.
+function buildCatarinaSitemapXml() {
+  const today = new Date().toISOString().split('T')[0];
+  const img = (src) => `    <image:image>\n      <image:loc>${BASE_URL}${src}</image:loc>\n    </image:image>\n`;
+  const url = (loc, priority, freq, images = []) =>
+    `  <url>\n    <loc>${BASE_URL}${loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${priority}</priority>\n${images.map(img).join('')}  </url>\n`;
+  let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
+  // The villa page: day, night and monthly bookings, every photo.
+  xml += url(CATARINA_PATH, '1.0', 'daily', CATARINA_PHOTOS.map((p) => p.src));
+  // Booking pages: parties, staycations (per night), events and shoots.
+  catarinaPages.forEach((page) => { xml += url(page.path, '0.95', 'weekly', page.photos.map((k) => catarinaPhoto(k).src)); });
+  // Guides about booking Catarina (English, Japanese, Korean).
+  const guideSlugs = new Set([...CATARINA_GUIDES.map(([slug]) => slug), ...catarinaPages.flatMap((p) => (p.guides || []).map(([slug]) => slug))]);
+  blogPosts.filter((post) => guideSlugs.has(post.slug) && !post.noindex).forEach((post) => {
+    xml += url(`/blog/${post.slug}`, '0.8', 'weekly', post.coverImage && !post.coverImage.startsWith('http') ? [post.coverImage] : []);
+  });
+  return xml + `</urlset>\n`;
+}
+const catarinaSitemapXml = buildCatarinaSitemapXml();
+fs.writeFileSync(path.join(distPath, 'sitemap-catarina.xml'), catarinaSitemapXml, 'utf8');
+
+console.log(`Generated high-priority sitemap.xml, sitemap-residences.xml and sitemap-catarina.xml!`);
 console.log('Post-build SEO generation complete!');

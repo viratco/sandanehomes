@@ -117,7 +117,7 @@ export const residenceSearchPages = [
     faqs: [
       { q: 'Do you rent only to companies, or also to individuals?', a: 'Both. Most of our guests are placed by their company, but individuals and families can rent directly too.' },
       { q: 'Is the whole house mine, or is it shared?', a: 'The whole home is yours. Each residence is let to one family or one company team, never by the room.' },
-      { q: 'What is the minimum rental period?', a: 'One month (30 days). Stays can run for as long as you need, including multi-year postings.' },
+      { q: 'What is the minimum rental period?', a: 'One month (30 days) for the floors and apartments, and stays can run for as long as you need, including multi-year postings. Catarina, our 5 BHK villa in Sushant Lok 3, can also be booked for a single day or night, for staycations, parties, shoots and small functions.' },
       { q: 'Do you charge brokerage?', a: 'No. You deal with us directly and there are no broker fees.' },
       { q: 'Do you have a villa for rent in Gurgaon?', a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking, booked by the night or by the month.' },
       { q: 'How big are the houses?', a: 'Catarina is a 5 BHK villa of 6,000 sq ft, Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block A a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
@@ -523,7 +523,7 @@ export const residenceSearchPages = [
     city: 'ncr',
     about: true, // adds an Organization entry with contact details to the JSON-LD
     metaTitle: 'Residences by Sandane Homes: Facts, Locations & How It Works | Long Stay Homes in Gurgaon & Greater Noida',
-    metaDescription: 'Quick facts about Residences by Sandane Homes: entire furnished 3–4 BHK homes in Gurgaon (Sector 27, Sector 58) and Greater Noida, leased by the month to companies and expats. Minimum stay, what is included, billing and how to contact us.',
+    metaDescription: 'Quick facts about Residences by Sandane Homes: entire furnished 3–4 BHK homes in Gurgaon (Sector 27, Sector 58), the 5 BHK Catarina villa in Sushant Lok 3, and Greater Noida, leased by the month to companies and expats. Minimum stay, what is included, billing and how to contact us.',
     eyebrow: 'Quick facts',
     h1: 'Residences by Sandane Homes: Quick Facts',
     lead: 'Short, plain answers to what people most often ask about us: what we are, where our homes are, what is included and how to book.',
@@ -538,18 +538,18 @@ export const residenceSearchPages = [
       {
         heading: 'Where are the homes?',
         paragraphs: [
-          'In Gurugram (Gurgaon): Green Meadows and Sushant Lok Block A in Sector 27, and Conscient Hines Elevate in Sector 58 on Golf Course Extension Road. In Greater Noida: Jaypee Greens, Ansal Golf Links and Godrej Golf Link.',
+          'In Gurugram (Gurgaon): Green Meadows and Sushant Lok Block A in Sector 27, Conscient Hines Elevate in Sector 58 on Golf Course Extension Road, and Catarina, a 5 BHK villa in Sushant Lok 3 (Sector 57). In Greater Noida: Jaypee Greens, Ansal Golf Links and Godrej Golf Link. In other areas, we find and set up a home on request.',
         ],
       },
       {
         heading: 'How big are the homes?',
         paragraphs: [
-          'In Gurugram, 4 BHK independent floors of 2,230 sq ft and about 2,700 sq ft, and 3 BHK apartments of 2,095–2,595 sq ft. In Greater Noida, 3–4 BHK villas and apartments. Every home is let whole, never by the room.',
+          'In Gurugram, 4 BHK independent floors of 2,230 sq ft and about 2,700 sq ft, 3 BHK apartments of 2,095–2,595 sq ft, and the Catarina villa of about 6,000 sq ft with five ensuite bedrooms. In Greater Noida, 3–4 BHK villas and apartments. Every home is let whole, never by the room.',
         ],
       },
       {
         heading: 'What is the minimum stay?',
-        paragraphs: ['30 days. Stays run month by month up to multi-year corporate postings.'],
+        paragraphs: ['30 days for the apartments and floors, then month by month up to multi-year corporate postings. Catarina, our 5 BHK villa in Sushant Lok 3, can also be booked for a single day or night, for staycations, parties, shoots and small functions.'],
       },
       {
         heading: 'What is included?',

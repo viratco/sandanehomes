@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://www.sandanehomes.com/sitemap.xml
 Sitemap: https://www.sandanehomes.com/sitemap-residences.xml
+Sitemap: https://www.sandanehomes.com/sitemap-catarina.xml

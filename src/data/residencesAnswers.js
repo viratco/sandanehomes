@@ -24,7 +24,7 @@ export const RESIDENCES_FAQS = [
   },
   {
     q: 'What is the minimum stay?',
-    a: '30 days. Stays run from a month to multi-year postings.',
+    a: '30 days for the apartments and floors; stays run from a month to multi-year postings. Catarina, our 5 BHK villa in Sushant Lok 3, can also be booked for a single day or night, for staycations, parties, shoots and small functions.',
   },
   {
     q: 'What is included in the monthly amount?',

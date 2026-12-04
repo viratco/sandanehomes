@@ -5,6 +5,9 @@ import react from '@vitejs/plugin-react'
 export default defineConfig({
   plugins: [react()],
   build: {
-    target: 'es2015'
+    target: 'es2015',
+    // One stylesheet for the whole site: pages load as separate JS chunks (src/lazyPage.jsx),
+    // and a prerendered page must be fully styled before its chunk arrives.
+    cssCodeSplit: false,
   }
 })
