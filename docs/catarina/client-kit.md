@@ -4,7 +4,8 @@ Ready-to-paste copy for getting Catarina in front of clients outside the website
 All of it uses only confirmed facts: 5 BHK villa, 6,000 sq ft built-up on a 418 sq yd plot, Sushant Lok 3 (Sector 57),
 Gurugram, gated community near Golf Course Road, 5 ensuite bedrooms with walk-in closets,
 private lift, rooftop terrace and lawn, courtyard, stilt parking for 6 cars, servant quarters,
-furnished, 30-day minimum,
+furnished, home theatre, pets welcome, bookable by the night or by the month, parties / shoots /
+small ceremonies / offsites allowed,
 company lease with GST invoice, housekeeping, 300 Mbps Wi-Fi, 100% power backup.
 No prices, ratings or commute times (none are confirmed). Add them only once they are true.
 
@@ -33,21 +34,25 @@ The single biggest lever for "villa in Gurgaon" searches and Google Maps.
 - **Description (under 750 characters):**
 
   > Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3,
-  > Gurugram, with a private garden, private lift, open terrace and car parking. It is rented by
-  > the month, from 30 days to multi-year stays, to expat families, companies and individuals.
+  > Gurugram, with a private garden, private lift, open terrace and car parking. Book it by the
+  > night for staycations, parties, shoots and small ceremonies, or by the month for long stays.
+  > Home theatre; pets welcome.
   > The whole villa goes to one family or company. Housekeeping with linen changed twice a week,
   > 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance are included. Companies sign
   > the lease and receive one monthly GST invoice; employees pay no rent, deposit or brokerage.
   > Run by Residences by Sandane Homes. Message us on WhatsApp, LINE or KakaoTalk.
 
-- **Services to list:** Monthly villa rental · Corporate housing · Expat family housing ·
+- **Services to list:** Villa for parties · Staycations · Photo & pre-wedding shoots · Small
+  ceremonies · Corporate offsites · Monthly villa rental · Corporate housing · Expat family housing ·
   Long-stay furnished home · Company lease with GST invoice
 - **Photos:** upload all 7 (living room, dining, bar lounge, staircase, prayer room, terrace,
   plus the outside of the villa once you have it), then add the bedrooms and the garden in
   daylight. Profiles with many real photos get far more clicks.
 - **Questions & answers to post yourself:**
   - *Is the whole villa rented, or rooms?* The whole villa, to one family or company.
-  - *What is the minimum stay?* 30 days. Stays can run for years.
+  - *Can we book for one night?* Yes, by the night or by the month.
+  - *Are parties allowed?* Yes. Tell us the date and guest count; gated-community house rules apply.
+  - *Are pets allowed?* Yes.
   - *Can a company get a GST invoice?* Yes, one monthly GST invoice to the company.
   - *Is it furnished?* Yes, fully furnished with kitchenware, linen and Wi-Fi.
 - **First four posts (one a week):**
@@ -66,22 +71,24 @@ no price.
 
   > Entire furnished 5 BHK villa (6,000 sq ft) in Sushant Lok 3, Sector 57, Gurgaon. Private
   > garden, private lift, open terrace, car parking. Marble-floored living room, eight-seat dining
-  > room, bar lounge, prayer room. Monthly stays from 30 days; long leases welcome. Housekeeping,
+  > room, bar lounge, home theatre, prayer room. Book by the night or by the month. Pets welcome. Housekeeping,
   > 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included. Ideal for expat
   > families, senior executives and companies (GST invoice). Photos and details:
   > https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon?utm_source=listing&utm_medium=referral&utm_campaign=catarina
 
-## 3. Airbnb (monthly stays)
+## 3. Airbnb, Booking.com, StayVista, Spalba (nightly stays)
 
 - **Title:** Catarina: 5BHK villa with garden, lift & terrace, Gurgaon
-- Set the minimum stay to 28–30 nights so it matches the website.
+- List it under the same name, Catarina by Sandane Homes, so the listings also feed searches for
+  the brand. Allow one-night bookings; mention parties and shoots only where the platform allows them.
+- Use the website's pages for copy: /catarina/staycation-gurgaon and /catarina/party-villa-gurgaon.
 - Use the same description as above, without the website link (Airbnb removes links).
 
 ## 4. WhatsApp message to HR and admin contacts
 
 > Hi [name], we have just opened Catarina, an entire furnished 5 BHK villa in Sushant Lok 3,
 > Gurgaon, with a private garden, private lift and terrace. It suits senior executives and expat
-> families on postings. Monthly stays from 30 days, company lease with one GST invoice, and
+> families on postings. Book by the night or by the month, company lease with one GST invoice, and
 > housekeeping, Wi-Fi and power backup included. Photos:
 > https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon?utm_source=whatsapp&utm_medium=referral&utm_campaign=catarina
 > Happy to arrange a visit.
@@ -96,7 +103,7 @@ no price.
 > an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private
 > lift, open terrace and parking.
 >
-> - Monthly, from 30 days to multi-year postings
+> - By the night for offsites and visits, or by the month up to multi-year postings
 > - The company signs and gets one monthly GST invoice; the employee pays no rent, deposit or brokerage
 > - Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included
 >
@@ -122,7 +129,7 @@ no price.
 ## 7. Instagram
 
 - **Caption:** A whole house in Gurgaon: Catarina, our furnished 5 BHK villa in Sushant Lok 3.
-  Garden, private lift, terrace. Monthly stays for families and companies. Link in bio.
+  Garden, private lift, terrace, home theatre. Staycations, parties and long stays. Link in bio.
 - **Reel shot list (20–30 s):** gate and garden → living room and feature wall → dining table →
   bar lounge → staircase and chandelier → terrace at sunset.
 

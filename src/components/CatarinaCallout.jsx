@@ -7,8 +7,8 @@ import { CATARINA_PATH, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarina
 // more space than an apartment (area pages, expat pages). Confirmed facts only.
 const CatarinaCallout = ({
     eyebrow = 'Need more space? Our villa in Gurugram',
-    text = 'Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private lift, open terrace and parking. Booked by the month, from 30 days, by families and companies.',
-    photo = catarinaPhoto('terrace-garden'),
+    text = 'Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.',
+    photo = catarinaPhoto('rooftop-lawn'),
 }) => (
     <section style={{ backgroundColor: '#F7F4EF', padding: '70px 20px' }} aria-labelledby="catarina-callout-title">
         <div style={{ maxWidth: '1050px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '36px', alignItems: 'center' }}>

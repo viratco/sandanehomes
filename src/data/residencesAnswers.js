@@ -20,7 +20,7 @@ export const RESIDENCES_FAQS = [
   },
   {
     q: 'Do you have a villa for rent in Gurgaon?',
-    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), Gurugram, with a private garden, private lift, open terrace and car parking. It is rented by the month, from 30 days to multi-year stays, to families, companies and individuals.',
+    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), Gurugram, with a private garden, private lift, open terrace and car parking. It can be booked by the night for staycations and celebrations, or by the month for long stays, by families, companies and individuals.',
   },
   {
     q: 'What is the minimum stay?',

@@ -7,6 +7,8 @@ import SandaneHomes from './components/pages/SandaneHomes';
 import Amara from './components/pages/Amara';
 import Amaaltash from './components/pages/Amaaltash';
 import Catarina from './components/pages/Catarina';
+import CatarinaTopicPage from './components/pages/CatarinaTopicPage';
+import { catarinaPages } from './data/catarinaPages';
 import PineTales from './components/pages/PineTales';
 import Glam from './components/pages/Glam';
 import CocoHouse from './components/pages/CocoHouse';
@@ -107,6 +109,9 @@ function App() {
           <Route path="/green-meadows-sector-27-gurgaon" element={<LandingPage slug="green-meadows-sector-27-gurgaon" />} />
           <Route path="/sushant-lok-block-a-sector-27-gurgaon" element={<LandingPage slug="sushant-lok-block-a-sector-27-gurgaon" />} />
           <Route path="/catarina-villa-sushant-lok-3-gurgaon" element={<Catarina />} />
+          {catarinaPages.map((p) => (
+            <Route key={p.slug} path={p.path} element={<CatarinaTopicPage slug={p.slug} />} />
+          ))}
           <Route path="/dlf-phase-4-sector-27-gurgaon" element={<LandingPage slug="dlf-phase-4-sector-27-gurgaon" />} />
           <Route path="/green-avenue-sector-27-gurgaon" element={<LandingPage slug="green-avenue-sector-27-gurgaon" />} />
 

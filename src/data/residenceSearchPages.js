@@ -119,7 +119,7 @@ export const residenceSearchPages = [
       { q: 'Is the whole house mine, or is it shared?', a: 'The whole home is yours. Each residence is let to one family or one company team, never by the room.' },
       { q: 'What is the minimum rental period?', a: 'One month (30 days). Stays can run for as long as you need, including multi-year postings.' },
       { q: 'Do you charge brokerage?', a: 'No. You deal with us directly and there are no broker fees.' },
-      { q: 'Do you have a villa for rent in Gurgaon?', a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking, rented by the month from 30 days.' },
+      { q: 'Do you have a villa for rent in Gurgaon?', a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking, booked by the night or by the month.' },
       { q: 'How big are the houses?', a: 'Catarina is a 5 BHK villa of 6,000 sq ft, Green Meadows is a 4 BHK floor of 2,230 sq ft, Sushant Lok Block A a 4 BHK floor of about 2,700 sq ft (300 sq yd plot), and Elevate 3 BHK apartments of 2,095–2,595 sq ft.' },
     ],
     homes: ['catarina-villa-sushant-lok-3-gurgaon', 'green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],

@@ -1990,8 +1990,8 @@ export const landingPages = [
     },
     {
         "slug": "catarina-villa-sushant-lok-3-gurgaon",
-        "metaTitle": "5 BHK Furnished Villa for Rent in Gurgaon | Catarina, Sushant Lok 3",
-        "metaDescription": "Catarina: a newly built 6,000 sq ft, 5 BHK furnished villa for rent in Sushant Lok 3, Gurgaon. Five ensuite bedrooms, private lift, rooftop terrace and 6-car parking.",
+        "metaTitle": "Catarina by Sandane Homes | Luxury 5 BHK Villa in Gurgaon",
+        "metaDescription": "Book Catarina, a private 6,000 sq ft 5 BHK luxury villa in Sushant Lok 3, Gurgaon, by the night or month, for staycations, parties and long stays. Pets welcome.",
         "ogImage": "/images/catarina/catarina-villa-gurgaon-living-foyer.webp",
         "canonical": "https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon",
         "h1": "Catarina by Sandane Homes, Sushant Lok 3, Gurgaon",
@@ -2040,51 +2040,59 @@ export const landingPages = [
         "faqs": [
             {
                 "question": "Where is Catarina by Sandane Homes?",
-                "answer": "Catarina is a villa in Sushant Lok 3 (Sector 57), Gurugram (Gurgaon). It is run by Residences by Sandane Homes."
+                "answer": "Catarina is a villa in Sushant Lok 3 (Sector 57), Gurugram (Gurgaon), in a gated community near Golf Course Road, well connected to DLF Cyber City and CyberHub. It is run by Residences by Sandane Homes."
             },
             {
                 "question": "How big is Catarina, and how many bedrooms does it have?",
-                "answer": "Catarina is an entire 5 BHK villa of 6,000 sq ft (built-up, on a 418 sq yd plot), with a private garden, a private lift, an open terrace and car parking."
+                "answer": "Catarina is a newly built 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot), with five ensuite bedrooms, a private lift, a rooftop terrace with a lawn, a landscaped courtyard and stilt parking for six cars."
+            },
+            {
+                "question": "Can I book Catarina for one night?",
+                "answer": "Yes. Catarina can be booked by the night for staycations, parties and events, or by the month for long stays up to multi-year postings."
+            },
+            {
+                "question": "Are parties and events allowed at Catarina?",
+                "answer": "Yes. Parties and celebrations, photo and pre-wedding shoots, small ceremonies such as a roka or mehendi, and corporate offsites are allowed. Tell us the date and the number of guests; Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
             },
             {
                 "question": "Is Catarina furnished?",
-                "answer": "Yes. The villa is fully furnished, with a kitchen and kitchenware, and is ready to move into. Housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance are included in the monthly amount."
+                "answer": "Yes. The villa is fully furnished, with a modular island kitchen and kitchenware, and is ready to move into. Housekeeping, linen, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance are included in the price."
             },
             {
-                "question": "Is Catarina in a gated community?",
-                "answer": "Yes. Catarina is an independent villa in a gated community in Sushant Lok 3, near Golf Course Road, with restricted access at night."
+                "question": "Does Catarina have a home theatre?",
+                "answer": "Yes. Catarina has a home theatre, as well as a bar lounge and a rooftop terrace with a lawn."
+            },
+            {
+                "question": "Is Catarina pet-friendly?",
+                "answer": "Yes. Pets are welcome at Catarina."
+            },
+            {
+                "question": "Who can stay at Catarina?",
+                "answer": "Families, groups of friends, companies and individuals, for one night or for many months. The whole villa goes to one guest or company; it is never shared."
+            },
+            {
+                "question": "Can a company lease Catarina for an employee?",
+                "answer": "Yes. For long stays the company signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Companies booking offsites also receive a GST invoice."
             },
             {
                 "question": "Is there parking and staff accommodation?",
                 "answer": "Yes. The villa has covered stilt parking for six cars and dedicated servant quarters."
             },
             {
-                "question": "Who can stay at Catarina?",
-                "answer": "Expat families, companies housing their employees, and individuals on long stays. The whole villa is booked by one guest or company; it is not shared."
-            },
-            {
-                "question": "What is the minimum stay?",
-                "answer": "30 days. Stays run from a month to multi-year postings and can be extended."
-            },
-            {
-                "question": "Can a company lease Catarina for an employee?",
-                "answer": "Yes. The company signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage."
-            },
-            {
-                "question": "Is Catarina suitable for families with children or older parents?",
-                "answer": "Catarina has five bedrooms, a private garden and an open terrace for children to play at home, and a private lift that makes every floor easy to reach for older family members."
+                "question": "Is Catarina in a gated community?",
+                "answer": "Yes. Catarina is an independent villa in a gated community in Sushant Lok 3, near Golf Course Road, with restricted access at night."
             },
             {
                 "question": "Can Japanese and Korean residents contact you in their own apps?",
                 "answer": "Yes. Residents can reach us on LINE, KakaoTalk or WhatsApp."
             },
             {
-                "question": "Do you publish the price?",
-                "answer": "No. The monthly amount depends on the dates and the services you choose. Message us with your dates and we will send a quote."
+                "question": "How much does it cost to book Catarina?",
+                "answer": "We do not publish prices. The rate depends on the dates, the number of guests and the occasion. WhatsApp +91 88262 69690 for a quote."
             },
             {
                 "question": "How do I book or visit Catarina?",
-                "answer": "WhatsApp +91 88262 69690 or email residences@sandanehomes.com with your dates and who is moving. We will confirm availability, send a quote and arrange a visit."
+                "answer": "WhatsApp +91 88262 69690 or email residences@sandanehomes.com with your dates and how many people are coming. We will confirm availability, send a quote and arrange a visit."
             }
         ],
         "related": [

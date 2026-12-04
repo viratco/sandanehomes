@@ -6,7 +6,8 @@
 // villa, about 6,000 sq ft built-up on a 418 sq yd plot, in a gated community in Sushant Lok 3
 // (Sector 57), Gurugram, near Golf Course Road; 5 ensuite bedrooms with walk-in closets, private
 // lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for 6 cars, servant
-// quarters, private temple, modular island kitchen; for expats, companies and individuals. Standard Residences terms apply (30-day minimum, GST invoice, housekeeping,
+// quarters, private temple, modular island kitchen; for expats, companies and individuals. Bookable by the night or by the month (owner, 4 Dec 2026); parties, shoots, small
+// ceremonies and offsites allowed; home theatre; pets allowed. Residences services apply (GST invoice, housekeeping,
 // 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance). Not confirmed, so not stated:
 // commute times, prices, ratings.
 
@@ -29,7 +30,7 @@ export const CATARINA_PHOTOS = [
   { key: 'staircase', src: `${IMG}staircase.webp`, title: 'Staircase', desc: 'A double-height stairwell with a curved glass balustrade and a cascading chandelier.' },
   { key: 'prayer-room', src: `${IMG}prayer-room.webp`, title: 'Private Temple', desc: 'A dedicated prayer room with a backlit carved panel.' },
   { key: 'courtyard', src: `${IMG}courtyard.webp`, title: 'Courtyard', desc: 'A landscaped private courtyard with a lawn.' },
-  { key: 'terrace-garden', src: `${IMG}terrace-garden.webp`, title: 'Rooftop Terrace', desc: 'A rooftop terrace with a lawn and seating under a pergola.' },
+  { key: 'rooftop-lawn', src: `${IMG}rooftop-lawn.webp`, title: 'Rooftop Lawn', desc: 'A rooftop lawn with garden seating, potted plants and a pergola-covered sitting area.' },
   { key: 'stilt-parking', src: `${IMG}stilt-parking.webp`, title: 'Stilt Parking', desc: 'Covered stilt parking for six cars.' },
 ];
 export const CATARINA_HERO = CATARINA_PHOTOS[0].src;
@@ -67,6 +68,8 @@ const AMENITIES = [
   'Servant quarters',
   'Private temple',
   'Modular island kitchen',
+  'Home theatre',
+  'Pets allowed',
   'Fully furnished with kitchenware',
   'Housekeeping, linen changed twice a week',
   '300 Mbps Wi-Fi',
@@ -82,13 +85,13 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   '@id': `${baseUrl}${CATARINA_PATH}#villa`,
   name: 'Catarina by Sandane Homes',
   alternateName: 'Catarina Villa, Sushant Lok 3, Gurgaon',
-  description: 'A newly built, entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) for rent by the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Run by Residences by Sandane Homes for expat families, companies and individuals, from 30 days to multi-year stays.',
+  description: 'A newly built, entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the night or by the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
   url: `${baseUrl}${CATARINA_PATH}`,
   image: CATARINA_PHOTOS.map((p) => `${baseUrl}${p.src}`),
   accommodationCategory: 'Villa',
   numberOfBedrooms: 5,
   floorSize: { '@type': 'QuantitativeValue', value: 6000, unitCode: 'FTK', unitText: 'sq ft' },
-  leaseLength: { '@type': 'QuantitativeValue', minValue: 1, unitCode: 'MON' },
+  petsAllowed: true,
   amenityFeature: AMENITIES.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
   numberOfBathroomsTotal: 5,
   containedInPlace: { '@type': 'Place', name: 'Sushant Lok 3, Sector 57, Gurugram (gated community near Golf Course Road)' },

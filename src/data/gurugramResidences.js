@@ -79,9 +79,10 @@ export const gurugramResidences = [
     size: '6,000 sq.ft. built-up (418 sq.yd. plot)',
     sqft: [6000, 6000],
     bedrooms: 5,
+    nightly: true, // bookable by the night as well as by the month
     metro: null,
     cyberCity: null,
-    bestFor: 'Expat families, senior executives and companies who want a whole house with a garden and a private lift',
+    bestFor: 'Families, staycations and celebrations, and executives on long stays who want a whole house',
     highlights: [
       'Newly built, 6,000 sq ft, 5 ensuite bedrooms',
       'Private lift, rooftop terrace and landscaped courtyard',
@@ -110,7 +111,7 @@ export const gurugramHubFaqs = [
   },
   {
     q: 'Do you have a villa for rent in Gurgaon?',
-    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), with a private garden, private lift, open terrace and car parking, rented by the month from 30 days.',
+    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), with a private garden, private lift, open terrace and car parking, booked by the night or by the month.',
   },
   {
     q: 'What is the minimum stay?',
@@ -159,7 +160,7 @@ export const gurugramResidenceSchema = (r, baseUrl = 'https://www.sandanehomes.c
       : { '@type': 'QuantitativeValue', minValue: r.sqft[0], maxValue: r.sqft[1], unitCode: 'FTK' },
   }),
   // Minimum stay is one month (see gurugramHubFaqs). unitCode MON = month.
-  leaseLength: { '@type': 'QuantitativeValue', minValue: 1, unitCode: 'MON' },
+  ...(!r.nightly && { leaseLength: { '@type': 'QuantitativeValue', minValue: 1, unitCode: 'MON' } }),
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Gurugram',

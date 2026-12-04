@@ -4,7 +4,8 @@ import { fileURLToPath } from 'url';
 import { blogPosts } from './src/data/blogPosts.js';
 import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
-import { CATARINA_SLUG, CATARINA_PHOTOS, catarinaHouseSchema } from './src/data/catarina.js';
+import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
+import { catarinaPages } from './src/data/catarinaPages.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
 import { PROPERTY_REDIRECTS, getBlogRedirect } from './src/data/blogRedirects.js';
@@ -701,6 +702,42 @@ landingPages.forEach((page) => {
   };
 });
 
+// ── Catarina keyword pages: parties, staycations, events & shoots (src/data/catarinaPages.js) ──
+catarinaPages.forEach((page) => {
+  const url = `${BASE_URL}${page.path}`;
+  SEO_MAP[page.path] = {
+    title: page.metaTitle,
+    description: page.metaDescription,
+    ogImage: `${BASE_URL}${catarinaPhoto(page.heroPhoto).src}`,
+    schemas: [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        url,
+        name: page.metaTitle,
+        description: page.metaDescription,
+        about: { "@id": `${BASE_URL}${CATARINA_PATH}#villa` },
+        primaryImageOfPage: `${BASE_URL}${catarinaPhoto(page.heroPhoto).src}`,
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.question, acceptedAnswer: { "@type": "Answer", text: f.answer } })),
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: `${BASE_URL}/` },
+          { "@type": "ListItem", position: 2, name: "Gurgaon", item: `${BASE_URL}${GURUGRAM_HUB_PATH}` },
+          { "@type": "ListItem", position: 3, name: "Catarina by Sandane Homes", item: `${BASE_URL}${CATARINA_PATH}` },
+          { "@type": "ListItem", position: 4, name: page.breadcrumb, item: url },
+        ],
+      },
+    ],
+  };
+});
+
 // ── Residences pages for common searches (src/data/residenceSearchPages.js) ──
 residenceSearchPages.forEach((page) => {
   SEO_MAP[`/${page.slug}`] = {
@@ -1244,6 +1281,11 @@ const sitemapImages = (slug) => (slug === CATARINA_SLUG
   ? CATARINA_PHOTOS.map((p) => `    <image:image>\n      <image:loc>${BASE_URL}${p.src}</image:loc>\n    </image:image>\n`).join('')
   : '');
 
+const catarinaPagesXml = (currentDate) => catarinaPages.map((page) =>
+  `  <url>\n    <loc>${BASE_URL}${page.path}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n`
+  + page.photos.map((k) => `    <image:image>\n      <image:loc>${BASE_URL}${catarinaPhoto(k).src}</image:loc>\n    </image:image>\n`).join('')
+  + `  </url>\n`).join('');
+
 function buildSitemapXml() {
   const currentDate = new Date().toISOString().split('T')[0];
 
@@ -1263,6 +1305,9 @@ function buildSitemapXml() {
       xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n${sitemapImages(page.slug)}  </url>\n`;
     }
   });
+
+  // 2a. Catarina keyword pages (parties, staycations, events & shoots)
+  xml += catarinaPagesXml(currentDate);
 
   // 2b. Residences pages for common searches
   indexedResidenceSearchPages.forEach((page) => {
@@ -1368,6 +1413,9 @@ function buildResidencesSitemapXml() {
       xml += `  <url>\n    <loc>${BASE_URL}/${page.slug}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.95</priority>\n${sitemapImages(page.slug)}  </url>\n`;
     }
   });
+
+  // Catarina keyword pages
+  xml += catarinaPagesXml(currentDate);
 
   // Residences pages for common searches
   indexedResidenceSearchPages.forEach((page) => {

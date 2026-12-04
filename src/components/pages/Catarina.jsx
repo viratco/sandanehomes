@@ -10,7 +10,7 @@ import {
     CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
-import { FaParking, FaWifi, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFileInvoice } from 'react-icons/fa';
+import { FaParking, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFilm, FaPaw, FaArrowRight } from 'react-icons/fa';
 import { MdElevator } from 'react-icons/md';
 
 // Catarina by Sandane Homes: a 5 BHK villa in Sushant Lok 3, Gurugram, run by Residences by
@@ -51,8 +51,10 @@ const CATARINA_FACTS = [
     ['Staff', 'Servant quarters'],
     ['Furnishing', 'Fully furnished, with kitchenware and linen'],
     ['Included', 'Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance'],
-    ['Minimum stay', '30 days; multi-year stays welcome'],
-    ['Billing', 'One monthly GST invoice for companies'],
+    ['Bookings', 'By the night (staycations, parties, events) or by the month (long stays)'],
+    ['Entertainment', 'Home theatre and bar lounge'],
+    ['Pets', 'Welcome'],
+    ['Billing', 'GST invoice for companies'],
 ];
 
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
@@ -64,13 +66,13 @@ const Catarina = () => {
     const services = [
         { icon: MdElevator, desc: 'A private lift inside the villa, to every floor.' },
         { icon: FaLeaf, desc: 'A rooftop terrace with lawn and pergola, and a landscaped courtyard.' },
+        { icon: FaFilm, desc: 'A home theatre for movie nights.' },
+        { icon: FaPaw, desc: 'A pet-friendly villa: pets are welcome.' },
         { icon: FaParking, desc: 'Covered stilt parking for six cars.' },
         { icon: FaUtensils, desc: 'Furnished throughout, with a modular island kitchen and kitchenware.' },
-        { icon: FaBroom, desc: 'Housekeeping, with linen changed twice a week.' },
-        { icon: FaWifi, desc: '300 Mbps Wi-Fi throughout the house.' },
+        { icon: FaBroom, desc: 'Housekeeping and linen, with 300 Mbps Wi-Fi throughout.' },
         { icon: FaBolt, desc: '100% power backup, with utilities and maintenance included.' },
-        { icon: FaFileInvoice, desc: 'One monthly GST invoice when a company books.' },
-    ];
+            ];
 
     return (
         <div className="sandane-homes-page">
@@ -89,7 +91,7 @@ const Catarina = () => {
                     {/* Lifted so the keyword line above the name doesn't push it into the stats card. */}
                     <h1 className="sandane-hero-title" style={{ marginTop: '-48px' }}>
                         <span style={{ display: 'block', fontFamily: "'Montserrat', sans-serif", fontSize: '12px', letterSpacing: '1.5px', lineHeight: 1.6, textTransform: 'uppercase', color: '#8B7355', fontWeight: 600, marginBottom: '12px' }}>
-                            5 BHK Villa for Rent · Sushant Lok 3, Gurgaon
+                            Luxury 5 BHK Villa in Gurgaon · Book by the Night or Month
                         </span>
                         Catarina<br />
                         <span style={{ fontSize: '32px', fontWeight: '400' }}>by Sandane Homes</span>
@@ -152,10 +154,10 @@ const Catarina = () => {
                         Inside are five ensuite bedrooms with walk-in closets and spa-style bathrooms, a marble lobby with a double-height curved staircase, a formal living room, an eight-seat dining room, a modular island kitchen, a bar lounge and a private temple. A private lift serves every floor. Outside there is a landscaped courtyard, a rooftop terrace with a lawn and pergola, covered stilt parking for six cars and servant quarters.
                     </p>
                     <p style={prose}>
-                        It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, CEOs and senior leaders who host at home, embassy and diplomatic staff, Japanese and Korean families on postings, and small company teams. The whole villa goes to one family or company, and is never shared. Sushant Lok 3 is well connected to Golf Course Road, DLF Cyber City and CyberHub, the Rapid Metro and Udyog Vihar.
+                        It suits households that need more room than an apartment gives: larger families, families with parents living with them or visiting, CEOs and senior leaders who host at home, embassy and diplomatic staff, Japanese and Korean families on postings, and small company teams. It is just as good for a staycation, a party, a photoshoot or a small family ceremony. The whole villa goes to one family, group or company, and is never shared. Sushant Lok 3 is well connected to Golf Course Road, DLF Cyber City and CyberHub, the Rapid Metro and Udyog Vihar.
                     </p>
                     <p style={prose}>
-                        Stays are by the month, from 30 days to multi-year postings, and can be extended. When a company books, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
+                        Book it by the night for a staycation, a party, a shoot or a small ceremony, or by the month for long stays up to multi-year postings. When a company books a long stay, it signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Families and individuals can also book in their own name. Housekeeping, linen, Wi-Fi, power backup, utilities and repairs are handled by our team. See all our <Link to={GURUGRAM_HUB_PATH} style={linkStyle}>homes in Gurugram</Link> and how <Link to="/long-stay-serviced-apartments-gurgaon" style={linkStyle}>long stays in Gurgaon</Link> work.
                     </p>
 
                     <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '24px', color: '#1A3C34', margin: '34px 0 14px' }}>Catarina at a glance</h3>
@@ -169,6 +171,24 @@ const Catarina = () => {
                             ))}
                         </tbody>
                     </table>
+                </div>
+            </div>
+
+            {/* Ways to book: links to the keyword pages */}
+            <div className="sandane-rooms-section" style={{ paddingTop: 0 }}>
+                <h4 className="section-subtitle">Book Catarina For</h4>
+                <div style={{ maxWidth: '1000px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', textAlign: 'left' }}>
+                    {[
+                        ['/catarina/party-villa-gurgaon', 'Parties', 'Birthdays, anniversaries, kitty parties, Christmas and New Year'],
+                        ['/catarina/staycation-gurgaon', 'Staycations', 'A night or a weekend away, with family, friends or pets'],
+                        ['/catarina/events-gurgaon', 'Events & shoots', 'Pre-wedding and photo shoots, roka, mehendi, offsites'],
+                        ['/blog/furnished-villa-monthly-rental-gurgaon', 'Long stays', 'By the month, for expat families and companies'],
+                    ].map(([to, title, text]) => (
+                        <Link key={to} to={to} style={{ display: 'block', padding: '22px 22px 20px', border: '1px solid #E6E1D7', borderRadius: '14px', textDecoration: 'none', backgroundColor: '#fff' }}>
+                            <span style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', fontFamily: 'Playfair Display, serif', fontSize: '21px', color: '#1A3C34' }}>{title} <FaArrowRight size={13} color="#8B7355" /></span>
+                            <span style={{ display: 'block', fontSize: '14px', color: '#666', lineHeight: 1.55, marginTop: '8px' }}>{text}</span>
+                        </Link>
+                    ))}
                 </div>
             </div>
 
