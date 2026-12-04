@@ -6,6 +6,7 @@ import SubpageNav from '../SubpageNav';
 import Footer from '../Footer';
 import './SandaneHomes.css';
 import { getCatarinaPage, catarinaPages } from '../../data/catarinaPages';
+import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
 import { CATARINA_PATH, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../../data/catarina';
 import {
     FaBirthdayCake, FaHeart, FaGlassCheers, FaCocktail, FaGift, FaTree, FaFilm, FaBed, FaHome, FaSun, FaUsers,
@@ -21,21 +22,11 @@ const ICONS = {
     FaPaw, FaLaptop, FaMoon, FaCamera, FaRing, FaPrayingHands, FaBriefcase, FaLeaf, FaUtensils, FaCar, FaBolt, FaWifi,
 };
 
-const trackLead = (method, topic) => {
-    if (typeof window === 'undefined') return;
-    if (typeof window.gtag === 'function') {
-        window.gtag('event', 'ads_conversion_Purchase_1', {});
-        window.gtag('event', 'generate_lead', { lead_type: 'guest', property: 'catarina', topic, method, page_path: window.location.pathname });
-    }
-    if (typeof window.clarity === 'function') window.clarity('event', `catarina_${topic}_${method}`);
-};
-
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
 
 const CatarinaTopicPage = ({ slug }) => {
     const page = getCatarinaPage(slug);
     const hero = catarinaPhoto(page.heroPhoto);
-    const whatsapp = 'https://wa.me/918826269690?text=' + encodeURIComponent(page.whatsapp);
     const others = catarinaPages.filter((p) => p.slug !== slug);
 
     return (
@@ -82,7 +73,7 @@ const CatarinaTopicPage = ({ slug }) => {
                 </div>
 
                 <div className="sandane-floating-buttons">
-                    <button className="btn-book" onClick={() => { trackLead('whatsapp', page.slug); window.open(whatsapp, '_blank'); }}>
+                    <button className="btn-book" onClick={() => document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' })}>
                         Book Now
                     </button>
                     <Link to={CATARINA_PATH} className="btn-contact" style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', textDecoration: 'none' }}>
@@ -90,6 +81,8 @@ const CatarinaTopicPage = ({ slug }) => {
                     </Link>
                 </div>
             </div>
+
+            <CatarinaBookingForm defaultPlan={page.formPlan} heading={page.formHeading} />
 
             {/* Intro */}
             <div className="sandane-rooms-section">

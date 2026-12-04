@@ -10,6 +10,7 @@ import {
     CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
+import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
 import { FaParking, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFilm, FaPaw, FaArrowRight } from 'react-icons/fa';
 import { MdElevator } from 'react-icons/md';
 
@@ -120,25 +121,17 @@ const Catarina = () => {
                 </div>
 
                 <div className="sandane-floating-buttons">
-                    <button className="btn-book" onClick={() => { trackCatarinaLead('whatsapp'); window.open(WHATSAPP, '_blank'); }}>
+                    {/* Book Now opens the Catarina booking form below; WhatsApp stays one tap away. */}
+                    <button className="btn-book" onClick={() => document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' })}>
                         Book Now
                     </button>
-                    <button
-                        className="btn-contact"
-                        onClick={() => {
-                            trackCatarinaLead('contact');
-                            const el = document.getElementById('footer-contact-section') || document.getElementById('contact-section');
-                            if (el) {
-                                el.scrollIntoView({ behavior: 'smooth' });
-                            } else {
-                                window.open(WHATSAPP, '_blank');
-                            }
-                        }}
-                    >
-                        Contact Us
+                    <button className="btn-contact" onClick={() => { trackCatarinaLead('whatsapp'); window.open(WHATSAPP, '_blank'); }}>
+                        WhatsApp Us
                     </button>
                 </div>
             </div>
+
+            <CatarinaBookingForm />
 
             {/* About */}
             <div className="sandane-rooms-section">

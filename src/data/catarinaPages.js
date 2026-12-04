@@ -16,6 +16,8 @@ export const catarinaPages = [
     metaTitle: 'Party Villa in Gurgaon | Catarina by Sandane Homes',
     metaDescription: 'Book Catarina, a private 5 BHK villa in Sushant Lok 3, Gurgaon, for birthdays, anniversaries, kitty parties, Christmas and New Year\'s Eve. Rooftop lawn, bar lounge, home theatre.',
     breadcrumb: 'Party villa',
+    formPlan: 'party',
+    formHeading: 'Check Availability for Your Party',
     guides: [
       ['birthday-bachelor-party-villa-gurgaon-friends', 'Planning a birthday, bachelor or bachelorette party'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
@@ -23,7 +25,6 @@ export const catarinaPages = [
     h1: { top: 'Catarina by Sandane Homes', main: 'Party Villa', sub: 'in Gurgaon' },
     stat: { number: '6,000', label: 'sq ft private villa' },
     heroPhoto: 'rooftop-lawn',
-    whatsapp: 'Hi, I would like to book Catarina (Sushant Lok 3, Gurgaon) for a party. Date: ... Number of guests: ... Occasion: ...',
     intro: {
       eyebrow: 'Parties & celebrations',
       title: 'A Private Party Place <br /> in Gurgaon',
@@ -70,6 +71,8 @@ export const catarinaPages = [
     metaTitle: 'Luxury Staycation Villa in Gurgaon | Catarina by Sandane Homes',
     metaDescription: 'A staycation or weekend getaway near Delhi: book Catarina, a private 5 BHK luxury villa in Sushant Lok 3, Gurgaon, by the night. Home theatre, rooftop lawn, pets welcome.',
     breadcrumb: 'Staycation',
+    formPlan: 'staycation',
+    formHeading: 'Check Availability for Your Staycation',
     guides: [
       ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
       ['couple-staycation-gurgaon-private-villa', 'A couple staycation: a whole villa for two'],
@@ -77,7 +80,6 @@ export const catarinaPages = [
     h1: { top: 'Catarina by Sandane Homes', main: 'Staycation Villa', sub: 'in Gurgaon' },
     stat: { number: '5', label: 'ensuite bedrooms' },
     heroPhoto: 'living-room',
-    whatsapp: 'Hi, I would like to book Catarina (Sushant Lok 3, Gurgaon) for a staycation. Dates: ... Number of guests: ...',
     intro: {
       eyebrow: 'Staycations & getaways',
       title: 'A Luxury Staycation <br /> in Gurgaon',
@@ -122,6 +124,8 @@ export const catarinaPages = [
     metaTitle: 'Villa for Shoots, Roka & Offsites in Gurgaon | Catarina',
     metaDescription: 'Catarina, a 6,000 sq ft villa in Sushant Lok 3, Gurgaon, for pre-wedding and photo shoots, roka, mehendi and small weddings, and corporate offsites. Tell us your date.',
     breadcrumb: 'Events & shoots',
+    formPlan: 'shoot',
+    formHeading: 'Check Availability for Your Event',
     guides: [
       ['pre-wedding-shoot-roka-content-shoot-villa-gurgaon', 'Pre-wedding shoots, roka and content shoots'],
       ['corporate-offsite-leadership-day-villa-gurgaon', 'Running a corporate offsite or leadership day'],
@@ -130,7 +134,6 @@ export const catarinaPages = [
     h1: { top: 'Catarina by Sandane Homes', main: 'Events & Shoots', sub: 'in Gurgaon' },
     stat: { number: '6,000', label: 'sq ft to work with' },
     heroPhoto: 'staircase',
-    whatsapp: 'Hi, I would like to book Catarina (Sushant Lok 3, Gurgaon) for an event or shoot. Type: ... Date: ... Number of people: ...',
     intro: {
       eyebrow: 'Events, ceremonies & shoots',
       title: 'A Villa for Shoots, <br /> Ceremonies & Offsites',
