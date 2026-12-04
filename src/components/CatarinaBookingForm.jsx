@@ -1,10 +1,13 @@
 import React, { useState } from 'react';
-import { FaWhatsapp, FaCheckCircle } from 'react-icons/fa';
+import { FaWhatsapp, FaCheckCircle, FaCheck } from 'react-icons/fa';
+import { catarinaPhoto, catarinaSized, catarinaPhotoAlt } from '../data/catarina';
 
 // Booking enquiry form for Catarina by Sandane Homes only (not the site-wide contact form), so every
 // Catarina enquiry arrives clearly labelled: the email subject starts with "CATARINA BOOKING" and
 // the details come as a table. Sent through FormSubmit to the same inbox as the other site forms.
 // Phone is required and email optional, to keep it quick to fill on a phone.
+// Design: a white card on the brand green, tap-to-choose buttons instead of dropdowns, and date
+// fields that stay empty until chosen (Safari otherwise shows today's date greyed out).
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 const WHATSAPP_NUMBER = '918826269690';
 
@@ -22,7 +25,7 @@ const BOOKING_FOR = [
     ['overnight', 'Overnight'],
     ['monthly', 'Monthly'],
 ];
-const GUESTS = ['1–5', '6–10', '11–20', '21–40', 'More than 40'];
+const GUESTS = ['1–5', '6–10', '11–20', '21–40', '40+'];
 const DEFAULT_FOR = { party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
 
 const label = (list, key) => (list.find(([k]) => k === key) || [])[1] || '';
@@ -38,16 +41,88 @@ const track = (plan) => {
     if (typeof window.clarity === 'function') window.clarity('event', 'catarina_form_submit');
 };
 
-const chip = (active) => ({
-    padding: '10px 14px', borderRadius: '999px', fontSize: '14px', cursor: 'pointer', lineHeight: 1.2,
-    border: `1px solid ${active ? '#C5A572' : 'rgba(255,255,255,0.28)'}`,
-    backgroundColor: active ? '#C5A572' : 'transparent', color: active ? '#1A3C34' : '#F3EEE4', fontWeight: active ? 600 : 500,
-});
-const input = {
-    width: '100%', padding: '13px 14px', borderRadius: '10px', border: '1px solid #DDD3C2', backgroundColor: '#FFFBF5',
-    fontSize: '16px', color: '#1E2B27', fontFamily: 'inherit', boxSizing: 'border-box',
+const CSS = `
+.cbf { background: linear-gradient(160deg, #1D4238 0%, #15322A 100%); padding: 96px 20px; margin-top: 90px; scroll-margin-top: 80px; }
+.cbf-grid { max-width: 1160px; margin: 0 auto; display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: center; }
+.cbf-eyebrow { font-size: 12px; letter-spacing: 3px; text-transform: uppercase; color: #C5A572; font-weight: 700; margin: 0 0 14px; }
+.cbf-title { font-family: 'Playfair Display', serif; font-size: clamp(34px, 4vw, 50px); font-weight: 400; color: #fff; margin: 0 0 18px; line-height: 1.12; }
+.cbf-lead { font-size: 17px; line-height: 1.75; color: #D5CCBB; margin: 0 0 26px; }
+.cbf-points { list-style: none; padding: 0; margin: 0 0 30px; display: grid; gap: 13px; }
+.cbf-points li { display: flex; gap: 12px; align-items: center; color: #F3EEE4; font-size: 16px; }
+.cbf-photo { border-radius: 20px; overflow: hidden; aspect-ratio: 16 / 10; box-shadow: 0 24px 50px rgba(0,0,0,.28); margin-bottom: 26px; }
+.cbf-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cbf-wa { display: inline-flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-size: 15px; border-bottom: 1px solid rgba(197,165,114,.7); padding-bottom: 4px; }
+.cbf-card { background: #FFFDF9; border-radius: 24px; padding: 38px 36px 34px; box-shadow: 0 30px 70px rgba(0,0,0,.32); }
+.cbf-card h3 { font-family: 'Playfair Display', serif; font-size: 28px; font-weight: 400; color: #1A3C34; margin: 0 0 4px; }
+.cbf-card .cbf-sub { font-size: 14px; color: #8A8172; margin: 0 0 26px; }
+.cbf-step { margin-bottom: 24px; }
+.cbf-step-label { display: flex; align-items: center; gap: 10px; font-size: 13px; letter-spacing: 1.5px; text-transform: uppercase; color: #4F473C; font-weight: 600; margin: 0 0 12px; }
+.cbf-num { width: 24px; height: 24px; border-radius: 50%; background: #1A3C34; color: #fff; font-size: 12px; display: inline-flex; align-items: center; justify-content: center; letter-spacing: 0; }
+.cbf-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.cbf-chip { display: inline-flex; align-items: center; gap: 7px; padding: 10px 16px; border-radius: 999px; border: 1px solid #E3DACB; background: #fff; color: #2B3A35; font-size: 14px; font-family: inherit; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
+.cbf-chip:hover { border-color: #C5A572; }
+.cbf-chip[aria-checked="true"] { background: #1A3C34; border-color: #1A3C34; color: #fff; }
+.cbf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cbf-field { display: block; position: relative; }
+.cbf-field span.cbf-small { display: block; font-size: 12px; color: #8A8172; margin: 0 0 6px; }
+.cbf-input { width: 100%; height: 50px; padding: 0 14px; border-radius: 12px; border: 1px solid #E3DACB; background: #fff; font-size: 16px; color: #1E2B27; font-family: inherit; box-sizing: border-box; -webkit-appearance: none; appearance: none; transition: border-color .15s, box-shadow .15s; }
+textarea.cbf-input { height: auto; padding: 12px 14px; resize: vertical; }
+.cbf-input:focus { outline: none; border-color: #C5A572; box-shadow: 0 0 0 4px rgba(197,165,114,.22); }
+.cbf-input::placeholder { color: #A89F90; }
+.cbf-date[data-empty="true"]:not(:focus) { color: transparent; }
+.cbf-date[data-empty="true"]:not(:focus)::-webkit-datetime-edit { color: transparent; }
+.cbf-date-ph { position: absolute; left: 15px; bottom: 15px; color: #A89F90; font-size: 16px; pointer-events: none; }
+.cbf-submit { width: 100%; height: 56px; border: none; border-radius: 12px; background: #1A3C34; color: #fff; font-size: 15px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; cursor: pointer; font-family: inherit; transition: background .15s, transform .15s; margin-top: 6px; }
+.cbf-submit:hover { background: #12302A; }
+.cbf-submit:disabled { cursor: wait; opacity: .8; }
+.cbf-note { font-size: 13px; color: #8A8172; text-align: center; margin: 12px 0 0; }
+.cbf-error { background: #FFF1EA; color: #8A3B1E; border-radius: 10px; padding: 11px 14px; font-size: 14px; margin: 0 0 14px; }
+.cbf-error a { color: #8A3B1E; font-weight: 600; }
+.cbf-done { text-align: center; padding: 30px 10px; }
+.cbf-done h3 { margin: 18px 0 10px; }
+.cbf-done p { color: #6B6357; font-size: 16px; line-height: 1.7; margin: 0 0 24px; }
+.cbf-done a { display: inline-flex; align-items: center; gap: 10px; background: #25D366; color: #fff; padding: 13px 24px; border-radius: 999px; text-decoration: none; font-weight: 600; }
+@media (max-width: 768px) {
+  .cbf { margin-top: 0; }
+}
+@media (max-width: 900px) {
+  .cbf { padding: 64px 16px; }
+  .cbf-grid { grid-template-columns: 1fr; gap: 36px; }
+  .cbf-photo { display: none; }
+  .cbf-card { padding: 28px 20px 26px; border-radius: 20px; }
+}
+@media (max-width: 420px) {
+  .cbf-row { grid-template-columns: 1fr; }
+}
+`;
+
+// A date field that stays visibly empty ("Choose a date") until a date is picked.
+const DateField = ({ value, onChange, min, placeholder, caption }) => {
+    const [focused, setFocused] = useState(false);
+    return (
+        <label className="cbf-field">
+            <span className="cbf-small">{caption}</span>
+            <input
+                type="date" className="cbf-input cbf-date" data-empty={!value}
+                min={min} value={value}
+                onChange={(e) => onChange(e.target.value)}
+                onFocus={(e) => { setFocused(true); if (e.target.showPicker) { try { e.target.showPicker(); } catch { /* not allowed */ } } }}
+                onBlur={() => setFocused(false)}
+            />
+            {!value && !focused && <span className="cbf-date-ph">{placeholder}</span>}
+        </label>
+    );
 };
-const fieldLabel = { display: 'block', fontSize: '12px', letterSpacing: '1.5px', textTransform: 'uppercase', color: '#D9CFBD', fontWeight: 600, margin: '0 0 8px' };
+
+const Chips = ({ options, value, onChange, labelText }) => (
+    <div role="radiogroup" aria-label={labelText} className="cbf-chips">
+        {options.map(([key, text]) => (
+            <button key={key} type="button" role="radio" aria-checked={value === key} className="cbf-chip" onClick={() => onChange(key)}>
+                {value === key && <FaCheck size={11} />}{text}
+            </button>
+        ))}
+    </div>
+);
 
 const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' }) => {
     const [plan, setPlan] = useState(defaultPlan);
@@ -62,6 +137,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
     const [honey, setHoney] = useState('');
     const [status, setStatus] = useState('idle'); // idle | sending | sent | error
     const [error, setError] = useState('');
+    const photo = catarinaPhoto('rooftop-lawn');
 
     const choosePlan = (key) => {
         setPlan(key);
@@ -69,7 +145,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
     };
 
     const summary = () => [
-        `Catarina booking enquiry`,
+        'Catarina booking enquiry',
         plan && `Planning: ${label(PLANS, plan)}`,
         bookingFor && `Booking for: ${label(BOOKING_FOR, bookingFor)}`,
         date && `Date: ${niceDate(date)}${endDate ? ` to ${niceDate(endDate)}` : ''}`,
@@ -123,104 +199,93 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
     };
 
     return (
-        <section id={CATARINA_FORM_ID} style={{ backgroundColor: '#1A3C34', padding: '80px 20px', scrollMarginTop: '80px' }} aria-labelledby="catarina-booking-title">
-            <div style={{ maxWidth: '1100px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '48px', alignItems: 'start' }}>
-                <div style={{ color: '#fff' }}>
-                    <p style={{ fontSize: '12px', letterSpacing: '3px', textTransform: 'uppercase', color: '#C5A572', fontWeight: 700, margin: '0 0 14px' }}>Catarina by Sandane Homes</p>
-                    <h2 id="catarina-booking-title" style={{ fontFamily: 'Playfair Display, serif', fontSize: 'clamp(32px, 4vw, 46px)', fontWeight: 400, margin: '0 0 18px', lineHeight: 1.15 }}>{heading}</h2>
-                    <p style={{ fontSize: '17px', lineHeight: 1.75, color: '#D9CFBD', margin: '0 0 24px' }}>
-                        Tell us what you are planning at Catarina, and we will call or WhatsApp you with availability and a quote.
-                    </p>
-                    <ul style={{ listStyle: 'none', padding: 0, margin: '0 0 30px', display: 'grid', gap: '12px', fontSize: '16px', color: '#F3EEE4' }}>
+        <section id={CATARINA_FORM_ID} className="cbf" aria-labelledby="catarina-booking-title">
+            <style>{CSS}</style>
+            <div className="cbf-grid">
+                <div>
+                    <p className="cbf-eyebrow">Catarina by Sandane Homes</p>
+                    <h2 id="catarina-booking-title" className="cbf-title">{heading}</h2>
+                    <p className="cbf-lead">Tell us what you are planning, and we will call or WhatsApp you with availability and a quote.</p>
+                    <ul className="cbf-points">
                         {['The whole 5 BHK villa, never shared', 'Book for the day, the night or the month', 'No payment needed to enquire'].map((t) => (
-                            <li key={t} style={{ display: 'flex', gap: '12px', alignItems: 'center' }}><FaCheckCircle color="#C5A572" /> {t}</li>
+                            <li key={t}><FaCheckCircle color="#C5A572" /> {t}</li>
                         ))}
                     </ul>
-                    <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer"
-                        style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', color: '#fff', textDecoration: 'none', fontSize: '15px', borderBottom: '1px solid #C5A572', paddingBottom: '4px' }}>
+                    <div className="cbf-photo">
+                        <img src={catarinaSized(photo, 800)} alt={catarinaPhotoAlt(photo)} loading="lazy" width="800" height="500" />
+                    </div>
+                    <a className="cbf-wa" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
                         <FaWhatsapp size={18} color="#25D366" /> Prefer WhatsApp? +91 88262 69690
                     </a>
                 </div>
 
-                <div style={{ backgroundColor: 'rgba(255,255,255,0.06)', border: '1px solid rgba(255,255,255,0.12)', borderRadius: '18px', padding: '30px 26px' }}>
+                <div className="cbf-card">
                     {status === 'sent' ? (
-                        <div style={{ color: '#fff', textAlign: 'center', padding: '30px 6px' }}>
-                            <FaCheckCircle size={44} color="#C5A572" />
-                            <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '28px', fontWeight: 400, margin: '18px 0 12px' }}>Thank you, we have your enquiry</h3>
-                            <p style={{ color: '#D9CFBD', fontSize: '16px', lineHeight: 1.7, margin: '0 0 24px' }}>
-                                Our team will call or WhatsApp you on {phone.trim()} with availability and a quote for Catarina.
-                            </p>
-                            <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer"
-                                style={{ display: 'inline-flex', alignItems: 'center', gap: '10px', backgroundColor: '#25D366', color: '#fff', padding: '13px 22px', borderRadius: '999px', textDecoration: 'none', fontWeight: 600 }}>
-                                <FaWhatsapp size={18} /> Want a faster reply? WhatsApp us
-                            </a>
+                        <div className="cbf-done">
+                            <FaCheckCircle size={46} color="#C5A572" />
+                            <h3>Thank you, we have your enquiry</h3>
+                            <p>Our team will call or WhatsApp you on {phone.trim()} with availability and a quote for Catarina.</p>
+                            <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><FaWhatsapp size={18} /> Want a faster reply? WhatsApp us</a>
                         </div>
                     ) : (
                         <form onSubmit={submit} noValidate>
-                            <div style={{ marginBottom: '22px' }}>
-                                <span style={fieldLabel}>What are you planning?</span>
-                                <div role="radiogroup" aria-label="What are you planning?" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                                    {PLANS.map(([key, text]) => (
-                                        <button key={key} type="button" role="radio" aria-checked={plan === key} onClick={() => choosePlan(key)} style={chip(plan === key)}>{text}</button>
-                                    ))}
+                            <h3>Plan your booking</h3>
+                            <p className="cbf-sub">Takes under a minute.</p>
+
+                            <div className="cbf-step">
+                                <p className="cbf-step-label"><span className="cbf-num">1</span>What are you planning?</p>
+                                <Chips options={PLANS} value={plan} onChange={choosePlan} labelText="What are you planning?" />
+                            </div>
+
+                            <div className="cbf-step">
+                                <p className="cbf-step-label"><span className="cbf-num">2</span>When?</p>
+                                <Chips options={BOOKING_FOR} value={bookingFor} onChange={setBookingFor} labelText="Booking for" />
+                                <div className="cbf-row" style={{ marginTop: '14px' }}>
+                                    <DateField caption={bookingFor === 'day' ? 'Date' : 'From'} placeholder="Choose a date" min={today()} value={date} onChange={setDate} />
+                                    {bookingFor === 'day'
+                                        ? <span />
+                                        : <DateField caption="To (optional)" placeholder="Choose a date" min={date || today()} value={endDate} onChange={setEndDate} />}
                                 </div>
                             </div>
-                            <div style={{ marginBottom: '22px' }}>
-                                <span style={fieldLabel}>Booking for</span>
-                                <div role="radiogroup" aria-label="Booking for" style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-                                    {BOOKING_FOR.map(([key, text]) => (
-                                        <button key={key} type="button" role="radio" aria-checked={bookingFor === key} onClick={() => setBookingFor(key)} style={chip(bookingFor === key)}>{text}</button>
-                                    ))}
-                                </div>
+
+                            <div className="cbf-step">
+                                <p className="cbf-step-label"><span className="cbf-num">3</span>How many guests?</p>
+                                <Chips options={GUESTS.map((g) => [g, g])} value={guests} onChange={setGuests} labelText="Number of guests" />
                             </div>
-                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))', gap: '14px', marginBottom: '16px' }}>
-                                <label>
-                                    <span style={fieldLabel}>{bookingFor === 'day' ? 'Date' : 'From'}</span>
-                                    <input type="date" min={today()} value={date} onChange={(e) => setDate(e.target.value)} style={input} />
-                                </label>
-                                {bookingFor !== 'day' && (
-                                    <label>
-                                        <span style={fieldLabel}>To (optional)</span>
-                                        <input type="date" min={date || today()} value={endDate} onChange={(e) => setEndDate(e.target.value)} style={input} />
+
+                            <div className="cbf-step">
+                                <p className="cbf-step-label"><span className="cbf-num">4</span>Your details</p>
+                                <div className="cbf-row" style={{ marginBottom: '12px' }}>
+                                    <label className="cbf-field">
+                                        <span className="cbf-small">Name *</span>
+                                        <input className="cbf-input" type="text" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} />
                                     </label>
-                                )}
-                                <label>
-                                    <span style={fieldLabel}>Guests</span>
-                                    <select value={guests} onChange={(e) => setGuests(e.target.value)} style={input}>
-                                        <option value="">Select</option>
-                                        {GUESTS.map((g) => <option key={g} value={g}>{g}</option>)}
-                                    </select>
+                                    <label className="cbf-field">
+                                        <span className="cbf-small">Phone / WhatsApp *</span>
+                                        <input className="cbf-input" type="tel" autoComplete="tel" inputMode="tel" placeholder="+91" value={phone} onChange={(e) => setPhone(e.target.value)} />
+                                    </label>
+                                </div>
+                                <label className="cbf-field" style={{ marginBottom: '12px' }}>
+                                    <span className="cbf-small">Email (optional)</span>
+                                    <input className="cbf-input" type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} />
+                                </label>
+                                <label className="cbf-field">
+                                    <span className="cbf-small">Anything else? (optional)</span>
+                                    <textarea className="cbf-input" rows={3} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Occasion, timings, pets, special requests…" />
                                 </label>
                             </div>
-                            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '14px', marginBottom: '16px' }}>
-                                <label>
-                                    <span style={fieldLabel}>Your name *</span>
-                                    <input type="text" autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} style={input} />
-                                </label>
-                                <label>
-                                    <span style={fieldLabel}>Phone / WhatsApp *</span>
-                                    <input type="tel" autoComplete="tel" inputMode="tel" placeholder="+91" value={phone} onChange={(e) => setPhone(e.target.value)} style={input} />
-                                </label>
-                            </div>
-                            <label style={{ display: 'block', marginBottom: '16px' }}>
-                                <span style={fieldLabel}>Email (optional)</span>
-                                <input type="email" autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} style={input} />
-                            </label>
-                            <label style={{ display: 'block', marginBottom: '20px' }}>
-                                <span style={fieldLabel}>Anything else? (optional)</span>
-                                <textarea rows={3} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Occasion, timings, pets, special requests…" style={{ ...input, resize: 'vertical' }} />
-                            </label>
+
                             {/* Honeypot: hidden from people, filled by bots */}
                             <input type="text" name="_honey" tabIndex={-1} autoComplete="off" value={honey} onChange={(e) => setHoney(e.target.value)} style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }} aria-hidden="true" />
                             {error && (
-                                <p role="alert" style={{ color: '#FFD7C2', fontSize: '14px', margin: '0 0 14px' }}>
-                                    {error} {status === 'error' && <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer" style={{ color: '#fff' }}>Open WhatsApp</a>}
+                                <p role="alert" className="cbf-error">
+                                    {error} {status === 'error' && <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Open WhatsApp</a>}
                                 </p>
                             )}
-                            <button type="submit" disabled={status === 'sending'}
-                                style={{ width: '100%', padding: '16px', borderRadius: '10px', border: 'none', backgroundColor: '#C5A572', color: '#1A3C34', fontSize: '15px', fontWeight: 700, letterSpacing: '2px', textTransform: 'uppercase', cursor: status === 'sending' ? 'wait' : 'pointer' }}>
+                            <button type="submit" className="cbf-submit" disabled={status === 'sending'}>
                                 {status === 'sending' ? 'Sending…' : 'Check Availability'}
                             </button>
+                            <p className="cbf-note">We reply on WhatsApp or by phone. No payment needed.</p>
                         </form>
                     )}
                 </div>
