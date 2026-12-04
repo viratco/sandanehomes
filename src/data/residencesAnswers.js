@@ -7,7 +7,7 @@
 // other than the ones in gurugramResidences.js.
 
 // When these answers were last checked. Update it whenever the answers change.
-export const ANSWERS_REVIEWED = { iso: '2026-11-24', label: '24 November 2026' };
+export const ANSWERS_REVIEWED = { iso: '2026-12-04', label: '4 December 2026' };
 
 export const RESIDENCES_FAQS = [
   {
@@ -17,6 +17,10 @@ export const RESIDENCES_FAQS = [
   {
     q: 'Where are your homes in Gurgaon?',
     a: 'Green Meadows and Sushant Lok Block A are private 4 BHK floors in Sector 27, about 10–12 minutes by car from DLF Cyber City. Conscient Hines Elevate is a 3 BHK in a gated high-rise in Sector 58 on Golf Course Extension Road, about 18 minutes from Cyber City. Catarina by Sandane Homes is a 5 BHK villa with a private garden, lift and terrace in Sushant Lok 3 (Sector 57). In Greater Noida, our homes are in Jaypee Greens, Ansal Golf Links and Godrej Golf Links.',
+  },
+  {
+    q: 'Do you have a villa for rent in Gurgaon?',
+    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3 (Sector 57), Gurugram, with a private garden, private lift, open terrace and car parking. It is rented by the month, from 30 days to multi-year stays, to families, companies and individuals.',
   },
   {
     q: 'What is the minimum stay?',

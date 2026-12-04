@@ -7,7 +7,7 @@ import Footer from '../Footer';
 import './SandaneHomes.css';
 import { getLandingPage } from '../../data/landingPages';
 import {
-    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_HERO, CATARINA_GUIDES, catarinaPhotoAlt,
+    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import { FaParking, FaWifi, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFileInvoice } from 'react-icons/fa';
@@ -20,6 +20,17 @@ import { MdElevator } from 'react-icons/md';
 const WHATSAPP = 'https://wa.me/918826269690?text=' + encodeURIComponent(
     'Hi, I would like to check availability at Catarina by Sandane Homes (5 BHK villa, Sushant Lok 3, Gurugram).'
 );
+
+// A Catarina enquiry: the site's existing Google Ads conversion (same as the WhatsApp button)
+// plus GA4's generate_lead tagged with the property, so Catarina leads can be counted on their own.
+const trackCatarinaLead = (method) => {
+    if (typeof window === 'undefined') return;
+    if (typeof window.gtag === 'function') {
+        window.gtag('event', 'ads_conversion_Purchase_1', {});
+        window.gtag('event', 'generate_lead', { lead_type: 'guest', property: 'catarina', method, page_path: window.location.pathname });
+    }
+    if (typeof window.clarity === 'function') window.clarity('event', `catarina_${method}`);
+};
 
 const ServiceCard = ({ icon: Icon, desc }) => (
     <div className="service-card">
@@ -71,7 +82,9 @@ const Catarina = () => {
 
                 <div className="sandane-hero-image">
                     <img
-                        src={CATARINA_HERO}
+                        src={catarinaSized(CATARINA_PHOTOS[0], 1200)}
+                        srcSet={catarinaSrcSet(CATARINA_PHOTOS[0])}
+                        sizes="(max-width: 900px) 100vw, 50vw"
                         alt={catarinaPhotoAlt(CATARINA_PHOTOS[0])}
                         className="sandane-hero-img-el"
                         width="2000"
@@ -89,12 +102,13 @@ const Catarina = () => {
                 </div>
 
                 <div className="sandane-floating-buttons">
-                    <button className="btn-book" onClick={() => window.open(WHATSAPP, '_blank')}>
+                    <button className="btn-book" onClick={() => { trackCatarinaLead('whatsapp'); window.open(WHATSAPP, '_blank'); }}>
                         Book Now
                     </button>
                     <button
                         className="btn-contact"
                         onClick={() => {
+                            trackCatarinaLead('contact');
                             const el = document.getElementById('footer-contact-section') || document.getElementById('contact-section');
                             if (el) {
                                 el.scrollIntoView({ behavior: 'smooth' });
@@ -139,7 +153,9 @@ const Catarina = () => {
                         <div key={photo.title} className="room-card">
                             <div className="room-image-container">
                                 <img
-                                    src={photo.src}
+                                    src={catarinaSized(photo, 800)}
+                                    srcSet={catarinaSrcSet(photo)}
+                                    sizes="(max-width: 768px) 100vw, 400px"
                                     alt={catarinaPhotoAlt(photo)}
                                     className="room-image"
                                     loading="lazy"

@@ -22,6 +22,10 @@ export const CATARINA_PHOTOS = [
   { src: `${IMG}terrace-garden.webp`, title: 'Terrace Garden', desc: 'An open terrace with a lawn and an outdoor seating area under a pergola.' },
 ];
 export const CATARINA_HERO = CATARINA_PHOTOS[0].src;
+// Smaller copies (made with sharp: -800 and -1200 widths) so phones don't download the 2000px
+// originals. The originals stay for structured data and the image sitemap.
+export const catarinaSized = (photo, w) => photo.src.replace('.webp', `-${w}.webp`);
+export const catarinaSrcSet = (photo) => `${catarinaSized(photo, 800)} 800w, ${catarinaSized(photo, 1200)} 1200w`;
 export const catarinaPhotoAlt = (photo) =>
   `${photo.title} at Catarina by Sandane Homes, a 5 BHK villa for rent in Sushant Lok 3, Gurgaon`;
 

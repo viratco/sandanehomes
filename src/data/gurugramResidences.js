@@ -109,6 +109,10 @@ export const gurugramHubFaqs = [
     a: 'Yes. Much of our work is housing Japanese and Korean professionals in Gurugram. We prepare the apartment before arrival and can provide a bilingual English–Japanese city guide covering the commute, groceries, hospitals and registration.',
   },
   {
+    q: 'Do you have a villa for rent in Gurgaon?',
+    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 418 sq yd in Sushant Lok 3 (Sector 57), with a private garden, private lift, open terrace and car parking, rented by the month from 30 days.',
+  },
+  {
     q: 'What is the minimum stay?',
     a: '30 days (1 month). Stays run from there to multi-year corporate postings, and can be extended as assignments change.',
   },

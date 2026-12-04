@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { FaArrowRight } from 'react-icons/fa';
-import { CATARINA_PATH, CATARINA_PHOTOS, catarinaPhotoAlt } from '../data/catarina';
+import { CATARINA_PATH, CATARINA_PHOTOS, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../data/catarina';
 
 // A short "our villa" feature linking to Catarina, for Gurugram pages whose readers may need
 // more space than an apartment (area pages, expat pages). Confirmed facts only.
@@ -13,7 +13,7 @@ const CatarinaCallout = ({
     <section style={{ backgroundColor: '#F7F4EF', padding: '70px 20px' }} aria-labelledby="catarina-callout-title">
         <div style={{ maxWidth: '1050px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '36px', alignItems: 'center' }}>
             <Link to={CATARINA_PATH} style={{ display: 'block', borderRadius: '16px', overflow: 'hidden', aspectRatio: '4 / 3' }}>
-                <img src={photo.src} alt={catarinaPhotoAlt(photo)} loading="lazy" width="600" height="450" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={catarinaSized(photo, 800)} srcSet={catarinaSrcSet(photo)} sizes="(max-width: 700px) 100vw, 500px" alt={catarinaPhotoAlt(photo)} loading="lazy" width="600" height="450" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
             </Link>
             <div style={{ textAlign: 'left' }}>
                 <p style={{ fontSize: '12px', letterSpacing: '2.5px', textTransform: 'uppercase', color: '#C5A572', fontWeight: 700, margin: '0 0 12px' }}>{eyebrow}</p>
