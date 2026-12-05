@@ -4,6 +4,7 @@ import SEO from '../SEO';
 import EntireHomeStrip from '../EntireHomeStrip';
 import Header from '../Header';
 import Footer from '../Footer';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import {
   FaWhatsapp, FaArrowRight, FaChevronDown, FaChevronUp,
   FaCheckCircle, FaMapMarkerAlt, FaPhone, FaEnvelope, FaBuilding
@@ -217,6 +218,8 @@ export default function GurugramDLFPhase4() {
           <a href="mailto:B2B@sandanehomes.com" style={{ color: '#C5A572', textDecoration: 'none', fontSize: '15px', display: 'flex', gap: '6px', alignItems: 'center' }}><FaEnvelope size={13} /> B2B@sandanehomes.com</a>
         </div>
       </div>
+
+      <AreaResidenceLinks area="gurugram" current="/gurugram/dlf-phase-4" />
 
       <Footer />
     </div>

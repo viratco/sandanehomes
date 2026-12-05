@@ -4,7 +4,7 @@ import EntireHomeStrip from '../EntireHomeStrip';
 import { RESIDENCE_HOME_SPEC } from '../../utils/schemaHelper';
 import Header from '../Header';
 import Footer from '../Footer';
-import GreaterNoidaResidenceLinks from '../GreaterNoidaResidenceLinks';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import { GREATER_NOIDA_HUB_PATH, greaterNoidaItemList } from '../../data/greaterNoidaResidences';
 import heroBg from '../../assets/e8cd7b2a-95fc-418d-9ca2-357008d2aa61.JPG'; // Using existing hero image
 import './SandaneHomes.css';
@@ -262,7 +262,8 @@ const ServicedApartmentsGreaterNoida = () => {
             </div>
 
             {/* Every Greater Noida & Noida Residences page, grouped, so each is one click from here */}
-            <GreaterNoidaResidenceLinks
+            <AreaResidenceLinks
+                area="greater-noida"
                 current={GREATER_NOIDA_HUB_PATH}
                 title="Find a Home in Greater Noida & Noida"
                 lead="Our Greater Noida homes are in Jaypee Greens, Ansal Golf Links and Godrej Golf Links. Working somewhere else in Noida or Greater Noida? Tell us where, and we will find, lease and furnish a home near the office."

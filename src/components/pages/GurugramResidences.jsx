@@ -5,7 +5,7 @@ import EntireHomeStrip from '../EntireHomeStrip';
 import Header from '../Header';
 import Footer from '../Footer';
 import GurugramResidencesSection from '../GurugramResidencesSection';
-import ResidenceSearchLinks from '../ResidenceSearchLinks';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import { FaWhatsapp, FaArrowRight, FaChevronDown, FaChevronUp, FaCheckCircle, FaMapMarkerAlt, FaPhone, FaEnvelope } from 'react-icons/fa';
 import imgHero from '../../assets/livingroom.jpeg';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, GURUGRAM_SIZE_LABEL, GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
@@ -237,7 +237,7 @@ export default function GurugramResidences() {
         </div>
       </div>
 
-      <ResidenceSearchLinks city="gurugram" />
+      <AreaResidenceLinks area="gurugram" current={GURUGRAM_HUB_PATH} />
 
       <Footer isResidences={true} />
     </div>

@@ -9,7 +9,7 @@ import { FaWhatsapp, FaArrowRight, FaCalendarAlt, FaEnvelope } from 'react-icons
 import './SandaneHomes.css'; // Leverage existing premium styles
 import { isGurugramResidence, gurugramResidences, residenceSqftLabel, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import { GurugramResidenceCard } from '../GurugramResidencesSection';
-import GreaterNoidaResidenceLinks from '../GreaterNoidaResidenceLinks';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import { GREATER_NOIDA_HUB_PATH, GREATER_NOIDA_HUB_NAME, GREATER_NOIDA_LINKS, isUnderGreaterNoidaHub, greaterNoidaBreadcrumb } from '../../data/greaterNoidaResidences';
 
 // Import high-quality property images for split hero
@@ -480,7 +480,8 @@ const LandingPage = ({ slug: propSlug }) => {
                 </section>
             )}
 
-            {inGreaterNoida && <GreaterNoidaResidenceLinks current={pagePath} />}
+            {inGreaterNoida && <AreaResidenceLinks area="greater-noida" current={pagePath} />}
+            {isOperatedGurugramResidence && <AreaResidenceLinks area="gurugram" current={pagePath} />}
 
             {/* Related Pages Links */}
             {page.related && !inGreaterNoida && (

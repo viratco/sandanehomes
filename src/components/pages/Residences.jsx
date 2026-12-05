@@ -23,7 +23,7 @@ import imgGalleryTvWall from '../../assets/residences-gallery-tv-wall.jpg';
 import imgGalleryDiningSconces from '../../assets/residences-gallery-dining-sconces.jpg';
 import './SandaneHomes.css'; // Import shared CSS
 import EntireHomeStrip from '../EntireHomeStrip';
-import ResidenceSearchLinks from '../ResidenceSearchLinks';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import HrUpdatesSignup from '../HrUpdatesSignup';
 import ResidentReview from '../ResidentReview';
 import ResidencesFaq from '../ResidencesFaq';
@@ -1002,7 +1002,7 @@ const Residences = () => {
             {/* Quick answers for HR teams and AI assistants */}
             <ResidencesFaq />
 
-            <ResidenceSearchLinks />
+            <AreaResidenceLinks area="gurugram" />
 
             <ResidencesLeadPopup />
 

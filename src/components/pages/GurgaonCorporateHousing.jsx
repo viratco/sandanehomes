@@ -5,6 +5,7 @@ import EntireHomeStrip from '../EntireHomeStrip';
 import { gurugramHomeSpecSchema, GURUGRAM_SIZE_LABEL } from '../../data/gurugramResidences';
 import Header from '../Header';
 import Footer from '../Footer';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import {
   FaWhatsapp, FaArrowRight, FaShieldAlt, FaWifi, FaUtensils,
   FaCar, FaBuilding, FaChevronDown, FaChevronUp, FaStar, FaCheckCircle,
@@ -531,6 +532,8 @@ export default function GurgaonCorporateHousing() {
           </a>
         </div>
       </div>
+
+      <AreaResidenceLinks area="gurugram" current="/gurugram-corporate-housing" />
 
       <Footer />
     </div>

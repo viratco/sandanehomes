@@ -4,6 +4,7 @@ import SEO from '../SEO';
 import EntireHomeStrip from '../EntireHomeStrip';
 import Header from '../Header';
 import Footer from '../Footer';
+import AreaResidenceLinks from '../AreaResidenceLinks';
 import { FaWhatsapp, FaArrowRight, FaChevronDown, FaChevronUp, FaCheckCircle, FaMapMarkerAlt, FaPhone, FaEnvelope, FaBuilding } from 'react-icons/fa';
 import imgLivingRoom from '../../assets/livingroom.jpeg';
 import imgRoom1 from '../../assets/IMG_7254.jpg';
@@ -208,6 +209,8 @@ export default function GurugramGolfCourseRoad() {
           <a href="mailto:B2B@sandanehomes.com" style={{ color: '#C5A572', textDecoration: 'none', fontSize: '15px', display: 'flex', gap: '6px', alignItems: 'center' }}><FaEnvelope size={13} /> B2B@sandanehomes.com</a>
         </div>
       </div>
+
+      <AreaResidenceLinks area="gurugram" current="/gurugram/golf-course-road" />
 
       <Footer />
     </div>
