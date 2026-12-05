@@ -175,6 +175,9 @@ const Catarina = () => {
                         ['/catarina/party-villa-gurgaon', 'Parties', 'Birthdays, anniversaries, kitty parties, Christmas and New Year'],
                         ['/catarina/staycation-gurgaon', 'Staycations', 'A night or a weekend away, with family, friends or pets'],
                         ['/catarina/events-gurgaon', 'Events & shoots', 'Pre-wedding and photo shoots, roka, mehendi, offsites'],
+                        ['/catarina/new-year-party-villa-gurgaon', 'New Year\'s Eve', 'A private New Year\'s Eve or Christmas party for up to 20'],
+                        ['/catarina/corporate-offsite-venue-gurgaon', 'Corporate offsites', 'Leadership offsites, strategy days and team outings'],
+                        ['/catarina/pet-friendly-villa-gurgaon', 'Stays with pets', 'A pet-friendly villa: bring the dog'],
                         ['/blog/furnished-villa-monthly-rental-gurgaon', 'Long stays', 'By the month, for expat families and companies'],
                     ].map(([to, title, text]) => (
                         <Link key={to} to={to} style={{ display: 'block', padding: '22px 22px 20px', border: '1px solid #E6E1D7', borderRadius: '14px', textDecoration: 'none', backgroundColor: '#fff' }}>
