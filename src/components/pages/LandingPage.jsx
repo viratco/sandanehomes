@@ -9,6 +9,8 @@ import { FaWhatsapp, FaArrowRight, FaCalendarAlt, FaEnvelope } from 'react-icons
 import './SandaneHomes.css'; // Leverage existing premium styles
 import { isGurugramResidence, gurugramResidences, residenceSqftLabel, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import { GurugramResidenceCard } from '../GurugramResidencesSection';
+import GreaterNoidaResidenceLinks from '../GreaterNoidaResidenceLinks';
+import { GREATER_NOIDA_HUB_PATH, GREATER_NOIDA_HUB_NAME, GREATER_NOIDA_LINKS, isUnderGreaterNoidaHub, greaterNoidaBreadcrumb } from '../../data/greaterNoidaResidences';
 
 // Import high-quality property images for split hero
 import imgAnsal from '../../assets/IMG_7257.jpg';
@@ -96,11 +98,9 @@ const FAQItem = ({ question, answer }) => {
                 </h3>
                 <span style={{ color: '#1A3C34', fontSize: '18px' }}>{isOpen ? '−' : '+'}</span>
             </div>
-            {isOpen && (
-                <div style={{ marginTop: '14px', color: '#555', fontSize: '15px', lineHeight: '1.8', fontFamily: 'Montserrat, sans-serif' }}>
+            <div hidden={!isOpen} style={{ marginTop: '14px', color: '#555', fontSize: '15px', lineHeight: '1.8', fontFamily: 'Montserrat, sans-serif' }}>
                     {answer}
                 </div>
-            )}
         </div>
     );
 };
@@ -167,7 +167,14 @@ const LandingPage = ({ slug: propSlug }) => {
         ]
     } : null;
 
-    const schemas = [organizationSchema, faqSchema, breadcrumbSchema].filter(Boolean);
+    // Greater Noida & Noida pages sit under the Greater Noida hub and link to their neighbours.
+    const pagePath = `/${page.slug}`;
+    const inGreaterNoida = !isGurgaon && GREATER_NOIDA_LINKS.some(([p]) => p === pagePath);
+    const underGreaterNoidaHub = isUnderGreaterNoidaHub(pagePath);
+    const crumbName = GREATER_NOIDA_LINKS.find(([p]) => p === pagePath)?.[1] || page.h1;
+    const greaterNoidaCrumbs = underGreaterNoidaHub ? greaterNoidaBreadcrumb(pagePath, crumbName) : null;
+
+    const schemas = [organizationSchema, faqSchema, breadcrumbSchema || greaterNoidaCrumbs].filter(Boolean);
 
     // Size and bedroom facts for the "entire homes, not hotel rooms" strip:
     // real figures for the Gurugram homes we run, the usual range for Greater
@@ -202,6 +209,15 @@ const LandingPage = ({ slug: propSlug }) => {
                             <Link to={GURUGRAM_HUB_PATH} style={{ color: '#8B7355', textDecoration: 'none' }}>Gurgaon</Link>
                             <span style={{ color: '#bbb' }}>›</span>
                             <span style={{ color: '#1A3C34', fontWeight: '600' }}>{gurugramResidences.find(r => r.slug === page.slug)?.name || page.h1}</span>
+                        </nav>
+                    )}
+                    {underGreaterNoidaHub && (
+                        <nav aria-label="Breadcrumb" style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', fontSize: '13px', marginBottom: '18px' }}>
+                            <Link to="/residences" style={{ color: '#8B7355', textDecoration: 'none' }}>Residences</Link>
+                            <span style={{ color: '#bbb' }}>›</span>
+                            <Link to={GREATER_NOIDA_HUB_PATH} style={{ color: '#8B7355', textDecoration: 'none' }}>{GREATER_NOIDA_HUB_NAME}</Link>
+                            <span style={{ color: '#bbb' }}>›</span>
+                            <span style={{ color: '#1A3C34', fontWeight: '600' }}>{crumbName}</span>
                         </nav>
                     )}
                     <span style={{ color: '#C5A572', textTransform: 'uppercase', letterSpacing: '2px', fontSize: '13px', fontWeight: 'bold', display: 'block', marginBottom: '15px' }}>
@@ -464,8 +480,10 @@ const LandingPage = ({ slug: propSlug }) => {
                 </section>
             )}
 
+            {inGreaterNoida && <GreaterNoidaResidenceLinks current={pagePath} />}
+
             {/* Related Pages Links */}
-            {page.related && (
+            {page.related && !inGreaterNoida && (
                 <div style={{ padding: '40px 10%', backgroundColor: '#FAF8F5', borderTop: '1px solid #eee', textAlign: 'center' }}>
                     <div style={{ maxWidth: '800px', margin: '0 auto', display: 'flex', justifyContent: 'center', gap: '25px', flexWrap: 'wrap', fontFamily: 'Montserrat, sans-serif', fontSize: '14px' }}>
                         <span style={{ color: '#8B7355', fontWeight: 'bold' }}>Related Guides:</span>

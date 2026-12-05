@@ -513,7 +513,7 @@ const GurugramBuildingOwnersPartner = () => {
                     <span>{faq.q}</span>
                     {isOpen ? <FaChevronUp color="#C5A572" /> : <FaChevronDown color="#C5A572" />}
                   </button>
-                  {isOpen && <div style={{ padding: '0 24px 20px', fontSize: '14px', color: '#94A3B8', lineHeight: '1.7' }}>{faq.a}</div>}
+                  <div hidden={!isOpen} style={{ padding: '0 24px 20px', fontSize: '14px', color: '#94A3B8', lineHeight: '1.7' }}>{faq.a}</div>
                 </div>
               );
             })}

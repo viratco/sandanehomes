@@ -469,8 +469,7 @@ const BlogPost = () => {
                                                 <FaChevronDown size={12} />
                                             </span>
                                         </button>
-                                        {isOpen && (
-                                            <div style={{
+                                        <div hidden={!isOpen} style={{
                                                 padding: '0 22px 20px',
                                                 color: '#4A5568',
                                                 fontSize: '15px',
@@ -481,7 +480,6 @@ const BlogPost = () => {
                                             }}>
                                                 {faq.answer}
                                             </div>
-                                        )}
                                     </div>
                                 );
                             })}

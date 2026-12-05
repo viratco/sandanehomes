@@ -54,11 +54,9 @@ const FAQItem = ({ question, answer }) => {
                     {isOpen ? <FaChevronUp /> : <FaChevronDown />}
                 </div>
             </div>
-            {isOpen && (
-                <div style={{ marginTop: '14px', color: '#555', fontSize: '16px', lineHeight: '1.85' }}>
+            <div hidden={!isOpen} style={{ marginTop: '14px', color: '#555', fontSize: '16px', lineHeight: '1.85' }}>
                     {answer}
                 </div>
-            )}
         </div>
     );
 };

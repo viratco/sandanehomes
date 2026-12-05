@@ -15,6 +15,7 @@ import imgGreenMeadows from '../../assets/gurugram-green-meadows-sector-27.webp'
 import imgSushantLokB from '../../assets/gurugram-sushant-lok-block-a.webp';
 import imgCatarina from '../../assets/gurugram-catarina-villa-sushant-lok-3.webp';
 import imgGreaterNoida from '../../assets/e8cd7b2a-95fc-418d-9ca2-357008d2aa61.JPG';
+import GreaterNoidaResidenceLinks from '../GreaterNoidaResidenceLinks';
 import './ResidenceSearchPage.css';
 
 const BASE_URL = 'https://www.sandanehomes.com';
@@ -178,6 +179,10 @@ export default function ResidenceSearchPage({ slug }) {
             ))}
           </ul>
         </section>
+      )}
+
+      {(page.city === 'greater-noida' || page.city === 'noida') && !page.canonicalPath && (
+        <GreaterNoidaResidenceLinks current={`/${page.slug}`} />
       )}
 
       <section className="rsp-final">

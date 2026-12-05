@@ -28,7 +28,7 @@ const FAQItem = ({ q, a }) => {
         <h3 style={{ fontSize: '17px', color: '#1A3C34', margin: 0, fontWeight: '600', paddingRight: '20px', lineHeight: 1.45 }}>{q}</h3>
         <span style={{ color: '#C5A572', flexShrink: 0 }}>{open ? <FaChevronUp /> : <FaChevronDown />}</span>
       </button>
-      {open && <p style={{ marginTop: '14px', marginBottom: 0, color: '#555', fontSize: '16px', lineHeight: '1.85' }}>{a}</p>}
+      <p hidden={!open} style={{ marginTop: '14px', marginBottom: 0, color: '#555', fontSize: '16px', lineHeight: '1.85' }}>{a}</p>
     </div>
   );
 };

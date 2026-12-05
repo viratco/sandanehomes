@@ -12,6 +12,7 @@ import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANI
 import { PROPERTY_REDIRECTS, getBlogRedirect } from './src/data/blogRedirects.js';
 import { residenceSearchPages, indexedResidenceSearchPages } from './src/data/residenceSearchPages.js';
 import { residenceSearchSchemas } from './src/utils/residenceSearchSchemas.js';
+import { GREATER_NOIDA_LINKS, isUnderGreaterNoidaHub, greaterNoidaBreadcrumb } from './src/data/greaterNoidaResidences.js';
 import { RESIDENCES_FAQS, JAPANESE_GURGAON_FAQS, KOREAN_GURGAON_FAQS, faqPageSchema, reviewedWebPageSchema, residentReviewSchema } from './src/data/residencesAnswers.js';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -136,8 +137,8 @@ const SEO_MAP = {
     description: 'Answers to your most common questions about staying at Sandane Homes — from services and amenities to booking and corporate housing options.',
   },
   '/serviced-apartments-greater-noida': {
-    title: 'Serviced Apartments in Greater Noida | Entire 3–4 BHK Homes for Expats | Residences by Sandane Homes',
-    description: 'Entire furnished 3–4 BHK homes in Greater Noida, not hotel rooms. For company expats and families on long stays. Daily housekeeping, Korean & Japanese meals, car service, GST invoice.',
+    title: 'Serviced Apartments in Greater Noida | Entire Homes for Expats',
+    description: 'Entire furnished 3–4 BHK homes in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.',
   },
   '/residences/relocation': {
     title: 'Sandane Homes Relocation Services | Corporate & Expat Relocation Greater Noida',
@@ -661,6 +662,12 @@ landingPages.forEach((page) => {
         { "@type": "ListItem", "position": 4, "name": page.h1, "item": `${BASE_URL}/${page.slug}` }
       ]
     });
+  }
+
+  // Greater Noida & Noida pages sit under the Greater Noida hub (src/data/greaterNoidaResidences.js).
+  if (!operatedResidence && isUnderGreaterNoidaHub(`/${page.slug}`)) {
+    const name = GREATER_NOIDA_LINKS.find(([p]) => p === `/${page.slug}`)[1];
+    schemas.push(greaterNoidaBreadcrumb(`/${page.slug}`, name, BASE_URL));
   }
 
   // Catarina is a villa, not an apartment: describe the house itself (photos, amenities, size).

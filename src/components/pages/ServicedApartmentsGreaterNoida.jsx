@@ -4,6 +4,8 @@ import EntireHomeStrip from '../EntireHomeStrip';
 import { RESIDENCE_HOME_SPEC } from '../../utils/schemaHelper';
 import Header from '../Header';
 import Footer from '../Footer';
+import GreaterNoidaResidenceLinks from '../GreaterNoidaResidenceLinks';
+import { GREATER_NOIDA_HUB_PATH, greaterNoidaItemList } from '../../data/greaterNoidaResidences';
 import heroBg from '../../assets/e8cd7b2a-95fc-418d-9ca2-357008d2aa61.JPG'; // Using existing hero image
 import './SandaneHomes.css';
 import { FaCouch, FaBroom, FaBolt, FaCalendarAlt, FaMapMarkerAlt, FaFileInvoiceDollar, FaWhatsapp, FaArrowRight, FaChevronDown, FaChevronUp } from 'react-icons/fa';
@@ -57,11 +59,9 @@ const FAQItem = ({ question, answer }) => {
                     {isOpen ? <FaChevronUp /> : <FaChevronDown />}
                 </div>
             </div>
-            {isOpen && (
-                <div style={{ marginTop: '15px', color: '#555', fontSize: '16px', lineHeight: '1.8' }}>
+            <div hidden={!isOpen} style={{ marginTop: '15px', color: '#555', fontSize: '16px', lineHeight: '1.8' }}>
                     {answer}
                 </div>
-            )}
         </div>
     );
 };
@@ -132,11 +132,11 @@ const ServicedApartmentsGreaterNoida = () => {
     };
 
     const seoProps = {
-        title: "Serviced Apartments in Greater Noida | Entire 3–4 BHK Homes for Expats | Residences by Sandane Homes",
-        description: "Entire furnished 3–4 BHK homes in Greater Noida, not hotel rooms. For company expats and families on long stays. Daily housekeeping, company lease, monthly GST invoice.",
+        title: "Serviced Apartments in Greater Noida | Entire Homes for Expats",
+        description: "Entire furnished 3–4 BHK homes in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.",
         canonical: "https://www.sandanehomes.com/serviced-apartments-greater-noida",
         ogImage: "https://www.sandanehomes.com/residences-og.jpg",
-        schema: [apartmentComplexSchema, faqSchema, breadcrumbSchema]
+        schema: [apartmentComplexSchema, faqSchema, breadcrumbSchema, greaterNoidaItemList()]
     };
 
     const inclusions = [
@@ -260,6 +260,13 @@ const ServicedApartmentsGreaterNoida = () => {
                     </p>
                 </div>
             </div>
+
+            {/* Every Greater Noida & Noida Residences page, grouped, so each is one click from here */}
+            <GreaterNoidaResidenceLinks
+                current={GREATER_NOIDA_HUB_PATH}
+                title="Find a Home in Greater Noida & Noida"
+                lead="Our Greater Noida homes are in Jaypee Greens, Ansal Golf Links and Godrej Golf Links. Working somewhere else in Noida or Greater Noida? Tell us where, and we will find, lease and furnish a home near the office."
+            />
 
             {/* Section 6 - FAQ section */}
             <div className="catarina-section" style={{ padding: '80px 20px' }}>
