@@ -80,17 +80,66 @@ const AMENITIES = [
   'Utilities and maintenance included',
 ];
 
+export const CATARINA_MAX_GUESTS = 20; // confirmed by the owner
+export const CATARINA_WHATSAPP = '+91 88262 69690';
+export const CATARINA_FORM_ANCHOR = 'catarina-booking'; // id of the booking form section
+
+// Key facts, shown as a table on the villa page (easy for search engines and AI answers to quote)
+// and written into the Markdown copy of each Catarina page (generate-seo.js).
+export const CATARINA_FACTS = [
+  ['Location', 'Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road'],
+  ['Setting', 'Independent villa in a gated community, newly built'],
+  ['Built-up area', 'About 6,000 sq ft, on a 418 sq yd plot'],
+  ['Bedrooms', 'Five ensuite bedrooms with walk-in closets'],
+  ['Guests', `Up to ${CATARINA_MAX_GUESTS} guests`],
+  ['Lift', 'Private lift to every floor'],
+  ['Outdoors', 'Rooftop terrace with lawn and pergola; landscaped courtyard'],
+  ['Parking', 'Covered stilt parking for six cars'],
+  ['Staff', 'Servant quarters'],
+  ['Furnishing', 'Fully furnished, with kitchenware and linen'],
+  ['Included', 'Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance'],
+  ['Bookings', 'By the day (parties, functions, shoots), by the night (staycations) or by the month (long stays)'],
+  ['Entertainment', 'Home theatre and bar lounge'],
+  ['Pets', 'Welcome'],
+  ['Billing', 'GST invoice for companies'],
+  ['Price', 'Quoted on enquiry for your dates; no published rates'],
+  ['Book', `WhatsApp ${CATARINA_WHATSAPP}, or the booking form on this page`],
+];
+
+// The short version, for the "At a glance" box near the top of every Catarina topic page.
+const GLANCE_KEYS = ['Location', 'Built-up area', 'Bedrooms', 'Guests', 'Bookings', 'Outdoors', 'Parking', 'Pets', 'Price', 'Book'];
+export const CATARINA_GLANCE = GLANCE_KEYS.map((k) => CATARINA_FACTS.find(([label]) => label === k));
+
 // The villa itself, as structured data. No geo coordinates, street address, price or rating:
-// none of them is confirmed.
+// none of them is confirmed. Typed as a House (for stays) and an EventVenue (for parties, shoots
+// and small functions), with the confirmed guest limit and a booking action pointing at the form.
 export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') => ({
   '@context': 'https://schema.org',
-  '@type': 'House',
+  '@type': ['House', 'EventVenue'],
   '@id': `${baseUrl}${CATARINA_PATH}#villa`,
   name: 'Catarina by Sandane Homes',
   alternateName: 'Catarina Villa, Sushant Lok 3, Gurgaon',
   description: 'A newly built, entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
   url: `${baseUrl}${CATARINA_PATH}`,
-  image: CATARINA_PHOTOS.map((p) => `${baseUrl}${p.src}`),
+  image: CATARINA_PHOTOS.map((p) => ({
+    '@type': 'ImageObject',
+    contentUrl: `${baseUrl}${p.src}`,
+    name: `${p.title}, Catarina by Sandane Homes`,
+    caption: p.desc,
+    creditText: 'Sandane Homes',
+    copyrightNotice: 'Sandane Homes',
+  })),
+  maximumAttendeeCapacity: CATARINA_MAX_GUESTS,
+  telephone: '+91-88262-69690',
+  potentialAction: {
+    '@type': 'ReserveAction',
+    name: 'Check availability and get a quote',
+    target: {
+      '@type': 'EntryPoint',
+      urlTemplate: `${baseUrl}${CATARINA_PATH}#${CATARINA_FORM_ANCHOR}`,
+      actionPlatform: ['https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform'],
+    },
+  },
   accommodationCategory: 'Villa',
   numberOfBedrooms: 5,
   floorSize: { '@type': 'QuantitativeValue', value: 6000, unitCode: 'FTK', unitText: 'sq ft' },

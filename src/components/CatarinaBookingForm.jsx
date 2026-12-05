@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { FaWhatsapp, FaCheckCircle, FaCheck } from 'react-icons/fa';
-import { catarinaPhoto, catarinaSized, catarinaPhotoAlt } from '../data/catarina';
+import { catarinaPhoto, catarinaSized, catarinaPhotoAlt, CATARINA_FORM_ANCHOR, CATARINA_FACTS } from '../data/catarina';
 
 // Booking enquiry form for Catarina by Sandane Homes only (not the site-wide contact form), so every
 // Catarina enquiry arrives clearly labelled: the email subject starts with "CATARINA BOOKING" and
@@ -11,7 +11,7 @@ import { catarinaPhoto, catarinaSized, catarinaPhotoAlt } from '../data/catarina
 const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 const WHATSAPP_NUMBER = '918826269690';
 
-export const CATARINA_FORM_ID = 'catarina-booking';
+export const CATARINA_FORM_ID = CATARINA_FORM_ANCHOR;
 
 const PLANS = [
     ['party', 'Party or celebration'],
@@ -147,6 +147,69 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
         setPlan(key);
         setBookingFor(DEFAULT_FOR[key]);
     };
+
+    // WebMCP (Chrome's tools for AI agents, in origin trial): an agent helping the visitor can read
+    // Catarina's key facts and fill in this form for them. The agent never sends the enquiry: the
+    // visitor checks the form and presses Check Availability. Does nothing in browsers without
+    // WebMCP, or until the site's origin-trial token is in index.html.
+    useEffect(() => {
+        const mc = document.modelContext || navigator.modelContext;
+        if (!mc || typeof mc.registerTool !== 'function') return undefined;
+        const controller = new AbortController();
+        const isDate = (v) => typeof v === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(v);
+        const pick = (list, v) => (list.some(([k]) => k === v) ? v : '');
+        const tools = [
+            {
+                name: 'get_catarina_villa_facts',
+                description: 'Key facts about Catarina by Sandane Homes, a private 5 BHK villa for parties, staycations, shoots and long stays in Sushant Lok 3, Gurugram (Gurgaon): location, size, guest limit, how it can be booked and how to enquire. Prices are quoted on enquiry.',
+                inputSchema: { type: 'object', properties: {} },
+                annotations: { readOnlyHint: true },
+                execute: async () => JSON.stringify(Object.fromEntries(CATARINA_FACTS)),
+            },
+            {
+                name: 'fill_catarina_booking_enquiry',
+                description: 'Fill in the Catarina villa availability enquiry form on this page for the user. It does not send anything: the user checks the form and presses Check Availability, and the Catarina team replies by phone or WhatsApp with availability and a quote.',
+                inputSchema: {
+                    type: 'object',
+                    properties: {
+                        plan: { type: 'string', enum: PLANS.map(([k]) => k), description: 'What the user is planning' },
+                        bookingFor: { type: 'string', enum: BOOKING_FOR.map(([k]) => k), description: 'Day only, overnight, or monthly' },
+                        date: { type: 'string', format: 'date', description: 'Date, or first date, as YYYY-MM-DD' },
+                        endDate: { type: 'string', format: 'date', description: 'Last date for overnight or monthly stays, as YYYY-MM-DD' },
+                        guests: { type: 'string', enum: GUESTS, description: 'Number of guests' },
+                        name: { type: 'string', description: 'The user\'s name' },
+                        phone: { type: 'string', description: 'Phone or WhatsApp number, e.g. +91 98100 00000' },
+                        email: { type: 'string', description: 'Email address (optional)' },
+                        message: { type: 'string', description: 'Occasion, timings, pets or other requests' },
+                    },
+                },
+                execute: async (input = {}) => {
+                    const p = pick(PLANS, input.plan);
+                    if (p) { setPlan(p); setBookingFor(DEFAULT_FOR[p]); }
+                    const b = pick(BOOKING_FOR, input.bookingFor);
+                    if (b) setBookingFor(b);
+                    if (isDate(input.date)) setDate(input.date);
+                    if (isDate(input.endDate)) setEndDate(input.endDate);
+                    if (GUESTS.includes(input.guests)) setGuests(input.guests);
+                    if (typeof input.name === 'string') setName(input.name.slice(0, 100));
+                    if (typeof input.phone === 'string') setPhone(input.phone.slice(0, 30));
+                    if (typeof input.email === 'string') setEmail(input.email.slice(0, 120));
+                    if (typeof input.message === 'string') setMessage(input.message.slice(0, 1000));
+                    setStatus('idle');
+                    setError('');
+                    document.getElementById(CATARINA_FORM_ANCHOR)?.scrollIntoView({ behavior: 'smooth' });
+                    return 'The Catarina enquiry form on this page is filled in. Ask the user to check it and press "Check Availability" to send it. No payment is needed to enquire.';
+                },
+            },
+        ];
+        tools.forEach((tool) => {
+            try {
+                const result = mc.registerTool(tool, { signal: controller.signal });
+                if (result && typeof result.catch === 'function') result.catch(() => {});
+            } catch { /* WebMCP not available or the tool is already registered */ }
+        });
+        return () => controller.abort();
+    }, []);
 
     const summary = () => [
         'Catarina booking enquiry',

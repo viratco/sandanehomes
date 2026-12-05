@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { blogPosts } from './src/data/blogPosts.js';
 import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
-import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
+import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_GLANCE, CATARINA_FORM_ANCHOR, CATARINA_WHATSAPP, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
 import { HOTELS, GREATER_NOIDA_HOTELS, HOTELS_HUB, HOTELS_HUB_PATH, hotelSchemas, hotelsHubSchemas, hotelOgImage } from './src/data/hotels.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
@@ -696,8 +696,12 @@ catarinaPages.forEach((page) => {
         name: page.metaTitle,
         description: page.metaDescription,
         about: { "@id": `${BASE_URL}${CATARINA_PATH}#villa` },
+        mainEntity: { "@id": `${BASE_URL}${CATARINA_PATH}#villa` },
         primaryImageOfPage: `${BASE_URL}${catarinaPhoto(page.heroPhoto).src}`,
       },
+      // The villa itself on every Catarina page (same @id), so each page carries the full facts:
+      // size, bedrooms, guest limit, photos and the booking action.
+      catarinaHouseSchema(BASE_URL),
       {
         "@context": "https://schema.org",
         "@type": "FAQPage",
@@ -716,6 +720,103 @@ catarinaPages.forEach((page) => {
     ],
   };
 });
+
+// ── Markdown copies of the Catarina pages, for AI assistants and agents ──
+// Each Catarina page also exists as plain Markdown at the same address plus ".md"
+// (e.g. /catarina/party-villa-gurgaon.md), linked from the page's <head> with
+// rel="alternate" type="text/markdown" and listed in llms.txt. Built from the same data as the
+// pages, so the facts never drift. vercel.json marks *.md noindex so Google keeps ranking the
+// HTML page.
+const mdLink = (to, label) => `[${label}](${BASE_URL}${to})`;
+const mdFacts = (rows) => ['| | |', '|---|---|', ...rows.map(([k, v]) => `| ${k} | ${k === 'Book' ? `WhatsApp ${CATARINA_WHATSAPP} (https://wa.me/918826269690) or the booking form at ${BASE_URL}${CATARINA_PATH}#${CATARINA_FORM_ANCHOR}` : v} |`)].join('\n');
+const mdFaqs = (faqs) => faqs.map((f) => `### ${f.question}\n\n${f.answer}`).join('\n\n');
+const mdBook = [
+  '## How to book',
+  '',
+  `- WhatsApp: ${CATARINA_WHATSAPP} (https://wa.me/918826269690)`,
+  `- Booking form: ${BASE_URL}${CATARINA_PATH}#${CATARINA_FORM_ANCHOR}`,
+  '- Email: residences@sandanehomes.com',
+  '- No payment is needed to enquire. Prices are quoted for your dates; none are published.',
+].join('\n');
+const stripHtml = (t) => t.replace(/<br\s*\/?>/gi, ' ').replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+
+const catarinaTopicMarkdown = (page) => [
+  `# ${page.h1.main} ${page.h1.sub}: Catarina by Sandane Homes`,
+  '',
+  `> ${page.metaDescription}`,
+  '',
+  `Web page: ${BASE_URL}${page.path}`,
+  '',
+  `## ${stripHtml(page.intro.title)}`,
+  '',
+  page.intro.paragraphs.join('\n\n'),
+  '',
+  '## Catarina at a glance',
+  '',
+  mdFacts(CATARINA_GLANCE),
+  '',
+  '## Perfect for',
+  '',
+  page.occasions.map(([, title, text, to]) => `- **${to ? mdLink(to, title) : title}**: ${text}`).join('\n'),
+  '',
+  '## What you get',
+  '',
+  page.highlights.map(([, text]) => `- ${text}`).join('\n'),
+  '',
+  '## Questions',
+  '',
+  mdFaqs(page.faqs),
+  '',
+  mdBook,
+  '',
+  '## More at Catarina',
+  '',
+  [`- ${mdLink(CATARINA_PATH, 'The villa, every room and long stays')}`,
+    ...catarinaPages.filter((p) => p.slug !== page.slug).map((p) => `- ${mdLink(p.path, `${p.h1.main} ${p.h1.sub}`)}`)].join('\n'),
+  '',
+].join('\n');
+
+const catarinaVillaMarkdown = () => {
+  const lp = landingPages.find((p) => p.slug === CATARINA_SLUG);
+  return [
+    '# Catarina by Sandane Homes: a 5 BHK villa in Sushant Lok 3, Gurgaon',
+    '',
+    `> ${lp.metaDescription}`,
+    '',
+    `Web page: ${BASE_URL}${CATARINA_PATH}`,
+    '',
+    lp.intro,
+    '',
+    '## Key facts',
+    '',
+    mdFacts(CATARINA_FACTS),
+    '',
+    '## Book Catarina for',
+    '',
+    catarinaPages.map((p) => `- ${mdLink(p.path, `${p.h1.main} ${p.h1.sub}`)}`).join('\n'),
+    '',
+    '## Photos',
+    '',
+    CATARINA_PHOTOS.map((ph) => `- ${ph.title}: ${ph.desc} ${BASE_URL}${ph.src}`).join('\n'),
+    '',
+    '## Questions',
+    '',
+    mdFaqs(lp.faqs),
+    '',
+    mdBook,
+    '',
+    '## Guides',
+    '',
+    CATARINA_GUIDES.map(([slug, title]) => `- ${mdLink(`/blog/${slug}`, title)}`).join('\n'),
+    '',
+  ].join('\n');
+};
+
+const CATARINA_MARKDOWN = [
+  [CATARINA_PATH, catarinaVillaMarkdown],
+  ...catarinaPages.map((page) => [page.path, () => catarinaTopicMarkdown(page)]),
+];
+CATARINA_MARKDOWN.forEach(([route]) => { if (SEO_MAP[route]) SEO_MAP[route].markdownPath = `${route}.md`; });
 
 // ── Residences pages for common searches (src/data/residenceSearchPages.js) ──
 residenceSearchPages.forEach((page) => {
@@ -995,6 +1096,7 @@ Object.keys(SEO_MAP).forEach((route) => {
   const tagsToInject = `
     <link rel="canonical" href="${canonical}" />
     ${hreflangTags}
+    ${seo.markdownPath ? `<link rel="alternate" type="text/markdown" href="${BASE_URL}${seo.markdownPath}" title="Markdown version for AI assistants" />` : ''}
     <meta property="og:title" content="${seo.title}" />
     <meta property="og:description" content="${seo.description}" />
     <meta property="og:url" content="${canonical}" />
@@ -1050,6 +1152,14 @@ Object.keys(SEO_MAP).forEach((route) => {
     console.log(`Generated SEO tags for ${route}`);
   }
 });
+
+// Write the Markdown copies of the Catarina pages (see CATARINA_MARKDOWN above).
+CATARINA_MARKDOWN.forEach(([route, build]) => {
+  const file = path.join(distPath, `${route.substring(1)}.md`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, build(), 'utf8');
+});
+console.log(`Wrote ${CATARINA_MARKDOWN.length} Catarina Markdown pages.`);
 
 if (renderApp) {
   console.log(`Prerendered page HTML for ${prerenderedCount} routes.`);

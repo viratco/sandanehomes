@@ -7,7 +7,7 @@ import Footer from '../Footer';
 import './SandaneHomes.css';
 import { getCatarinaPage, catarinaPages } from '../../data/catarinaPages';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
-import { CATARINA_PATH, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../../data/catarina';
+import { CATARINA_PATH, CATARINA_GLANCE, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../../data/catarina';
 import {
     FaBirthdayCake, FaHeart, FaGlassCheers, FaCocktail, FaGift, FaTree, FaFilm, FaBed, FaHome, FaSun, FaUsers,
     FaPaw, FaLaptop, FaMoon, FaCamera, FaRing, FaPrayingHands, FaBriefcase, FaLeaf, FaUtensils, FaCar, FaBolt,
@@ -91,6 +91,21 @@ const CatarinaTopicPage = ({ slug }) => {
                 <h2 className="section-title" dangerouslySetInnerHTML={{ __html: page.intro.title }} />
                 <div style={{ maxWidth: '820px', margin: '0 auto', textAlign: 'left' }}>
                     {page.intro.paragraphs.map((p) => <p key={p.slice(0, 40)} style={prose}>{p}</p>)}
+
+                    {/* Short, quotable facts (the same on every Catarina page) for searchers and AI answers. */}
+                    <section aria-labelledby="catarina-glance" style={{ margin: '30px 0 26px', padding: '24px 26px 10px', backgroundColor: '#FAF7F1', border: '1px solid #E6E1D7', borderRadius: '16px' }}>
+                        <h3 id="catarina-glance" style={{ fontFamily: 'Playfair Display, serif', fontSize: '22px', color: '#1A3C34', margin: '0 0 8px' }}>Catarina at a glance</h3>
+                        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '15px', color: '#444' }}>
+                            <tbody>
+                                {CATARINA_GLANCE.map(([label, value]) => (
+                                    <tr key={label} style={{ borderBottom: '1px solid #ECE6DA' }}>
+                                        <th scope="row" style={{ textAlign: 'left', padding: '10px 14px 10px 0', fontWeight: 600, color: '#1A3C34', width: '34%', verticalAlign: 'top' }}>{label}</th>
+                                        <td style={{ padding: '10px 0' }}>{value}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
+                    </section>
                     <p style={prose}>
                         See every room, the key facts and long-stay terms on the <Link to={CATARINA_PATH} style={{ color: '#8B7355', fontWeight: 600 }}>Catarina villa page</Link>.
                     </p>

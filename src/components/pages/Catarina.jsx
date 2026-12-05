@@ -7,7 +7,7 @@ import Footer from '../Footer';
 import './SandaneHomes.css';
 import { getLandingPage } from '../../data/landingPages';
 import {
-    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
+    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
@@ -39,24 +39,6 @@ const ServiceCard = ({ icon: Icon, desc }) => (
         <p className="service-desc">{desc}</p>
     </div>
 );
-
-// Key facts, shown as a table (easy for search engines and AI answers to quote).
-const CATARINA_FACTS = [
-    ['Location', 'Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road'],
-    ['Setting', 'Independent villa in a gated community, newly built'],
-    ['Built-up area', 'About 6,000 sq ft, on a 418 sq yd plot'],
-    ['Bedrooms', 'Five ensuite bedrooms with walk-in closets'],
-    ['Lift', 'Private lift to every floor'],
-    ['Outdoors', 'Rooftop terrace with lawn and pergola; landscaped courtyard'],
-    ['Parking', 'Covered stilt parking for six cars'],
-    ['Staff', 'Servant quarters'],
-    ['Furnishing', 'Fully furnished, with kitchenware and linen'],
-    ['Included', 'Housekeeping, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance'],
-    ['Bookings', 'By the day (parties, functions, shoots), by the night (staycations) or by the month (long stays)'],
-    ['Entertainment', 'Home theatre and bar lounge'],
-    ['Pets', 'Welcome'],
-    ['Billing', 'GST invoice for companies'],
-];
 
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
 const linkStyle = { color: '#8B7355', fontWeight: 600 };
