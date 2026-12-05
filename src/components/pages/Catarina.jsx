@@ -172,7 +172,10 @@ const Catarina = () => {
                 <h4 className="section-subtitle">Book Catarina For</h4>
                 <div style={{ maxWidth: '1000px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', textAlign: 'left' }}>
                     {[
-                        ['/catarina/party-villa-gurgaon', 'Parties', 'Birthdays, anniversaries, kitty parties, Christmas and New Year'],
+                        ['/catarina/party-villa-gurgaon', 'Parties', 'House parties, surprise parties and celebrations of every kind'],
+                        ['/catarina/birthday-party-venue-gurgaon', 'Birthday parties', 'Milestone birthdays, surprise parties and sleepovers'],
+                        ['/catarina/kitty-party-venue-gurgaon', 'Kitty parties', 'An afternoon for your group, booked by the hour'],
+                        ['/catarina/baby-shower-venue-gurgaon', 'Baby showers', 'Baby shower or godh bharai, with a lift and a temple'],
                         ['/catarina/staycation-gurgaon', 'Staycations', 'A night or a weekend away, with family, friends or pets'],
                         ['/catarina/events-gurgaon', 'Events & shoots', 'Pre-wedding and photo shoots, roka, mehendi, offsites'],
                         ['/catarina/new-year-party-villa-gurgaon', 'New Year\'s Eve', 'A private New Year\'s Eve or Christmas party for up to 20'],

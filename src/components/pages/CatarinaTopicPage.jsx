@@ -11,7 +11,7 @@ import { CATARINA_PATH, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarina
 import {
     FaBirthdayCake, FaHeart, FaGlassCheers, FaCocktail, FaGift, FaTree, FaFilm, FaBed, FaHome, FaSun, FaUsers,
     FaPaw, FaLaptop, FaMoon, FaCamera, FaRing, FaPrayingHands, FaBriefcase, FaLeaf, FaUtensils, FaCar, FaBolt,
-    FaWifi, FaArrowRight,
+    FaWifi, FaArrowRight, FaBaby, FaFire, FaCrown,
 } from 'react-icons/fa';
 
 // One Catarina page per search intent (parties, staycations, events & shoots), in the same design
@@ -20,6 +20,7 @@ import {
 const ICONS = {
     FaBirthdayCake, FaHeart, FaGlassCheers, FaCocktail, FaGift, FaTree, FaFilm, FaBed, FaHome, FaSun, FaUsers,
     FaPaw, FaLaptop, FaMoon, FaCamera, FaRing, FaPrayingHands, FaBriefcase, FaLeaf, FaUtensils, FaCar, FaBolt, FaWifi,
+    FaBaby, FaFire, FaCrown,
 };
 
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
@@ -100,12 +101,15 @@ const CatarinaTopicPage = ({ slug }) => {
             <div className="sandane-services-section">
                 <h2 className="section-title">Perfect For</h2>
                 <div style={{ maxWidth: '1150px', margin: '0 auto', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '22px', textAlign: 'left' }}>
-                    {page.occasions.map(([icon, title, text]) => {
+                    {page.occasions.map(([icon, title, text, to]) => {
                         const Icon = ICONS[icon];
+                        // An optional fourth item links the card to that occasion's own page.
                         return (
                             <div key={title} style={{ backgroundColor: '#fff', borderRadius: '14px', padding: '26px 24px', boxShadow: '0 6px 24px rgba(0,0,0,0.05)' }}>
                                 <Icon size={26} color="#8B7355" />
-                                <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '20px', color: '#1A3C34', margin: '14px 0 8px' }}>{title}</h3>
+                                <h3 style={{ fontFamily: 'Playfair Display, serif', fontSize: '20px', color: '#1A3C34', margin: '14px 0 8px' }}>
+                                    {to ? <Link to={to} style={{ color: 'inherit', textDecoration: 'none', borderBottom: '1px solid #C5A572' }}>{title}</Link> : title}
+                                </h3>
                                 <p style={{ fontSize: '15px', color: '#555', lineHeight: 1.6, margin: 0 }}>{text}</p>
                             </div>
                         );
