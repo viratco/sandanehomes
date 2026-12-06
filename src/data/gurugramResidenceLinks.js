@@ -22,6 +22,7 @@ export const GURUGRAM_LINK_GROUPS = [
       ['/3-bhk-4-bhk-fully-furnished-flat-for-rent-gurgaon', '3 BHK & 4 BHK furnished flats', 'Entire homes, rented by the month'],
       ['/corporate-guest-house-gurgaon', 'Corporate guest house', 'Entire homes for visiting company teams'],
       ['/company-lease-apartments-delhi-ncr', 'Company lease apartments', 'One lease, one monthly GST invoice'],
+      ['/catarina/villa-booking-gurugram', 'Book a villa in Gurugram', 'Catarina: for a day, a night or a month'],
     ],
   },
   {

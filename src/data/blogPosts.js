@@ -1,5 +1,185 @@
 export const blogPosts = [
   {
+    "id": "how-to-book-villa-gurugram-guide",
+    "slug": "how-to-book-villa-gurugram-guide",
+    "title": "How to Book a Villa in Gurugram: A Step-by-Step Guide for Parties, Stays and Long Lets",
+    "metaTitle": "How to Book a Villa in Gurugram | Step-by-Step Guide",
+    "metaDescription": "Booking a villa in Gurugram for a party, a stay or a month? What to decide first, the questions to ask, and how to book Catarina in Sushant Lok 3.",
+    "excerpt": "Day booking, nightly stay or monthly let? What to decide before you call, the questions worth asking, and how booking a private villa in Gurugram actually works.",
+    "category": "Staycations",
+    "readTime": "5 min read",
+    "date": "December 6, 2026",
+    "publishDate": "2026-12-06",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-living-foyer-1200.webp",
+    "tags": [
+      "Villa Booking Gurugram",
+      "Book Villa in Gurgaon",
+      "Villa on Rent Gurugram",
+      "Private Villa Gurugram",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>First, decide what kind of booking you need</h2>\n<p>Villas in Gurugram are booked in three ways. Knowing which one you need saves a lot of back-and-forth:</p>\n<ul>\n  <li><strong>A day booking</strong> for a party, a get-together, a shoot or a small function, where nobody stays the night.</li>\n  <li><strong>A nightly booking</strong> for a staycation, a family visit or relatives in town for a wedding.</li>\n  <li><strong>A monthly booking</strong> for a long stay, a relocation or a company lease.</li>\n</ul>\n\n<h2>Step 1: Fix your date, and a back-up date</h2>\n<p>Weekends, December and the wedding season book up first. If you can move by a day, say so when you enquire. It gives you a better chance of getting the house you want.</p>\n\n<h2>Step 2: Count your guests honestly</h2>\n<p>Know how many people will come and, for a nightly booking, how many will sleep over. Private villas in residential areas usually have a guest limit, and it is better to know it before you send invitations.</p>\n\n<h2>Step 3: Ask the right questions</h2>\n<ol>\n  <li>Is the whole villa ours, or are any spaces shared?</li>\n  <li>What are the house rules on music, timings and parking?</li>\n  <li>What is included: housekeeping, Wi-Fi, power backup, kitchenware, linen?</li>\n  <li>Is there a lift, if elderly guests are coming?</li>\n  <li>Are pets allowed?</li>\n  <li>For companies: can you issue a GST invoice?</li>\n</ol>\n\n<h2>Step 4: Check the location and the parking</h2>\n<p>A villa in a gated community is quieter and more secure than a standalone house. Guests' cars still need somewhere to go, so ask how many cars fit on site.</p>\n\n<h2>Step 5: Get the quote for your exact plan</h2>\n<p>Ask for a quote for your dates, your guest count and what you are planning, and confirm what is included before you pay.</p>\n\n<h2>Booking Catarina in Gurugram</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private villa in Sushant Lok 3 that you can book for the day, by the night or by the month. Here is what you get:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>The whole villa goes to one family, group or company at a time. It is never shared. Housekeeping, utilities and maintenance are included, and companies receive a GST invoice. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book.</p>\n<p>To book, WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date, the number of guests and what you are planning, or use the form on the <a href=\"/catarina/villa-booking-gurugram\">villa booking page</a>. We confirm availability and send a quote. We do not publish prices.</p>\n<p>Planning something specific? See the <a href=\"/catarina/party-villa-gurgaon\">party villa</a>, <a href=\"/catarina/luxury-villa-stay-gurugram\">luxury villa stay</a> and <a href=\"/catarina/events-gurgaon\">events and shoots</a> pages.</p>",
+    "faqs": [
+      {
+        "question": "Can I book a villa in Gurugram for one day?",
+        "answer": "Yes. Catarina by Sandane Homes can be booked for the day, with no overnight stay, for parties, get-togethers, shoots and small functions."
+      },
+      {
+        "question": "How many guests can a villa booking include?",
+        "answer": "At Catarina, up to 20 guests."
+      },
+      {
+        "question": "How do I book Catarina?",
+        "answer": "WhatsApp +91 88262 69690 with your date, the number of guests and what you are planning. We confirm availability, share the house rules and send a quote."
+      }
+    ]
+  },
+  {
+    "id": "party-venue-gurugram-villa-vs-banquet-farmhouse",
+    "slug": "party-venue-gurugram-villa-vs-banquet-farmhouse",
+    "title": "Party Venues in Gurugram Compared: Private Villa, Banquet Hall, Farmhouse or Restaurant?",
+    "metaTitle": "Party Venue in Gurugram: Villa vs Banquet vs Farmhouse",
+    "metaDescription": "Choosing a party venue in Gurugram? How a private villa compares with a banquet hall, a farmhouse and a restaurant on privacy, guest count and staying over.",
+    "excerpt": "Banquet hall, farmhouse, restaurant or a private villa? An honest comparison of party venues in Gurugram, and which one suits a party of 10 to 20 people.",
+    "category": "Celebrations",
+    "readTime": "5 min read",
+    "date": "December 6, 2026",
+    "publishDate": "2026-12-06",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-rooftop-lawn-1200.webp",
+    "tags": [
+      "Party Venue Gurugram",
+      "Villa for Party Gurugram",
+      "Party Villa Gurgaon",
+      "Farmhouse Alternative Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>The right venue depends on the size of the party</h2>\n<p>Gurugram has every kind of party venue, and none of them is right for every party. The biggest question is how many people are coming. After that, it is how private you want it to be and whether anyone is staying the night.</p>\n\n<h2>The four options</h2>\n<div style=\"overflow-x:auto\">\n<table>\n  <thead><tr><th></th><th>Banquet hall</th><th>Farmhouse</th><th>Restaurant</th><th>Private villa</th></tr></thead>\n  <tbody>\n    <tr><th>Best for</th><td>Large crowds</td><td>Large outdoor parties</td><td>A dinner for a few</td><td>10 to 20 close guests</td></tr>\n    <tr><th>Privacy</th><td>Your hall, shared building</td><td>Usually private</td><td>Shared with other diners</td><td>The whole house is yours</td></tr>\n    <tr><th>Getting there</th><td>In the city</td><td>Often on the city's edges</td><td>In the city</td><td>In the city</td></tr>\n    <tr><th>Stay overnight</th><td>No</td><td>Sometimes</td><td>No</td><td>Yes, in bedrooms</td></tr>\n    <tr><th>Your own pace</th><td>Fixed slots</td><td>Flexible</td><td>A table for a few hours</td><td>Flexible, within house rules</td></tr>\n  </tbody>\n</table>\n</div>\n\n<h2>When a banquet hall makes sense</h2>\n<p>A big wedding function, a corporate event for a large team, or a party where you need a stage and a dance floor for a crowd. For 15 friends, a banquet hall feels empty and formal.</p>\n\n<h2>When a farmhouse makes sense</h2>\n<p>A large outdoor party where space matters more than the drive. The trade-off is travel. Many farmhouses are on the city's edges, which means a long drive home late at night, or nobody drinking.</p>\n\n<h2>When a restaurant makes sense</h2>\n<p>A dinner for a handful of people who just want good food. You get a table for a few hours, someone else's playlist and other diners at the next table.</p>\n\n<h2>When a private villa makes sense</h2>\n<p>A birthday, an anniversary, a kitty party, a bachelor or bachelorette night, or a family get-together for 10 to 20 people. You get the whole house, your own music and pace, rooms to get ready in, and the option to stay over instead of finding a cab at 1 am.</p>\n\n<h2>A private villa for parties in Gurugram</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3, Gurugram, for parties of up to 20 guests:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>Book it for the day if everyone is going home, or by the night if you want to make a weekend of it. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book.</p>\n<p>See the <a href=\"/catarina/party-villa-gurgaon\">party villa page</a>, the <a href=\"/catarina/farmhouse-alternative-gurgaon\">farmhouse alternative page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests for availability and a quote.</p>",
+    "faqs": [
+      {
+        "question": "What is the best party venue in Gurugram for 20 people?",
+        "answer": "For 10 to 20 close guests, a private villa gives you the whole place to yourselves, flexible timings within house rules, and bedrooms to stay over. Catarina by Sandane Homes in Sushant Lok 3 takes up to 20 guests."
+      },
+      {
+        "question": "Is a villa a good alternative to a farmhouse for a party?",
+        "answer": "Yes, if your group is 20 or fewer. A villa in the city avoids the long drive that many farmhouses involve, and guests can stay the night."
+      },
+      {
+        "question": "How much does a party villa in Gurugram cost?",
+        "answer": "Catarina does not publish prices. The rate depends on the date, the number of guests and the occasion. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "id": "christmas-party-villa-gurgaon-2026",
+    "slug": "christmas-party-villa-gurgaon-2026",
+    "title": "Christmas Party in Gurgaon 2026: How to Host It at a Private Villa",
+    "metaTitle": "Christmas Party in Gurgaon 2026 | Private Villa Ideas",
+    "metaDescription": "Christmas 2026 falls on a Friday. Ideas and a checklist for a Christmas party at a private villa in Gurgaon: family lunch, Secret Santa or an office party.",
+    "excerpt": "Christmas Day is a Friday this year, which means a long weekend. Party ideas, a planning checklist, and how to host Christmas at a private villa in Gurgaon.",
+    "category": "Celebrations",
+    "readTime": "4 min read",
+    "date": "December 6, 2026",
+    "publishDate": "2026-12-06",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-dining-1200.webp",
+    "tags": [
+      "Christmas Party Gurgaon",
+      "Christmas Party Venue Gurugram",
+      "Christmas 2026 Gurgaon",
+      "Party Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>Christmas 2026 is a long weekend</h2>\n<p>Christmas Eve is a Thursday and Christmas Day is a Friday, so most people have a three-day weekend from 25 to 27 December. That makes it a good year to host Christmas properly, instead of squeezing a dinner into a flat.</p>\n\n<h2>Five ways to celebrate</h2>\n<ol>\n  <li><strong>A family Christmas lunch.</strong> Everyone at one long table, then the afternoon in the sun.</li>\n  <li><strong>Secret Santa with friends.</strong> Drinks, a gift exchange and a late night.</li>\n  <li><strong>A small office Christmas party.</strong> A team lunch or evening away from the office.</li>\n  <li><strong>A children's Christmas.</strong> Space to run around, and a film after lunch.</li>\n  <li><strong>Christmas Eve to Christmas Day.</strong> Stay over, and wake up on Christmas morning together.</li>\n</ol>\n\n<h2>A planning checklist</h2>\n<ul>\n  <li><strong>Book the date now.</strong> December weekends go first, and this year Christmas has a whole weekend after it.</li>\n  <li><strong>Count your guests.</strong> Know who is coming and who is staying the night.</li>\n  <li><strong>Decide who does the food and decorations.</strong> Tell the venue in advance.</li>\n  <li><strong>Check the house rules.</strong> Music and timings matter in any residential area.</li>\n  <li><strong>Plan the ride home.</strong> Parking for drivers, or bedrooms so nobody has to drive.</li>\n</ul>\n\n<h2>Christmas at Catarina</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3, Gurgaon, for a Christmas party of up to 20 guests:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>Lunch at the eight-seat dining table, drinks in the bar lounge, the rooftop lawn in the winter sun, and a Christmas film in the home theatre. Book it for the day, or stay over on Christmas Eve in the five ensuite bedrooms. Companies booking an office party receive a GST invoice.</p>\n<p>Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/christmas-party-villa-gurgaon\">Christmas party page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date to check availability. For the week after, see the <a href=\"/catarina/new-year-party-villa-gurgaon\">New Year's Eve villa</a>.</p>",
+    "faqs": [
+      {
+        "question": "What day is Christmas 2026?",
+        "answer": "Christmas Day 2026 is a Friday, and Christmas Eve is a Thursday."
+      },
+      {
+        "question": "Can we have a Christmas party at Catarina in Gurgaon?",
+        "answer": "Yes. Catarina takes Christmas parties of up to 20 guests, for the day or with an overnight stay. WhatsApp +91 88262 69690 to check your date."
+      },
+      {
+        "question": "Can we stay overnight on Christmas Eve?",
+        "answer": "Yes. Catarina has five ensuite bedrooms and can be booked by the night."
+      }
+    ]
+  },
+  {
+    "id": "wedding-guests-accommodation-villa-gurgaon",
+    "slug": "wedding-guests-accommodation-villa-gurgaon",
+    "title": "A Wedding in Gurgaon? Where to Put Up Out-of-Town Family, and Why a Villa Works",
+    "metaTitle": "Wedding Guest Accommodation in Gurgaon | Villa Stay",
+    "metaDescription": "Hosting a wedding in Gurgaon? How to house out-of-town family in hotel rooms, serviced apartments or a private villa, with a checklist before you book.",
+    "excerpt": "Relatives flying in for the wedding? Hotel rooms, serviced apartments or a whole villa: how to keep the family together, and what to check before you book.",
+    "category": "Events & Shoots",
+    "readTime": "5 min read",
+    "date": "December 6, 2026",
+    "publishDate": "2026-12-06",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+    "tags": [
+      "Wedding Guest Accommodation Gurgaon",
+      "Villa for Wedding Guests Gurugram",
+      "Stay for Wedding Family Gurgaon",
+      "Roka Venue Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>The problem with housing wedding guests</h2>\n<p>Every wedding in Gurgaon brings relatives from other cities and other countries. Put them in hotel rooms and they end up on different floors, sometimes in different hotels, coordinating cars and breakfast on the family WhatsApp group. Put them up at home and the hosts' flat becomes a dormitory in the busiest week of the year.</p>\n\n<h2>Your three options</h2>\n<ul>\n  <li><strong>Hotel rooms.</strong> Easy to book, with service included, but the family is spread out and there is no common space to sit together.</li>\n  <li><strong>Serviced apartments.</strong> More space than a hotel room, but a large family usually needs several of them.</li>\n  <li><strong>A private villa.</strong> One house for the whole side of the family, with bedrooms, a kitchen, a dining table and space to get ready together.</li>\n</ul>\n\n<h2>A checklist before you book</h2>\n<ol>\n  <li><strong>Bedrooms.</strong> Count who needs a room and who can share. Ensuite bathrooms matter on a wedding morning.</li>\n  <li><strong>A lift.</strong> Grandparents should not be climbing stairs three times a day.</li>\n  <li><strong>Parking.</strong> Wedding weeks mean a lot of cars.</li>\n  <li><strong>A kitchen.</strong> Early-morning tea, late-night snacks and food for anyone who is fasting.</li>\n  <li><strong>Space to get ready.</strong> Mirrors, light, closet space, and room for the photographer.</li>\n  <li><strong>Small functions.</strong> If you want the roka, mehendi or a family dinner at the same place, check that it is allowed.</li>\n</ol>\n\n<h2>Catarina for a wedding family</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3, Gurgaon, that you can book by the night for the wedding dates:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>Five ensuite bedrooms with walk-in closets give everyone space to get ready. The private lift takes elderly relatives to every floor, the island kitchen handles the early-morning tea, and there is a private temple in the house. Small ceremonies such as a roka or a mehendi are allowed for up to 20 guests, and the marble lobby and curved glass staircase work well for photos.</p>\n<p>See the <a href=\"/catarina/villa-for-wedding-guests-gurgaon\">villa for wedding guests page</a> and the <a href=\"/catarina/events-gurgaon\">events and shoots page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with the wedding dates and the number of guests for availability and a quote.</p>",
+    "faqs": [
+      {
+        "question": "Can we book Catarina for out-of-town wedding guests?",
+        "answer": "Yes. Catarina can be booked by the night for the wedding dates, and the whole villa goes to your family."
+      },
+      {
+        "question": "Can we hold a roka or mehendi at Catarina?",
+        "answer": "Yes. Small ceremonies are allowed for up to 20 guests. Catarina is in a gated community, so we share the house rules on music and timings when you book."
+      },
+      {
+        "question": "Is there a lift for elderly relatives?",
+        "answer": "Yes. Catarina has a private lift to every floor."
+      }
+    ]
+  },
+  {
+    "id": "nri-family-visit-gurgaon-villa-stay",
+    "slug": "nri-family-visit-gurgaon-villa-stay",
+    "title": "Coming Home to Gurgaon for the Holidays? Why NRI Families Rent a Villa",
+    "metaTitle": "NRI Family Visit to Gurgaon | Villa Stay by the Night or Month",
+    "metaDescription": "Visiting family in Gurgaon this winter? Why NRI families rent a private villa instead of hotel rooms, and how to book Catarina by the night or the month.",
+    "excerpt": "Back in Gurgaon for the winter holidays? Instead of crowding the relatives or booking three hotel rooms, more NRI families are renting a whole villa for the visit.",
+    "category": "Staycations",
+    "readTime": "4 min read",
+    "date": "December 6, 2026",
+    "publishDate": "2026-12-06",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-staircase-1200.webp",
+    "tags": [
+      "NRI Stay Gurgaon",
+      "Villa Stay Gurugram",
+      "Family Stay Gurgaon",
+      "Short Term Villa Rental Gurugram",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>The December visit</h2>\n<p>Winter is when families come home. Children are on school holidays abroad, there is a wedding or two in the calendar, and grandparents want everyone in one place. Where you stay decides how the visit goes.</p>\n\n<h2>The usual options, and their problems</h2>\n<ul>\n  <li><strong>Staying with relatives.</strong> Warm, but someone gives up their bedroom, and four weeks is a long time to share a flat.</li>\n  <li><strong>Hotel rooms.</strong> Comfortable, but a family of six needs two or three rooms, and there is nowhere to sit together or cook.</li>\n  <li><strong>A serviced apartment.</strong> Better, but most are two or three bedrooms, not enough when both sets of grandparents visit.</li>\n</ul>\n\n<h2>Why a villa works for a family visit</h2>\n<ul>\n  <li><strong>Everyone under one roof</strong>, with a bedroom each instead of mattresses on the floor.</li>\n  <li><strong>A kitchen</strong>, so home food is home food.</li>\n  <li><strong>Space to host</strong> the relatives who want to come over, without taking over someone's flat.</li>\n  <li><strong>A lift</strong>, if grandparents are staying.</li>\n  <li><strong>Flexible length</strong>: a week by the night, or a month or more by the month.</li>\n</ul>\n\n<h2>Catarina for a family visit</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3, Gurugram, that you can book by the night, the week or the month:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>It is furnished, with kitchenware and linen. Housekeeping, 300 Mbps Wi-Fi for anyone working across time zones, 100% power backup, utilities and maintenance are all included. Pets are welcome. For a long visit, you can book by the month.</p>\n<p>See the <a href=\"/catarina/luxury-villa-stay-gurugram\">luxury villa stay page</a> and the <a href=\"/catarina/family-get-together-venue-gurgaon\">family get-together page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your dates and the size of your family for availability and a quote.</p>",
+    "faqs": [
+      {
+        "question": "Can an NRI family book Catarina for a few weeks?",
+        "answer": "Yes. Catarina can be booked by the night for a short visit or by the month for a longer one."
+      },
+      {
+        "question": "Is there a kitchen?",
+        "answer": "Yes. Catarina has a modular island kitchen with kitchenware, and an eight-seat dining room."
+      },
+      {
+        "question": "Can we host relatives at the villa during our stay?",
+        "answer": "Yes. Tell us what you are planning when you enquire. The villa takes up to 20 guests, and we share the gated community's house rules when you book."
+      }
+    ]
+  },
+  {
     "id": "birthday-bachelor-party-villa-gurgaon-friends",
     "slug": "birthday-bachelor-party-villa-gurgaon-friends",
     "title": "Birthday, Bachelor or Bachelorette Party in Gurgaon? How to Plan It at a Private Villa",

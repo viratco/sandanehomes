@@ -43,6 +43,11 @@ export const catarinaPhotoAlt = (photo) =>
 export const CATARINA_GUIDES = [
   ['birthday-bachelor-party-villa-gurgaon-friends', 'Birthday, bachelor & bachelorette parties'],
   ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
+  ['how-to-book-villa-gurugram-guide', 'How to book a villa in Gurugram'],
+  ['party-venue-gurugram-villa-vs-banquet-farmhouse', 'Party venues in Gurugram: villa, banquet hall, farmhouse or restaurant?'],
+  ['christmas-party-villa-gurgaon-2026', 'A Christmas party at a villa in Gurgaon (2026)'],
+  ['wedding-guests-accommodation-villa-gurgaon', 'Where to put up out-of-town family for a wedding'],
+  ['nri-family-visit-gurgaon-villa-stay', 'Home for the holidays: why NRI families rent a villa'],
   ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
   ['couple-staycation-gurgaon-private-villa', 'A couple staycation for two'],
   ['corporate-offsite-leadership-day-villa-gurgaon', 'Corporate offsites and leadership days'],
