@@ -24,7 +24,7 @@ const BASE_URL = 'https://www.sandanehomes.com';
 const SEO_MAP = {
   '/': {
     title: 'Sandane Homes | Boutique Hotels & Expat Serviced Apartments',
-    description: 'Boutique hotels in Greater Noida for short stays, and entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased to companies for expat staff and families.',
+    description: 'Boutique hotels in Greater Noida for short stays, and entire furnished 3–5 BHK homes and villas in Gurugram and Greater Noida, leased to companies for expat staff and families.',
     // The Organization block is added to every page (see finalSchemas below).
     schemas: []
   },
@@ -128,8 +128,8 @@ const SEO_MAP = {
     ogImage: 'https://www.sandanehomes.com/residences-og.jpg'
   },
   '/residences': {
-    title: 'Residences by Sandane Homes | Furnished 3–4 BHK Homes for Expats',
-    description: 'Entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased monthly to companies for expat staff. Korean & Japanese meals, housekeeping, GST invoice.',
+    title: 'Residences by Sandane Homes | Furnished 3–5 BHK Homes & Villas for Expats',
+    description: 'Entire furnished 3–5 BHK homes and villas in Gurugram and Greater Noida, leased monthly to companies for expat staff. Korean & Japanese meals, housekeeping, GST invoice.',
     schemas: [{ "@context": "https://schema.org", "@type": "ApartmentComplex", "name": "Residences by Sandane Homes", "url": "https://www.sandanehomes.com/residences", "telephone": "+919711722273", "email": "residences@sandanehomes.com", "address": { "@type": "PostalAddress", "streetAddress": "Sector 27 / DLF Phase 4", "addressLocality": "Gurugram", "addressRegion": "Haryana", "postalCode": "122002", "addressCountry": "IN" }, "areaServed": ["Gurugram", "Gurgaon", "DLF Cyber City", "Golf Course Road", "Sushant Lok", "Delhi NCR", "Noida", "Greater Noida"], "parentOrganization": { "@type": "Organization", "name": "Sandane Homes", "url": "https://www.sandanehomes.com" }, "containsPlace": [RESIDENCE_HOME_SPEC], "amenityFeature": [{ "@type": "LocationFeatureSpecification", "name": "Fully Furnished Kitchen", "value": true }, { "@type": "LocationFeatureSpecification", "name": "Daily Housekeeping", "value": true }, { "@type": "LocationFeatureSpecification", "name": "High-Speed WiFi", "value": true }, { "@type": "LocationFeatureSpecification", "name": "B2B Corporate Invoicing", "value": true }] }, gurugramItemListSchema(BASE_URL)]
   },
   '/faqs': {
@@ -138,7 +138,7 @@ const SEO_MAP = {
   },
   '/serviced-apartments-greater-noida': {
     title: 'Serviced Apartments in Greater Noida | Entire Homes for Expats',
-    description: 'Entire furnished 3–4 BHK homes in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.',
+    description: 'Entire furnished 3–5 BHK homes and villas in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.',
   },
   '/residences/relocation': {
     title: 'Sandane Homes Relocation Services | Corporate & Expat Relocation Greater Noida',
@@ -163,7 +163,7 @@ const SEO_MAP = {
   },
   '/korean-expat-housing-delhi-ncr': {
     title: 'Korean Expat Housing in Delhi NCR | Furnished Homes | Residences by Sandane Homes',
-    description: 'Furnished 3–4 BHK homes for Korean expats in Greater Noida, Noida and Gurugram. Company lease, monthly GST invoice, daily housekeeping, KakaoTalk support. 한국인 주재원 아파트.',
+    description: 'Furnished 3–5 BHK homes and villas for Korean expats in Greater Noida, Noida and Gurugram. Company lease, monthly GST invoice, daily housekeeping, KakaoTalk support. 한국인 주재원 아파트.',
     lang: 'ko',
     hreflang: ['en', 'ko', 'x-default'],
     schemas: [
@@ -171,7 +171,7 @@ const SEO_MAP = {
         "@context": "https://schema.org",
         "@type": "ApartmentComplex",
         "name": "Sandane Homes — Korean Expat Housing Delhi NCR",
-        "description": "Furnished 3–4 BHK homes for Korean expats in Greater Noida and Delhi NCR.",
+        "description": "Furnished 3–5 BHK homes and villas for Korean expats in Greater Noida and Delhi NCR.",
         "url": "https://www.sandanehomes.com/korean-expat-housing-delhi-ncr",
         "telephone": "+919711722273",
         "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" },
@@ -196,7 +196,7 @@ const SEO_MAP = {
   },
   '/japanese-expat-housing-delhi-ncr': {
     title: 'Japanese Expat Housing Greater Noida | Furnished Homes | 日本人向け住宅',
-    description: 'Furnished 3–4 BHK homes in Greater Noida for Japanese expats. Company lease, monthly GST invoice, daily housekeeping, LINE support. 日本人向けサービスアパートメント.',
+    description: 'Furnished 3–5 BHK homes and villas in Greater Noida for Japanese expats. Company lease, monthly GST invoice, daily housekeeping, LINE support. 日本人向けサービスアパートメント.',
     lang: 'ja',
     hreflang: ['en', 'ja', 'x-default'],
     schemas: [
@@ -204,7 +204,7 @@ const SEO_MAP = {
         "@context": "https://schema.org",
         "@type": "ApartmentComplex",
         "name": "Sandane Homes — Japanese Expat Housing Greater Noida",
-        "description": "Furnished 3–4 BHK homes for Japanese expats in Greater Noida.",
+        "description": "Furnished 3–5 BHK homes and villas for Japanese expats in Greater Noida.",
         "url": "https://www.sandanehomes.com/japanese-expat-housing-delhi-ncr",
         "telephone": "+919711722273",
         "address": { "@type": "PostalAddress", "addressLocality": "Greater Noida", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" },
@@ -273,7 +273,7 @@ SEO_MAP[HOTELS_HUB_PATH] = { title: HOTELS_HUB.metaTitle, description: HOTELS_HU
 
 // ── Gurugram Neighbourhood Hub Pages ──
 SEO_MAP['/gurugram-corporate-housing'] = {
-  title: 'Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–4 BHK Serviced Apartments | Residences by Sandane Homes',
+  title: 'Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes',
   description: 'Entire furnished 3 & 4 BHK serviced apartments of 2,095–2,700 sq ft in Gurugram (Gurgaon), not hotel rooms. Company leases for Japanese & Korean expats and families on long stays near Golf Course Extension Road, DLF Phase 4 & Sushant Lok. Daily housekeeping, GST invoice.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
@@ -384,7 +384,7 @@ SEO_MAP['/gurugram/sushant-lok'] = {
 
 SEO_MAP['/gurugram/japanese-expat-housing'] = {
   title: 'Japanese Expat Housing in Gurgaon | 日本人向けサービスアパートメント',
-  description: 'Furnished 3–4 BHK homes for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅.',
+  description: 'Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   lang: 'ja',
   hreflang: ['en', 'ja', 'x-default'],
@@ -393,7 +393,7 @@ SEO_MAP['/gurugram/japanese-expat-housing'] = {
       "@context": "https://schema.org",
       "@type": "ApartmentComplex",
       "name": "Sandane Homes — Japanese Expat Housing Gurugram (Gurgaon)",
-      "description": "Furnished 3–4 BHK homes for Japanese expats in Gurugram.",
+      "description": "Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram.",
       "url": "https://www.sandanehomes.com/gurugram/japanese-expat-housing",
       "telephone": "+919711722273",
       "address": { "@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" },
@@ -417,7 +417,7 @@ SEO_MAP['/gurugram/japanese-expat-housing'] = {
 
 SEO_MAP['/gurugram/korean-expat-housing'] = {
   title: 'Korean Expat Housing in Gurgaon | 한국인 주재원 아파트 & Korean Meals',
-  description: 'Furnished 3–4 BHK homes for Korean expats in Gurugram (Gurgaon). Company lease, monthly GST invoice, KakaoTalk support. 한국인 주재원 숙소.',
+  description: 'Furnished 3–5 BHK homes and villas for Korean expats in Gurugram (Gurgaon). Company lease, monthly GST invoice, KakaoTalk support. 한국인 주재원 숙소.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   lang: 'ko',
   hreflang: ['en', 'ko', 'x-default'],
@@ -426,7 +426,7 @@ SEO_MAP['/gurugram/korean-expat-housing'] = {
       "@context": "https://schema.org",
       "@type": "ApartmentComplex",
       "name": "Sandane Homes — Korean Expat Housing Gurugram (Gurgaon)",
-      "description": "Furnished 3–4 BHK homes for Korean expats in Gurugram.",
+      "description": "Furnished 3–5 BHK homes and villas for Korean expats in Gurugram.",
       "url": "https://www.sandanehomes.com/gurugram/korean-expat-housing",
       "telephone": "+919711722273",
       "address": { "@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" },
@@ -1021,7 +1021,7 @@ const normalizeBlock = (route, b) => {
       name: b.name,
       description: b.description,
       url: b.url || `${BASE_URL}${route}`,
-      serviceType: 'Furnished 3–4 BHK homes for expat and corporate employees',
+      serviceType: 'Furnished 3–5 BHK homes and villas for expat and corporate employees',
       areaServed: b.areaServed || [locality],
       provider: RESIDENCES_REF,
     };

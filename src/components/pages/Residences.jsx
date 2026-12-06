@@ -59,8 +59,8 @@ const Residences = () => {
     }, []);
 
     const seoProps = {
-        title: "Residences by Sandane Homes | Furnished 3–4 BHK Homes for Expats",
-        description: "Entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased monthly to companies for expat staff. Korean & Japanese meals, housekeeping, GST invoice.",
+        title: "Residences by Sandane Homes | Furnished 3–5 BHK Homes & Villas for Expats",
+        description: "Entire furnished 3–5 BHK homes and villas in Gurugram and Greater Noida, leased monthly to companies for expat staff. Korean & Japanese meals, housekeeping, GST invoice.",
         canonical: "https://www.sandanehomes.com/residences",
         ogImage: "https://www.sandanehomes.com/residences-og.jpg",
         schema: [{
@@ -102,7 +102,7 @@ const Residences = () => {
 
     // Facility Data with Icons
     const facilities = [
-        { icon: <FaBuilding />, text: "Fully furnished 3–4 BHK homes" },
+        { icon: <FaBuilding />, text: "Fully furnished 3–5 BHK homes and villas" },
         { icon: <FaCouch />, text: "Furniture included" },
         { icon: <FaBed />, text: "Bed and bath linens changed twice a week" },
         { icon: <FaBroom />, text: "Housekeeping services available seven days a week" },
@@ -160,7 +160,7 @@ const Residences = () => {
                         </div>
                         
                         <p className="editorial-subtext">
-                            We don't own the homes: we find the right 3–4 BHK home near where your people work, set it up, and look after it for the whole stay.
+                            We don't own the homes: we find the right 3–5 BHK home or villa near where your people work, set it up, and look after it for the whole stay.
                         </p>
 
                         {/* Quick ways to reach us, right in the hero */}
@@ -237,7 +237,7 @@ const Residences = () => {
             </div>
             */}
 
-            <EntireHomeStrip city="Greater Noida & Gurugram" />
+            <EntireHomeStrip bedrooms="3–5 bedrooms" city="Greater Noida & Gurugram" />
 
             {/* Elegant Transition Divider */}
             <div style={{
@@ -266,7 +266,7 @@ const Residences = () => {
                     marginBottom: '40px',
                     fontWeight: '400'
                 }}>
-                    3–4 BHK HOMES
+                    3–5 BHK HOMES &amp; VILLAS
                 </h3>
 
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '15px', fontSize: '16px', color: '#555' }}>

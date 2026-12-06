@@ -12,7 +12,7 @@ export const ANSWERS_REVIEWED = { iso: '2026-12-04', label: '4 December 2026' };
 export const RESIDENCES_FAQS = [
   {
     q: 'What is Residences by Sandane Homes?',
-    a: 'Residences by Sandane Homes leases entire furnished 3–4 BHK homes by the month to companies for their expat employees and families, in Gurugram (Gurgaon) and Greater Noida. They are whole homes, not hotel rooms or shared flats. Sandane Homes runs its boutique hotels separately, in Greater Noida, for short stays.',
+    a: 'Residences by Sandane Homes leases entire furnished 3–5 BHK homes and villas by the month to companies for their expat employees and families, in Gurugram (Gurgaon) and Greater Noida. They are whole homes, not hotel rooms or shared flats. Sandane Homes runs its boutique hotels separately, in Greater Noida, for short stays.',
   },
   {
     q: 'Where are your homes in Gurgaon?',

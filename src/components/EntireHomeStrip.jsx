@@ -12,7 +12,7 @@ import './EntireHomeStrip.css';
  */
 const EntireHomeStrip = ({
     size = null,
-    bedrooms = '3–4 bedrooms',
+    bedrooms = '3–5 bedrooms',
     city = 'Greater Noida',
 }) => {
     const facts = [

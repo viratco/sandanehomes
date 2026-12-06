@@ -110,7 +110,7 @@ export default function GurugramDLFPhase4() {
             <span style={{ color: '#C5A572' }}>DLF Phase 4, Gurgaon</span>
           </h1>
           <p style={{ fontSize: 'clamp(16px, 2vw, 19px)', color: '#D0C5B0', maxWidth: '700px', margin: '0 auto 36px', lineHeight: '1.8' }}>
-            Quiet, tree-lined luxury in one of Gurgaon's most established residential zones. Fully furnished 3–4 BHK homes, about 10–12 minutes from DLF Cyber City.
+            Quiet, tree-lined luxury in one of Gurgaon's most established residential zones. Fully furnished 3–5 BHK homes and villas, about 10–12 minutes from DLF Cyber City.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', justifyContent: 'center' }}>
             <Link to="/residences" style={{ display: 'inline-flex', alignItems: 'center', gap: '9px', backgroundColor: '#C5A572', color: '#1A3C34', padding: '16px 36px', borderRadius: '40px', textDecoration: 'none', fontSize: '16px', fontWeight: '700' }}>

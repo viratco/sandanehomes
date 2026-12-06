@@ -23,7 +23,7 @@ export const RESIDENCES_ORGANIZATION = {
   "url": `${SITE_URL}/residences`,
   "email": "residences@sandanehomes.com",
   "telephone": "+919711722273",
-  "description": "Finds, leases, furnishes and manages 3–4 BHK homes for expat and corporate employees in Gurugram, Noida and Greater Noida, on demand, under a company lease with a monthly GST invoice.",
+  "description": "Finds, leases, furnishes and manages 3–5 BHK homes and villas for expat and corporate employees in Gurugram, Noida and Greater Noida, on demand, under a company lease with a monthly GST invoice.",
   "areaServed": ["Gurugram", "Noida", "Greater Noida"],
   "contactPoint": [
     { "@type": "ContactPoint", "contactType": "customer service", "telephone": "+919711722273", "description": "Phone" },
@@ -48,12 +48,12 @@ export const SANDANE_ORGANIZATION_SCHEMA = {
   "subOrganization": RESIDENCES_ORGANIZATION
 };
 
-// What one home is, in terms search engines can read: 3–4 BHK, nothing more.
+// What one home is, in terms search engines can read: a 3–5 BHK home or villa, nothing more.
 export const RESIDENCE_HOME_SPEC = {
-  "@type": "Apartment",
-  "name": "Entire furnished 3–4 BHK home",
+  "@type": "Accommodation",
+  "name": "Entire furnished 3–5 BHK home or villa",
   "accommodationCategory": "Furnished home for long corporate stays",
-  "numberOfBedrooms": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 4 }
+  "numberOfBedrooms": { "@type": "QuantitativeValue", "minValue": 3, "maxValue": 5 }
 };
 
 // The Greater Noida hotels: locality only, since each hotel has its own street address.

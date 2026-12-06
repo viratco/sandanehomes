@@ -66,7 +66,7 @@ const CONTENT = {
                 heading: 'Fits any posting',
                 items: [
                     { icon: FaCalendarDays, text: 'Weekly, monthly or multi-year stays' },
-                    { icon: FaLocationDot, text: 'Furnished 3–4 BHK homes in Gurugram, Noida and Greater Noida, plus boutique hotels in Greater Noida for short stays' },
+                    { icon: FaLocationDot, text: 'Furnished 3–5 BHK homes and villas in Gurugram, Noida and Greater Noida, plus boutique hotels in Greater Noida for short stays' },
                     { icon: FaKey, text: 'For long postings, we can also find, furnish and set up an apartment' },
                 ],
             },

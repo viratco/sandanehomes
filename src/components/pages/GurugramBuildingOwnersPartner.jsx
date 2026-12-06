@@ -560,7 +560,7 @@ const GurugramBuildingOwnersPartner = () => {
               },
               {
                 title: 'Gurugram Home Owners Partnership',
-                desc: 'Monetize individual 3 or 4 BHK apartments in DLF, Golf Course Road & Sushant Lok.',
+                desc: 'Monetize individual 3–5 BHK apartments and villas in DLF, Golf Course Road & Sushant Lok.',
                 url: '/partner/gurugram-home-owners'
               }
             ].map((g, i) => (

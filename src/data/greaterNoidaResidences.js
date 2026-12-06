@@ -19,7 +19,7 @@ export const GREATER_NOIDA_GROUPS = [
   {
     title: 'By what you need',
     links: [
-      ['/furnished-apartments-greater-noida', 'Fully furnished apartments', 'Move-in-ready 3–4 BHK homes'],
+      ['/furnished-apartments-greater-noida', 'Fully furnished apartments', 'Move-in-ready 3–5 BHK homes and villas'],
       ['/fully-furnished-house-for-rent-greater-noida', 'Fully furnished house for rent', 'An entire home, not a room'],
       ['/long-stay-apartments-greater-noida', 'Long stay apartments', 'From one month to multi-year postings'],
       ['/corporate-housing-greater-noida', 'Corporate housing', 'Company lease, one monthly GST invoice'],

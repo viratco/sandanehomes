@@ -125,7 +125,7 @@ export default function ResidenceSearchPage({ slug }) {
         </div>
       </section>
 
-      <EntireHomeStrip size={stripSize} bedrooms="3–4 bedrooms" city={stripCity} />
+      <EntireHomeStrip size={stripSize} bedrooms="3–5 bedrooms" city={stripCity} />
 
       <div className="rsp-sections">
         {page.sections.map((s) => (

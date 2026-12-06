@@ -44,7 +44,7 @@ export default function GurugramJapaneseExpatHousing() {
   const apartmentSchema = {
     '@context': 'https://schema.org', '@type': 'ApartmentComplex',
     name: 'Sandane Homes — Japanese Expat Housing Gurugram (Gurgaon)',
-    description: 'Furnished 3–4 BHK homes for Japanese expats in Gurugram (Gurgaon), found, leased, furnished and managed by Residences by Sandane Homes. Company lease and monthly GST invoice.',
+    description: 'Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram (Gurgaon), found, leased, furnished and managed by Residences by Sandane Homes. Company lease and monthly GST invoice.',
     url: 'https://www.sandanehomes.com/gurugram/japanese-expat-housing',
     telephone: '+919711722273',
     address: { '@type': 'PostalAddress', addressLocality: 'Gurugram', addressRegion: 'Haryana', addressCountry: 'IN' },
@@ -66,7 +66,7 @@ export default function GurugramJapaneseExpatHousing() {
     <div className="sandane-homes-page">
       <SEO
         title="Japanese Expat Housing in Gurgaon | 日本人向けサービスアパートメント"
-        description="Furnished 3–4 BHK homes for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅."
+        description="Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅."
         canonical="https://www.sandanehomes.com/gurugram/japanese-expat-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[apartmentSchema, faqSchema, breadcrumb, reviewedWebPageSchema('https://www.sandanehomes.com/gurugram/japanese-expat-housing', 'Japanese Expat Housing in Gurgaon')]}
@@ -96,7 +96,7 @@ export default function GurugramJapaneseExpatHousing() {
             グルガオンの日本人駐在員向け高級サービスアパートメント
           </p>
           <p style={{ fontSize: 'clamp(15px, 2vw, 18px)', color: '#D0C5B0', maxWidth: '740px', margin: '0 auto 36px', lineHeight: '1.8' }}>
-            Furnished 3–4 BHK homes for Japanese assignees and their families, with a company lease and one monthly GST invoice to your India subsidiary.
+            Furnished 3–5 BHK homes and villas for Japanese assignees and their families, with a company lease and one monthly GST invoice to your India subsidiary.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', justifyContent: 'center' }}>
             <Link to="/residences" style={{ display: 'inline-flex', alignItems: 'center', gap: '9px', backgroundColor: '#C5A572', color: '#1A3C34', padding: '16px 36px', borderRadius: '40px', textDecoration: 'none', fontSize: '16px', fontWeight: '700' }}>

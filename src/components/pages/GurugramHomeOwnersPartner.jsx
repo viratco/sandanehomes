@@ -156,7 +156,7 @@ const GurugramHomeOwnersPartner = () => {
             </h1>
 
             <p style={{ fontSize: '17px', lineHeight: '1.7', color: '#94A3B8', marginBottom: '32px' }}>
-              No more late payments, tenant damage, or vacancy gaps. <strong>Sandane Homes</strong> master-leases your 3 or 4 BHK apartment in Golf Course Road, Cyber City, or DLF phases — paying fixed 1st-of-month revenue with 100% free housekeeping and maintenance.
+              No more late payments, tenant damage, or vacancy gaps. <strong>Sandane Homes</strong> master-leases your 3–5 BHK apartment or villa in Golf Course Road, Cyber City, or DLF phases — paying fixed 1st-of-month revenue with 100% free housekeeping and maintenance.
             </p>
 
             <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '16px', marginBottom: '40px' }}>

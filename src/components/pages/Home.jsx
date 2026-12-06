@@ -22,7 +22,7 @@ const Home = () => {
         <div className="home">
             <SEO
                 title="Sandane Homes | Boutique Hotels & Expat Serviced Apartments"
-                description="Boutique hotels in Greater Noida for short stays, and entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased to companies for expat staff and families."
+                description="Boutique hotels in Greater Noida for short stays, and entire furnished 3–5 BHK homes and villas in Gurugram and Greater Noida, leased to companies for expat staff and families."
                 canonical="https://www.sandanehomes.com/"
                 ogImage="https://www.sandanehomes.com/residences-og.jpg"
                 schema={homeSchema}

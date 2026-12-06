@@ -73,7 +73,7 @@ const ServicedApartmentsGreaterNoida = () => {
         "@context": "https://schema.org",
         "@type": "ApartmentComplex",
         "name": "Residences by Sandane Homes — Greater Noida",
-        "description": "Entire furnished 3–4 BHK homes in Greater Noida, found, leased, furnished and managed for expat and corporate employees, under a company lease with a monthly GST invoice.",
+        "description": "Entire furnished 3–5 BHK homes and villas in Greater Noida, found, leased, furnished and managed for expat and corporate employees, under a company lease with a monthly GST invoice.",
         "containsPlace": [RESIDENCE_HOME_SPEC],
         "url": "https://www.sandanehomes.com/serviced-apartments-greater-noida",
         "telephone": "+919711722273",
@@ -133,7 +133,7 @@ const ServicedApartmentsGreaterNoida = () => {
 
     const seoProps = {
         title: "Serviced Apartments in Greater Noida | Entire Homes for Expats",
-        description: "Entire furnished 3–4 BHK homes in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.",
+        description: "Entire furnished 3–5 BHK homes and villas in Jaypee Greens, Ansal Golf Links and Godrej Golf Links for company expats. Housekeeping, Korean & Japanese meals, GST invoice.",
         canonical: "https://www.sandanehomes.com/serviced-apartments-greater-noida",
         ogImage: "https://www.sandanehomes.com/residences-og.jpg",
         schema: [apartmentComplexSchema, faqSchema, breadcrumbSchema, greaterNoidaItemList()]
@@ -178,7 +178,7 @@ const ServicedApartmentsGreaterNoida = () => {
                     Luxury Serviced Apartments in Greater Noida
                 </h1>
                 <p className="catarina-subtitle" style={{ fontSize: '24px', maxWidth: '800px', margin: '20px auto 40px auto', letterSpacing: '1px', textTransform: 'none' }}>
-                    Entire 3–4 BHK homes. Fully furnished, daily housekeeping, everything handled for company expats and their families.
+                    Entire 3–5 BHK homes and villas. Fully furnished, daily housekeeping, everything handled for company expats and their families.
                 </p>
                 <div style={{ display: 'flex', gap: '20px', flexWrap: 'wrap', justifyContent: 'center' }}>
                     <a href={`https://wa.me/${PHONE}`} target="_blank" rel="noopener noreferrer" style={{

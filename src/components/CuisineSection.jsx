@@ -195,7 +195,7 @@ const CuisineSection = () => {
                                     color: '#555', // Changed back to dark gray
                                     marginBottom: '40px'
                                 }}>
-                                    Experience premium fully-serviced luxury accommodations in the heart of Greater Noida. Residences by Sandane Homes finds, leases, furnishes and manages 3–4 BHK homes, tailored for expats and professionals seeking comfort, convenience, and exceptional service.
+                                    Experience premium fully-serviced luxury accommodations in the heart of Greater Noida. Residences by Sandane Homes finds, leases, furnishes and manages 3–5 BHK homes and villas, tailored for expats and professionals seeking comfort, convenience, and exceptional service.
                                 </p>
                                 </div>
 

@@ -45,7 +45,7 @@ export default function GurugramKoreanExpatHousing() {
   const apartmentSchema = {
     '@context': 'https://schema.org', '@type': 'ApartmentComplex',
     name: 'Sandane Homes — Korean Expat Housing Gurugram (Gurgaon)',
-    description: 'Furnished 3–4 BHK homes for Korean expats in Gurugram (Gurgaon), found, leased, furnished and managed by Residences by Sandane Homes. Company lease and monthly GST invoice. 한국인 주재원 아파트.',
+    description: 'Furnished 3–5 BHK homes and villas for Korean expats in Gurugram (Gurgaon), found, leased, furnished and managed by Residences by Sandane Homes. Company lease and monthly GST invoice. 한국인 주재원 아파트.',
     url: 'https://www.sandanehomes.com/gurugram/korean-expat-housing',
     telephone: '+919711722273',
     address: { '@type': 'PostalAddress', addressLocality: 'Gurugram', addressRegion: 'Haryana', addressCountry: 'IN' },
@@ -67,7 +67,7 @@ export default function GurugramKoreanExpatHousing() {
     <div className="sandane-homes-page">
       <SEO
         title="Korean Expat Housing in Gurgaon | 한국인 주재원 아파트 & Korean Meals"
-        description="Furnished 3–4 BHK homes for Korean expats in Gurugram (Gurgaon). Company lease, monthly GST invoice, KakaoTalk support. 한국인 주재원 숙소."
+        description="Furnished 3–5 BHK homes and villas for Korean expats in Gurugram (Gurgaon). Company lease, monthly GST invoice, KakaoTalk support. 한국인 주재원 숙소."
         canonical="https://www.sandanehomes.com/gurugram/korean-expat-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[apartmentSchema, faqSchema, breadcrumb, reviewedWebPageSchema('https://www.sandanehomes.com/gurugram/korean-expat-housing', 'Korean Expat Housing in Gurgaon')]}
@@ -97,7 +97,7 @@ export default function GurugramKoreanExpatHousing() {
             삼성, 현대, LG 주재원을 위한 프리미엄 서비스 아파트
           </p>
           <p style={{ fontSize: 'clamp(15px, 2vw, 18px)', color: '#D0C5B0', maxWidth: '740px', margin: '0 auto 36px', lineHeight: '1.8' }}>
-            Furnished 3–4 BHK homes for Korean assignees and their families in Gurgaon, with a company lease and one monthly GST invoice to your India subsidiary.
+            Furnished 3–5 BHK homes and villas for Korean assignees and their families in Gurgaon, with a company lease and one monthly GST invoice to your India subsidiary.
           </p>
           <div style={{ display: 'flex', gap: '14px', flexWrap: 'wrap', justifyContent: 'center' }}>
             <Link to="/residences" style={{ display: 'inline-flex', alignItems: 'center', gap: '9px', backgroundColor: '#C5A572', color: '#1A3C34', padding: '16px 36px', borderRadius: '40px', textDecoration: 'none', fontSize: '16px', fontWeight: '700' }}>

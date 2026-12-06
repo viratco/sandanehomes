@@ -70,7 +70,7 @@ const KoreanExpatHousing = () => {
         "@context": "https://schema.org",
         "@type": "ApartmentComplex",
         "name": "Sandane Homes — Korean Expat Housing Delhi NCR",
-        "description": "Furnished 3–4 BHK homes for Korean expats in Greater Noida and Delhi NCR, found, leased, furnished and managed by Residences by Sandane Homes.",
+        "description": "Furnished 3–5 BHK homes and villas for Korean expats in Greater Noida and Delhi NCR, found, leased, furnished and managed by Residences by Sandane Homes.",
         "url": "https://www.sandanehomes.com/korean-expat-housing-delhi-ncr",
         "telephone": "+919711722273",
         "address": {
@@ -126,7 +126,7 @@ const KoreanExpatHousing = () => {
         <div className="catarina-services sandane-homes-page">
             <SEO
                 title="Korean Expat Housing in Delhi NCR | Furnished Homes | Residences by Sandane Homes"
-                description="Furnished 3–4 BHK homes for Korean expats in Greater Noida, Noida and Gurugram. Company lease, monthly GST invoice, daily housekeeping, KakaoTalk support. 한국인 주재원 아파트."
+                description="Furnished 3–5 BHK homes and villas for Korean expats in Greater Noida, Noida and Gurugram. Company lease, monthly GST invoice, daily housekeeping, KakaoTalk support. 한국인 주재원 아파트."
                 canonical="https://www.sandanehomes.com/korean-expat-housing-delhi-ncr"
                 ogImage="https://www.sandanehomes.com/residences-og.jpg"
                 lang="ko"

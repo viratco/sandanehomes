@@ -70,7 +70,7 @@ const JapaneseExpatHousing = () => {
         "@context": "https://schema.org",
         "@type": "ApartmentComplex",
         "name": "Sandane Homes — Japanese Expat Housing Greater Noida",
-        "description": "Furnished 3–4 BHK homes for Japanese expats in Greater Noida, found, leased, furnished and managed by Residences by Sandane Homes.",
+        "description": "Furnished 3–5 BHK homes and villas for Japanese expats in Greater Noida, found, leased, furnished and managed by Residences by Sandane Homes.",
         "url": "https://www.sandanehomes.com/japanese-expat-housing-delhi-ncr",
         "telephone": "+919711722273",
         "address": {
@@ -126,7 +126,7 @@ const JapaneseExpatHousing = () => {
         <div className="catarina-services sandane-homes-page">
             <SEO
                 title="Japanese Expat Housing Greater Noida | Furnished Homes | 日本人向け住宅"
-                description="Furnished 3–4 BHK homes in Greater Noida for Japanese expats. Company lease, monthly GST invoice, daily housekeeping, LINE support. 日本人向けサービスアパートメント."
+                description="Furnished 3–5 BHK homes and villas in Greater Noida for Japanese expats. Company lease, monthly GST invoice, daily housekeeping, LINE support. 日本人向けサービスアパートメント."
                 canonical="https://www.sandanehomes.com/japanese-expat-housing-delhi-ncr"
                 ogImage="https://www.sandanehomes.com/residences-og.jpg"
                 lang="ja"

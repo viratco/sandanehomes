@@ -27,7 +27,7 @@ const PHONE = '919711722273';
 const faqs = [
   {
     q: 'What types of serviced apartments do you offer in Gurgaon?',
-    a: 'We find, lease, furnish and manage 3–4 BHK homes in Gurgaon, near where your employees work. Homes include daily housekeeping, high-speed 300 Mbps Wi-Fi, modular kitchens, and round-the-clock power backup.'
+    a: 'We find, lease, furnish and manage 3–5 BHK homes and villas in Gurgaon, near where your employees work. Homes include daily housekeeping, high-speed 300 Mbps Wi-Fi, modular kitchens, and round-the-clock power backup.'
   },
   {
     q: 'Do you provide corporate B2B billing and GST invoices?',
@@ -161,7 +161,7 @@ export default function GurgaonCorporateHousing() {
   return (
     <div className="sandane-homes-page">
       <SEO
-        title="Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–4 BHK Serviced Apartments | Residences by Sandane Homes"
+        title="Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes"
         description="Entire furnished 3 & 4 BHK serviced apartments of 2,095–2,700 sq ft in Gurugram (Gurgaon), not hotel rooms. Company leases for Japanese & Korean expats and families on long stays near Golf Course Extension Road, DLF Phase 4 & Sushant Lok. Daily housekeeping, GST invoice."
         canonical="https://www.sandanehomes.com/gurugram-corporate-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"

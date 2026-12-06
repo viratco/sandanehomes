@@ -63,7 +63,7 @@ export const residenceSearchSchemas = (page, baseUrl = 'https://www.sandanehomes
       name: 'Residences by Sandane Homes',
       url: `${baseUrl}/residences`,
       logo: `${baseUrl}/logo.png`,
-      description: 'Long-stay brand of Sandane Homes: entire furnished 3–4 BHK homes in Gurugram and Greater Noida, leased by the month to companies for expat employees, families and project teams, and to individuals.',
+      description: 'Long-stay brand of Sandane Homes: entire furnished 3–5 BHK homes and villas in Gurugram and Greater Noida, leased by the month to companies for expat employees, families and project teams, and to individuals.',
       email: 'residences@sandanehomes.com',
       telephone: '+919711722273',
       areaServed: AREA.ncr,

@@ -30,7 +30,7 @@ const faqs = [
   },
   {
     q: 'What is the pricing structure for monthly stays on Golf Course Road?',
-    a: 'Monthly corporate rates for Golf Course Road serviced apartments vary based on home size (3 or 4 BHK) and the building. All rates are fully inclusive of housekeeping, utilities, Wi-Fi, and parking. Contact our team for a customized corporate quotation within 2 hours.'
+    a: 'Monthly corporate rates for Golf Course Road serviced apartments vary based on home size (3 to 5 BHK, or a villa) and the building. All rates are fully inclusive of housekeeping, utilities, Wi-Fi, and parking. Contact our team for a customized corporate quotation within 2 hours.'
   }
 ];
 

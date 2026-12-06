@@ -37,7 +37,7 @@ const Relocation = () => {
 
   const seoProps = {
     title: "Sandane Homes Relocation Services | Corporate & Expat Relocation Greater Noida",
-    description: "Turnkey corporate relocation support in Greater Noida for Japanese, Korean, Chinese & MNC expats. Fully furnished 3–4 BHK homes, B2B GST invoicing, 300 Mbps WiFi & concierge.",
+    description: "Turnkey corporate relocation support in Greater Noida for Japanese, Korean, Chinese & MNC expats. Fully furnished 3–5 BHK homes and villas, B2B GST invoicing, 300 Mbps WiFi & concierge.",
     canonical: "https://www.sandanehomes.com/residences/relocation",
     ogImage: "https://www.sandanehomes.com/residences-og.jpg",
     schema: {
@@ -70,7 +70,7 @@ const Relocation = () => {
       flag: "🇰🇷",
       title: "Korean Executive Teams",
       subtitle: "Samsung, LG, Hyundai Supply Chain",
-      desc: "Full-service 3–4 BHK homes with 300 Mbps fiber internet, daily housekeeping, and 24/7 maintenance dispatch.",
+      desc: "Full-service 3–5 BHK homes and villas with 300 Mbps fiber internet, daily housekeeping, and 24/7 maintenance dispatch.",
       hubs: "Noida Expressway & Knowledge Park"
     },
     {
@@ -121,7 +121,7 @@ const Relocation = () => {
       icon: <FaHouseUser />,
       title: "Turnkey Living & Comfort",
       items: [
-        "Fully furnished 3–4 BHK homes",
+        "Fully furnished 3–5 BHK homes and villas",
         "Daily housekeeping & linen change",
         "300 Mbps high-speed fiber internet",
         "100% dual-grid power backup",
@@ -177,7 +177,7 @@ const Relocation = () => {
     },
     {
       q: "What apartment configurations are available for relocated expats?",
-      a: "We offer furnished 3–4 BHK homes, with space for a family, inside gated Ansal Golf Links-1."
+      a: "We offer furnished 3–5 BHK homes and villas, with space for a family, inside gated Ansal Golf Links-1."
     },
     {
       q: "Can we inspect the apartment virtually before flying to India?",
@@ -224,7 +224,7 @@ const Relocation = () => {
           <img src={heroBg} alt="Sandane Relocation Executive Living" className="reloc-hero-img-fill" />
           <div className="reloc-hero-glass-badge">
             <h4>Turnkey Executive Housing</h4>
-            <p>Fully furnished 3–4 BHK homes with daily housekeeping & 300 Mbps fiber internet.</p>
+            <p>Fully furnished 3–5 BHK homes and villas with daily housekeeping & 300 Mbps fiber internet.</p>
           </div>
         </div>
       </section>
