@@ -1,5 +1,113 @@
 export const blogPosts = [
   {
+    "id": "mehendi-sangeet-villa-gurgaon-planning-guide",
+    "slug": "mehendi-sangeet-villa-gurgaon-planning-guide",
+    "title": "Planning a Mehendi or Sangeet at a Private Villa in Gurgaon: A Practical Guide",
+    "metaTitle": "Mehendi or Sangeet at a Villa in Gurgaon | Planning Guide",
+    "metaDescription": "Holding a small mehendi or sangeet at a private villa in Gurgaon? How to plan the guest list, spaces, food, decor, music and stay-over, and what to ask the venue.",
+    "excerpt": "A small mehendi or sangeet for close family works beautifully in a private house. Here is how to plan one at a villa in Gurgaon, step by step.",
+    "category": "Celebrations",
+    "readTime": "6 min read",
+    "date": "December 7, 2026",
+    "publishDate": "2026-12-07",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-courtyard-1200.webp",
+    "tags": [
+      "Mehendi Venue Gurgaon",
+      "Sangeet Venue Gurgaon",
+      "Pre-Wedding Function Gurgaon",
+      "Villa for Functions Gurugram",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<p>The big wedding day belongs to the banquet hall or the lawn. The functions before it don't have to. More families now keep the mehendi and the sangeet small: close family, cousins, the bride's friends, in a private house where everyone can relax. Here is how to plan one at a villa in Gurgaon.</p>\n\n<h2>1. Decide who it is really for</h2>\n<p>A small function works when the guest list is honest. A mehendi with the women of both families, or a sangeet where cousins perform for the parents, is usually 15 to 20 people. If the list is heading towards 60, you need a hall, not a house. Fix the number first; it decides everything else.</p>\n\n<h2>2. Think in spaces, not one big room</h2>\n<p>A house gives you several rooms, and a good function uses them:</p>\n<ul>\n  <li><strong>The mehendi itself</strong> works best somewhere open and bright: a courtyard or a terrace in the afternoon.</li>\n  <li><strong>The sangeet</strong> needs a room where everyone can sit facing the \"stage\", usually the living room.</li>\n  <li><strong>Food</strong> goes near the kitchen and the dining table, away from the henna.</li>\n  <li><strong>A quiet room</strong> for the bride, the elders, or anyone who needs a break.</li>\n</ul>\n\n<h2>3. Plan the food around the kitchen</h2>\n<p>Ask the venue what the kitchen has and whether your caterer can use it to keep food warm or plate it. Tell the venue who is arranging food before you book, not on the day.</p>\n\n<h2>4. Decor: ask before you nail anything</h2>\n<p>Marigold strings, drapes and fairy lights transform a house, but a private villa is not a blank hall. Share your decorator's plan with the venue in advance and agree what can be fixed where. Haldi needs a separate conversation: turmeric stains, so ask which space can be used for it.</p>\n\n<h2>5. Music and timings</h2>\n<p>Most villas in Gurgaon are in residential areas or gated communities, and they have rules on music and timings. Ask for them up front. A sangeet that ends at a sensible hour with the neighbours happy is better than one that is stopped halfway.</p>\n\n<h2>6. Let people stay</h2>\n<p>The biggest advantage of a house over a hall is the bedrooms. The bride can get ready the next morning in the same place, and out-of-town relatives don't need a hotel for one night. Ask whether the villa can be booked for the night as well as the day.</p>\n\n<h2>7. Questions to ask any venue</h2>\n<ol>\n  <li>How many guests can come, and how many can stay the night?</li>\n  <li>Which spaces can we use, including for a haldi?</li>\n  <li>What are the rules on music, timings and parking?</li>\n  <li>Can our caterer and decorator work in the house?</li>\n  <li>Is there a lift for elderly relatives?</li>\n  <li>Is the whole house ours, or shared with anyone?</li>\n</ol>\n\n<h2>Catarina, for a small mehendi or sangeet</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests. It has a landscaped courtyard and a rooftop lawn with a pergola, a formal living room, a double-height staircase with a cascading chandelier for photographs, an eight-seat dining room with an island kitchen, a private temple, and five ensuite bedrooms with walk-in closets. A private lift runs to every floor, and stilt parking takes six cars.</p>\n<p>Catarina is in a gated community, so there are house rules on music, timings and parking. We share them when you book, so you can plan around them rather than discover them on the night. See <a href=\"/catarina/mehendi-sangeet-venue-gurgaon\">Catarina as a mehendi and sangeet venue</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your function, date and guest count for availability and a quote.</p>",
+    "faqs": [
+      {
+        "question": "How many guests suit a mehendi at a villa?",
+        "answer": "A private villa suits a small function for close family and friends. Catarina in Gurgaon takes up to 20 guests."
+      },
+      {
+        "question": "Can we do a haldi at a villa?",
+        "answer": "Ask the venue first, because turmeric stains. At Catarina, tell us when you enquire and we will confirm which spaces can be used."
+      },
+      {
+        "question": "Can family stay the night after the sangeet?",
+        "answer": "Yes, at Catarina. It has five ensuite bedrooms and can be booked by the night as well as the day."
+      }
+    ]
+  },
+  {
+    "id": "house-party-villa-gurgaon-checklist",
+    "slug": "house-party-villa-gurgaon-checklist",
+    "title": "Throwing a House Party in Gurgaon at a Rented Villa: The Checklist",
+    "metaTitle": "House Party at a Rented Villa in Gurgaon | Checklist",
+    "metaDescription": "Planning a house party in Gurgaon but not at your flat? A checklist for renting a villa for the night: guests, house rules, food, music, parking and sleepovers.",
+    "excerpt": "Your flat is too small and a club is too loud. Renting a private villa for a house party in Gurgaon is the middle path. Here is the checklist.",
+    "category": "Celebrations",
+    "readTime": "5 min read",
+    "date": "December 7, 2026",
+    "publishDate": "2026-12-07",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+    "tags": [
+      "House Party Place Gurgaon",
+      "Villa for Party Gurgaon",
+      "Private Party Venue Gurugram",
+      "Party Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<p>A house party is the most relaxed kind of party: no table booking, no closing time set by a bar, just your people in a home. The problem in Gurgaon is the home. A flat fits ten people at a push, and the society WhatsApp group notices everything. Renting a private villa for the evening solves most of that. Here is what to sort out before you book one.</p>\n\n<h2>Before you book</h2>\n<ul>\n  <li><strong>Count your guests honestly.</strong> Villas have a guest limit. Know your number before you send invitations.</li>\n  <li><strong>Pick a date and a back-up.</strong> Weekends and December go first.</li>\n  <li><strong>Decide if anyone is staying over.</strong> A house party that turns into a sleepover needs bedrooms, and the booking has to include the night.</li>\n  <li><strong>Ask for the house rules in writing.</strong> Music, timings, parking, decorations, pets. Rules you know in advance are easy to plan around.</li>\n</ul>\n\n<h2>The space</h2>\n<p>Look for a house with more than one place to be. The best house parties drift: a bar or kitchen counter where people gather, a living room for conversation, somewhere outside for air, and a quieter room for anyone who wants to step away. A home theatre turns a party into a match or movie night.</p>\n\n<h2>Food and drinks</h2>\n<ul>\n  <li>Decide early: cook, order in, or bring a caterer?</li>\n  <li>Check what the kitchen has: ovens, hobs, fridges, serving dishes.</li>\n  <li>Tell the venue your plan for food and drinks when you enquire.</li>\n</ul>\n\n<h2>Music</h2>\n<p>A speaker and a good playlist is usually enough for 20 people. If you are thinking of a DJ, ask the venue first. Villas in gated communities often have rules on volume and timings.</p>\n\n<h2>Getting there and home</h2>\n<p>Ask how many cars fit on site, and share a pin with guests in advance. Plan cabs home for the end of the night, or keep the bedrooms so nobody has to drive.</p>\n\n<h2>The morning after</h2>\n<p>Agree the check-out time, and ask whether housekeeping is included. It is one less thing to argue about at 10 a.m.</p>\n\n<h2>Catarina, for a house party in Gurgaon</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road, for up to 20 guests. There is a bar lounge with a counter and four stools, a home theatre, a formal living room, an eight-seat dining room with an island kitchen, a courtyard and a rooftop lawn with a pergola. Five ensuite bedrooms are upstairs if the party becomes a sleepover, covered stilt parking takes six cars, and housekeeping is included.</p>\n<p>Catarina is in a gated community, so there are house rules on music, timings and parking. We share them when you book, so you can plan around them rather than discover them on the night. See <a href=\"/catarina/house-party-place-gurgaon\">Catarina as a house party place</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and guest count.</p>",
+    "faqs": [
+      {
+        "question": "Where can I have a house party in Gurgaon if my flat is too small?",
+        "answer": "Rent a private villa for the evening. Catarina in Sushant Lok 3 takes up to 20 guests, with a bar lounge, home theatre and rooftop lawn."
+      },
+      {
+        "question": "Can guests stay over after the party?",
+        "answer": "Yes, at Catarina, if you book the night as well. It has five ensuite bedrooms."
+      },
+      {
+        "question": "Are there rules on music at villas in Gurgaon?",
+        "answer": "Usually, especially in gated communities. Catarina shares its house rules on music, timings and parking when you book."
+      }
+    ]
+  },
+  {
+    "id": "group-stay-gurgaon-hotel-vs-villa",
+    "slug": "group-stay-gurgaon-hotel-vs-villa",
+    "title": "Staying Together in Gurgaon: Hotel Rooms, Serviced Apartments or a Private Villa?",
+    "metaTitle": "Group Stay in Gurgaon: Hotel Rooms or a Private Villa?",
+    "metaDescription": "Bringing a family, a wedding group or a team to Gurgaon? How hotel rooms, serviced apartments and a private villa compare for staying together, and what to ask.",
+    "excerpt": "When a family, a wedding group or a team comes to Gurgaon together, where should they stay? Hotel rooms, serviced apartments and a private villa, compared.",
+    "category": "Staycations",
+    "readTime": "5 min read",
+    "date": "December 7, 2026",
+    "publishDate": "2026-12-07",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+    "tags": [
+      "Group Stay Gurgaon",
+      "Group Accommodation Gurugram",
+      "Villa for Family Stay Gurgaon",
+      "5 BHK Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<p>Ten people are coming to Gurgaon: a family from abroad for the holidays, cousins for a wedding, or a team from head office. Where do they stay so they are actually together? There are three real options.</p>\n\n<h2>Option 1: A block of hotel rooms</h2>\n<p><strong>Good for:</strong> short stays of a night or two, groups who will be out all day, and anyone who wants room service.</p>\n<p><strong>The catch:</strong> five rooms means five doors down a corridor. There is nowhere to sit together except the lobby or the restaurant, no kitchen, and every meal is bought. For older relatives or young children, that gets tiring after the second day.</p>\n\n<h2>Option 2: Several serviced apartments</h2>\n<p><strong>Good for:</strong> longer stays where each household wants its own space and kitchen.</p>\n<p><strong>The catch:</strong> the group is split across apartments, sometimes across floors or buildings. You get privacy, but you lose the evenings together.</p>\n\n<h2>Option 3: A whole private villa</h2>\n<p><strong>Good for:</strong> families and groups who came to be together. Everyone has a bedroom, and there are shared rooms to cook, eat, watch a film and talk late.</p>\n<p><strong>The catch:</strong> villas are booked whole, so they make sense when the group is big enough to use the house. Check the guest limit, the house rules and how many people can sleep over.</p>\n\n<h2>Questions that decide it</h2>\n<ol>\n  <li>How many nights, and how many people sleeping over each night?</li>\n  <li>Does anyone need a lift or a ground-floor room?</li>\n  <li>Do you want to cook, or eat out every meal?</li>\n  <li>How many cars will you have?</li>\n  <li>Are you bringing a pet?</li>\n  <li>If a company is paying, can you get a GST invoice?</li>\n</ol>\n\n<h2>Catarina, for a group stay in Gurgaon</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road, booked by the night or by the month. Each of the five bedrooms has its own bathroom and walk-in closet. Downstairs there is a formal living room, an eight-seat dining room, a modular island kitchen with kitchenware, a bar lounge and a home theatre; outside, a courtyard and a rooftop lawn. A private lift runs to every floor, stilt parking takes six cars, pets are welcome, and housekeeping, 300 Mbps Wi-Fi and full power backup are included.</p>\n<p>The villa takes up to 20 guests. Tell us how many of you will sleep over and we will confirm the arrangement. See <a href=\"/catarina/group-stay-gurgaon\">group stays at Catarina</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your dates.</p>",
+    "faqs": [
+      {
+        "question": "What is the best way for a large family to stay together in Gurgaon?",
+        "answer": "A whole private villa keeps everyone under one roof, with a bedroom each and shared rooms to cook, eat and relax. Catarina in Sushant Lok 3 has five ensuite bedrooms."
+      },
+      {
+        "question": "Can a company book a villa for a visiting team?",
+        "answer": "Yes. Catarina can be booked by the night or by the month, with a GST invoice for the company."
+      },
+      {
+        "question": "Is there a lift for elderly relatives?",
+        "answer": "Yes. Catarina has a private lift to every floor."
+      }
+    ]
+  },
+  {
     "id": "how-to-book-villa-gurugram-guide",
     "slug": "how-to-book-villa-gurugram-guide",
     "title": "How to Book a Villa in Gurugram: A Step-by-Step Guide for Parties, Stays and Long Lets",

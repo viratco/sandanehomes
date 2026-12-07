@@ -452,6 +452,7 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                             <li><Link to="/catarina-villa-sushant-lok-3-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Catarina Villa, Sushant Lok 3</Link></li>
                             <li><Link to="/catarina/villa-booking-gurugram" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa Booking in Gurugram</Link></li>
                             <li><Link to="/catarina/party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Villa in Gurgaon</Link></li>
+                            <li><Link to="/catarina/villa-on-rent-for-one-day-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa on Rent for One Day</Link></li>
                             <li><Link to="/gurugram-corporate-housing" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Gurugram Corporate Housing</Link></li>
                             <li><Link to="/gurugram/dlf-phase-4" style={{ color: '#D0C5B0', textDecoration: 'none' }}>DLF Phase 4 Serviced Apartments</Link></li>
                             <li><Link to="/gurugram/golf-course-road" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Golf Course Road Luxury Suites</Link></li>

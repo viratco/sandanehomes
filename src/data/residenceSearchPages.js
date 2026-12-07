@@ -337,6 +337,339 @@ export const residenceSearchPages = [
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
     ],
   },
+  {
+    "slug": "furnished-independent-floor-for-rent-gurgaon",
+    "city": "gurugram",
+    "homes": [
+      "green-meadows-sector-27-gurgaon",
+      "sushant-lok-block-a-sector-27-gurgaon"
+    ],
+    "metaTitle": "Furnished Independent Floor for Rent in Gurgaon | 4 BHK | Residences by Sandane Homes",
+    "metaDescription": "Furnished 4 BHK independent floors for rent in Gurgaon by the month, in Sector 27 near HUDA City Centre metro: 2,230 and about 2,700 sq ft, housekeeping included, no brokerage.",
+    "eyebrow": "Gurgaon · Sector 27 · 4 BHK floors",
+    "h1": "Furnished Independent Floor for Rent in Gurgaon",
+    "lead": "Two entire 4 BHK builder floors in Sector 27, furnished down to the kitchenware and looked after by our team: a whole floor to yourself, without the work of renting one.",
+    "sections": [
+      {
+        "heading": "The two floors",
+        "points": [
+          "4 BHK · Green Meadows, Sector 27: an entire 2,230 sq ft floor with 4 bedrooms and 4 bathrooms and a private lift landing. Millennium City Centre (HUDA) metro is an 8-minute walk; Cyber City about 10 minutes by car.",
+          "4 BHK · Sushant Lok Block A, Sector 27 (Sushant Lok 1): an entire floor of about 2,700 sq ft on a 300 sq yd plot, on a quiet, tree-lined street near Galleria Market and Max Hospital. Millennium City Centre metro is a 4-minute drive; Cyber City about 12 minutes."
+        ]
+      },
+      {
+        "heading": "Why a floor instead of an apartment",
+        "paragraphs": [
+          "An independent floor (often called a builder floor) is a whole level of a low-rise house: no long corridors, no queue for the tower lift, and more room per bedroom than most apartments. It suits a family, a senior executive who works from home, or a company team that wants privacy.",
+          "If you would rather live in a gated high-rise with a clubhouse, see our 3 BHK apartments at Elevate in Sector 58. For a whole house, see the Catarina villa in Sushant Lok 3."
+        ]
+      },
+      {
+        "heading": "What renting through us changes",
+        "points": [
+          "No broker and no brokerage",
+          "Furniture, kitchenware and linen in place before you arrive",
+          "Daily housekeeping, 300 Mbps Wi-Fi and 100% power backup",
+          "Repairs and maintenance handled by our team, not the landlord",
+          "One monthly amount, with a GST invoice if your company is paying"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is an independent floor?",
+        "a": "An entire floor of a low-rise house, also called a builder floor. You have the whole floor to yourself; it is not shared."
+      },
+      {
+        "q": "How big are the floors?",
+        "a": "Both are 4 BHK: Green Meadows is 2,230 sq ft and Sushant Lok Block A about 2,700 sq ft."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "One month (30 days), and stays can run for as long as you need, including multi-year postings."
+      },
+      {
+        "q": "Do you charge brokerage?",
+        "a": "No. You deal with us directly and there are no broker fees."
+      },
+      {
+        "q": "Can individuals rent, or only companies?",
+        "a": "Both. Companies lease homes for their employees, and individuals and families can rent directly."
+      }
+    ],
+    "related": [
+      {
+        "text": "Green Meadows, Sector 27",
+        "href": "/green-meadows-sector-27-gurgaon"
+      },
+      {
+        "text": "Sushant Lok Block A, Sector 27",
+        "href": "/sushant-lok-block-a-sector-27-gurgaon"
+      },
+      {
+        "text": "Sushant Lok 1 area guide",
+        "href": "/gurugram/sushant-lok"
+      },
+      {
+        "text": "Builder floors vs high-rise apartments",
+        "href": "/blog/luxury-builder-floors-vs-high-rise-apartments-gurgaon-corporate-expats"
+      },
+      {
+        "text": "Fully furnished house for rent in Gurgaon",
+        "href": "/fully-furnished-house-for-rent-gurgaon"
+      },
+      {
+        "text": "3 BHK & 4 BHK furnished flats in Gurgaon",
+        "href": "/3-bhk-4-bhk-fully-furnished-flat-for-rent-gurgaon"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
+  {
+    "slug": "temporary-housing-relocating-employees-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Temporary Housing for Relocating Employees in Gurgaon | Residences by Sandane Homes",
+    "metaDescription": "Temporary housing in Gurgaon for employees relocating with their families: an entire furnished home from day one, by the month, while they settle in. Company lease, GST invoice.",
+    "eyebrow": "Gurgaon · Relocation · From one month",
+    "h1": "Temporary Housing for Relocating Employees in Gurgaon",
+    "lead": "When an employee moves to Gurgaon, the first months are the hardest: a hotel room is too small for a family, and a long lease is too soon. We put them in an entire furnished home, by the month, until they are ready for what comes next.",
+    "sections": [
+      {
+        "heading": "Why not a hotel?",
+        "paragraphs": [
+          "A hotel works for a week. For a family arriving for a long posting, it means one room, no kitchen and a bill that grows every night. Our homes are entire 3–5 BHK homes and villas, with a kitchen, a living room and a bedroom for each child, at one monthly amount."
+        ]
+      },
+      {
+        "heading": "Why not a lease straight away?",
+        "paragraphs": [
+          "Most Gurgaon leases run for 11 months, with a deposit and brokerage, and the employee has to choose an area before they know where the office, the school or the shops are. A month or three in a furnished home lets them learn the city first. If they like the home, they can stay on for the whole posting."
+        ]
+      },
+      {
+        "heading": "What HR gets",
+        "points": [
+          "One company lease and one monthly GST invoice",
+          "A home ready for the arrival date: furniture, kitchenware, linen and Wi-Fi",
+          "Daily housekeeping, 100% power backup, and repairs handled by us",
+          "Stays from one month, extended month by month",
+          "One contact for the employee, so HR is not fielding maintenance calls"
+        ]
+      },
+      {
+        "heading": "Where the homes are",
+        "paragraphs": [
+          "In Sector 27 near Millennium City Centre metro (4 BHK floors, about 10–12 minutes to Cyber City); in Sector 58 on Golf Course Extension Road (3 BHK apartments, about 18 minutes to Cyber City); and the 5 BHK Catarina villa in Sushant Lok 3, for a larger family or a senior executive."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the shortest stay?",
+        "a": "One month (30 days). Stays can then be extended month by month."
+      },
+      {
+        "q": "Can the family move in straight from the airport?",
+        "a": "Yes. Once the dates are confirmed, we have the home ready for the day they arrive."
+      },
+      {
+        "q": "Who signs the lease?",
+        "a": "Usually the company, and we invoice the company monthly with GST. Individuals can also rent directly."
+      },
+      {
+        "q": "Can they stay longer than planned?",
+        "a": "Yes, month by month, up to multi-year postings."
+      }
+    ],
+    "related": [
+      {
+        "text": "Relocation services",
+        "href": "/residences/relocation"
+      },
+      {
+        "text": "Corporate relocation checklist for Gurgaon",
+        "href": "/blog/corporate-relocation-checklist-moving-employees-to-gurgaon"
+      },
+      {
+        "text": "Long stay serviced apartments in Gurgaon",
+        "href": "/long-stay-serviced-apartments-gurgaon"
+      },
+      {
+        "text": "Expat employee housing guide",
+        "href": "/expat-employee-housing-guide-gurgaon"
+      },
+      {
+        "text": "Company lease apartments",
+        "href": "/company-lease-apartments-delhi-ncr"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
+  {
+    "slug": "family-serviced-apartments-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Serviced Apartments for Families in Gurgaon | 3–5 BHK | Residences by Sandane Homes",
+    "metaDescription": "Serviced apartments for families in Gurgaon: entire furnished 3–5 BHK homes and a villa, with a kitchen, a bedroom for each child and housekeeping, rented by the month.",
+    "eyebrow": "Gurgaon · For families · 3–5 BHK",
+    "h1": "Serviced Apartments for Families in Gurgaon",
+    "lead": "A family needs more than a room with a kitchenette. Our Gurgaon homes are entire 3–5 BHK apartments, floors and a villa, furnished and kept running by us, for families on long stays and postings.",
+    "sections": [
+      {
+        "heading": "Room for everyone",
+        "points": [
+          "3 BHK apartments of 2,095–2,595 sq ft at Conscient Hines Elevate, Sector 58: a gated high-rise with a vehicle-free landscaped podium and a clubhouse with a pool and squash courts",
+          "4 BHK independent floors in Sector 27: Green Meadows (2,230 sq ft) and Sushant Lok Block A (about 2,700 sq ft), near Galleria Market and Millennium City Centre metro",
+          "Catarina, a 5 BHK villa of about 6,000 sq ft in Sushant Lok 3, with a private lift, a courtyard and a rooftop lawn"
+        ]
+      },
+      {
+        "heading": "Everyday life, handled",
+        "paragraphs": [
+          "Each home comes with a full kitchen and kitchenware, linen changed twice a week, daily housekeeping, laundry facilities, 300 Mbps Wi-Fi and 100% power backup, so the family can live normally from the first night. Repairs are our job, not yours."
+        ]
+      },
+      {
+        "heading": "Which home suits which family",
+        "paragraphs": [
+          "Elevate suits families with young children who want a podium to play on and a clubhouse downstairs. A Sector 27 floor suits families who want more room and privacy, close to the market and the metro. The Catarina villa suits larger families and those with grandparents visiting, with a lift to every floor, and pets are welcome there."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the home shared with anyone?",
+        "a": "No. Each home is let to one family, never by the room."
+      },
+      {
+        "q": "Can we bring a pet?",
+        "a": "Pets are welcome at the Catarina villa. Ask us about the other homes when you enquire."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "One month (30 days), up to multi-year postings."
+      },
+      {
+        "q": "Is there a proper kitchen?",
+        "a": "Yes. Every home has a full kitchen with kitchenware, ready to cook in."
+      },
+      {
+        "q": "Can my company pay for the home?",
+        "a": "Yes. We can lease the home to your company and send one monthly GST invoice."
+      }
+    ],
+    "related": [
+      {
+        "text": "Moving to Gurgaon with children",
+        "href": "/blog/moving-to-gurgaon-with-children-family-villa"
+      },
+      {
+        "text": "Catarina: 5 BHK villa in Sushant Lok 3",
+        "href": "/catarina-villa-sushant-lok-3-gurgaon"
+      },
+      {
+        "text": "Conscient Hines Elevate, Sector 58",
+        "href": "/elevate-hines-sector-58-gurgaon"
+      },
+      {
+        "text": "Fully furnished house for rent in Gurgaon",
+        "href": "/fully-furnished-house-for-rent-gurgaon"
+      },
+      {
+        "text": "Furnished independent floors in Gurgaon",
+        "href": "/furnished-independent-floor-for-rent-gurgaon"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
+  {
+    "slug": "employee-accommodation-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Employee Accommodation in Gurgaon | Staff Housing | Residences by Sandane Homes",
+    "metaDescription": "Employee and staff accommodation in Gurgaon: entire furnished 3–5 BHK homes for staff, trainees and visiting teams, leased to the company by the month with one GST invoice.",
+    "eyebrow": "Gurgaon · Staff & team housing",
+    "h1": "Employee Accommodation in Gurgaon",
+    "lead": "Whether it is one senior hire, a project team or a group of trainees, we house your people in entire furnished homes near where they work, leased to the company by the month.",
+    "sections": [
+      {
+        "heading": "Who we house",
+        "points": [
+          "Expat employees and their families on postings",
+          "Project teams on site for weeks or months",
+          "Senior executives and country heads",
+          "Visiting staff from head office",
+          "Trainees and new joiners sharing a home, with a bedroom each"
+        ]
+      },
+      {
+        "heading": "Why entire homes work for teams",
+        "paragraphs": [
+          "A 4 BHK floor gives four colleagues a bedroom each, a shared kitchen and a living room, instead of four hotel rooms and meals out every night. The home is cleaned daily and maintained by us, so nobody on the team is calling a landlord."
+        ]
+      },
+      {
+        "heading": "For HR and admin",
+        "points": [
+          "One company lease and one monthly GST invoice",
+          "Stays from one month, extended month by month",
+          "Homes ready for the arrival date",
+          "One contact for every request"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can several employees share one home?",
+        "a": "Yes. A 4 BHK floor or the 5 BHK villa gives each person their own bedroom."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "One month (30 days), up to multi-year postings."
+      },
+      {
+        "q": "Do you house employees outside Gurgaon?",
+        "a": "Yes. We also arrange homes in Greater Noida and Noida."
+      },
+      {
+        "q": "Do you invoice the company?",
+        "a": "Yes. The company signs one lease and receives one monthly GST invoice."
+      }
+    ],
+    "related": [
+      {
+        "text": "Corporate guest house in Gurgaon",
+        "href": "/corporate-guest-house-gurgaon"
+      },
+      {
+        "text": "How it works for HR",
+        "href": "/how-it-works-for-hr"
+      },
+      {
+        "text": "Company lease apartments",
+        "href": "/company-lease-apartments-delhi-ncr"
+      },
+      {
+        "text": "Temporary housing for relocating employees",
+        "href": "/temporary-housing-relocating-employees-gurgaon"
+      },
+      {
+        "text": "Serviced homes near IMT Manesar",
+        "href": "/serviced-homes-near-imt-manesar"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
   // The three below target areas where we don't have a home. They say so, show
   // the nearest homes we do run, and point Google at the page that covers it.
   {

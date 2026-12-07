@@ -947,6 +947,834 @@ export const catarinaPages = [
       { question: 'How much does it cost?', answer: 'We do not publish prices. The rate depends on the date and the number of guests. WhatsApp +91 88262 69690 for a quote.' },
     ],
   },
+  {
+    "slug": "villa-on-rent-for-one-day-gurgaon",
+    "path": "/catarina/villa-on-rent-for-one-day-gurgaon",
+    "metaTitle": "Villa on Rent for One Day in Gurgaon | Day Booking | Catarina",
+    "metaDescription": "Need a villa on rent for one day in Gurgaon? Book Catarina, a private 5 BHK villa in Sushant Lok 3, by the day for parties, functions and shoots, for up to 20 guests.",
+    "breadcrumb": "Villa for one day",
+    "formPlan": "party",
+    "formHeading": "Check Availability for Your Date",
+    "guides": [
+      [
+        "villa-for-one-day-gurgaon-day-booking",
+        "Booking a villa for the day"
+      ],
+      [
+        "how-to-book-villa-gurugram-guide",
+        "How to book a villa in Gurugram"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "One-Day Villa",
+      "sub": "on Rent in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests max"
+    },
+    "heroPhoto": "rooftop-lawn",
+    "intro": {
+      "eyebrow": "Day bookings",
+      "title": "The Whole Villa, <br /> for the Day",
+      "paragraphs": [
+        "Not every plan needs an overnight stay. Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, and you can book it for a single day: for a party, a family function, a shoot, a team day or a long lunch, for up to 20 guests.",
+        "The whole house is yours for the booking: the marble lobby, the formal living room, the eight-seat dining room and island kitchen, the bar lounge, the home theatre, the courtyard and the rooftop lawn. Covered stilt parking takes six cars, and a private lift runs to every floor.",
+        "If the day runs long, add the night: five ensuite bedrooms are ready upstairs. Tell us the date, the number of guests and what you are planning, and we will confirm availability, timings and the price. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBirthdayCake",
+        "Day parties",
+        "Birthdays, anniversaries and celebrations.",
+        "/catarina/party-villa-gurgaon"
+      ],
+      [
+        "FaPrayingHands",
+        "Small ceremonies",
+        "A roka, a puja or a naming ceremony, with a private temple.",
+        "/catarina/roka-engagement-venue-gurgaon"
+      ],
+      [
+        "FaCamera",
+        "Shoots",
+        "A different backdrop in every room.",
+        "/catarina/shoot-location-villa-gurgaon"
+      ],
+      [
+        "FaBriefcase",
+        "Team days",
+        "Offsites and workshops with 300 Mbps Wi-Fi.",
+        "/catarina/corporate-offsite-venue-gurgaon"
+      ],
+      [
+        "FaUtensils",
+        "Long lunches",
+        "Family lunches around an eight-seat dining table.",
+        "/catarina/family-get-together-venue-gurgaon"
+      ],
+      [
+        "FaBed",
+        "Add the night",
+        "Five ensuite bedrooms if anyone wants to stay.",
+        "/catarina/luxury-villa-stay-gurugram"
+      ]
+    ],
+    "photos": [
+      "rooftop-lawn",
+      "living-room",
+      "dining",
+      "bar-lounge",
+      "courtyard",
+      "staircase"
+    ],
+    "highlights": [
+      [
+        "FaLeaf",
+        "Landscaped courtyard and rooftop lawn"
+      ],
+      [
+        "FaUtensils",
+        "An eight-seat dining room and a modular island kitchen"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaCocktail",
+        "A bar lounge and a home theatre"
+      ],
+      [
+        "FaBed",
+        "Five ensuite bedrooms"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can I rent Catarina for just one day?",
+        "answer": "Yes. Catarina can be booked for the day, for parties, functions, shoots and team days, for up to 20 guests."
+      },
+      {
+        "question": "Is the whole villa ours for the day?",
+        "answer": "Yes. The villa is booked by one group at a time, and nothing is shared."
+      },
+      {
+        "question": "Can we stay the night after a day booking?",
+        "answer": "Yes, if the night is free. Catarina has five ensuite bedrooms and can be booked by the night as well."
+      },
+      {
+        "question": "What are the timings for a day booking?",
+        "answer": "Timings depend on the date and your plan. We confirm them, along with the gated community's house rules on music and parking, when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "house-party-place-gurgaon",
+    "path": "/catarina/house-party-place-gurgaon",
+    "metaTitle": "House Party Place in Gurgaon | Private Villa | Catarina",
+    "metaDescription": "A place for a house party in Gurgaon: Catarina, a private 5 BHK villa in Sushant Lok 3 with a bar lounge, home theatre and rooftop lawn, for up to 20 guests.",
+    "breadcrumb": "House party",
+    "formPlan": "party",
+    "formHeading": "Check Availability for Your House Party",
+    "guides": [
+      [
+        "house-party-villa-gurgaon-checklist",
+        "Throwing a house party at a rented villa: the checklist"
+      ],
+      [
+        "birthday-bachelor-party-villa-gurgaon-friends",
+        "Birthday, bachelor & bachelorette parties"
+      ],
+      [
+        "party-venue-gurugram-villa-vs-banquet-farmhouse",
+        "Party venues in Gurugram: villa, banquet hall, farmhouse or restaurant?"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "House Party",
+      "sub": "Place in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests max"
+    },
+    "heroPhoto": "bar-lounge",
+    "intro": {
+      "eyebrow": "House parties",
+      "title": "A House Party, <br /> Without Your House",
+      "paragraphs": [
+        "A house party is the best kind of party, until it is your flat: the neighbours, the furniture, and nowhere to put twenty people. Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, that you can book for the evening, for up to 20 guests.",
+        "There is a bar lounge with a counter and four stools, a home theatre for a movie or match night, a formal living room, an eight-seat dining room with an island kitchen, a landscaped courtyard and a rooftop lawn with a pergola. Housekeeping is included.",
+        "Make it a sleepover with five ensuite bedrooms, or keep it to the evening. Tell us the date, the number of guests and your plans for food and music, and we will confirm availability, timings and the price. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
+      ]
+    },
+    "occasions": [
+      [
+        "FaGlassCheers",
+        "Friends' nights",
+        "Old friends, the bar lounge and the rooftop."
+      ],
+      [
+        "FaFilm",
+        "Movie & match nights",
+        "A home theatre for the big game or a film."
+      ],
+      [
+        "FaBirthdayCake",
+        "Birthday house parties",
+        "From a surprise party to a milestone birthday.",
+        "/catarina/birthday-party-venue-gurgaon"
+      ],
+      [
+        "FaCocktail",
+        "Bachelor & bachelorette",
+        "A private house for the night before.",
+        "/catarina/bachelor-bachelorette-party-villa-gurgaon"
+      ],
+      [
+        "FaMoon",
+        "Festive nights",
+        "Christmas, New Year's Eve and Lohri.",
+        "/catarina/new-year-party-villa-gurgaon"
+      ],
+      [
+        "FaBed",
+        "Sleepovers",
+        "Five ensuite bedrooms upstairs.",
+        "/catarina/luxury-villa-stay-gurugram"
+      ]
+    ],
+    "photos": [
+      "bar-lounge",
+      "living-room",
+      "rooftop-lawn",
+      "dining",
+      "kitchen",
+      "courtyard"
+    ],
+    "highlights": [
+      [
+        "FaLeaf",
+        "Landscaped courtyard and rooftop lawn"
+      ],
+      [
+        "FaUtensils",
+        "An eight-seat dining room and a modular island kitchen"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaCocktail",
+        "A bar lounge and a home theatre"
+      ],
+      [
+        "FaBed",
+        "Five ensuite bedrooms"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we have a house party at Catarina?",
+        "answer": "Yes. Catarina can be booked for a house party of up to 20 guests, for the evening or with an overnight stay."
+      },
+      {
+        "question": "Are there rules on music?",
+        "answer": "Catarina is in a gated community, so there are house rules on music, timings and parking. We share them when you book."
+      },
+      {
+        "question": "Is there a bar?",
+        "answer": "There is a bar lounge with a counter and four stools. Tell us your plans for food and drinks when you enquire, and we will confirm what works."
+      },
+      {
+        "question": "Is there parking for guests?",
+        "answer": "The villa has covered stilt parking for six cars. Tell us how many cars to expect when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "mehendi-sangeet-venue-gurgaon",
+    "path": "/catarina/mehendi-sangeet-venue-gurgaon",
+    "metaTitle": "Mehendi & Sangeet Venue in Gurgaon | Private Villa | Catarina",
+    "metaDescription": "A mehendi or sangeet venue in Gurgaon for close family: Catarina, a private 5 BHK villa in Sushant Lok 3 with a courtyard, rooftop lawn and rooms, for up to 20.",
+    "breadcrumb": "Mehendi & sangeet",
+    "formPlan": "party",
+    "formHeading": "Check Availability for Your Function",
+    "guides": [
+      [
+        "mehendi-sangeet-villa-gurgaon-planning-guide",
+        "Planning a mehendi or sangeet at a villa"
+      ],
+      [
+        "wedding-guests-accommodation-villa-gurgaon",
+        "Where to put up out-of-town family for a wedding"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Mehendi & Sangeet",
+      "sub": "Venue in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests max"
+    },
+    "heroPhoto": "courtyard",
+    "intro": {
+      "eyebrow": "Pre-wedding functions",
+      "title": "Close Family, <br /> One Private House",
+      "paragraphs": [
+        "Not every wedding function needs a banquet hall. For a mehendi with the women of the family, or a sangeet where cousins rehearse and perform for each other, Catarina by Sandane Homes gives you a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests.",
+        "The landscaped courtyard and the rooftop lawn with its pergola suit a mehendi afternoon, and the formal living room and the double-height staircase with its chandelier make a backdrop for photographs. Five ensuite bedrooms mean the bride, the family or out-of-town relatives can stay the night and get ready in the same house the next morning.",
+        "Tell us the function, the date and the number of guests, along with your plans for food, decor and music, and we will confirm availability, timings and the price. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book."
+      ]
+    },
+    "occasions": [
+      [
+        "FaLeaf",
+        "Mehendi",
+        "An afternoon in the courtyard or on the rooftop lawn."
+      ],
+      [
+        "FaGlassCheers",
+        "Sangeet & rehearsals",
+        "Practise and perform for close family."
+      ],
+      [
+        "FaRing",
+        "Roka & engagement",
+        "A small ceremony at home, with a private temple.",
+        "/catarina/roka-engagement-venue-gurgaon"
+      ],
+      [
+        "FaCamera",
+        "Pre-wedding shoots",
+        "A backdrop in every room.",
+        "/catarina/shoot-location-villa-gurgaon"
+      ],
+      [
+        "FaBed",
+        "Getting ready",
+        "Five ensuite bedrooms with walk-in closets."
+      ],
+      [
+        "FaUsers",
+        "Wedding guests",
+        "Put up out-of-town family for the wedding week.",
+        "/catarina/villa-for-wedding-guests-gurgaon"
+      ]
+    ],
+    "photos": [
+      "courtyard",
+      "rooftop-lawn",
+      "living-room",
+      "staircase",
+      "bedroom-suite",
+      "walk-in-closet"
+    ],
+    "highlights": [
+      [
+        "FaLeaf",
+        "Landscaped courtyard and rooftop lawn"
+      ],
+      [
+        "FaUtensils",
+        "An eight-seat dining room and a modular island kitchen"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaCocktail",
+        "A bar lounge and a home theatre"
+      ],
+      [
+        "FaBed",
+        "Five ensuite bedrooms"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we hold a mehendi or sangeet at Catarina?",
+        "answer": "Yes, for close family and friends: up to 20 guests. Tell us the function and the date when you enquire."
+      },
+      {
+        "question": "Can we do a haldi at the villa?",
+        "answer": "Tell us when you enquire. We will confirm which spaces can be used for a haldi before you book."
+      },
+      {
+        "question": "Can the family stay over?",
+        "answer": "Yes. Catarina has five ensuite bedrooms and can be booked by the night."
+      },
+      {
+        "question": "Can we bring our own decorator and caterer?",
+        "answer": "Tell us who is arranging the food and decor when you book, and we will confirm what works in the villa."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "roka-engagement-venue-gurgaon",
+    "path": "/catarina/roka-engagement-venue-gurgaon",
+    "metaTitle": "Roka & Engagement Venue in Gurgaon | Private Villa | Catarina",
+    "metaDescription": "A roka or small engagement ceremony at a private villa in Gurgaon: Catarina in Sushant Lok 3 has a private temple, living and dining rooms and a lawn, for up to 20.",
+    "breadcrumb": "Roka & engagement",
+    "formPlan": "party",
+    "formHeading": "Check Availability for Your Ceremony",
+    "guides": [
+      [
+        "pre-wedding-shoot-roka-content-shoot-villa-gurgaon",
+        "Pre-wedding shoots, roka and content shoots"
+      ],
+      [
+        "wedding-guests-accommodation-villa-gurgaon",
+        "Where to put up out-of-town family for a wedding"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Roka & Engagement",
+      "sub": "Venue in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests max"
+    },
+    "heroPhoto": "prayer-room",
+    "intro": {
+      "eyebrow": "Roka, sagai & small ceremonies",
+      "title": "Two Families, <br /> One Quiet House",
+      "paragraphs": [
+        "A roka or a small engagement is a meeting of two families, and it should feel like a home, not a hall. Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests.",
+        "There is a private temple with a backlit carved panel for the puja, a light-filled formal living room for the ceremony, an eight-seat dining room and island kitchen for the meal, and a courtyard and rooftop lawn for photographs. A private lift takes grandparents to every floor, and covered stilt parking takes six cars.",
+        "It also suits a sagai, a chunni ceremony, a naming ceremony or a family puja. Tell us the ceremony, the date and the number of guests, and we will confirm availability, timings and the price."
+      ]
+    },
+    "occasions": [
+      [
+        "FaRing",
+        "Roka & sagai",
+        "The families meet and the match is made official."
+      ],
+      [
+        "FaPrayingHands",
+        "Pujas & ceremonies",
+        "A private temple in the house."
+      ],
+      [
+        "FaBaby",
+        "Naming ceremonies",
+        "Welcome the newest member of the family.",
+        "/catarina/baby-shower-venue-gurgaon"
+      ],
+      [
+        "FaHeart",
+        "Anniversaries",
+        "A milestone anniversary with close family.",
+        "/catarina/anniversary-party-venue-gurgaon"
+      ],
+      [
+        "FaUtensils",
+        "Family lunch",
+        "An eight-seat dining room and an island kitchen."
+      ],
+      [
+        "FaCamera",
+        "Photographs",
+        "The staircase, the courtyard and the rooftop lawn.",
+        "/catarina/shoot-location-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "prayer-room",
+      "living-room",
+      "dining",
+      "staircase",
+      "courtyard",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaLeaf",
+        "Landscaped courtyard and rooftop lawn"
+      ],
+      [
+        "FaUtensils",
+        "An eight-seat dining room and a modular island kitchen"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaCocktail",
+        "A bar lounge and a home theatre"
+      ],
+      [
+        "FaBed",
+        "Five ensuite bedrooms"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we hold a roka ceremony at Catarina?",
+        "answer": "Yes. Catarina is booked for small ceremonies such as a roka or an engagement, for up to 20 guests."
+      },
+      {
+        "question": "Is there a place for the puja?",
+        "answer": "Yes. The villa has a private temple."
+      },
+      {
+        "question": "Is it suitable for elderly guests?",
+        "answer": "Yes. Catarina has a private lift to every floor."
+      },
+      {
+        "question": "Can we arrange our own pandit, food and decor?",
+        "answer": "Tell us your arrangements when you book, and we will confirm what works in the villa."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "shoot-location-villa-gurgaon",
+    "path": "/catarina/shoot-location-villa-gurgaon",
+    "metaTitle": "Villa Shoot Location in Gurgaon | Photo & Video Shoots | Catarina",
+    "metaDescription": "A shoot location in Gurgaon: Catarina, a 6,000 sq ft villa in Sushant Lok 3 with a marble lobby, chandelier staircase, bar lounge and rooftop lawn. Book by the day.",
+    "breadcrumb": "Shoot location",
+    "formPlan": "shoot",
+    "formHeading": "Check Availability for Your Shoot",
+    "guides": [
+      [
+        "pre-wedding-shoot-roka-content-shoot-villa-gurgaon",
+        "Pre-wedding shoots, roka and content shoots"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Villa Shoot Location",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "6,000",
+      "label": "sq ft"
+    },
+    "heroPhoto": "staircase",
+    "intro": {
+      "eyebrow": "Photo, video & content shoots",
+      "title": "A Different Backdrop <br /> in Every Room",
+      "paragraphs": [
+        "Catarina by Sandane Homes is a newly built villa of about 6,000 sq ft in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, booked by the day for photo, video and content shoots.",
+        "The marble lobby has a backlit feature wall, and the double-height stairwell has a curved glass balustrade and a cascading chandelier. There is a light-filled living room with a statement stone wall, a bar lounge with arched, lit shelves, an island kitchen, ensuite bedrooms with sculpted feature walls and walk-in closets, a private temple, a landscaped courtyard and a rooftop lawn with a pergola.",
+        "It suits pre-wedding and couple shoots, fashion and product shoots, brand and social media content, interiors and lifestyle shoots, and short films. Covered stilt parking takes six cars, and there is 100% power backup. Tell us the shoot, the crew size and the date, and we will confirm availability, timings and the price."
+      ]
+    },
+    "occasions": [
+      [
+        "FaCamera",
+        "Pre-wedding & couple shoots",
+        "Staircase, courtyard and rooftop backdrops."
+      ],
+      [
+        "FaFilm",
+        "Short films & music videos",
+        "A furnished villa, ready to shoot."
+      ],
+      [
+        "FaCrown",
+        "Fashion & product shoots",
+        "Marble, stone walls and designer lighting."
+      ],
+      [
+        "FaLaptop",
+        "Brand & social content",
+        "Reels, campaigns and creator shoots."
+      ],
+      [
+        "FaHome",
+        "Interiors & lifestyle",
+        "A newly built, fully furnished home."
+      ],
+      [
+        "FaBed",
+        "Hair & wardrobe",
+        "Ensuite bedrooms with walk-in closets."
+      ]
+    ],
+    "photos": [
+      "staircase",
+      "living-foyer",
+      "living-room",
+      "bar-lounge",
+      "bedroom-suite",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaCamera",
+        "Marble lobby, chandelier staircase and stone feature walls"
+      ],
+      [
+        "FaCocktail",
+        "A bar lounge with lit, arched shelves"
+      ],
+      [
+        "FaUtensils",
+        "A modular island kitchen and dining room"
+      ],
+      [
+        "FaBed",
+        "Five ensuite bedrooms with walk-in closets"
+      ],
+      [
+        "FaLeaf",
+        "Landscaped courtyard and rooftop lawn"
+      ],
+      [
+        "FaPrayingHands",
+        "A private temple"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we shoot at Catarina?",
+        "answer": "Yes. Catarina is booked by the day for photo, video and content shoots."
+      },
+      {
+        "question": "How big can the crew be?",
+        "answer": "Up to 20 people, cast and crew together. Tell us your numbers when you enquire."
+      },
+      {
+        "question": "Is there power backup for lights and equipment?",
+        "answer": "The villa has 100% power backup. Tell us your lighting and equipment plan when you enquire, and we will confirm what works."
+      },
+      {
+        "question": "Is there parking for crew vehicles?",
+        "answer": "The villa has covered stilt parking for six cars. Tell us how many vehicles to expect when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "group-stay-gurgaon",
+    "path": "/catarina/group-stay-gurgaon",
+    "metaTitle": "Group Stay in Gurgaon | Private 5 BHK Villa | Catarina",
+    "metaDescription": "Somewhere for a group to stay together in Gurgaon: Catarina, a private 5 BHK villa in Sushant Lok 3 with five ensuite bedrooms and a kitchen, by the night or month.",
+    "breadcrumb": "Group stay",
+    "formPlan": "staycation",
+    "formHeading": "Check Availability for Your Group",
+    "guides": [
+      [
+        "group-stay-gurgaon-hotel-vs-villa",
+        "Staying together in Gurgaon: hotel rooms or a private villa?"
+      ],
+      [
+        "nri-family-visit-gurgaon-villa-stay",
+        "Home for the holidays: why NRI families rent a villa"
+      ],
+      [
+        "family-staycation-villa-gurgaon-weekend",
+        "A family staycation in Gurgaon"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Group Stay",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "ensuite bedrooms"
+    },
+    "heroPhoto": "living-room",
+    "intro": {
+      "eyebrow": "Groups, families & teams",
+      "title": "Stay Together, <br /> Not Down a Corridor",
+      "paragraphs": [
+        "Booking five hotel rooms splits a group down a corridor, with nowhere to sit together. Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, with five ensuite bedrooms around shared living spaces, booked by the night or by the month.",
+        "Each bedroom has its own bathroom and walk-in closet. Downstairs there is a formal living room, an eight-seat dining room, a modular island kitchen with kitchenware, a bar lounge and a home theatre; outside, a courtyard and a rooftop lawn. A private lift runs to every floor, covered stilt parking takes six cars, and housekeeping, 300 Mbps Wi-Fi and full power backup are included.",
+        "It suits families travelling together, friends in town for a wedding or a reunion, NRI families home for the holidays, and company teams on a visit. Tell us the dates and how many of you will sleep over, and we will confirm the arrangement, availability and the price."
+      ]
+    },
+    "occasions": [
+      [
+        "FaUsers",
+        "Families travelling together",
+        "Grandparents to grandchildren, under one roof."
+      ],
+      [
+        "FaRing",
+        "Wedding groups",
+        "Friends and family in town for the wedding.",
+        "/catarina/villa-for-wedding-guests-gurgaon"
+      ],
+      [
+        "FaSun",
+        "NRI family visits",
+        "Home for the holidays, all together.",
+        "/blog/nri-family-visit-gurgaon-villa-stay"
+      ],
+      [
+        "FaBriefcase",
+        "Visiting teams",
+        "A house for the team, with Wi-Fi and a GST invoice.",
+        "/catarina/corporate-offsite-venue-gurgaon"
+      ],
+      [
+        "FaGlassCheers",
+        "Friends' trips",
+        "A weekend with the people you grew up with."
+      ],
+      [
+        "FaPaw",
+        "With pets",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "living-room",
+      "bedroom-suite",
+      "dining",
+      "kitchen",
+      "rooftop-lawn",
+      "courtyard"
+    ],
+    "highlights": [
+      [
+        "FaBed",
+        "Five ensuite bedrooms with walk-in closets"
+      ],
+      [
+        "FaUtensils",
+        "A modular island kitchen with kitchenware"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaFilm",
+        "A home theatre and a bar lounge"
+      ],
+      [
+        "FaLeaf",
+        "Courtyard and rooftop lawn"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "How many people can stay at Catarina?",
+        "answer": "Catarina has five ensuite bedrooms, and the villa takes up to 20 guests in all. Tell us how many will sleep over and we will confirm the arrangement."
+      },
+      {
+        "question": "Can we cook?",
+        "answer": "Yes. There is a modular island kitchen with kitchenware, and an eight-seat dining room."
+      },
+      {
+        "question": "Can we book for a month?",
+        "answer": "Yes. Catarina can be booked by the night or by the month."
+      },
+      {
+        "question": "Do you issue GST invoices for company groups?",
+        "answer": "Yes. We invoice companies with GST."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the date, the plan and the number of guests. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  }
 ];
 
 export const getCatarinaPage = (slug) => catarinaPages.find((p) => p.slug === slug) || null;
