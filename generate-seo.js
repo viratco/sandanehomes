@@ -11,6 +11,7 @@ import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHo
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
 import { PROPERTY_REDIRECTS, getBlogRedirect } from './src/data/blogRedirects.js';
 import { residenceSearchPages, indexedResidenceSearchPages } from './src/data/residenceSearchPages.js';
+import { HR_TOOL_PAGES } from './src/data/hrToolPages.js';
 import { residenceSearchSchemas } from './src/utils/residenceSearchSchemas.js';
 import { GREATER_NOIDA_LINKS, isUnderGreaterNoidaHub, greaterNoidaBreadcrumb } from './src/data/greaterNoidaResidences.js';
 import { RESIDENCES_FAQS, JAPANESE_GURGAON_FAQS, KOREAN_GURGAON_FAQS, faqPageSchema, reviewedWebPageSchema, residentReviewSchema } from './src/data/residencesAnswers.js';
@@ -270,6 +271,11 @@ HOTELS.forEach((h) => {
 });
 SEO_MAP[HOTELS_HUB_PATH] = { title: HOTELS_HUB.metaTitle, description: HOTELS_HUB.metaDescription, ogImage: hotelOgImage(GREATER_NOIDA_HOTELS[0]), schemas: hotelsHubSchemas() };
 
+
+// ── Pages for HR teams: quote form, policy template, cost calculator ──
+HR_TOOL_PAGES.forEach((page) => {
+  SEO_MAP[page.path] = { title: page.title, description: page.description, ogImage: 'https://www.sandanehomes.com/residences-og.jpg', schemas: page.schemas };
+});
 
 // ── Gurugram Neighbourhood Hub Pages ──
 SEO_MAP['/gurugram-corporate-housing'] = {
@@ -1428,7 +1434,8 @@ function buildSitemapXml() {
     '/partner-with-us/building-owners',
     '/partner/greater-noida-building-owners',
     '/partner-with-us/greater-noida-building-owners',
-    '/residences/relocation'
+    '/residences/relocation',
+    ...HR_TOOL_PAGES.map((p) => p.path)
   ];
   gurugramHubs.forEach((route) => {
     xml += `  <url>\n    <loc>${BASE_URL}${route}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>\n`;
@@ -1493,6 +1500,7 @@ function buildResidencesSitemapXml() {
     { url: GURUGRAM_HUB_PATH, priority: '1.0', freq: 'daily' },
     { url: '/gurugram-corporate-housing', priority: '0.95', freq: 'daily' },
     { url: '/residences/relocation', priority: '0.9', freq: 'weekly' },
+    ...HR_TOOL_PAGES.map((p) => ({ url: p.path, priority: '0.9', freq: 'weekly' })),
     { url: '/gurugram/dlf-phase-4', priority: '0.9', freq: 'weekly' },
     { url: '/gurugram/golf-course-road', priority: '0.9', freq: 'weekly' },
     { url: '/gurugram/sushant-lok', priority: '0.9', freq: 'weekly' },

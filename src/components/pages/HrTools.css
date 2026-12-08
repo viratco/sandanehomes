@@ -1,0 +1,125 @@
+/* Pages for HR and admin teams: the corporate quote form, the accommodation policy
+   template and the hotel vs serviced home cost calculator. Built on ResidenceSearchPage.css. */
+
+.hrt-wrap { max-width: 1100px; margin: 0 auto; padding: 50px 20px 30px; }
+.hrt-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+
+.hrt-card {
+    background: #fff;
+    border: 1px solid rgba(197, 165, 114, 0.4);
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 18px 40px -30px rgba(92, 56, 20, 0.45);
+}
+.hrt-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    font-size: clamp(23px, 2.8vw, 30px);
+    color: #1A3C34;
+    margin: 0 0 8px;
+}
+.hrt-card > p { margin: 0 0 22px; font-size: 15.5px; line-height: 1.7; color: #5A4636; }
+.hrt-aside { display: grid; gap: 20px; position: sticky; top: 100px; }
+.hrt-aside h3 { font-family: 'Playfair Display', serif; font-size: 21px; color: #1A3C34; margin: 0 0 12px; }
+.hrt-aside ol, .hrt-aside ul { margin: 0; padding-left: 20px; display: grid; gap: 9px; font-size: 15px; line-height: 1.55; color: #3E3026; }
+
+/* Form */
+.hrt-form { display: grid; gap: 16px; }
+.hrt-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.hrt-field { display: grid; gap: 6px; }
+.hrt-field label, .hrt-legend { font-size: 13.5px; font-weight: 700; color: #3E3026; }
+.hrt-field label small { font-weight: 500; color: #8A7461; }
+.hrt-field input,
+.hrt-field select,
+.hrt-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #D8CBB6;
+    border-radius: 10px;
+    background: #FFFDF9;
+    font: inherit;
+    font-size: 15px;
+    color: #2E2119;
+}
+.hrt-field textarea { min-height: 96px; resize: vertical; }
+.hrt-field input:focus,
+.hrt-field select:focus,
+.hrt-field textarea:focus { outline: 2px solid rgba(169, 124, 69, 0.55); outline-offset: 1px; border-color: #A97C45; }
+.hrt-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.hrt-chip {
+    padding: 9px 14px;
+    border-radius: 30px;
+    border: 1px solid #D8CBB6;
+    background: #FFFDF9;
+    font: inherit;
+    font-size: 14px;
+    color: #4A3A2D;
+    cursor: pointer;
+}
+.hrt-chip[aria-pressed='true'] { background: #1A3C34; border-color: #1A3C34; color: #fff; }
+.hrt-hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.hrt-submit { justify-self: start; border: none; }
+.hrt-submit[disabled] { opacity: 0.6; cursor: wait; }
+.hrt-note { font-size: 13px; color: #7A6553; margin: 0; line-height: 1.6; }
+.hrt-error { color: #A12C2C; font-size: 14px; margin: 0; }
+.hrt-done { text-align: center; padding: 30px 10px; }
+.hrt-done h2 { margin-bottom: 10px; }
+.hrt-done p { font-size: 16px; line-height: 1.7; color: #4A3A2D; margin: 0 0 20px; }
+
+/* Policy template */
+.hrt-tools { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 18px; }
+.hrt-tool {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 18px;
+    border-radius: 30px;
+    border: 1px solid rgba(169, 124, 69, 0.55);
+    background: #FFFDF9;
+    color: #6B4423;
+    font: inherit;
+    font-size: 14.5px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.hrt-tool:hover { background: #F3E7D3; }
+.hrt-policy { font-size: 15.5px; line-height: 1.75; color: #3E3026; }
+.hrt-policy h3 { font-family: 'Playfair Display', serif; font-size: 20px; color: #1A3C34; margin: 26px 0 8px; }
+.hrt-policy h3:first-child { margin-top: 0; }
+.hrt-policy p { margin: 0 0 10px; }
+.hrt-policy ul { margin: 0 0 10px; padding-left: 20px; display: grid; gap: 6px; }
+.hrt-policy mark { background: #FBEFD9; color: #6B4423; padding: 0 3px; border-radius: 4px; }
+
+/* Calculator */
+.hrt-calc-out { display: grid; gap: 12px; }
+.hrt-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: #FBF6EE;
+    font-size: 15px;
+    color: #4A3A2D;
+}
+.hrt-stat strong { font-size: 20px; color: #1A3C34; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.hrt-stat-main { background: #1A3C34; color: #E8DDC9; }
+.hrt-stat-main strong { color: #fff; font-size: 24px; }
+.hrt-calc-msg { font-size: 15px; line-height: 1.65; color: #4A3A2D; margin: 4px 0 0; }
+
+@media (max-width: 900px) {
+    .hrt-grid { grid-template-columns: 1fr; }
+    .hrt-aside { position: static; }
+}
+@media (max-width: 600px) {
+    .hrt-row { grid-template-columns: 1fr; }
+    .hrt-card { padding: 22px 18px; }
+}
+
+@media print {
+    .hrt-print-hide, header, footer, .rsp-hero, .rsp-final, .rsp-faq, .rsp-related { display: none !important; }
+    .hrt-wrap { padding: 0; }
+    .hrt-card { border: none; box-shadow: none; padding: 0; }
+}

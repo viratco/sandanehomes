@@ -477,6 +477,9 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                             <li><Link to="/serviced-homes-noida-sector-62-81" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Noida Sectors 62–81</Link></li>
                             <li><Link to="/serviced-homes-greater-noida-industrial-area" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Greater Noida industrial areas</Link></li>
                             <li><Link to="/how-it-works-for-hr" style={{ color: '#C5A572', fontWeight: '700', textDecoration: 'none' }}>How it works for HR teams</Link></li>
+                            <li><Link to="/corporate-housing-quote" style={{ color: '#C5A572', fontWeight: '700', textDecoration: 'none' }}>Corporate housing quote</Link></li>
+                            <li><Link to="/employee-accommodation-policy-template" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Accommodation policy template (HR)</Link></li>
+                            <li><Link to="/hotel-vs-serviced-apartment-cost-calculator" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Hotel vs serviced home calculator</Link></li>
                             <li><Link to="/korean-guest-house-greater-noida" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Korean Guest House (Gr Noida)</Link></li>
                             <li><Link to="/apartment-finding-service-greater-noida" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Apartments & Apartment Finding (Gr Noida)</Link></li>
                         </ul>

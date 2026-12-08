@@ -220,6 +220,8 @@
     text-align: center;
 }
 .rsp-final h2 { color: #fff; }
+.rsp-final .rsp-final-quote { margin: 26px auto 0; font-size: 15px; }
+.rsp-final-quote a { color: #E2C48F; font-weight: 700; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; }
 .rsp-final p { color: #D0C5B0; font-size: 17px; margin: 0 auto 30px; max-width: 560px; line-height: 1.7; }
 
 @media (max-width: 768px) {

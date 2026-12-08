@@ -202,6 +202,9 @@ export default function ResidenceSearchPage({ slug }) {
             <FaPhone aria-hidden="true" /> {CALL_DISPLAY}
           </a>
         </div>
+        <p className="rsp-final-quote">
+          Buying for a company? <Link to="/corporate-housing-quote">Request a corporate housing quote <FaArrowRight aria-hidden="true" /></Link>
+        </p>
       </section>
 
       <Footer />

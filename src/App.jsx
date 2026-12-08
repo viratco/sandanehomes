@@ -30,6 +30,9 @@ const ChineseExpatHousing = lazyPage(() => import('./components/pages/ChineseExp
 const NotFound = lazyPage(() => import('./components/pages/NotFound'));
 const LandingPage = lazyPage(() => import('./components/pages/LandingPage'));
 const Relocation = lazyPage(() => import('./components/pages/Relocation'));
+const CorporateHousingQuote = lazyPage(() => import('./components/pages/CorporateHousingQuote'));
+const AccommodationPolicyTemplate = lazyPage(() => import('./components/pages/AccommodationPolicyTemplate'));
+const HotelVsServicedCalculator = lazyPage(() => import('./components/pages/HotelVsServicedCalculator'));
 const PartnershipPage = lazyPage(() => import('./components/pages/PartnershipPage'));
 const PartnerApplicationPage = lazyPage(() => import('./components/pages/PartnerApplicationPage'));
 const GurugramHomeOwnersPartner = lazyPage(() => import('./components/pages/GurugramHomeOwnersPartner'));
@@ -58,6 +61,9 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/residences" element={<Residences />} />
           <Route path="/residences/relocation" element={<Relocation />} />
+          <Route path="/corporate-housing-quote" element={<CorporateHousingQuote />} />
+          <Route path="/employee-accommodation-policy-template" element={<AccommodationPolicyTemplate />} />
+          <Route path="/hotel-vs-serviced-apartment-cost-calculator" element={<HotelVsServicedCalculator />} />
           <Route path="/residences/gurgaon" element={<GurugramResidences />} />
           <Route path="/partner-with-us" element={<PartnershipPage />} />
           <Route path="/partner" element={<PartnershipPage />} />

@@ -1101,13 +1101,16 @@ export const residenceSearchPages = [
       { q: 'What is the minimum stay?', a: '30 days, then month by month for as long as the posting lasts.' },
       { q: 'Do you own the homes?', a: 'No. We find, lease, furnish and manage homes on demand, so we can look for a home near wherever your employee will work in Gurugram, Noida or Greater Noida.' },
       { q: 'Do you show prices?', a: 'No. The monthly amount depends on the home, the dates and the services, so we send a quote once we know who is arriving and when.' },
-      { q: 'How do we start?', a: 'Send an enquiry from this page, WhatsApp +91 88262 69690, or email residences@sandanehomes.com with the dates, the number of people and where they will work.' },
+      { q: 'How do we start?', a: 'Fill in the corporate quote form at sandanehomes.com/corporate-housing-quote, send an enquiry from this page, WhatsApp +91 88262 69690, or email residences@sandanehomes.com with the dates, the number of people and where they will work.' },
     ],
     related: [
       { text: 'Residences by Sandane Homes', href: '/residences' },
       { text: 'Company lease apartments', href: '/company-lease-apartments-delhi-ncr' },
       { text: 'Guide for HR: housing expat employees in Gurgaon', href: '/expat-employee-housing-guide-gurgaon' },
       { text: 'Homes near Cyber City & Golf Course Road', href: '/serviced-homes-cyber-city-golf-course-road-gurgaon' },
+      { text: 'Request a corporate housing quote', href: '/corporate-housing-quote' },
+      { text: 'Employee accommodation policy template', href: '/employee-accommodation-policy-template' },
+      { text: 'Hotel vs serviced home cost calculator', href: '/hotel-vs-serviced-apartment-cost-calculator' },
     ],
   },
 

@@ -620,6 +620,11 @@ const Residences = () => {
                             RELOCATION SERVICES →
                         </Link>
                     </div>
+                    <p style={{ margin: '4px 0 0', fontSize: '14px', color: '#555', position: 'relative', zIndex: 2, lineHeight: 1.7 }}>
+                        Buying for a company? <Link to="/corporate-housing-quote" style={{ color: '#8B5E34', fontWeight: 700 }}>Request a corporate housing quote →</Link>
+                        <br />
+                        Free for HR teams: <Link to="/employee-accommodation-policy-template" style={{ color: '#8B5E34', fontWeight: 600 }}>accommodation policy template</Link> · <Link to="/hotel-vs-serviced-apartment-cost-calculator" style={{ color: '#8B5E34', fontWeight: 600 }}>hotel vs serviced home calculator</Link>
+                    </p>
                 </div>
             </div>
         </div>
