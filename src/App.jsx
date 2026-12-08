@@ -18,6 +18,8 @@ const Amara = lazyPage(() => import('./components/pages/Amara'));
 const Amaaltash = lazyPage(() => import('./components/pages/Amaaltash'));
 const Catarina = lazyPage(() => import('./components/pages/Catarina'));
 const CatarinaTopicPage = lazyPage(() => import('./components/pages/CatarinaTopicPage'));
+const CatarinaInviteMaker = lazyPage(() => import('./components/pages/CatarinaInviteMaker'));
+const CatarinaInvite = lazyPage(() => import('./components/pages/CatarinaInvite'));
 const PineTales = lazyPage(() => import('./components/pages/PineTales'));
 const Glam = lazyPage(() => import('./components/pages/Glam'));
 const CocoHouse = lazyPage(() => import('./components/pages/CocoHouse'));
@@ -120,6 +122,8 @@ function App() {
           <Route path="/green-meadows-sector-27-gurgaon" element={<LandingPage slug="green-meadows-sector-27-gurgaon" />} />
           <Route path="/sushant-lok-block-a-sector-27-gurgaon" element={<LandingPage slug="sushant-lok-block-a-sector-27-gurgaon" />} />
           <Route path="/catarina-villa-sushant-lok-3-gurgaon" element={<Catarina />} />
+          <Route path="/catarina/party-invite-maker" element={<CatarinaInviteMaker />} />
+          <Route path="/catarina/invite" element={<CatarinaInvite />} />
           {catarinaPages.map((p) => (
             <Route key={p.slug} path={p.path} element={<CatarinaTopicPage slug={p.slug} />} />
           ))}

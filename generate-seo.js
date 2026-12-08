@@ -6,6 +6,7 @@ import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
 import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_GLANCE, CATARINA_FORM_ANCHOR, CATARINA_WHATSAPP, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
+import { INVITE_PAGES_SEO, INVITE_MAKER_PATH } from './src/data/catarinaInvite.js';
 import { HOTELS, GREATER_NOIDA_HOTELS, HOTELS_HUB, HOTELS_HUB_PATH, hotelSchemas, hotelsHubSchemas, hotelOgImage } from './src/data/hotels.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
@@ -684,6 +685,17 @@ landingPages.forEach((page) => {
     description: page.metaDescription,
     ogImage: page.ogImage ? `${BASE_URL}${page.ogImage}` : `${BASE_URL}/residences-og.jpg`,
     schemas
+  };
+});
+
+// ── Catarina party invites: the maker (indexed) and the page guests open (noindex) ──
+Object.entries(INVITE_PAGES_SEO).forEach(([route, page]) => {
+  SEO_MAP[route] = {
+    title: page.title,
+    description: page.description,
+    ogImage: `${BASE_URL}${catarinaPhoto(page.photo).src}`,
+    schemas: page.schemas,
+    ...(page.noindex && { noindex: true }),
   };
 });
 
@@ -1594,6 +1606,8 @@ function buildCatarinaSitemapXml() {
   xml += url(CATARINA_PATH, '1.0', 'daily', CATARINA_PHOTOS.map((p) => p.src));
   // Booking pages: parties, staycations (per night), events and shoots.
   catarinaPages.forEach((page) => { xml += url(page.path, '0.95', 'weekly', page.photos.map((k) => catarinaPhoto(k).src)); });
+  // Free party invite maker for Catarina hosts.
+  xml += url(INVITE_MAKER_PATH, '0.7', 'monthly', [catarinaPhoto('rooftop-lawn').src]);
   // Guides about booking Catarina (English, Japanese, Korean).
   const guideSlugs = new Set([...CATARINA_GUIDES.map(([slug]) => slug), ...catarinaPages.flatMap((p) => (p.guides || []).map(([slug]) => slug))]);
   blogPosts.filter((post) => guideSlugs.has(post.slug) && !post.noindex).forEach((post) => {

@@ -7,6 +7,7 @@ import Footer from '../Footer';
 import './SandaneHomes.css';
 import { getCatarinaPage, catarinaPages } from '../../data/catarinaPages';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
+import CatarinaSeasonStrip from '../CatarinaSeasonStrip';
 import { CATARINA_PATH, CATARINA_GLANCE, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet } from '../../data/catarina';
 import {
     FaBirthdayCake, FaHeart, FaGlassCheers, FaCocktail, FaGift, FaTree, FaFilm, FaBed, FaHome, FaSun, FaUsers,
@@ -40,6 +41,7 @@ const CatarinaTopicPage = ({ slug }) => {
             />
             <Header showTopBar={false} />
             <SubpageNav />
+            <CatarinaSeasonStrip />
 
             {/* Hero */}
             <div className="sandane-hero-split">
@@ -84,6 +86,11 @@ const CatarinaTopicPage = ({ slug }) => {
             </div>
 
             <CatarinaBookingForm defaultPlan={page.formPlan} heading={page.formHeading} />
+            {page.formPlan === 'party' && (<>
+            <p style={{ textAlign: 'center', margin: '0 auto', padding: '18px 20px 0', fontSize: '15px', color: '#5A4636', fontFamily: "'Montserrat', sans-serif" }}>
+                Already booked a party at Catarina? <Link to="/catarina/party-invite-maker" style={{ color: '#8B5E34', fontWeight: 700 }}>Make your guests a free WhatsApp invite →</Link>
+            </p>
+            </>)}
 
             {/* Intro */}
             <div className="sandane-rooms-section">

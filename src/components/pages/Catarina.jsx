@@ -11,6 +11,7 @@ import {
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
+import CatarinaSeasonStrip from '../CatarinaSeasonStrip';
 import { FaParking, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFilm, FaPaw, FaArrowRight } from 'react-icons/fa';
 import { MdElevator } from 'react-icons/md';
 
@@ -67,6 +68,7 @@ const Catarina = () => {
             />
             <Header showTopBar={false} />
             <SubpageNav />
+            <CatarinaSeasonStrip />
 
             {/* Split Section */}
             <div className="sandane-hero-split">
@@ -114,6 +116,9 @@ const Catarina = () => {
             </div>
 
             <CatarinaBookingForm />
+            <p style={{ textAlign: 'center', margin: '0 auto', padding: '18px 20px 0', fontSize: '15px', color: '#5A4636', fontFamily: "'Montserrat', sans-serif" }}>
+                Already booked a party at Catarina? <Link to="/catarina/party-invite-maker" style={{ color: '#8B5E34', fontWeight: 700 }}>Make your guests a free WhatsApp invite →</Link>
+            </p>
 
             {/* About */}
             <div className="sandane-rooms-section">

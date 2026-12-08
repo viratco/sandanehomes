@@ -293,6 +293,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' 
                             <h3>Thank you, we have your enquiry</h3>
                             <p>Our team will call or WhatsApp you on {phone.trim()} with availability and a quote for Catarina.</p>
                             <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer"><FaWhatsapp size={18} /> Want a faster reply? WhatsApp us</a>
+                            {plan === 'party' && <p style={{ marginTop: '14px', fontSize: '14px' }}>Once your date is confirmed, <a href="/catarina/party-invite-maker">make your guests a free invite</a>.</p>}
                         </div>
                     ) : (
                         <form onSubmit={submit} noValidate>
