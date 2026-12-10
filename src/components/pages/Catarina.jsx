@@ -14,6 +14,15 @@ import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
 import CatarinaSeasonStrip from '../CatarinaSeasonStrip';
 import { FaParking, FaBolt, FaBroom, FaUtensils, FaLeaf, FaFilm, FaPaw, FaArrowRight } from 'react-icons/fa';
 import { MdElevator } from 'react-icons/md';
+import { catarinaPages } from '../../data/catarinaPages';
+
+// Pages that already have a card under "Book Catarina For"; every other Catarina page is listed as a text link below the cards.
+const VILLA_CARD_PATHS = new Set([
+    '/catarina/party-villa-gurgaon', '/catarina/birthday-party-venue-gurgaon', '/catarina/kitty-party-venue-gurgaon',
+    '/catarina/baby-shower-venue-gurgaon', '/catarina/staycation-gurgaon', '/catarina/events-gurgaon',
+    '/catarina/new-year-party-villa-gurgaon', '/catarina/corporate-offsite-venue-gurgaon', '/catarina/pet-friendly-villa-gurgaon',
+    '/catarina/private-theatre-party-gurgaon', '/catarina/surprise-party-venue-gurgaon',
+]);
 
 // Catarina by Sandane Homes: a 5 BHK villa in Sushant Lok 3, Gurugram, run by Residences by
 // Sandane Homes. Same layout as the hotel pages. Title, description, FAQs and the breadcrumb come
@@ -117,7 +126,7 @@ const Catarina = () => {
 
             <CatarinaBookingForm />
             <p style={{ textAlign: 'center', margin: '0 auto', padding: '18px 20px 0', fontSize: '15px', color: '#5A4636', fontFamily: "'Montserrat', sans-serif" }}>
-                Already booked a party at Catarina? <Link to="/catarina/party-invite-maker" style={{ color: '#8B5E34', fontWeight: 700 }}>Make your guests a free WhatsApp invite →</Link>
+                Free planning tools: <Link to="/catarina/long-weekends-2027" style={{ color: '#8B5E34', fontWeight: 700 }}>Long weekends 2027</Link> · <Link to="/catarina/party-cost-splitter" style={{ color: '#8B5E34', fontWeight: 700 }}>Split the cost per person</Link> · <Link to="/catarina/party-invite-maker" style={{ color: '#8B5E34', fontWeight: 700 }}>WhatsApp party invite</Link>
             </p>
 
             {/* About */}
@@ -168,6 +177,8 @@ const Catarina = () => {
                         ['/catarina/new-year-party-villa-gurgaon', 'New Year\'s Eve', 'A private New Year\'s Eve or Christmas party for up to 20'],
                         ['/catarina/corporate-offsite-venue-gurgaon', 'Corporate offsites', 'Leadership offsites, strategy days and team outings'],
                         ['/catarina/pet-friendly-villa-gurgaon', 'Stays with pets', 'A pet-friendly villa: bring the dog'],
+                        ['/catarina/private-theatre-party-gurgaon', 'Private theatre', 'Movie nights and screenings in the home theatre'],
+                        ['/catarina/surprise-party-venue-gurgaon', 'Surprise parties', 'Surprise birthdays, anniversaries and proposals'],
                         ['/blog/furnished-villa-monthly-rental-gurgaon', 'Long stays', 'By the month, for expat families and companies'],
                     ].map(([to, title, text]) => (
                         <Link key={to} to={to} style={{ display: 'block', padding: '22px 22px 20px', border: '1px solid #E6E1D7', borderRadius: '14px', textDecoration: 'none', backgroundColor: '#fff' }}>
@@ -176,6 +187,16 @@ const Catarina = () => {
                         </Link>
                     ))}
                 </div>
+                {/* Every other Catarina page, so each is one click from the villa page. */}
+                <p style={{ maxWidth: '1000px', margin: '26px auto 0', fontSize: '14.5px', lineHeight: 2, color: '#666', textAlign: 'center' }}>
+                    Also:{' '}
+                    {catarinaPages.filter((p) => !VILLA_CARD_PATHS.has(p.path)).map((p, i) => (
+                        <React.Fragment key={p.path}>
+                            {i > 0 && ' · '}
+                            <Link to={p.path} style={{ color: '#1A3C34', textDecoration: 'none', borderBottom: '1px solid #C5A572', whiteSpace: 'nowrap' }}>{p.breadcrumb}</Link>
+                        </React.Fragment>
+                    ))}
+                </p>
             </div>
 
             {/* Rooms Section */}

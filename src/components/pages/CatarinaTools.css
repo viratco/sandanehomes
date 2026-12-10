@@ -1,0 +1,84 @@
+/* Catarina planning tools: the long weekends planner and the party cost splitter. */
+.ctl { background: #F7F4EF; font-family: 'Montserrat', sans-serif; color: #2E2119; }
+.ctl-hero { padding: 140px 20px 36px; text-align: center; max-width: 880px; margin: 0 auto; }
+.ctl-crumbs { font-size: 13px; color: #8B7355; margin-bottom: 16px; }
+.ctl-crumbs a { color: #8B5E34; text-decoration: none; }
+.ctl-eyebrow { display: inline-block; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; color: #8B5E34; border: 1px solid rgba(169,124,69,.5); border-radius: 30px; padding: 7px 16px; margin-bottom: 18px; }
+.ctl h1 { font-family: 'Playfair Display', serif; font-size: clamp(32px, 5vw, 52px); line-height: 1.12; color: #1A3C34; margin: 0 0 16px; }
+.ctl-lead { font-size: 17px; line-height: 1.75; color: #4A3A2D; margin: 0 auto; max-width: 700px; }
+.ctl-stats { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; margin: 28px auto 0; max-width: 820px; }
+.ctl-stat { background: #fff; border: 1px solid rgba(197,165,114,.45); border-radius: 14px; padding: 14px 18px; min-width: 150px; }
+.ctl-stat b { display: block; font-family: 'Playfair Display', serif; font-size: 30px; color: #1A3C34; line-height: 1.1; }
+.ctl-stat span { font-size: 13px; color: #6B5A49; }
+.ctl-sec { max-width: 980px; margin: 0 auto; padding: 20px 20px 50px; }
+.ctl-sec h2 { font-family: 'Playfair Display', serif; font-size: clamp(25px, 3vw, 32px); color: #1A3C34; margin: 0 0 16px; text-align: center; }
+.ctl-sec > p { font-size: 16px; line-height: 1.75; color: #4A3A2D; max-width: 780px; margin: 0 auto 16px; }
+.ctl-filter { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 0 22px; }
+.ctl-chip { padding: 9px 16px; border-radius: 999px; border: 1px solid #DCCFB9; background: #fff; color: #2B3A35; font: inherit; font-size: 14px; cursor: pointer; }
+.ctl-chip[aria-pressed="true"] { background: #1A3C34; border-color: #1A3C34; color: #fff; }
+.ctl-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; }
+.ctl-card { background: #fff; border: 1px solid rgba(197,165,114,.4); border-radius: 18px; padding: 22px 24px; display: grid; grid-template-columns: 112px 1fr; gap: 20px; align-items: start; }
+.ctl-card.is-picked { border-color: #1A3C34; box-shadow: 0 0 0 3px rgba(26,60,52,.15); }
+.ctl-days { background: #1A3C34; color: #fff; border-radius: 14px; text-align: center; padding: 14px 8px; }
+.ctl-days b { display: block; font-family: 'Playfair Display', serif; font-size: 38px; line-height: 1; }
+.ctl-days span { font-size: 12px; letter-spacing: 1px; text-transform: uppercase; color: #D8C9A8; }
+.ctl-card h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: #1A3C34; margin: 0 0 4px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.ctl-tag { font-family: 'Montserrat', sans-serif; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: #F1E6D2; color: #7A5527; }
+.ctl-tag.green { background: #E2EFE7; color: #1E5B3F; }
+.ctl-when { font-size: 15px; color: #4A3A2D; margin: 0 0 10px; font-weight: 600; }
+.ctl-card p { font-size: 15px; line-height: 1.65; color: #4A3A2D; margin: 0 0 8px; }
+.ctl-small { font-size: 13.5px !important; color: #7A6A58 !important; }
+.ctl-btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.ctl-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 20px; border-radius: 40px; border: none; font: inherit; font-weight: 700; font-size: 14.5px; cursor: pointer; text-decoration: none; }
+.ctl-btn-green { background: #1A3C34; color: #fff; }
+.ctl-btn-gold { background: #C5A572; color: #1A3C34; }
+.ctl-btn-wa { background: #1F9D55; color: #fff; }
+.ctl-btn-line { background: #fff; color: #6B4423; border: 1.5px solid rgba(169,124,69,.6); }
+.ctl-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; font-size: 15px; }
+.ctl-table th, .ctl-table td { text-align: left; padding: 11px 14px; border-bottom: 1px solid #EEE6D8; }
+.ctl-table thead th { background: #1A3C34; color: #fff; font-weight: 600; font-size: 13px; letter-spacing: .5px; text-transform: uppercase; }
+.ctl-table-wrap { overflow-x: auto; border: 1px solid rgba(197,165,114,.4); border-radius: 14px; }
+.ctl-faq details { border-bottom: 1px solid rgba(197,165,114,.4); padding: 16px 0; }
+.ctl-faq summary { cursor: pointer; font-weight: 600; font-size: 16.5px; color: #1A3C34; }
+.ctl-faq p { margin: 10px 0 0; font-size: 15.5px; line-height: 1.75; color: #4A3A2D; }
+.ctl-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
+.ctl-links a { display: flex; justify-content: space-between; align-items: center; padding: 16px 20px; border: 1px solid #E6E1D7; border-radius: 12px; color: #1A3C34; text-decoration: none; font-weight: 600; background: #fff; }
+/* Cost splitter */
+.ctl-grid { max-width: 1120px; margin: 0 auto; padding: 10px 20px 50px; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 32px; align-items: start; }
+.ctl-panel { background: #fff; border: 1px solid rgba(197,165,114,.4); border-radius: 18px; padding: 26px; display: grid; gap: 16px; }
+.ctl-panel h2 { font-family: 'Playfair Display', serif; font-size: 24px; color: #1A3C34; margin: 0; }
+.ctl-field { display: grid; gap: 6px; }
+.ctl-field label, .ctl-label { font-size: 13.5px; font-weight: 700; color: #3E3026; }
+.ctl-field small { font-weight: 500; color: #8A7461; }
+.ctl-input { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #D8CBB6; border-radius: 10px; background: #FFFDF9; font: inherit; font-size: 15px; color: #2E2119; }
+.ctl-line { display: grid; grid-template-columns: 1fr 140px 36px; gap: 8px; align-items: center; }
+.ctl-x { width: 36px; height: 36px; border-radius: 50%; border: 1px solid #E3DACB; background: #fff; color: #8A7461; cursor: pointer; font-size: 16px; }
+.ctl-add { justify-self: start; background: none; border: none; color: #8B5E34; font: inherit; font-weight: 700; cursor: pointer; padding: 4px 0; }
+.ctl-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.ctl-check { display: flex; gap: 10px; align-items: center; font-size: 14.5px; color: #3E3026; }
+.ctl-result { position: sticky; top: 100px; background: linear-gradient(160deg, #1D4238 0%, #15322A 100%); color: #E8DDC9; border-radius: 20px; padding: 28px; display: grid; gap: 14px; }
+.ctl-result h2 { font-family: 'Playfair Display', serif; color: #fff; font-size: 22px; margin: 0; }
+.ctl-big { font-family: 'Playfair Display', serif; font-size: 52px; color: #fff; line-height: 1; }
+.ctl-result p { margin: 0; font-size: 14.5px; line-height: 1.6; }
+.ctl-result dl { display: grid; grid-template-columns: 1fr auto; gap: 8px 14px; margin: 0; font-size: 14.5px; }
+.ctl-result dt { color: #CFC2A8; }
+.ctl-result dd { margin: 0; color: #fff; font-weight: 600; text-align: right; }
+.ctl-result pre { white-space: pre-wrap; background: rgba(255,255,255,.07); border-radius: 12px; padding: 14px; font: inherit; font-size: 13.5px; line-height: 1.55; margin: 0; color: #F3EEE4; }
+.ctl-book { background: linear-gradient(135deg, #0F1F1A 0%, #1A3C34 100%); color: #D0C5B0; text-align: center; padding: 70px 20px; }
+.ctl-book h2 { font-family: 'Playfair Display', serif; color: #fff; font-size: clamp(26px, 3.4vw, 36px); margin: 0 0 12px; }
+.ctl-book p { max-width: 600px; margin: 0 auto 26px; font-size: 16.5px; line-height: 1.7; }
+@media (max-width: 900px) {
+  .ctl-grid { grid-template-columns: 1fr; }
+  .ctl-result { position: static; }
+}
+@media (max-width: 600px) {
+  .ctl-hero { padding-top: 120px; }
+  .ctl-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .ctl-stat { min-width: 0; padding: 12px; }
+  .ctl-card { grid-template-columns: 1fr; gap: 14px; padding: 20px; }
+  .ctl-days { display: flex; align-items: baseline; justify-content: center; gap: 8px; padding: 10px; }
+  .ctl-days b { font-size: 28px; }
+  .ctl-row { grid-template-columns: 1fr; }
+  .ctl-line { grid-template-columns: 1fr 110px 36px; }
+  .ctl-panel { padding: 20px 16px; }
+}

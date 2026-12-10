@@ -454,6 +454,8 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                             <li><Link to="/catarina/party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Villa in Gurgaon</Link></li>
                             <li><Link to="/catarina/villa-on-rent-for-one-day-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa on Rent for One Day</Link></li>
                             <li><Link to="/catarina/party-invite-maker" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Invite Maker</Link></li>
+                            <li><Link to="/catarina/long-weekends-2027" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Long Weekends 2027</Link></li>
+                            <li><Link to="/catarina/party-cost-splitter" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Cost Splitter</Link></li>
                             <li><Link to="/gurugram-corporate-housing" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Gurugram Corporate Housing</Link></li>
                             <li><Link to="/gurugram/dlf-phase-4" style={{ color: '#D0C5B0', textDecoration: 'none' }}>DLF Phase 4 Serviced Apartments</Link></li>
                             <li><Link to="/gurugram/golf-course-road" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Golf Course Road Luxury Suites</Link></li>

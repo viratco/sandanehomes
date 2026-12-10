@@ -39,21 +39,29 @@ const seasonFor = (now) => {
     const nye = daysUntil(now, 11, 31);
     return {
       days: nye, unit: 'days to New Year\'s Eve',
-      text: <>Christmas is {inDays(xmas)} and New Year&apos;s Eve {inDays(nye)}. New Year dates at Catarina are already being asked for. <Link to="/catarina/christmas-party-villa-gurgaon">Christmas</Link> · <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve</Link></>,
+      text: <>Christmas is {inDays(xmas)} and New Year&apos;s Eve {inDays(nye)}. New Year dates at Catarina are already being asked for. <Link to="/catarina/christmas-party-villa-gurgaon">Christmas</Link> · <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve</Link> · <Link to="/catarina/long-weekends-2027">Long weekends 2027</Link></>,
     };
   }
   if (m === 11) {
     const nye = daysUntil(now, 11, 31);
     return {
       days: nye, unit: nye === 1 ? 'day to New Year\'s Eve' : 'days to New Year\'s Eve', today: 'New Year\'s Eve is tonight',
-      text: <>New Year&apos;s Eve is {inDays(nye)}. Planning a party for up to 20 guests? Check if Catarina is free. <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve at Catarina</Link></>,
+      text: <>New Year&apos;s Eve is {inDays(nye)}. Planning a party for up to 20 guests? Check if Catarina is free. <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve at Catarina</Link> · <Link to="/catarina/long-weekends-2027">Long weekends 2027</Link></>,
     };
   }
   if (m === 0 && d <= 13) {
     const lohri = daysUntil(now, 0, 13);
     return {
       days: lohri, unit: lohri === 1 ? 'day to Lohri' : 'days to Lohri', today: 'Lohri is today',
-      text: <>Lohri is {inDays(lohri)}. Celebrate with family and friends at a private villa in Gurugram. <Link to="/catarina/lohri-party-venue-gurgaon">Lohri at Catarina</Link></>,
+      text: <>Lohri is {inDays(lohri)}. Celebrate with family and friends at a private villa in Gurugram. <Link to="/catarina/lohri-party-venue-gurgaon">Lohri at Catarina</Link> · <Link to="/catarina/long-weekends-2027">Long weekends 2027</Link></>,
+    };
+  }
+  // Republic Day 2027 falls on a Tuesday: Saturday 23 to Tuesday 26 January with one day of leave.
+  if (now.getFullYear() === 2027 && m === 0 && d <= 23) {
+    const start = daysUntil(now, 0, 23);
+    return {
+      days: start, unit: start === 1 ? 'day to the Republic Day long weekend' : 'days to the Republic Day long weekend', today: 'The long weekend starts today',
+      text: <>Republic Day is a Tuesday: take Monday off for four days, 23 to 26 January. Spend it at a private villa in Gurugram. <Link to="/catarina/long-weekends-2027">All long weekends of 2027</Link> · <Link to="/catarina/staycation-gurgaon">Staycation at Catarina</Link></>,
     };
   }
   return null;

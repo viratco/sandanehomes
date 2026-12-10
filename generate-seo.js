@@ -7,6 +7,7 @@ import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanSt
 import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_GLANCE, CATARINA_FORM_ANCHOR, CATARINA_WHATSAPP, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
 import { INVITE_PAGES_SEO, INVITE_MAKER_PATH } from './src/data/catarinaInvite.js';
+import { PLANNER_PAGES_SEO, LONG_WEEKENDS_PATH, COST_SPLITTER_PATH, LONG_WEEKENDS_2027, LONG_WEEKENDS_FAQS, HOLIDAYS_2027, HOLIDAY_SOURCE, longDate, dayMonth, weekdayOf, daysBetween, holidayName } from './src/data/catarinaPlanners.js';
 import { HOTELS, GREATER_NOIDA_HOTELS, HOTELS_HUB, HOTELS_HUB_PATH, hotelSchemas, hotelsHubSchemas, hotelOgImage } from './src/data/hotels.js';
 import { gurugramResidences, gurugramHubFaqs, gurugramItemListSchema, gurugramHomeSpecSchema, gurugramResidenceSchema, GURUGRAM_HUB_PATH } from './src/data/gurugramResidences.js';
 import { SANDANE_ORGANIZATION_SCHEMA, RESIDENCE_HOME_SPEC, SANDANE_PARENT_ORGANIZATION, RESIDENCES_REF, ORG_ID, RESIDENCES_ID } from './src/utils/schemaHelper.js';
@@ -699,6 +700,16 @@ Object.entries(INVITE_PAGES_SEO).forEach(([route, page]) => {
   };
 });
 
+// ── Catarina planning tools: long weekends 2027 and the party cost splitter ──
+Object.entries(PLANNER_PAGES_SEO).forEach(([route, page]) => {
+  SEO_MAP[route] = {
+    title: page.title,
+    description: page.description,
+    ogImage: `${BASE_URL}${catarinaPhoto(page.photo).src}`,
+    schemas: page.schemas,
+  };
+});
+
 // ── Catarina keyword pages: parties, staycations, events & shoots (src/data/catarinaPages.js) ──
 catarinaPages.forEach((page) => {
   const url = `${BASE_URL}${page.path}`;
@@ -830,8 +841,42 @@ const catarinaVillaMarkdown = () => {
   ].join('\n');
 };
 
+// Long weekends 2027 as Markdown, so AI answers can quote the dates and the leave to take.
+const longWeekendsMarkdown = () => [
+  '# Long weekends 2027 in India: the full list and the leave to take',
+  '',
+  `> ${PLANNER_PAGES_SEO[LONG_WEEKENDS_PATH].description}`,
+  '',
+  `Web page: ${BASE_URL}${LONG_WEEKENDS_PATH}`,
+  '',
+  '## Every long weekend in 2027',
+  '',
+  LONG_WEEKENDS_2027.map((w) => [
+    `### ${w.name}: ${longDate(w.from)} to ${longDate(w.to)} (${daysBetween(w.from, w.to)} days)`,
+    '',
+    w.holidays.length ? `Holidays: ${w.holidays.map((d) => `${holidayName(d)} (${weekdayOf(d)} ${dayMonth(d)})`).join(', ')}.` : 'No public holiday: one day of leave on Friday.',
+    w.leave.length ? `Leave to take: ${w.leave.map(longDate).join(', ')}.` : 'No leave needed.',
+    w.note || '',
+  ].filter(Boolean).join('\n')).join('\n\n'),
+  '',
+  '## Holiday list 2027',
+  '',
+  ['| Date | Day | Holiday | Type |', '|---|---|---|---|',
+    ...HOLIDAYS_2027.map(([d, name, kind, moon]) => `| ${dayMonth(d)} | ${weekdayOf(d)} | ${name}${moon ? ' (can move with the moon)' : ''} | ${kind === 'gazetted' ? 'Gazetted' : 'Restricted'} |`)].join('\n'),
+  '',
+  `Source: ${HOLIDAY_SOURCE}. Haryana and private companies publish their own lists.`,
+  '',
+  '## Questions',
+  '',
+  mdFaqs(LONG_WEEKENDS_FAQS.map((f) => ({ question: f.q, answer: f.a }))),
+  '',
+  mdBook,
+  '',
+].join('\n');
+
 const CATARINA_MARKDOWN = [
   [CATARINA_PATH, catarinaVillaMarkdown],
+  [LONG_WEEKENDS_PATH, longWeekendsMarkdown],
   ...catarinaPages.map((page) => [page.path, () => catarinaTopicMarkdown(page)]),
 ];
 CATARINA_MARKDOWN.forEach(([route]) => { if (SEO_MAP[route]) SEO_MAP[route].markdownPath = `${route}.md`; });
@@ -1401,7 +1446,9 @@ const sitemapImages = (slug) => (slug === CATARINA_SLUG
 const catarinaPagesXml = (currentDate) => catarinaPages.map((page) =>
   `  <url>\n    <loc>${BASE_URL}${page.path}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n`
   + page.photos.map((k) => `    <image:image>\n      <image:loc>${BASE_URL}${catarinaPhoto(k).src}</image:loc>\n    </image:image>\n`).join('')
-  + `  </url>\n`).join('');
+  + `  </url>\n`).join('')
+  + [LONG_WEEKENDS_PATH, COST_SPLITTER_PATH].map((route) =>
+    `  <url>\n    <loc>${BASE_URL}${route}</loc>\n    <lastmod>${currentDate}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`).join('');
 
 function buildSitemapXml() {
   const currentDate = new Date().toISOString().split('T')[0];
@@ -1608,6 +1655,9 @@ function buildCatarinaSitemapXml() {
   catarinaPages.forEach((page) => { xml += url(page.path, '0.95', 'weekly', page.photos.map((k) => catarinaPhoto(k).src)); });
   // Free party invite maker for Catarina hosts.
   xml += url(INVITE_MAKER_PATH, '0.7', 'monthly', [catarinaPhoto('rooftop-lawn').src]);
+  // Planning tools: long weekends 2027 (seasonal, high demand in Dec–Jan) and the cost splitter.
+  xml += url(LONG_WEEKENDS_PATH, '0.9', 'weekly', [catarinaPhoto('rooftop-lawn').src]);
+  xml += url(COST_SPLITTER_PATH, '0.7', 'monthly', [catarinaPhoto('bar-lounge').src]);
   // Guides about booking Catarina (English, Japanese, Korean).
   const guideSlugs = new Set([...CATARINA_GUIDES.map(([slug]) => slug), ...catarinaPages.flatMap((p) => (p.guides || []).map(([slug]) => slug))]);
   blogPosts.filter((post) => guideSlugs.has(post.slug) && !post.noindex).forEach((post) => {

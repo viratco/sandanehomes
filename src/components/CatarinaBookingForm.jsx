@@ -124,16 +124,18 @@ const Chips = ({ options, value, onChange, labelText }) => (
     </div>
 );
 
-const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability' }) => {
+// defaultDate / defaultEndDate / defaultMessage pre-fill the form (the long weekends planner remounts
+// it with a new key when the visitor picks a break).
+const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability', defaultDate = '', defaultEndDate = '', defaultMessage = '' }) => {
     const [plan, setPlan] = useState(defaultPlan);
     const [bookingFor, setBookingFor] = useState(DEFAULT_FOR[defaultPlan] || '');
-    const [date, setDate] = useState('');
-    const [endDate, setEndDate] = useState('');
+    const [date, setDate] = useState(defaultDate);
+    const [endDate, setEndDate] = useState(defaultEndDate);
     const [guests, setGuests] = useState('');
     const [name, setName] = useState('');
     const [phone, setPhone] = useState('');
     const [email, setEmail] = useState('');
-    const [message, setMessage] = useState('');
+    const [message, setMessage] = useState(defaultMessage);
     const [honey, setHoney] = useState('');
     const [status, setStatus] = useState('idle'); // idle | sending | sent | error
     const [error, setError] = useState('');
