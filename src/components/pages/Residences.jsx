@@ -27,7 +27,7 @@ import AreaResidenceLinks from '../AreaResidenceLinks';
 import HrUpdatesSignup from '../HrUpdatesSignup';
 import ResidentReview from '../ResidentReview';
 import ResidencesFaq from '../ResidencesFaq';
-import { RESIDENCES_FAQS, faqPageSchema, reviewedWebPageSchema, residentReviewSchema } from '../../data/residencesAnswers';
+import { RESIDENCES_FAQS, faqPageSchema, reviewedWebPageSchema } from '../../data/residencesAnswers';
 import { RESIDENCE_HOME_SPEC } from '../../utils/schemaHelper';
 import { FaBuilding, FaCouch, FaBed, FaBroom, FaShirt, FaBolt, FaTv, FaGlassWater, FaBottleWater, FaWifi, FaScrewdriverWrench, FaCity, FaLocationDot, FaStar, FaQuoteLeft, FaCarSide, FaWhatsapp, FaPhone, FaEnvelopeOpenText } from 'react-icons/fa6';
 
@@ -97,7 +97,7 @@ const Residences = () => {
                 "Greater Noida", "Noida", "Gurgaon", "NCR"
             ],
             "sameAs": "https://www.sandanehomes.com"
-        }, gurugramItemListSchema(), faqPageSchema(RESIDENCES_FAQS), residentReviewSchema(), reviewedWebPageSchema('https://www.sandanehomes.com/residences', 'Residences by Sandane Homes')]
+        }, gurugramItemListSchema(), faqPageSchema(RESIDENCES_FAQS), reviewedWebPageSchema('https://www.sandanehomes.com/residences', 'Residences by Sandane Homes')]
     };
 
     // Facility Data with Icons

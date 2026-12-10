@@ -122,27 +122,6 @@ export const RESIDENT_REVIEW = {
   ],
 };
 
-// The review as structured data on the Residences organisation. No star rating: she
-// didn't give one, and we don't invent them.
-export const residentReviewSchema = () => ({
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'Residences by Sandane Homes',
-  url: 'https://www.sandanehomes.com/residences',
-  email: 'residences@sandanehomes.com',
-  parentOrganization: { '@type': 'Organization', name: 'Sandane Homes', url: 'https://www.sandanehomes.com' },
-  review: [
-    {
-      '@type': 'Review',
-      inLanguage: 'ja',
-      author: { '@type': 'Person', name: 'Daikin employee (resident)' },
-      reviewBody: RESIDENT_REVIEW.ja.join(''),
-    },
-    {
-      '@type': 'Review',
-      inLanguage: 'en',
-      author: { '@type': 'Person', name: 'Daikin employee (resident)' },
-      reviewBody: RESIDENT_REVIEW.en.join(' '),
-    },
-  ],
-});
+// The review is shown on the page only, not as structured data: Google doesn't show reviews a
+// business publishes about itself as rich results, and Search Console flagged the Review items
+// ("Multiple reviews without aggregateRating object", Dec 2026).

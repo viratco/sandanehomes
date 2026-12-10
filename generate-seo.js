@@ -16,7 +16,7 @@ import { residenceSearchPages, indexedResidenceSearchPages } from './src/data/re
 import { HR_TOOL_PAGES } from './src/data/hrToolPages.js';
 import { residenceSearchSchemas } from './src/utils/residenceSearchSchemas.js';
 import { GREATER_NOIDA_LINKS, isUnderGreaterNoidaHub, greaterNoidaBreadcrumb } from './src/data/greaterNoidaResidences.js';
-import { RESIDENCES_FAQS, JAPANESE_GURGAON_FAQS, KOREAN_GURGAON_FAQS, faqPageSchema, reviewedWebPageSchema, residentReviewSchema } from './src/data/residencesAnswers.js';
+import { RESIDENCES_FAQS, JAPANESE_GURGAON_FAQS, KOREAN_GURGAON_FAQS, faqPageSchema, reviewedWebPageSchema } from './src/data/residencesAnswers.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -959,7 +959,6 @@ const prerenderFailures = [];
 // the same structured data the pages render.
 SEO_MAP['/residences'].schemas.push(
   faqPageSchema(RESIDENCES_FAQS),
-  residentReviewSchema(),
   reviewedWebPageSchema(`${BASE_URL}/residences`, 'Residences by Sandane Homes'),
 );
 SEO_MAP['/gurugram/japanese-expat-housing'].schemas.push(
