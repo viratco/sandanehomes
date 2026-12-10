@@ -88,7 +88,7 @@ export default function GurugramResidences() {
     <div className="sandane-homes-page">
       <SEO
         title="Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats"
-        description="Entire furnished 3 & 4 BHK homes at Hines Elevate (Sector 58), Green Meadows and Sushant Lok (Sector 27), Gurgaon, for company expats. Housekeeping, GST invoice."
+        description="Furnished 3–5 BHK homes in Gurgaon for company expats by the month, and Catarina, a 5 BHK villa in Sushant Lok 3 to book by the day or night for parties and staycations."
         canonical={HUB_URL}
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[gurugramItemListSchema(), faqSchema, breadcrumb]}

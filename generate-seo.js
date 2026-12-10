@@ -282,7 +282,7 @@ HR_TOOL_PAGES.forEach((page) => {
 // ── Gurugram Neighbourhood Hub Pages ──
 SEO_MAP['/gurugram-corporate-housing'] = {
   title: 'Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes',
-  description: 'Entire furnished 3 & 4 BHK serviced apartments of 2,095–2,700 sq ft in Gurugram (Gurgaon), not hotel rooms. Company leases for Japanese & Korean expats and families on long stays near Golf Course Extension Road, DLF Phase 4 & Sushant Lok. Daily housekeeping, GST invoice.',
+  description: 'Entire furnished 3–5 BHK homes in Gurugram (Gurgaon), from 2,095 sq ft apartments to a 6,000 sq ft villa, not hotel rooms. Company leases for Japanese & Korean expats on long stays; the Catarina villa also books by the day or night for offsites. GST invoice.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     {
@@ -366,7 +366,7 @@ SEO_MAP['/gurugram/golf-course-road'] = {
 
 SEO_MAP['/gurugram/sushant-lok'] = {
   title: 'Serviced Apartments in Sushant Lok 1, Gurgaon | Entire Homes for Expats | Residences by Sandane Homes',
-  description: 'Entire furnished homes, not hotel rooms: serviced apartments in Sushant Lok 1 (Sector 27-28) Gurgaon, a safe, quiet enclave steps from Galleria Market & MG Road Metro. For company expats and families on long stays, with daily housekeeping & B2B billing.',
+  description: 'Entire furnished homes, not hotel rooms: serviced apartments in Sushant Lok 1 (Sector 27-28) Gurgaon, a safe, quiet enclave steps from Galleria Market & MG Road Metro. For company expats on long stays, and Catarina, our 5 BHK villa in Sushant Lok 3, for parties and staycations by the day or night.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     {
@@ -461,7 +461,7 @@ SEO_MAP['/gurugram/korean-expat-housing'] = {
 // plus a sitemap.xml entry below — no manual edits needed per post.
 SEO_MAP[GURUGRAM_HUB_PATH] = {
   title: 'Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats',
-  description: 'Entire furnished 3 & 4 BHK homes at Hines Elevate (Sector 58), Green Meadows and Sushant Lok (Sector 27), Gurgaon, for company expats. Housekeeping, GST invoice.',
+  description: 'Furnished 3–5 BHK homes in Gurgaon for company expats by the month, and Catarina, a 5 BHK villa in Sushant Lok 3 to book by the day or night for parties and staycations.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     gurugramItemListSchema(BASE_URL),

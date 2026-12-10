@@ -131,7 +131,7 @@ export default function GurgaonCorporateHousing() {
     name: 'Residences by Sandane Homes — Gurugram Corporate Housing',
     url: 'https://www.sandanehomes.com/gurugram-corporate-housing',
     telephone: '+919711722273',
-    description: 'Entire furnished 3 and 4 BHK serviced apartments in Gurugram (Gurgaon), leased to companies for expat employees and their families on long stays. Serving DLF Phase 4, Golf Course Road, Sushant Lok, and expat communities from Japan and Korea.',
+    description: 'Entire furnished 3–5 BHK serviced homes in Gurugram (Gurgaon), from apartments to a 5 BHK villa, leased to companies for expat employees and their families on long stays. Serving DLF Phase 4, Golf Course Road, Sushant Lok, and expat communities from Japan and Korea.',
     containsPlace: [gurugramHomeSpecSchema],
     address: {
       '@type': 'PostalAddress',
@@ -162,7 +162,7 @@ export default function GurgaonCorporateHousing() {
     <div className="sandane-homes-page">
       <SEO
         title="Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes"
-        description="Entire furnished 3 & 4 BHK serviced apartments of 2,095–2,700 sq ft in Gurugram (Gurgaon), not hotel rooms. Company leases for Japanese & Korean expats and families on long stays near Golf Course Extension Road, DLF Phase 4 & Sushant Lok. Daily housekeeping, GST invoice."
+        description="Entire furnished 3–5 BHK homes in Gurugram (Gurgaon), from 2,095 sq ft apartments to a 6,000 sq ft villa, not hotel rooms. Company leases for Japanese & Korean expats on long stays; the Catarina villa also books by the day or night for offsites. GST invoice."
         canonical="https://www.sandanehomes.com/gurugram-corporate-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[businessSchema, faqSchema, breadcrumbSchema]}

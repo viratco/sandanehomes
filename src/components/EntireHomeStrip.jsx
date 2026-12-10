@@ -5,7 +5,8 @@ import './EntireHomeStrip.css';
 /**
  * Says in plain words what Residences by Sandane Homes is (a whole furnished
  * home for a long company stay) and sends people who only need a room for a
- * few nights to the Sandane Homes hotels instead.
+ * few nights to the Sandane Homes hotels instead. On Gurugram pages it also says
+ * that Catarina, the villa, books by the day or night (parties, staycations).
  *
  * size / bedrooms: pass null to leave that fact out on pages whose homes
  * differ from the usual range.
@@ -24,7 +25,9 @@ const EntireHomeStrip = ({
             title: bedrooms || 'Separate bedrooms',
             text: 'with living room, dining room and full kitchen',
         },
-        { icon: <FaCalendarCheck />, title: 'Long stays', text: 'monthly to multi-year postings' },
+        city.includes('Gurugram')
+            ? { icon: <FaCalendarCheck />, title: 'Month or night', text: 'homes by the month; the Catarina villa also by the day or night' }
+            : { icon: <FaCalendarCheck />, title: 'Long stays', text: 'monthly to multi-year postings' },
         { icon: <FaBuilding />, title: 'Company leases', text: 'for expat employees and their families, with GST invoice' },
     ];
 
@@ -45,8 +48,14 @@ const EntireHomeStrip = ({
                         </div>
                     ))}
                 </div>
+                {city.includes('Gurugram') && (
+                    <p className="entire-home-fork">
+                        Planning a party, a staycation or a few nights in Gurugram? Catarina, our private 5 BHK villa in Sushant Lok 3, can be booked by the day or the night, for up to 20 guests.{' '}
+                        <a href="/catarina-villa-sushant-lok-3-gurgaon">See Catarina <FaArrowRight size={11} /></a>
+                    </p>
+                )}
                 <p className="entire-home-fork">
-                    Only need a room for a few nights? Sandane Homes also runs boutique hotels in Greater Noida.{' '}
+                    Only need a hotel room? Sandane Homes also runs boutique hotels in Greater Noida.{' '}
                     <a href="/#rooms">See our hotels <FaArrowRight size={11} /></a>
                 </p>
             </div>

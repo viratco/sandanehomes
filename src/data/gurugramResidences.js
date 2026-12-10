@@ -114,6 +114,10 @@ export const gurugramHubFaqs = [
     a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), with a private garden, private lift, open terrace and car parking, booked by the night or by the month.',
   },
   {
+    q: 'Can I book a villa in Gurgaon for a party or for one night?',
+    a: 'Yes. Catarina by Sandane Homes, our private 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road, can be booked by the day for parties, functions and shoots, by the night for staycations, or by the month. It takes up to 20 guests. Our apartments and floors are for stays of a month or more.',
+  },
+  {
     q: 'What is the minimum stay?',
     a: '30 days (1 month) for the apartments and floors. Stays run from there to multi-year corporate postings, and can be extended as assignments change. Catarina, our 5 BHK villa in Sushant Lok 3, can also be booked for a single day or night, for staycations, parties, shoots and small functions.',
   },
@@ -151,7 +155,7 @@ export const gurugramResidenceSchema = (r, baseUrl = 'https://www.sandanehomes.c
   name: `${r.name}, ${r.sector}, Gurugram`,
   url: `${baseUrl}/${r.slug}`,
   accommodationCategory: r.propertyType === 'Private villa'
-    ? 'Serviced villa for long corporate stays'
+    ? 'Private villa, booked by the day or night for parties, staycations and shoots, or by the month'
     : 'Serviced apartment for long corporate stays',
   numberOfBedrooms: r.bedrooms,
   ...(r.sqft && {
