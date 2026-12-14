@@ -84,7 +84,7 @@ export const gurugramResidences = [
     cyberCity: null,
     bestFor: 'Families, staycations and celebrations, and executives on long stays who want a whole house',
     highlights: [
-      'Newly built, 6,000 sq ft, 5 ensuite bedrooms',
+      '6,000 sq ft, 5 ensuite bedrooms',
       'Private lift, rooftop terrace and landscaped courtyard',
       'Stilt parking for 6 cars and servant quarters',
     ],

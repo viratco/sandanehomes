@@ -65,7 +65,7 @@ const Catarina = () => {
         { icon: FaUtensils, desc: 'Furnished throughout, with a modular island kitchen and kitchenware.' },
         { icon: FaBroom, desc: 'Housekeeping and linen, with 300 Mbps Wi-Fi throughout.' },
         { icon: FaBolt, desc: '100% power backup, with utilities and maintenance included.' },
-            ];
+    ];
 
     return (
         <div className="sandane-homes-page">
@@ -137,7 +137,7 @@ const Catarina = () => {
                 </h2>
                 <div style={{ maxWidth: '820px', margin: '0 auto', textAlign: 'left' }}>
                     <p style={prose}>
-                        <strong>Catarina by Sandane Homes</strong> is a newly built, entire 5 BHK villa for rent in Sushant Lok 3 (Sector 57), Gurugram: about 6,000 sq ft of living space on a 418 sq yd plot, in a gated community near Golf Course Road. It is furnished and run by <Link to="/residences" style={linkStyle}>Residences by Sandane Homes</Link>, the team that houses expat employees and their families in Gurugram for companies.
+                        <strong>Catarina by Sandane Homes</strong> is an entire 5 BHK villa for rent in Sushant Lok 3 (Sector 57), Gurugram: about 6,000 sq ft of living space on a 418 sq yd plot, in a gated community near Golf Course Road. It is furnished and run by <Link to="/residences" style={linkStyle}>Residences by Sandane Homes</Link>, the team that houses expat employees and their families in Gurugram for companies.
                     </p>
                     <p style={prose}>
                         Inside are five ensuite bedrooms with walk-in closets and spa-style bathrooms, a marble lobby with a double-height curved staircase, a formal living room, an eight-seat dining room, a modular island kitchen, a bar lounge and a private temple. A private lift serves every floor. Outside there is a landscaped courtyard, a rooftop terrace with a lawn and pergola, covered stilt parking for six cars and servant quarters.

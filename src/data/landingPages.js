@@ -2044,7 +2044,7 @@ export const landingPages = [
             },
             {
                 "question": "How big is Catarina, and how many bedrooms does it have?",
-                "answer": "Catarina is a newly built 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot), with five ensuite bedrooms, a private lift, a rooftop terrace with a lawn, a landscaped courtyard and stilt parking for six cars."
+                "answer": "Catarina is a 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot), with five ensuite bedrooms, a private lift, a rooftop terrace with a lawn, a landscaped courtyard and stilt parking for six cars."
             },
             {
                 "question": "Can I book Catarina for one night?",

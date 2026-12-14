@@ -2,7 +2,10 @@
 // its structured data and image sitemap entries (generate-seo.js).
 // Plain data only (no asset imports): generate-seo.js imports this file with plain Node.
 //
-// Confirmed by the owner (3 Dec 2026) and the owner's brochure (4 Dec 2026): newly built 5 BHK
+// NOT a new build (owner, 14 Dec 2026): an established home newly taken on by Sandane Homes, already
+// lived in by guests. Never call it "newly built" or "brand new".
+//
+// Confirmed by the owner (3 Dec 2026) and the owner's brochure (4 Dec 2026): 5 BHK
 // villa, about 6,000 sq ft built-up on a 418 sq yd plot, in a gated community in Sushant Lok 3
 // (Sector 57), Gurugram, near Golf Course Road; 5 ensuite bedrooms with walk-in closets, private
 // lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for 6 cars, servant
@@ -96,7 +99,7 @@ export const CATARINA_FORM_ANCHOR = 'catarina-booking'; // id of the booking for
 // and written into the Markdown copy of each Catarina page (generate-seo.js).
 export const CATARINA_FACTS = [
   ['Location', 'Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road'],
-  ['Setting', 'Independent villa in a gated community, newly built'],
+  ['Setting', 'Independent villa in a gated community'],
   ['Built-up area', 'About 6,000 sq ft, on a 418 sq yd plot'],
   ['Bedrooms', 'Five ensuite bedrooms with walk-in closets'],
   ['Guests', `Up to ${CATARINA_MAX_GUESTS} guests`],
@@ -127,7 +130,7 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   '@id': `${baseUrl}${CATARINA_PATH}#villa`,
   name: 'Catarina by Sandane Homes',
   alternateName: 'Catarina Villa, Sushant Lok 3, Gurgaon',
-  description: 'A newly built, entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
+  description: 'An entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
   url: `${baseUrl}${CATARINA_PATH}`,
   image: CATARINA_PHOTOS.map((p) => ({
     '@type': 'ImageObject',
