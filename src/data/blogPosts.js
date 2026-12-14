@@ -1,5 +1,125 @@
 export const blogPosts = [
   {
+    "id": "monthly-room-rent-gurgaon-golf-course-road-guide",
+    "slug": "monthly-room-rent-gurgaon-golf-course-road-guide",
+    "title": "Renting a Furnished Room by the Month near Golf Course Road, Gurgaon: What to Check",
+    "metaTitle": "Furnished Room by the Month near Golf Course Road, Gurgaon",
+    "metaDescription": "Renting a furnished room for a month or more near Golf Course Road, Gurgaon? What to check on bathrooms, housekeeping, kitchen, parking and invoices.",
+    "excerpt": "A month-long stay in Gurgaon doesn't need a full flat. What to check when you rent one furnished room by the month near Golf Course Road.",
+    "category": "Boutique Stays",
+    "readTime": "5 min read",
+    "date": "December 14, 2026",
+    "publishDate": "2026-12-14",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-walk-in-closet-1200.webp",
+    "tags": [
+      "Monthly Room Rent Gurgaon",
+      "Furnished Room Gurgaon",
+      "Room near Golf Course Road",
+      "Room in Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>When one room is enough</h2>\n<p>Plenty of people come to Gurgaon for one to six months: a project, an internship, a training programme, a new job before the family moves, or time with relatives. A whole furnished flat is often more than you need, with a lease, a deposit and bills to set up. A furnished room rented by the month is simpler: you move in with a suitcase and move out when you're done.</p>\n\n<h2>Three kinds of monthly room</h2>\n<ul>\n  <li><strong>A PG or hostel-style room.</strong> The cheapest option. Often a shared bathroom, shared rooms and fixed meal times. Fine for students, less so for working professionals.</li>\n  <li><strong>A room in a co-living building.</strong> A private room in a building full of tenants, with a common lounge. Usually a fixed-term contract.</li>\n  <li><strong>A suite in a serviced villa.</strong> A large private room with its own bathroom in a house with only a few rooms, run like a small hotel: housekeeping, Wi-Fi and power backup included.</li>\n</ul>\n\n<h2>What to check before you pay</h2>\n<ul>\n  <li><strong>Your own bathroom.</strong> After a month, an ensuite bathroom is the thing you'll value most.</li>\n  <li><strong>Storage.</strong> A wardrobe or a walk-in closet you can actually unpack into.</li>\n  <li><strong>Housekeeping.</strong> Daily or weekly? Does it include fresh linen and towels?</li>\n  <li><strong>The kitchen.</strong> Can you cook? Is the kitchen shared, and with how many people?</li>\n  <li><strong>Somewhere to work.</strong> Reliable Wi-Fi, power backup and a quiet place to take calls.</li>\n  <li><strong>Parking.</strong> If you have a car, is a space included?</li>\n  <li><strong>Billing.</strong> Is the rate monthly, and can they give a GST invoice if your company pays?</li>\n  <li><strong>Notice and extensions.</strong> Can you extend by a week or a month if your project runs on?</li>\n</ul>\n\n<h2>Why Golf Course Road and Sushant Lok</h2>\n<p>The sectors around Golf Course Road are residential, green and quieter than the office districts, with Golf Course Road and Golf Course Extension Road close by. For a monthly stay, a calm place to come home to makes a big difference.</p>\n\n<h2>Monthly rooms at Catarina</h2>\n<p><a href=\"/catarina/room-in-villa-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Its five ensuite suites can be booked one at a time by the month, as well as by the night or the week.</p>\n<ul>\n  <li>An ensuite suite with a walk-in closet, for up to two adults and a child</li>\n  <li>Daily housekeeping and parking included; pets welcome</li>\n  <li>Shared living room, dining room, island kitchen, bar lounge, home theatre, courtyard and rooftop lawn</li>\n  <li>300 Mbps Wi-Fi, 100% power backup and a private lift</li>\n  <li>A GST invoice for companies</li>\n</ul>\n<p>Breakfast isn't included, but you can cook in the shared kitchen. Tell us your dates and we will confirm availability and the monthly rate. See the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Still deciding between a hotel and a room? Read <a href=\"/blog/room-in-villa-vs-hotel-gurgaon-golf-course-road\">hotel or a room in a villa</a>.</p>",
+    "faqs": [
+      {
+        "question": "Can I rent one furnished room by the month near Golf Course Road?",
+        "answer": "Yes. At Catarina by Sandane Homes in Sushant Lok 3 (Sector 57), Gurgaon, the five ensuite suites can be booked one at a time by the month, with daily housekeeping and parking included."
+      },
+      {
+        "question": "Is a monthly room in a villa better than a PG?",
+        "answer": "They suit different people. A PG is cheaper and often includes meals but usually shares bathrooms or rooms. A villa suite gives you a private bathroom, a walk-in closet, daily housekeeping and a quieter house."
+      },
+      {
+        "question": "Is food included in a monthly room at Catarina?",
+        "answer": "No. Breakfast and meals are not included, but room guests can cook in the shared island kitchen."
+      },
+      {
+        "question": "Can my company pay for the room?",
+        "answer": "Yes. Catarina issues a GST invoice for companies."
+      }
+    ]
+  },
+  {
+    "id": "pet-friendly-room-stay-gurgaon-guide",
+    "slug": "pet-friendly-room-stay-gurgaon-guide",
+    "title": "Staying in Gurgaon with Your Dog: How to Find a Pet-Friendly Room",
+    "metaTitle": "Pet-Friendly Room Stay in Gurgaon: Travelling with a Dog",
+    "metaDescription": "Most hotels in Gurgaon don't take dogs. How to find a pet-friendly room near Golf Course Road, and what to ask before you book a stay with your pet.",
+    "excerpt": "Most Gurgaon hotels won't take your dog. How to find a pet-friendly room near Golf Course Road, and what to ask before you book.",
+    "category": "Boutique Stays",
+    "readTime": "5 min read",
+    "date": "December 14, 2026",
+    "publishDate": "2026-12-14",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-courtyard-1200.webp",
+    "tags": [
+      "Pet Friendly Stay Gurgaon",
+      "Dog Friendly Room Gurgaon",
+      "Pet Friendly Villa Gurgaon",
+      "Room in Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>The problem with travelling with a pet</h2>\n<p>If you're moving to Gurgaon, visiting family or working here for a few weeks, leaving your dog behind isn't always an option. But most hotels don't accept pets, and many serviced apartments and rental flats say no too. Boarding for weeks is expensive and hard on the dog.</p>\n\n<h2>Where pets are more likely to be welcome</h2>\n<ul>\n  <li><strong>Pet-friendly villas and homestays.</strong> A house with outdoor space is the most comfortable place for a dog.</li>\n  <li><strong>A few serviced apartments.</strong> Some accept small pets; always ask first.</li>\n  <li><strong>Rooms in a pet-friendly villa.</strong> If you don't need a whole house, book one room in a villa that welcomes pets.</li>\n</ul>\n\n<h2>What to ask before you book</h2>\n<ul>\n  <li>Are pets allowed in the room, and are there any size or breed rules?</li>\n  <li>Is there outdoor space for the dog, such as a courtyard or a lawn?</li>\n  <li>Are there other guests in the house, and are they told about pets?</li>\n  <li>What are the house rules for shared spaces?</li>\n  <li>Is there an extra charge or cleaning fee for pets?</li>\n  <li>Is there a vet and somewhere to walk nearby?</li>\n</ul>\n\n<h2>Tips for a smooth stay</h2>\n<ul>\n  <li>Bring your dog's own bed, bowls and a familiar blanket.</li>\n  <li>Carry vaccination records.</li>\n  <li>Keep to the dog's usual walk and feeding times. It helps them settle.</li>\n  <li>If you're going out, tell the hosts and don't leave the dog barking in the room.</li>\n</ul>\n\n<h2>A pet-friendly room at Catarina</h2>\n<p><a href=\"/catarina/room-in-villa-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Pets are welcome, whether you book the whole villa or a single ensuite suite by the night, the week or the month.</p>\n<ul>\n  <li>An ensuite suite for up to two adults and a child, plus your pet</li>\n  <li>A courtyard and a rooftop lawn</li>\n  <li>Daily housekeeping and parking included</li>\n  <li>A shared kitchen, living room and home theatre</li>\n</ul>\n<p>Tell us about your pet when you enquire, and we will share the house rules. See the <a href=\"/catarina/pet-friendly-villa-gurgaon\">pet-friendly villa page</a> and the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>.</p>",
+    "faqs": [
+      {
+        "question": "Are there pet-friendly rooms in Gurgaon?",
+        "answer": "Yes, though most hotels don't take pets. Catarina by Sandane Homes, a villa in Sushant Lok 3 (Sector 57) near Golf Course Road, welcomes pets whether you book the whole villa or one room."
+      },
+      {
+        "question": "Can I bring my dog if I book only one room at Catarina?",
+        "answer": "Yes. Pets are included when you book a single suite. Tell us about your pet when you enquire and we will share the house rules."
+      },
+      {
+        "question": "Is there outdoor space for a dog at Catarina?",
+        "answer": "Yes. The villa has a courtyard and a rooftop lawn."
+      },
+      {
+        "question": "Can I stay with my pet for a month?",
+        "answer": "Yes. Rooms at Catarina can be booked by the night, the week or the month."
+      }
+    ]
+  },
+  {
+    "id": "relocating-to-gurgaon-temporary-stay-guide",
+    "slug": "relocating-to-gurgaon-temporary-stay-guide",
+    "title": "Relocating to Gurgaon? Where to Stay While You Look for a Home",
+    "metaTitle": "Relocating to Gurgaon: Where to Stay While House Hunting",
+    "metaDescription": "Moving to Gurgaon? Where to stay for the first weeks while you look for a flat, from hotels to a monthly room in a serviced villa near Golf Course Road.",
+    "excerpt": "Your first weeks in Gurgaon: where to stay while you find a flat, what to look for in a temporary home, and how long house hunting really takes.",
+    "category": "Expat Living Guide",
+    "readTime": "5 min read",
+    "date": "December 14, 2026",
+    "publishDate": "2026-12-14",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+    "tags": [
+      "Relocating to Gurgaon",
+      "Temporary Stay Gurgaon",
+      "House Hunting Gurgaon",
+      "Room in Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>Don't sign a lease from far away</h2>\n<p>When you move to Gurgaon for a new job, it's tempting to sign for a flat before you arrive. Most people who do it regret something: the commute, the building, the noise or the landlord. It's better to stay somewhere comfortable for the first few weeks, learn the city, and then choose where to live.</p>\n\n<h2>How long house hunting takes</h2>\n<p>Plan for two to six weeks. Seeing flats, negotiating, the agreement, the deposit and getting the flat ready all take time. If your family is following later, you may want somewhere for a month or two.</p>\n\n<h2>Your options for the first weeks</h2>\n<ul>\n  <li><strong>A hotel.</strong> Easy for the first few nights, but one room gets cramped after a week and meals out add up.</li>\n  <li><strong>A serviced apartment.</strong> More space and a kitchen. Good for families; often more than one person needs.</li>\n  <li><strong>A room in a serviced villa.</strong> A large ensuite room with housekeeping, in a quiet house with a shared kitchen and living room. Easy to extend week by week while you look.</li>\n</ul>\n\n<h2>What your temporary home should have</h2>\n<ul>\n  <li>Flexible terms: by the week or the month, easy to extend</li>\n  <li>Your own bathroom and enough storage to unpack</li>\n  <li>A kitchen, so you're not eating out every meal</li>\n  <li>Reliable Wi-Fi and power backup for calls</li>\n  <li>Parking, if you're buying or renting a car</li>\n  <li>A GST invoice if your company is paying for relocation</li>\n  <li>A central location, so you can see flats across the city</li>\n</ul>\n\n<h2>Use the time to learn the city</h2>\n<ul>\n  <li>Do your real commute at rush hour before you choose a flat.</li>\n  <li>Visit areas on a weekday evening and a weekend.</li>\n  <li>Check schools, hospitals and markets near each shortlisted flat.</li>\n</ul>\n\n<h2>A base near Golf Course Road</h2>\n<p><a href=\"/catarina/room-in-villa-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. From there, Golf Course Road, Golf Course Extension Road and Sohna Road are all within easy reach for flat visits. Its five ensuite suites can be booked one at a time by the night, the week or the month, so you can start with a few weeks and extend.</p>\n<ul>\n  <li>Ensuite suites for up to two adults and a child; book two or three rooms if your family is with you</li>\n  <li>Daily housekeeping and parking included; pets welcome</li>\n  <li>Shared island kitchen, living and dining room, home theatre, courtyard and rooftop lawn</li>\n  <li>300 Mbps Wi-Fi, 100% power backup and a GST invoice for companies</li>\n</ul>\n<p>We also offer <a href=\"/residences\">furnished residences</a> in Gurugram for stays of a month or more, if you'd rather have a whole flat. See the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>.</p>",
+    "faqs": [
+      {
+        "question": "Where should I stay when I first move to Gurgaon?",
+        "answer": "Somewhere flexible for the first two to six weeks while you look for a flat: a hotel for a few nights, then a serviced apartment or a monthly room in a serviced villa such as Catarina in Sushant Lok 3, near Golf Course Road."
+      },
+      {
+        "question": "How long does it take to find a flat in Gurgaon?",
+        "answer": "Usually two to six weeks, including visits, negotiation, the agreement and getting the flat ready."
+      },
+      {
+        "question": "Can I book a room by the week while I look for a flat?",
+        "answer": "Yes. At Catarina, rooms can be booked by the night, the week or the month, and you can extend."
+      },
+      {
+        "question": "Can my company pay for my temporary stay?",
+        "answer": "Yes. Catarina issues a GST invoice for companies."
+      }
+    ]
+  },
+  {
     "id": "room-in-villa-vs-hotel-gurgaon-golf-course-road",
     "slug": "room-in-villa-vs-hotel-gurgaon-golf-course-road",
     "title": "Hotel, Serviced Apartment or a Room in a Villa? Where to Stay near Golf Course Road, Gurgaon",

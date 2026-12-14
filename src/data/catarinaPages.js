@@ -248,6 +248,7 @@ export const catarinaPages = [
     guides: [
       ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
       ['furnished-villa-monthly-rental-gurgaon', 'Renting a furnished villa by the month'],
+      ['pet-friendly-room-stay-gurgaon-guide', 'A pet-friendly room in Gurgaon'],
     ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Pet-Friendly', sub: 'Villa in Gurgaon' },
     stat: { number: '5', label: 'BHK, pets welcome' },
@@ -2702,7 +2703,9 @@ export const catarinaPages = [
     formHeading: 'Check Room Availability',
     guides: [
       ['room-in-villa-vs-hotel-gurgaon-golf-course-road', 'Hotel or a room in a villa?'],
-      ['how-to-book-villa-gurugram-guide', 'How to book a villa in Gurugram'],
+      ['monthly-room-rent-gurgaon-golf-course-road-guide', 'Renting a room by the month'],
+      ['pet-friendly-room-stay-gurgaon-guide', 'A pet-friendly room in Gurgaon'],
+      ['relocating-to-gurgaon-temporary-stay-guide', 'Where to stay while house hunting'],
     ],
     h1: { top: 'Catarina by Sandane Homes', main: 'A Room in a Villa', sub: 'in Gurgaon' },
     stat: { number: '5', label: 'ensuite suites' },
@@ -2759,6 +2762,7 @@ export const catarinaPages = [
     formHeading: 'Check Availability at Catarina',
     guides: [
       ['room-in-villa-vs-hotel-gurgaon-golf-course-road', 'Hotel or a room in a villa?'],
+      ['monthly-room-rent-gurgaon-golf-course-road-guide', 'Renting a room by the month'],
       ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
     ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Boutique Stay', sub: 'in Gurgaon' },
