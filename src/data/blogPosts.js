@@ -1,5 +1,49 @@
 export const blogPosts = [
   {
+    "id": "new-years-eve-party-gurgaon-2026-guide",
+    "slug": "new-years-eve-party-gurgaon-2026-guide",
+    "title": "New Year's Eve 2026 in Gurgaon: How to Plan a Private New Year Party",
+    "metaTitle": "New Year's Eve Party in Gurgaon 2026 | Planning Guide",
+    "metaDescription": "New Year's Eve 2026 is a Thursday and 1 January a Friday. Club, restaurant, home or villa? A two-week plan and countdown ideas for a New Year party in Gurgaon.",
+    "excerpt": "New Year's Eve falls on a Thursday this year, so the party can run into a long weekend. How to choose a venue, a two-week plan, and ideas for the countdown in Gurgaon.",
+    "category": "Celebrations",
+    "readTime": "5 min read",
+    "date": "December 14, 2026",
+    "publishDate": "2026-12-14",
+    "author": "Sandane Local Living Team",
+    "coverImage": "/images/catarina/catarina-villa-gurgaon-rooftop-lawn-1200.webp",
+    "tags": [
+      "New Year Party Gurgaon",
+      "New Year's Eve 2026 Gurgaon",
+      "New Year Party Venue Gurugram",
+      "Party Villa Gurgaon",
+      "Catarina by Sandane Homes"
+    ],
+    "content": "<h2>New Year's Eve 2026 is a Thursday</h2>\n<p>New Year's Eve falls on Thursday, 31 December 2026, and New Year's Day 2027 is a Friday. New Year's Day is a restricted holiday on the central government holiday list for Delhi, so many offices in Gurgaon give it off. If yours does, the party on Thursday night runs straight into a three-day weekend, from Friday 1 to Sunday 3 January.</p>\n<p>That changes the plan. Nobody has to be at a desk on the morning of the first, so the question is less \"where do we go for a few hours\" and more \"where do we spend the night, and the weekend after it\".</p>\n\n<h2>Club, restaurant, home or a private villa?</h2>\n<ul>\n  <li><strong>A club or a ticketed party.</strong> Right if you want a big crowd, a DJ and a night out among strangers. Expect cover charges, queues and a hunt for a cab after midnight.</li>\n  <li><strong>A restaurant dinner.</strong> Right for a small group that mainly wants a good meal. You get a table for a set time, often with a fixed New Year's menu.</li>\n  <li><strong>Someone's flat.</strong> Free and familiar, but it gets tight past ten people, the host spends the night working, and guests still have to get home.</li>\n  <li><strong>A private villa.</strong> Right for 10 to 20 friends or family who want the whole place to themselves: their own music and food, space to spread out, and bedrooms so nobody drives after midnight.</li>\n</ul>\n\n<h2>A two-week plan</h2>\n<ol>\n  <li><strong>Now: fix the guest list and the venue.</strong> New Year's Eve is one of the busiest nights of the year for venues. Count who is coming and who is staying the night, then book.</li>\n  <li><strong>One week before: food, drinks and music.</strong> Decide who is arranging the food and tell the venue. Make the playlist and pick the film for the morning after.</li>\n  <li><strong>Send the invite.</strong> One message with the date, the address, the map and what to bring. Collect who is coming, and who wants a bed.</li>\n  <li><strong>Two or three days before: getting home.</strong> Cabs are scarce and expensive after midnight on New Year's Eve. Fix designated drivers or book the rooms so people can stay.</li>\n  <li><strong>On the day: check the house rules.</strong> In a residential area there are rules on music and timings. Know them before the first guest arrives.</li>\n  <li><strong>New Year's Day: go slow.</strong> Breakfast in the kitchen, a late lunch, and a film. The long weekend is the point.</li>\n</ol>\n\n<h2>Ideas for the countdown</h2>\n<ul>\n  <li>Count down from the rooftop or the balcony, not from inside.</li>\n  <li>Play a slideshow of the year's photos on the big screen before midnight.</li>\n  <li>Write one resolution each, seal them, and open them next New Year's Eve.</li>\n  <li>Call family abroad at their midnight, or yours.</li>\n  <li>Split the bill fairly with a cost splitter so nobody is chasing money on the first of January.</li>\n</ul>\n\n<h2>New Year's Eve at Catarina</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3, Gurgaon, for a New Year's Eve party of up to 20 guests:</p>\n<ul>\n  <li>A newly built, private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road</li>\n  <li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>A bar lounge, a home theatre, a formal living room, an eight-seat dining room and a modular island kitchen</li>\n  <li>Covered stilt parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>Up to 20 guests; pets welcome</li>\n</ul>\n<p>The countdown on the rooftop lawn, drinks in the bar lounge, and five ensuite bedrooms so the party can stay the night, or the whole long weekend. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book.</p>\n<p>See the <a href=\"/catarina/new-year-party-villa-gurgaon\">New Year's Eve villa page</a>, make a free invite with the <a href=\"/catarina/party-invite-maker\">party invite maker</a>, split the cost with the <a href=\"/catarina/party-cost-splitter\">party cost splitter</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests. For the rest of the year, see the <a href=\"/catarina/long-weekends-2027\">long weekends 2027 planner</a>.</p>",
+    "faqs": [
+      {
+        "question": "What day is New Year's Eve 2026?",
+        "answer": "New Year's Eve 2026 is Thursday, 31 December. New Year's Day 2027 is Friday, 1 January."
+      },
+      {
+        "question": "Is New Year 2027 a long weekend in India?",
+        "answer": "It can be. New Year's Day, Friday 1 January 2027, is a restricted holiday on the central government list for Delhi. If your office gives it, you have Friday to Sunday off."
+      },
+      {
+        "question": "Where can I have a private New Year's Eve party in Gurgaon?",
+        "answer": "Catarina by Sandane Homes, a private 5 BHK villa in Sushant Lok 3, Gurgaon, takes New Year's Eve parties of up to 20 guests, with five ensuite bedrooms to stay over. WhatsApp +91 88262 69690 to check the date."
+      },
+      {
+        "question": "How early should I book a venue for New Year's Eve?",
+        "answer": "As early as you can. New Year's Eve is one of the busiest nights of the year, and December dates go first."
+      },
+      {
+        "question": "How do guests get home after a New Year's Eve party?",
+        "answer": "Cabs are scarce and expensive after midnight, so fix designated drivers in advance, or choose a venue with bedrooms so guests can stay the night."
+      }
+    ]
+  },
+  {
     "id": "mehendi-sangeet-villa-gurgaon-planning-guide",
     "slug": "mehendi-sangeet-villa-gurgaon-planning-guide",
     "title": "Planning a Mehendi or Sangeet at a Private Villa in Gurgaon: A Practical Guide",
