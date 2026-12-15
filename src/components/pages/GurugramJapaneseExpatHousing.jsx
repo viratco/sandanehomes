@@ -212,6 +212,9 @@ export default function GurugramJapaneseExpatHousing() {
               ['/blog/gurgaon-winter-guide-japanese-expats-ja', 'グルガオンの冬：12月〜2月の暮らし方'],
               ['/blog/hiring-domestic-help-gurgaon-ja', 'メイド・コック・ドライバーの雇い方'],
               ['/blog/leaving-gurgaon-move-out-checklist-ja', '帰任・退去チェックリスト'],
+              ['/blog/short-stay-expat-family-gurgaon-ja', '入居前・住み替え時の短期滞在'],
+              ['/blog/long-stay-expats-gurgaon-villa-room-ja', '長期出張・プロジェクトチームの住まい'],
+              ['/blog/company-party-international-team-gurgaon-ja', '歓迎会・送別会・忘年会の開き方'],
             ].map(([to, name]) => (
               <Link key={to} to={to} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', padding: '22px 24px', backgroundColor: '#FAF8F5', borderRadius: '14px', border: '1px solid #ECE7DE', textDecoration: 'none', color: '#1A3C34', fontSize: '16px', fontWeight: '700', lineHeight: '1.5' }}>
                 {name} <FaArrowRight size={12} color="#C5A572" />

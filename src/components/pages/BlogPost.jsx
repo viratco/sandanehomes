@@ -55,6 +55,7 @@ const CATARINA_CATEGORIES = {
     'Corporate Events': '/catarina/corporate-offsite-venue-gurgaon',
     Staycations: '/catarina/staycation-gurgaon',
     'Boutique Stays': '/catarina/room-in-villa-gurgaon',
+    'Expat Stays': '/catarina-villa-sushant-lok-3-gurgaon',
 };
 const getCatarinaCta = (post) => {
     const path = CATARINA_CATEGORIES[post.category];

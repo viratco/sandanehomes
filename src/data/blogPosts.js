@@ -1,5 +1,266 @@
 export const blogPosts = [
 {
+  "id": "company-party-international-team-gurgaon-expats",
+  "slug": "company-party-international-team-gurgaon-expats",
+  "title": "Hosting a Company Party for an International Team in Gurgaon",
+  "metaTitle": "Company Party for an International Team in Gurgaon",
+  "metaDescription": "Welcome dinners, HQ visits, farewells and year-end parties for mixed Indian and expat teams in Gurgaon: food, drinks, speeches, getting home and a venue.",
+  "excerpt": "A welcome for new expat hires, a dinner for visitors from headquarters or a year-end party for a mixed team: how to plan it so everyone feels included.",
+  "category": "Corporate Events",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-foyer-1200.webp",
+  "tags": [
+    "Company Party Gurgaon",
+    "Expat Team Party",
+    "Corporate Event Gurgaon",
+    "Office Party Venue Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "ja": "company-party-international-team-gurgaon-ja"
+  },
+  "content": "<h2>The occasions</h2>\n<p>Gurgaon offices bring together colleagues from India, Japan, Korea, Europe and the US, and most company parties here mix them. The usual occasions are a <strong>welcome for new expat hires</strong> and their families, a <strong>dinner for visitors from headquarters</strong>, a <strong>farewell</strong> at the end of an assignment, a <strong>Diwali or year-end party</strong>, and team celebrations after a launch or a good quarter.</p>\n\n<h2>Food everyone can eat</h2>\n<ul>\n  <li><strong>Plan for every diet.</strong> Expect vegetarians, some who eat no beef or no pork, Jain colleagues who avoid root vegetables, and allergies. Ask in the invitation.</li>\n  <li><strong>Label the dishes</strong> and say which are vegetarian, which contain nuts, and which are spicy.</li>\n  <li><strong>Offer a milder option.</strong> Newcomers may not be used to Indian spice levels yet; a few mild dishes alongside the favourites help.</li>\n  <li><strong>Show off Indian food.</strong> For new arrivals, a chaat counter or a well-chosen thali is often the part they remember.</li>\n</ul>\n\n<h2>Drinks</h2>\n<p>Some colleagues drink, some don't, and some won't drink in front of their manager. Have good non-alcoholic options (fresh lime soda, mocktails, masala chai), and never make the toast depend on alcohol. If the venue allows you to bring your own drinks, you control both the choice and the cost.</p>\n\n<h2>Speeches and seating</h2>\n<ul>\n  <li><strong>Keep speeches short</strong> and in simple English. If senior visitors don't speak English comfortably, arrange for someone to interpret.</li>\n  <li><strong>Respect seniority.</strong> In many East Asian business cultures, who sits where and who gives the first toast matters. Ask the most senior guest's team how they'd like it handled.</li>\n  <li><strong>Mix the tables.</strong> Seat newcomers next to local colleagues, not with each other in a corner.</li>\n</ul>\n\n<h2>Getting everyone home</h2>\n<p>Expats are often driven by a company driver or rely on cabs, and late-night cabs can be slow. Book cars in advance, give the drivers the address and the finishing time, and for visitors staying nearby, consider a venue where they can simply stay the night.</p>\n\n<h2>The paperwork</h2>\n<p>If the company is paying, confirm the budget and whether accounts needs a GST invoice in the company's name before you book anything.</p>\n\n<h2>A company party at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests, booked by the day or for the night. It is run by Residences by Sandane Homes, the team that houses expat employees for companies in Gurgaon, and our team can help in Japanese.</p>\n<ul>\n  <li>A bar lounge, a formal living room, an eight-seat dining room and an island kitchen</li>\n  <li>A home theatre for a presentation or a welcome video</li>\n  <li>A rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>Bring your own drinks, with no corkage</li>\n  <li>Five ensuite bedrooms, so visitors from headquarters can stay over, a private lift, parking and 100% power backup</li>\n  <li>A GST invoice for the company</li>\n</ul>\n<p>Ask us about bringing in food when you enquire. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/office-party-venue-gurgaon\">office party page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests.</p>",
+  "faqs": [
+    {
+      "question": "How do I plan a company party for a mixed Indian and expat team?",
+      "answer": "Plan food for every diet and label it, offer good non-alcoholic drinks, keep speeches short and in simple English, mix the seating, and book cars home in advance."
+    },
+    {
+      "question": "Can visitors from headquarters stay at Catarina after the party?",
+      "answer": "Yes. Catarina has five ensuite bedrooms and can be booked for the night."
+    },
+    {
+      "question": "Does Catarina give a GST invoice for company events?",
+      "answer": "Yes. Companies can ask for a GST invoice when they book."
+    },
+    {
+      "question": "Can your team help in Japanese?",
+      "answer": "Yes. Catarina is run by Residences by Sandane Homes, and our team can help in Japanese."
+    }
+  ]
+},
+{
+  "id": "company-party-international-team-gurgaon-ja",
+  "slug": "company-party-international-team-gurgaon-ja",
+  "title": "グルガオンで多国籍チームの社内パーティーを開く：歓迎会・送別会・忘年会のポイント",
+  "metaTitle": "グルガオンの社内パーティー・歓迎会 | 多国籍チーム向け",
+  "metaDescription": "グルガオンで日本人駐在員とインド人スタッフが一緒に楽しめる歓迎会・送別会・忘年会の準備。料理、飲み物、スピーチ、帰りの車、会場選びのポイントを解説します。",
+  "excerpt": "新任駐在員の歓迎会、本社からの出張者との会食、忘年会。インド人スタッフと日本人駐在員が一緒に楽しめるパーティーの準備をまとめました。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Homes Japan Expat Desk",
+  "lang": "ja",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-foyer-1200.webp",
+  "tags": [
+    "グルガオン 歓迎会",
+    "グルガオン 忘年会",
+    "インド 社内パーティー",
+    "グルガオン 駐在",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "company-party-international-team-gurgaon-expats"
+  },
+  "content": "<h2>よくある機会</h2>\n<p>グルガオンのオフィスには、インド、日本、韓国、欧米など様々な国の社員が集まります。社内パーティーの主な機会は、<strong>新任駐在員とご家族の歓迎会</strong>、<strong>本社からの出張者との会食</strong>、任期を終える方の<strong>送別会</strong>、<strong>ディワリや年末のパーティー</strong>、プロジェクト完了の打ち上げなどです。</p>\n\n<h2>全員が食べられる料理</h2>\n<ul>\n  <li><strong>食事制限を確認する。</strong>インドではベジタリアン、牛肉や豚肉を食べない方、根菜を避けるジャイナ教徒の方もいます。招待の際に確認しましょう。</li>\n  <li><strong>料理に表示をつける。</strong>ベジタリアンか、ナッツ入りか、辛いかを示します。</li>\n  <li><strong>辛さ控えめの料理も用意する。</strong>赴任したばかりの方には、マイルドな料理があると安心です。</li>\n  <li><strong>インド料理を楽しんでもらう。</strong>チャート（屋台風の軽食）のコーナーやターリーは、新任の方の良い思い出になります。</li>\n</ul>\n\n<h2>飲み物</h2>\n<p>お酒を飲む方、飲まない方、上司の前では飲まない方がいます。フレッシュライムソーダやモクテル、マサラチャイなど、ノンアルコールの飲み物を充実させ、乾杯をお酒前提にしないことが大切です。飲み物の持ち込みができる会場なら、種類も費用も自分たちで決められます。</p>\n\n<h2>スピーチと席次</h2>\n<ul>\n  <li><strong>スピーチは短く、わかりやすい英語で。</strong>英語が得意でない本社の方がいれば、通訳を手配しましょう。</li>\n  <li><strong>席次と乾杯の順番。</strong>日本の方にとっては大切なポイントですが、インド人スタッフには馴染みがないこともあります。事前に共有しておくと安心です。</li>\n  <li><strong>テーブルは混ぜる。</strong>新任の方は、駐在員同士で固まらず、インド人の同僚の隣に座ってもらいましょう。</li>\n</ul>\n\n<h2>帰りの車</h2>\n<p>駐在員の方は会社の運転手やタクシーを使うことが多く、夜遅くはタクシーがつかまりにくいこともあります。事前に車を手配し、運転手に住所と終了時刻を伝えましょう。出張者の方には、そのまま泊まれる会場も便利です。</p>\n\n<h2>請求書</h2>\n<p>会社の経費で開く場合は、予算と、会社宛てのGST請求書が必要かどうかを予約前に確認しましょう。</p>\n\n<h2>カタリナでの社内パーティー</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a>は、グルガオンのスシャント・ロク3（セクター57）、ゴルフコース・ロード近くにある5BHKのプライベートヴィラで、最大20名まで、日帰りでも宿泊でもご利用いただけます。グルガオンで企業の駐在員の住まいを手がけるResidences by Sandane Homesが運営しており、日本語でのご相談にも対応しています。</p>\n<ul>\n  <li>バーラウンジ、リビング、8人掛けのダイニング、アイランドキッチン</li>\n  <li>プレゼンテーションや歓迎ビデオに使えるホームシアター</li>\n  <li>パーゴラのある屋上の芝生テラスと中庭</li>\n  <li>飲み物の持ち込み自由（持ち込み料なし）</li>\n  <li>専用バスルーム付きの寝室5室（本社からの出張者もそのまま宿泊可能）、専用エレベーター、駐車場、100%のバックアップ電源</li>\n  <li>会社宛てのGST請求書</li>\n</ul>\n<p>料理の持ち込みについてはお問い合わせ時にご相談ください。ゲーテッド・コミュニティ内のため、音楽・時間・駐車のハウスルールはご予約時にお知らせします。詳しくは<a href=\"/catarina/office-party-venue-gurgaon\">社内パーティーのページ</a>（英語）、またはWhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> まで、ご希望の日付と人数をお知らせください。</p>",
+  "faqs": [
+    {
+      "question": "多国籍チームの社内パーティーで気をつけることは？",
+      "answer": "食事制限に合わせた料理と表示、ノンアルコールの飲み物、短くわかりやすいスピーチ、席の混ぜ方、帰りの車の事前手配がポイントです。"
+    },
+    {
+      "question": "本社からの出張者はパーティーの後に宿泊できますか？",
+      "answer": "はい。カタリナには専用バスルーム付きの寝室が5室あり、宿泊でもご予約いただけます。"
+    },
+    {
+      "question": "会社宛てのGST請求書は発行できますか？",
+      "answer": "はい。ご予約時にお申し付けください。"
+    },
+    {
+      "question": "日本語で相談できますか？",
+      "answer": "はい。カタリナはResidences by Sandane Homesが運営しており、日本語でのご相談に対応しています。"
+    }
+  ]
+},
+{
+  "id": "short-stay-expat-family-gurgaon-villa",
+  "slug": "short-stay-expat-family-gurgaon-villa",
+  "title": "Short Stays in Gurgaon for Expat Families: Between Homes, Visitors and Home Leave",
+  "metaTitle": "Short Stays in Gurgaon for Expat Families | Guide",
+  "metaDescription": "Where should an expat family stay in Gurgaon for a few days or weeks: before the shipment arrives, between leases, when parents visit or after home leave?",
+  "excerpt": "Before the shipment arrives, between two leases, when grandparents fly in or after home leave: how expat families choose a short stay in Gurgaon.",
+  "category": "Expat Stays",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "Short Stay Gurgaon",
+    "Expat Family Gurgaon",
+    "Family Stay Gurgaon",
+    "Temporary Accommodation Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "ja": "short-stay-expat-family-gurgaon-ja"
+  },
+  "content": "<h2>When a family needs a short stay</h2>\n<p>Expat families in Gurgaon need somewhere for a few days or a few weeks more often than they expect:</p>\n<ul>\n  <li><strong>Arriving before the home is ready,</strong> or before the shipment clears customs.</li>\n  <li><strong>Between two leases,</strong> when one ends before the next begins.</li>\n  <li><strong>Repairs or repainting</strong> at home.</li>\n  <li><strong>Parents or friends visiting</strong> from abroad, when the flat has no guest room.</li>\n  <li><strong>Back from home leave</strong> with the house still shut up.</li>\n</ul>\n<p>If you are still looking for a home, see our guide to <a href=\"/blog/relocating-to-gurgaon-temporary-stay-guide\">where to stay while you look</a>.</p>\n\n<h2>What a family needs that a hotel room doesn't give</h2>\n<ul>\n  <li><strong>Bedrooms with their own bathrooms,</strong> so children and grandparents aren't sharing.</li>\n  <li><strong>A kitchen,</strong> so the children can eat familiar food and you can avoid eating out three times a day.</li>\n  <li><strong>Space to spread out:</strong> a living room, somewhere for homework and a quiet corner for work calls.</li>\n  <li><strong>Good Wi-Fi and power backup,</strong> for online school and calls with home.</li>\n  <li><strong>Parking</strong> for the car and the driver, and room for the pets if they travel with you.</li>\n</ul>\n\n<h2>The options</h2>\n<ul>\n  <li><strong>Hotel suites:</strong> easy, with breakfast and a reception, but cramped for a family over more than a few nights.</li>\n  <li><strong>Serviced apartments:</strong> a kitchen and more room, usually with a 30-day minimum for the residential kind.</li>\n  <li><strong>A villa, or rooms in one:</strong> the most space for a big family or visitors, by the night or the week.</li>\n</ul>\n\n<h2>Paperwork for foreign guests</h2>\n<p>Wherever foreign nationals stay, the accommodation provider must report them to the authorities, using Form C. Expect to show passports and visas at check-in, and be wary of any place that doesn't ask.</p>\n\n<h2>Short stays at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), near Golf Course Road, run by Residences by Sandane Homes, the team that houses expat families for companies in Gurgaon. Our team can help in Japanese.</p>\n<ul>\n  <li><strong>The whole villa,</strong> by the night, week or month, for a large family or a family with visiting grandparents</li>\n  <li><strong>A single ensuite room,</strong> by the night, week or month, for up to two adults and a child, sharing the living and dining rooms, island kitchen, bar lounge, home theatre, courtyard and rooftop lawn</li>\n  <li>Daily housekeeping, parking, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>A private lift for grandparents and prams, and pets are welcome</li>\n</ul>\n<p>Breakfast is not included, but the kitchen is yours to use. See the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a> or the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">villa page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your dates and the number of people.</p>",
+  "faqs": [
+    {
+      "question": "Where can an expat family stay in Gurgaon for a few weeks?",
+      "answer": "Hotel suites suit a few nights, residential serviced apartments suit 30 days or more, and a villa or a room in one suits large families and visiting relatives by the night or the week."
+    },
+    {
+      "question": "Can we book Catarina for one or two weeks?",
+      "answer": "Yes. The whole villa or a single ensuite room can be booked by the night, week or month."
+    },
+    {
+      "question": "Is breakfast included at Catarina?",
+      "answer": "No. Breakfast is not included, but guests can use the island kitchen."
+    },
+    {
+      "question": "Can we bring our dog?",
+      "answer": "Yes. Pets are welcome at Catarina."
+    }
+  ]
+},
+{
+  "id": "short-stay-expat-family-gurgaon-ja",
+  "slug": "short-stay-expat-family-gurgaon-ja",
+  "title": "グルガオンでの短期滞在：駐在員ご家族のための住まい選び（入居前・住み替え・ご家族の来訪）",
+  "metaTitle": "グルガオンの短期滞在 | 駐在員ご家族向けガイド",
+  "metaDescription": "グルガオンで数日から数週間滞在する駐在員ご家族へ。入居前、住み替えの間、日本から両親が来るとき、一時帰国の後など、ホテル・サービスアパート・ヴィラの選び方を解説します。",
+  "excerpt": "家の準備が整う前、住み替えの間、日本からご両親が来るとき。グルガオンで駐在員ご家族が短期滞在先を選ぶポイントをまとめました。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Homes Japan Expat Desk",
+  "lang": "ja",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "グルガオン 短期滞在",
+    "グルガオン 駐在 家族",
+    "インド 仮住まい",
+    "グルガオン 駐在",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "short-stay-expat-family-gurgaon-villa"
+  },
+  "content": "<h2>短期滞在が必要になるとき</h2>\n<p>グルガオンの駐在員ご家族は、思った以上に「数日から数週間の滞在先」が必要になります。</p>\n<ul>\n  <li><strong>住まいの準備や船便の到着前</strong>に着任したとき</li>\n  <li><strong>住み替えの間</strong>、前の契約が終わり次の入居まで日があるとき</li>\n  <li><strong>自宅の修理や塗装</strong>のとき</li>\n  <li><strong>日本からご両親や友人が来る</strong>のに、自宅に客間がないとき</li>\n  <li><strong>一時帰国から戻ったばかり</strong>で、家の準備が整っていないとき</li>\n</ul>\n\n<h2>ホテルの部屋では足りないもの</h2>\n<ul>\n  <li><strong>専用バスルーム付きの寝室：</strong>お子さまや祖父母が浴室を共有せずに済みます。</li>\n  <li><strong>キッチン：</strong>お子さまに食べ慣れた食事を作れ、毎食外食せずに済みます。</li>\n  <li><strong>くつろげる広さ：</strong>リビング、宿題のできる場所、仕事の電話ができる静かな場所。</li>\n  <li><strong>安定したWi-Fiとバックアップ電源：</strong>オンライン授業や日本との通話に欠かせません。</li>\n  <li><strong>駐車場：</strong>車と運転手のため。ペットを連れて来る場合はその場所も。</li>\n</ul>\n\n<h2>主な選択肢</h2>\n<ul>\n  <li><strong>ホテルのスイート：</strong>朝食やフロントがあり手軽ですが、数泊を超えると家族には手狭です。</li>\n  <li><strong>サービスアパート：</strong>キッチン付きで広めですが、住居型は最短30日の契約が多いです。</li>\n  <li><strong>ヴィラ一棟、またはヴィラの個室：</strong>大家族やご両親の来訪に、1泊・1週間単位で最も広く使えます。</li>\n</ul>\n\n<h2>外国人の宿泊届（Form C）</h2>\n<p>外国籍の方が宿泊する場合、宿泊施設は当局へ届け出（Form C）を行う必要があります。チェックイン時にパスポートとビザの提示を求められるのが普通で、求めない施設には注意しましょう。</p>\n\n<h2>カタリナでの短期滞在</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a>は、ゴルフコース・ロード近く、スシャント・ロク3（セクター57）のゲーテッド・コミュニティにある5BHKのヴィラです。グルガオンで企業の駐在員ご家族の住まいを手がけるResidences by Sandane Homesが運営しており、日本語でのご相談にも対応しています。</p>\n<ul>\n  <li><strong>ヴィラ一棟：</strong>1泊・1週間・1か月単位。大家族や、ご両親が来訪中のご家族に</li>\n  <li><strong>専用バスルーム付きの個室：</strong>1泊・1週間・1か月単位、大人2名とお子さま1名まで。リビング、ダイニング、アイランドキッチン、バーラウンジ、ホームシアター、中庭、屋上の芝生テラスは共用です</li>\n  <li>毎日のハウスキーピング、駐車場、300 MbpsのWi-Fi、100%のバックアップ電源</li>\n  <li>祖父母やベビーカーに便利な専用エレベーター、ペット可</li>\n</ul>\n<p>朝食は含まれませんが、キッチンをご自由にお使いいただけます。カタリナの詳細は<a href=\"/blog/catarina-5bhk-villa-gurgaon-ja\">日本語の紹介記事</a>をご覧いただくか、WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> まで、ご希望の日程と人数をお知らせください。</p>",
+  "faqs": [
+    {
+      "question": "グルガオンで家族が数週間滞在するにはどこがよいですか？",
+      "answer": "数泊ならホテルのスイート、30日以上なら住居型のサービスアパート、大家族やご両親の来訪にはヴィラ一棟またはヴィラの個室が便利です。"
+    },
+    {
+      "question": "カタリナは1〜2週間だけ予約できますか？",
+      "answer": "はい。ヴィラ一棟も個室も、1泊・1週間・1か月単位でご予約いただけます。"
+    },
+    {
+      "question": "朝食は含まれますか？",
+      "answer": "いいえ。朝食は含まれませんが、アイランドキッチンをご利用いただけます。"
+    },
+    {
+      "question": "犬を連れて行けますか？",
+      "answer": "はい。カタリナはペット可です。"
+    }
+  ]
+},
+{
+  "id": "long-stay-expats-gurgaon-villa-or-room-monthly",
+  "slug": "long-stay-expats-gurgaon-villa-or-room-monthly",
+  "title": "Long Stays in Gurgaon for Expats: A Whole Villa or a Single Room by the Month",
+  "metaTitle": "Long Stay in Gurgaon for Expats | Villa or Room Monthly",
+  "metaDescription": "On a 3 to 12 month assignment in Gurgaon? When a single room, a whole villa or a serviced apartment makes sense for an expat, a family or a project team.",
+  "excerpt": "A single assignee, a family or a project team on a long stay in Gurgaon: when a room by the month, a whole villa or a serviced apartment makes most sense.",
+  "category": "Expat Stays",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-kitchen-1200.webp",
+  "tags": [
+    "Long Stay Gurgaon",
+    "Expat Housing Gurgaon",
+    "Monthly Rental Gurgaon",
+    "Furnished Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "ja": "long-stay-expats-gurgaon-villa-room-ja"
+  },
+  "content": "<h2>Who needs a long stay?</h2>\n<p>Not every assignment to Gurgaon is a three-year posting with a family. Many are three to twelve months: a project, a start-up phase for a new office, a secondment, or a trial period before the family follows. These stays fall between a hotel and a lease, and the right answer depends on who is coming.</p>\n\n<h2>A single assignee: a room by the month</h2>\n<p>For one person on a three to six month project, an entire apartment can be more than they need, and a hotel room gets small fast. A furnished ensuite room in a well-run home gives privacy, a shared kitchen and living space, housekeeping, and other people around. Check how many people share the home, what is included, and what the house rules are. Our guide to <a href=\"/blog/monthly-room-rent-gurgaon-golf-course-road-guide\">renting a room by the month</a> covers the checklist.</p>\n\n<h2>A family: a whole home</h2>\n<p>A family needs its own front door. If the stay is a year or more, a leased home or a serviced apartment is usually right: see <a href=\"/blog/villa-vs-apartment-gurgaon-long-posting\">villa or apartment for a long posting</a>. A villa makes sense when the family is large, when parents live with them or visit often, or when the assignee hosts at home.</p>\n\n<h2>A project team: one house for everyone</h2>\n<p>Four or five colleagues on the same project can share a villa, each with their own ensuite bedroom, instead of being spread across hotel rooms. It costs the company one invoice, gives the team a common room, a kitchen and a place to work, and makes rides to the office simpler.</p>\n\n<h2>Questions to ask before a long stay</h2>\n<ul>\n  <li>What does the monthly amount include: housekeeping, Wi-Fi, electricity, water, maintenance?</li>\n  <li>Does the power backup cover the whole home, including air conditioning?</li>\n  <li>What notice is needed to leave early or to extend?</li>\n  <li>Can the company be invoiced, with GST?</li>\n  <li>Who fixes things, and how quickly?</li>\n</ul>\n\n<h2>Long stays at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), near Golf Course Road, run by Residences by Sandane Homes. Our team can help in Japanese.</p>\n<ul>\n  <li><strong>A single ensuite room by the month,</strong> for up to two adults and a child, sharing the living and dining rooms, island kitchen, bar lounge, home theatre, courtyard and rooftop lawn</li>\n  <li><strong>The whole villa by the month,</strong> for a large family or a project team of up to five rooms</li>\n  <li>Daily housekeeping, parking, 300 Mbps Wi-Fi and 100% power backup; pets are welcome</li>\n  <li>A GST invoice for the company</li>\n</ul>\n<p>Ask us for the full list of what a monthly stay includes. Families who would rather have an apartment of their own can see <a href=\"/residences/gurgaon\">our serviced apartments in Gurgaon</a>. Otherwise see the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your dates and the number of people.</p>",
+  "faqs": [
+    {
+      "question": "Where should an expat on a 3 to 6 month assignment stay in Gurgaon?",
+      "answer": "A single assignee often does best with a furnished ensuite room by the month in a well-run home; a family needs a whole home, such as a serviced apartment or a villa."
+    },
+    {
+      "question": "Can a project team share Catarina?",
+      "answer": "Yes. The whole villa can be booked by the month, with five ensuite bedrooms for a team."
+    },
+    {
+      "question": "Can a single room at Catarina be rented by the month?",
+      "answer": "Yes. Ensuite rooms are available by the night, week or month, for up to two adults and a child."
+    },
+    {
+      "question": "Can the company be invoiced?",
+      "answer": "Yes. We issue a GST invoice to the company."
+    }
+  ]
+},
+{
+  "id": "long-stay-expats-gurgaon-villa-room-ja",
+  "slug": "long-stay-expats-gurgaon-villa-room-ja",
+  "title": "グルガオンでの長期滞在：ヴィラ一棟か個室か、月単位で住むという選択肢",
+  "metaTitle": "グルガオンの長期滞在 | ヴィラ・個室を月単位で",
+  "metaDescription": "グルガオンに3〜12か月滞在する駐在員・出張者の方へ。単身なら個室、ご家族ならヴィラ一棟、プロジェクトチームなら一棟を共有。それぞれの選び方と確認事項を解説します。",
+  "excerpt": "単身の長期出張、ご家族での赴任、プロジェクトチームの滞在。グルガオンで月単位で住む場合に、個室・ヴィラ一棟・サービスアパートのどれを選ぶべきかをまとめました。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Homes Japan Expat Desk",
+  "lang": "ja",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-kitchen-1200.webp",
+  "tags": [
+    "グルガオン 長期滞在",
+    "グルガオン 長期出張",
+    "インド 駐在 住まい",
+    "グルガオン 駐在",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "long-stay-expats-gurgaon-villa-or-room-monthly"
+  },
+  "content": "<h2>長期滞在が必要な方</h2>\n<p>グルガオンへの赴任は、家族帯同の3年駐在ばかりではありません。プロジェクト、新拠点の立ち上げ、出向、家族が来る前の先行赴任など、3〜12か月の滞在も多くあります。ホテルと賃貸契約の中間にあたるこうした滞在は、誰が来るかによって最適な住まいが変わります。</p>\n\n<h2>単身の方：月単位の個室</h2>\n<p>3〜6か月のプロジェクトで単身の方には、アパート一戸は広すぎ、ホテルの部屋はすぐに窮屈になります。きちんと管理された住宅の専用バスルーム付き個室なら、プライバシーを保ちながら、キッチンやリビングを共用でき、ハウスキーピングもあり、一人きりにもなりません。何人で住むのか、料金に何が含まれるのか、ハウスルールを確認しましょう。</p>\n\n<h2>ご家族：住まい一戸</h2>\n<p>ご家族には専用の住まいが必要です。1年以上の滞在なら、賃貸住宅かサービスアパートが一般的です。大家族の場合、ご両親が同居または頻繁に来訪する場合、ご自宅で接待をされる場合は、ヴィラが向いています。</p>\n\n<h2>プロジェクトチーム：一棟を共有</h2>\n<p>同じプロジェクトの4〜5名なら、ホテルに分かれて泊まるより、専用バスルーム付きの寝室がそれぞれにあるヴィラ一棟を共有する方法があります。会社への請求は一本化され、チームには共用のリビング、キッチン、作業スペースがあり、通勤の車の手配も簡単になります。</p>\n\n<h2>長期滞在の前に確認したいこと</h2>\n<ul>\n  <li>月額に何が含まれるか（ハウスキーピング、Wi-Fi、電気、水道、メンテナンス）</li>\n  <li>バックアップ電源はエアコンを含め家全体をカバーしているか</li>\n  <li>途中解約や延長に必要な予告期間</li>\n  <li>会社宛てにGST請求書を発行できるか</li>\n  <li>故障時に誰がどのくらいの早さで対応するか</li>\n</ul>\n\n<h2>カタリナでの長期滞在</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a>は、ゴルフコース・ロード近く、スシャント・ロク3（セクター57）のゲーテッド・コミュニティにある5BHKのヴィラで、Residences by Sandane Homesが運営しています。日本語でのご相談にも対応しています。</p>\n<ul>\n  <li><strong>専用バスルーム付き個室を月単位で：</strong>大人2名とお子さま1名まで。リビング、ダイニング、アイランドキッチン、バーラウンジ、ホームシアター、中庭、屋上の芝生テラスは共用です</li>\n  <li><strong>ヴィラ一棟を月単位で：</strong>大家族や、5室を使うプロジェクトチームに</li>\n  <li>毎日のハウスキーピング、駐車場、300 MbpsのWi-Fi、100%のバックアップ電源、ペット可</li>\n  <li>会社宛てのGST請求書</li>\n</ul>\n<p>月単位の滞在に含まれる内容の詳細はお問い合わせください。ご家族でアパートをご希望の場合は<a href=\"/gurugram/japanese-expat-housing\">日本人駐在員向けの住まい</a>をご覧ください。お問い合わせはWhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> まで、ご希望の日程と人数をお知らせください。</p>",
+  "faqs": [
+    {
+      "question": "3〜6か月の単身赴任ではどこに住むのがよいですか？",
+      "answer": "きちんと管理された住宅の専用バスルーム付き個室を月単位で借りる方法が便利です。ご家族の場合は、サービスアパートやヴィラなど住まい一戸が必要です。"
+    },
+    {
+      "question": "プロジェクトチームでカタリナを共有できますか？",
+      "answer": "はい。ヴィラ一棟を月単位でご予約いただけ、専用バスルーム付きの寝室が5室あります。"
+    },
+    {
+      "question": "個室を月単位で借りられますか？",
+      "answer": "はい。個室は1泊・1週間・1か月単位で、大人2名とお子さま1名までご利用いただけます。"
+    },
+    {
+      "question": "会社宛てに請求できますか？",
+      "answer": "はい。会社宛てにGST請求書を発行します。"
+    }
+  ]
+},
+{
   "id": "lohri-party-at-home-gurgaon-2027-guide",
   "slug": "lohri-party-at-home-gurgaon-2027-guide",
   "title": "Lohri 2027 Party in Gurgaon: How to Host It at Home or in a Villa",
@@ -594,7 +855,7 @@ export const blogPosts = [
       "Room in Villa Gurgaon",
       "Catarina by Sandane Homes"
     ],
-    "content": "<h2>Don't sign a lease from far away</h2>\n<p>When you move to Gurgaon for a new job, it's tempting to sign for a flat before you arrive. Most people who do it regret something: the commute, the building, the noise or the landlord. It's better to stay somewhere comfortable for the first few weeks, learn the city, and then choose where to live.</p>\n\n<h2>How long house hunting takes</h2>\n<p>Plan for two to six weeks. Seeing flats, negotiating, the agreement, the deposit and getting the flat ready all take time. If your family is following later, you may want somewhere for a month or two.</p>\n\n<h2>Your options for the first weeks</h2>\n<ul>\n  <li><strong>A hotel.</strong> Easy for the first few nights, but one room gets cramped after a week and meals out add up.</li>\n  <li><strong>A serviced apartment.</strong> More space and a kitchen. Good for families; often more than one person needs.</li>\n  <li><strong>A room in a serviced villa.</strong> A large ensuite room with housekeeping, in a quiet house with a shared kitchen and living room. Easy to extend week by week while you look.</li>\n</ul>\n\n<h2>What your temporary home should have</h2>\n<ul>\n  <li>Flexible terms: by the week or the month, easy to extend</li>\n  <li>Your own bathroom and enough storage to unpack</li>\n  <li>A kitchen, so you're not eating out every meal</li>\n  <li>Reliable Wi-Fi and power backup for calls</li>\n  <li>Parking, if you're buying or renting a car</li>\n  <li>A GST invoice if your company is paying for relocation</li>\n  <li>A central location, so you can see flats across the city</li>\n</ul>\n\n<h2>Use the time to learn the city</h2>\n<ul>\n  <li>Do your real commute at rush hour before you choose a flat.</li>\n  <li>Visit areas on a weekday evening and a weekend.</li>\n  <li>Check schools, hospitals and markets near each shortlisted flat.</li>\n</ul>\n\n<h2>A base near Golf Course Road</h2>\n<p><a href=\"/catarina/room-in-villa-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. From there, Golf Course Road, Golf Course Extension Road and Sohna Road are all within easy reach for flat visits. Its five ensuite suites can be booked one at a time by the night, the week or the month, so you can start with a few weeks and extend.</p>\n<ul>\n  <li>Ensuite suites for up to two adults and a child; book two or three rooms if your family is with you</li>\n  <li>Daily housekeeping and parking included; pets welcome</li>\n  <li>Shared island kitchen, living and dining room, home theatre, courtyard and rooftop lawn</li>\n  <li>300 Mbps Wi-Fi, 100% power backup and a GST invoice for companies</li>\n</ul>\n<p>We also offer <a href=\"/residences\">furnished residences</a> in Gurugram for stays of a month or more, if you'd rather have a whole flat. See the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>.</p>",
+    "content": "<h2>Don't sign a lease from far away</h2>\n<p>When you move to Gurgaon for a new job, it's tempting to sign for a flat before you arrive. Most people who do it regret something: the commute, the building, the noise or the landlord. It's better to stay somewhere comfortable for the first few weeks, learn the city, and then choose where to live.</p>\n\n<h2>How long house hunting takes</h2>\n<p>Plan for two to six weeks. Seeing flats, negotiating, the agreement, the deposit and getting the flat ready all take time. If your family is following later, you may want somewhere for a month or two.</p>\n\n<h2>Your options for the first weeks</h2>\n<ul>\n  <li><strong>A hotel.</strong> Easy for the first few nights, but one room gets cramped after a week and meals out add up.</li>\n  <li><strong>A serviced apartment.</strong> More space and a kitchen. Good for families; often more than one person needs.</li>\n  <li><strong>A room in a serviced villa.</strong> A large ensuite room with housekeeping, in a quiet house with a shared kitchen and living room. Easy to extend week by week while you look.</li>\n</ul>\n\n<h2>What your temporary home should have</h2>\n<ul>\n  <li>Flexible terms: by the week or the month, easy to extend</li>\n  <li>Your own bathroom and enough storage to unpack</li>\n  <li>A kitchen, so you're not eating out every meal</li>\n  <li>Reliable Wi-Fi and power backup for calls</li>\n  <li>Parking, if you're buying or renting a car</li>\n  <li>A GST invoice if your company is paying for relocation</li>\n  <li>A central location, so you can see flats across the city</li>\n</ul>\n\n<h2>Use the time to learn the city</h2>\n<ul>\n  <li>Do your real commute at rush hour before you choose a flat.</li>\n  <li>Visit areas on a weekday evening and a weekend.</li>\n  <li>Check schools, hospitals and markets near each shortlisted flat.</li>\n</ul>\n\n<h2>A base near Golf Course Road</h2>\n<p><a href=\"/catarina/room-in-villa-gurgaon\">Catarina by Sandane Homes</a> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. From there, Golf Course Road, Golf Course Extension Road and Sohna Road are all within easy reach for flat visits. Its five ensuite suites can be booked one at a time by the night, the week or the month, so you can start with a few weeks and extend.</p>\n<ul>\n  <li>Ensuite suites for up to two adults and a child; book two or three rooms if your family is with you</li>\n  <li>Daily housekeeping and parking included; pets welcome</li>\n  <li>Shared island kitchen, living and dining room, home theatre, courtyard and rooftop lawn</li>\n  <li>300 Mbps Wi-Fi, 100% power backup and a GST invoice for companies</li>\n</ul>\n<p>We also offer <a href=\"/residences\">furnished residences</a> in Gurugram for stays of a month or more, if you'd rather have a whole flat. See the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>.</p>\n<p><em>Already found your home, but need somewhere for the weeks in between, or for family visiting from abroad? See <a href=\"/blog/short-stay-expat-family-gurgaon-villa\">short stays for expat families</a>. On a 3 to 12 month assignment on your own or with a project team? See <a href=\"/blog/long-stay-expats-gurgaon-villa-or-room-monthly\">long stays for expats</a>.</em></p>",
     "faqs": [
       {
         "question": "Where should I stay when I first move to Gurgaon?",
@@ -1162,7 +1423,7 @@ export const blogPosts = [
     "faqs": [
       {
         "question": "Can a couple book the whole of Catarina?",
-        "answer": "Yes. Catarina is always booked as a whole villa, never shared, so a couple has the entire house to themselves."
+        "answer": "Yes. When you book the whole villa, nobody else stays there, so a couple has the entire house to themselves. (Single ensuite rooms are also available, if you only need one.)"
       },
       {
         "question": "Can we book Catarina for an anniversary?",
@@ -1504,7 +1765,7 @@ export const blogPosts = [
       "Catarina by Sandane Homes",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Making a long posting feel like home</h2>\n<p>Many Japanese and Korean professionals come to Gurgaon on postings of a year or more, often with their families. A home with space for everyone, a kitchen for cooking familiar food, and a team who answer quickly in a familiar app makes those years much easier.</p>\n\n<h2>What a family needs from the home</h2>\n<ul>\n  <li><strong>A full kitchen.</strong> Cooking at home is part of daily life. Every home we run has a fully equipped kitchen, and we can point you to Japanese and Korean grocery stores in Gurgaon.</li>\n  <li><strong>Room for the children.</strong> Bedrooms for each child and space to play, indoors and out.</li>\n  <li><strong>Room for visitors.</strong> Grandparents often come for weeks at a time.</li>\n  <li><strong>Fast support.</strong> A message on LINE, KakaoTalk or WhatsApp should get an answer, not a wait.</li>\n</ul>\n\n<h2>Catarina by Sandane Homes</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire 5 BHK villa in Sushant Lok 3, Sector 57, Gurugram:</p>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n<p>Five bedrooms give the family room to spread out, with space for visiting grandparents; the private lift makes every floor easy to reach. The garden and terrace give the children somewhere to play at home.</p>\n<p>The company signs the lease and receives one monthly GST invoice, and the family pays no rent, deposit or brokerage. Stays run from a single night to multi-year postings.</p>\n<p>One of our residents, a Daikin employee who moved to India on her own, wrote in her review that our quick, attentive support made her feel reassured. You can read it on our <a href=\"/residences\">Residences page</a>.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Talk to us</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>",
+    "content": "<h2>Making a long posting feel like home</h2>\n<p>Many Japanese and Korean professionals come to Gurgaon on postings of a year or more, often with their families. A home with space for everyone, a kitchen for cooking familiar food, and a team who answer quickly in a familiar app makes those years much easier.</p>\n\n<h2>What a family needs from the home</h2>\n<ul>\n  <li><strong>A full kitchen.</strong> Cooking at home is part of daily life. Every home we run has a fully equipped kitchen, and we can point you to Japanese and Korean grocery stores in Gurgaon.</li>\n  <li><strong>Room for the children.</strong> Bedrooms for each child and space to play, indoors and out.</li>\n  <li><strong>Room for visitors.</strong> Grandparents often come for weeks at a time.</li>\n  <li><strong>Fast support.</strong> A message on LINE, KakaoTalk or WhatsApp should get an answer, not a wait.</li>\n</ul>\n\n<h2>Catarina by Sandane Homes</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire 5 BHK villa in Sushant Lok 3, Sector 57, Gurugram:</p>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n<p>Five bedrooms give the family room to spread out, with space for visiting grandparents; the private lift makes every floor easy to reach. The garden and terrace give the children somewhere to play at home.</p>\n<p>The company signs the lease and receives one monthly GST invoice, and the family pays no rent, deposit or brokerage. Stays run from a single night to multi-year postings.</p>\n<p>One of our residents, a Daikin employee who moved to India on her own, wrote in her review that our quick, attentive support made her feel reassured. You can read it on our <a href=\"/residences\">Residences page</a>.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Talk to us</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>\n<p><em>Hosting a welcome dinner or a visit from headquarters? See <a href=\"/blog/company-party-international-team-gurgaon-expats\">hosting a company party for an international team</a>. 日本語版の短期滞在ガイドは<a href=\"/blog/short-stay-expat-family-gurgaon-ja\">こちら</a>。</em></p>",
     "faqs": [
       {
         "question": "Can Japanese and Korean families contact you on LINE or KakaoTalk?",

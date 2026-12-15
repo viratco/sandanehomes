@@ -300,6 +300,7 @@ export const catarinaPages = [
     formPlan: 'offsite',
     formHeading: 'Check Availability for Your Offsite',
     guides: [
+      ['company-party-international-team-gurgaon-expats', "A party for an international team"],
       ['corporate-offsite-leadership-day-villa-gurgaon', 'Running a corporate offsite or leadership day'],
       ['villa-for-india-office-setup-team-gurgaon', 'Housing an India office launch team'],
     ],
@@ -2126,6 +2127,7 @@ export const catarinaPages = [
     formPlan: 'offsite',
     formHeading: 'Check Availability for Your Team Party',
     guides: [
+      ['company-party-international-team-gurgaon-expats', "A party for an international team"],
       ['farewell-retirement-party-venue-gurgaon-guide', "Planning a farewell or retirement party"],
       ['corporate-offsite-leadership-day-villa-gurgaon', 'Running a corporate offsite or leadership day'],
       ['office-year-end-party-gurgaon-small-team-ideas', 'Office Christmas or year-end party ideas'],
@@ -2715,6 +2717,7 @@ export const catarinaPages = [
     formPlan: 'staycation',
     formHeading: 'Check Room Availability',
     guides: [
+      ['long-stay-expats-gurgaon-villa-or-room-monthly', "Long stays for expats and project teams"],
       ['room-in-villa-vs-hotel-gurgaon-golf-course-road', 'Hotel or a room in a villa?'],
       ['monthly-room-rent-gurgaon-golf-course-road-guide', 'Renting a room by the month'],
       ['pet-friendly-room-stay-gurgaon-guide', 'A pet-friendly room in Gurgaon'],

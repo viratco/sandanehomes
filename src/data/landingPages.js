@@ -2068,7 +2068,7 @@ export const landingPages = [
             },
             {
                 "question": "Who can stay at Catarina?",
-                "answer": "Families, groups of friends, companies and individuals, for one night or for many months. The whole villa goes to one guest or company; it is never shared."
+                "answer": "Families, groups of friends, companies and individuals, for one night or for many months. Book the whole villa for one guest or company, with nobody else staying, or a single ensuite room by the night, week or month."
             },
             {
                 "question": "Can a company lease Catarina for an employee?",
