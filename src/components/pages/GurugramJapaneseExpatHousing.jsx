@@ -203,6 +203,24 @@ export default function GurugramJapaneseExpatHousing() {
         </div>
       </div>
 
+      {/* JAPANESE LIVING GUIDES */}
+      <div style={{ backgroundColor: '#fff', padding: '0 20px 90px' }}>
+        <div style={{ maxWidth: '1150px', margin: '0 auto' }}>
+          <h2 style={{ fontFamily: 'Playfair Display, serif', fontSize: 'clamp(24px, 3vw, 32px)', color: '#1A3C34', margin: '0 0 28px', textAlign: 'center' }}>グルガオン駐在生活ガイド</h2>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px' }}>
+            {[
+              ['/blog/gurgaon-winter-guide-japanese-expats-ja', 'グルガオンの冬：12月〜2月の暮らし方'],
+              ['/blog/hiring-domestic-help-gurgaon-ja', 'メイド・コック・ドライバーの雇い方'],
+              ['/blog/leaving-gurgaon-move-out-checklist-ja', '帰任・退去チェックリスト'],
+            ].map(([to, name]) => (
+              <Link key={to} to={to} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '12px', padding: '22px 24px', backgroundColor: '#FAF8F5', borderRadius: '14px', border: '1px solid #ECE7DE', textDecoration: 'none', color: '#1A3C34', fontSize: '16px', fontWeight: '700', lineHeight: '1.5' }}>
+                {name} <FaArrowRight size={12} color="#C5A572" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+
       {/* FAQ */}
       <div style={{ padding: '90px 20px', backgroundColor: '#F7F4EF' }}>
         <div style={{ maxWidth: '820px', margin: '0 auto' }}>
