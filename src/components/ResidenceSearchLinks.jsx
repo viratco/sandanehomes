@@ -26,12 +26,26 @@ const LABELS = {
   'serviced-homes-noida-sector-62-81': 'Homes near Noida Sectors 62–81',
 };
 
+// The two Gurgaon landing pages lead the list, with the words people search for,
+// so Google sees which page answers "serviced apartments in Gurgaon" and
+// "corporate housing in Gurgaon" rather than spreading them over blog posts.
+const GURUGRAM_LEAD_LINKS = [
+  { to: '/residences/gurgaon', text: 'Serviced apartments in Gurgaon for expats' },
+  { to: '/gurugram-corporate-housing', text: 'Corporate housing in Gurgaon' },
+];
+
 const ResidenceSearchLinks = ({ city }) => {
   const pages = indexedResidenceSearchPages.filter((p) => !city || p.city === city || p.city === 'ncr');
+  const lead = city === 'gurugram' ? GURUGRAM_LEAD_LINKS : [];
   return (
     <section className="rsp-related rsp-related-hub" aria-labelledby="rsp-find-title">
       <h2 id="rsp-find-title">Find the right home</h2>
       <ul>
+        {lead.map((l) => (
+          <li key={l.to}>
+            <Link to={l.to}>{l.text} <FaArrowRight aria-hidden="true" /></Link>
+          </li>
+        ))}
         {pages.map((p) => (
           <li key={p.slug}>
             <Link to={`/${p.slug}`}>{LABELS[p.slug] || p.h1} <FaArrowRight aria-hidden="true" /></Link>

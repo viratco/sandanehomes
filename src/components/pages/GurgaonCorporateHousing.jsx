@@ -161,8 +161,8 @@ export default function GurgaonCorporateHousing() {
   return (
     <div className="sandane-homes-page">
       <SEO
-        title="Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes"
-        description="Entire furnished 3–5 BHK homes in Gurugram (Gurgaon), from 2,095 sq ft apartments to a 6,000 sq ft villa, not hotel rooms. Company leases for Japanese & Korean expats on long stays; the Catarina villa also books by the day or night for offsites. GST invoice."
+        title="Corporate Housing in Gurgaon | Furnished Homes for Companies"
+        description="Corporate housing in Gurgaon: entire furnished 3–5 BHK homes leased to companies by the month, housekeeping and utilities included, with a monthly GST invoice."
         canonical="https://www.sandanehomes.com/gurugram-corporate-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[businessSchema, faqSchema, breadcrumbSchema]}
@@ -219,7 +219,7 @@ export default function GurgaonCorporateHousing() {
             maxWidth: '950px',
             letterSpacing: '-0.5px'
           }}>
-            Gurugram Corporate Housing
+            Corporate Housing in Gurgaon
             <span style={{ display: 'block', color: '#C5A572' }}>& Serviced Apartments</span>
           </h1>
 

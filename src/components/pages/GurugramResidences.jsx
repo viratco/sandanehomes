@@ -87,8 +87,8 @@ export default function GurugramResidences() {
   return (
     <div className="sandane-homes-page">
       <SEO
-        title="Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats"
-        description="Furnished 3–5 BHK homes in Gurgaon for company expats by the month, and Catarina, a 5 BHK villa in Sushant Lok 3 to book by the day or night for parties and staycations."
+        title="Serviced Apartments in Gurgaon for Expats | 3–5 BHK Homes"
+        description="Serviced apartments in Gurgaon for expats and corporate housing: entire furnished 3–5 BHK homes by the month, housekeeping and utilities included, GST invoice."
         canonical={HUB_URL}
         ogImage="https://www.sandanehomes.com/residences-og.jpg"
         schema={[gurugramItemListSchema(), faqSchema, breadcrumb]}

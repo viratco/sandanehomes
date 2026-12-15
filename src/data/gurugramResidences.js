@@ -94,6 +94,14 @@ export const gurugramResidences = [
 // FAQs for the /residences/gurgaon hub (rendered on the page and as FAQPage JSON-LD)
 export const gurugramHubFaqs = [
   {
+    q: 'Which serviced apartments in Gurgaon suit expats?',
+    a: 'Expats on assignments of a few months or more usually do best in an entire furnished home rather than a hotel-style unit: more space, a full kitchen and a quieter street. Ours are a 3BHK at Conscient Hines Elevate on Golf Course Extension Road (Sector 58) and two 4BHK private floors in Sector 27 near Millennium City Centre metro, with daily housekeeping, Wi-Fi, utilities and power backup included, a 30-day minimum stay and help in Japanese.',
+  },
+  {
+    q: 'How does corporate housing in Gurgaon work with Residences by Sandane Homes?',
+    a: 'The company leases the home and we invoice the company each month with a GST invoice, so the employee never deals with rent, deposits or landlords. We prepare the home before arrival, give your HR team one point of contact, and stays run from 30 days to multi-year postings.',
+  },
+  {
     q: 'Where are Residences by Sandane Homes located in Gurgaon?',
     a: "Close to where you'll work. Our Gurugram residences are in Sector 58 on Golf Course Extension Road (Conscient Hines Elevate, about 18 minutes to Cyber City) and in Sector 27 near MG Road (Green Meadows and Sushant Lok Block A, 10–12 minutes to Cyber City, with Millennium City Centre metro a short walk or drive away). Catarina by Sandane Homes is a 5 BHK villa with a private garden and lift in Sushant Lok 3 (Sector 57). We also have residences in Greater Noida.",
   },

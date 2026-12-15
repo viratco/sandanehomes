@@ -281,8 +281,8 @@ HR_TOOL_PAGES.forEach((page) => {
 
 // ── Gurugram Neighbourhood Hub Pages ──
 SEO_MAP['/gurugram-corporate-housing'] = {
-  title: 'Corporate & Expat Housing in Gurgaon (Gurugram) | Entire 3–5 BHK Serviced Apartments | Residences by Sandane Homes',
-  description: 'Entire furnished 3–5 BHK homes in Gurugram (Gurgaon), from 2,095 sq ft apartments to a 6,000 sq ft villa, not hotel rooms. Company leases for Japanese & Korean expats on long stays; the Catarina villa also books by the day or night for offsites. GST invoice.',
+  title: 'Corporate Housing in Gurgaon | Furnished Homes for Companies',
+  description: 'Corporate housing in Gurgaon: entire furnished 3–5 BHK homes leased to companies by the month, housekeeping and utilities included, with a monthly GST invoice.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     {
@@ -460,8 +460,8 @@ SEO_MAP['/gurugram/korean-expat-housing'] = {
 // Adding a post there automatically produces a static, crawlable page here
 // plus a sitemap.xml entry below — no manual edits needed per post.
 SEO_MAP[GURUGRAM_HUB_PATH] = {
-  title: 'Serviced Apartments in Gurgaon | Entire 3–5 BHK Homes for Expats',
-  description: 'Furnished 3–5 BHK homes in Gurgaon for company expats by the month, and Catarina, a 5 BHK villa in Sushant Lok 3 to book by the day or night for parties and staycations.',
+  title: 'Serviced Apartments in Gurgaon for Expats | 3–5 BHK Homes',
+  description: 'Serviced apartments in Gurgaon for expats and corporate housing: entire furnished 3–5 BHK homes by the month, housekeeping and utilities included, GST invoice.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     gurugramItemListSchema(BASE_URL),

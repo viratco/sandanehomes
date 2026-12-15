@@ -1812,8 +1812,8 @@ export const landingPages = [
     },
     {
         "slug": "green-meadows-sector-27-gurgaon",
-        "metaTitle": "Green Meadows Sector 27 Gurgaon | 4BHK Serviced Builder Floor | Residences by Sandane Homes",
-        "metaDescription": "Spacious 4BHK luxury serviced builder floor (2,230 sq.ft.) at Green Meadows, Sector 27 Gurgaon near Huda City Centre. Managed by Sandane Homes with full housekeeping.",
+        "metaTitle": "Green Meadows Sector 27 Gurugram | Furnished 4 BHK Floor",
+        "metaDescription": "Green Meadows, Sector 27 Gurugram: an entire furnished 4 BHK floor (2,230 sq ft), 8 minutes' walk from Millennium City Centre metro, housekeeping included.",
         "canonical": "https://www.sandanehomes.com/green-meadows-sector-27-gurgaon",
         "h1": "Green Meadows, Sector 27, Gurgaon",
         "subtitle": "Expansive 4BHK Luxury Serviced Builder Floor (2,230 sq.ft.) Near HUDA City Centre Metro",
