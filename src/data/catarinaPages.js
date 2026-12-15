@@ -403,6 +403,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Your Birthday',
     guides: [
+      ['kids-birthday-party-venue-gurgaon-villa-guide', "Planning a kids' birthday party"],
       ['birthday-bachelor-party-villa-gurgaon-friends', 'Planning a birthday party at a villa'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
     ],
@@ -455,6 +456,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Your Kitty Party',
     guides: [
+      ['kitty-party-ideas-themes-games-gurgaon', "Kitty party themes and games"],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
     ],
     h1: { top: 'Catarina by Sandane Homes', main: 'Kitty Party', sub: 'Venue in Gurgaon' },
@@ -659,6 +661,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Lohri',
     guides: [
+      ['lohri-party-at-home-gurgaon-2027-guide', "Planning a Lohri party in 2027"],
       ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
     ],
@@ -926,6 +929,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Your Get-Together',
     guides: [
+      ['farewell-retirement-party-venue-gurgaon-guide', "Planning a farewell or retirement party"],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
       ['new-years-eve-with-family-and-kids-gurgaon-2026', 'New Year\'s Eve with family and kids'],
       ['nri-family-visit-gurgaon-villa-stay', 'Home for the holidays: why NRI families rent a villa'],
@@ -2122,6 +2126,7 @@ export const catarinaPages = [
     formPlan: 'offsite',
     formHeading: 'Check Availability for Your Team Party',
     guides: [
+      ['farewell-retirement-party-venue-gurgaon-guide', "Planning a farewell or retirement party"],
       ['corporate-offsite-leadership-day-villa-gurgaon', 'Running a corporate offsite or leadership day'],
       ['office-year-end-party-gurgaon-small-team-ideas', 'Office Christmas or year-end party ideas'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],

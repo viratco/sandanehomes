@@ -47,6 +47,38 @@ const getOwnerCta = (post) => {
         whatsappText: `Hi Sandane Homes, I read your article and I own a property in ${city}. I would like a lease proposal.`,
     };
 };
+// Catarina guides (parties, staycations, rooms) lead to the villa, not the monthly residences,
+// and use Catarina's own WhatsApp number.
+const CATARINA_CATEGORIES = {
+    Celebrations: '/catarina/party-villa-gurgaon',
+    'Events & Shoots': '/catarina/events-gurgaon',
+    'Corporate Events': '/catarina/corporate-offsite-venue-gurgaon',
+    Staycations: '/catarina/staycation-gurgaon',
+    'Boutique Stays': '/catarina/room-in-villa-gurgaon',
+};
+const getCatarinaCta = (post) => {
+    const path = CATARINA_CATEGORIES[post.category];
+    if (!path || (post.lang && post.lang !== 'en')) return null;
+    const content = typeof post.content === 'string' ? post.content : JSON.stringify(post.content || '');
+    if (!content.includes('/catarina')) return null;
+    const rooms = post.category === 'Boutique Stays';
+    return {
+        path,
+        phone: '918826269690',
+        hero: rooms ? 'See Rooms at Catarina \u2192' : 'See Catarina, Our Private Villa \u2192',
+        suites: 'View Catarina \u2192',
+        bannerTitle: rooms ? 'Rooms at Catarina by Sandane Homes' : 'Catarina by Sandane Homes',
+        bannerText: rooms
+            ? 'Ensuite rooms in a private 5 BHK villa in Sushant Lok 3, Gurgaon, near Golf Course Road, by the night, week or month. Daily housekeeping, parking and pets included.'
+            : 'A private 5 BHK villa in Sushant Lok 3, Gurgaon, near Golf Course Road, for up to 20 guests: rooftop lawn, courtyard, bar lounge and home theatre. Book it by the day for a party or for the night.',
+        bannerButton: rooms ? 'See Rooms and Availability \u2192' : 'See Catarina \u2192',
+        title: rooms ? 'Looking for a room in Gurgaon?' : 'Planning something in Gurgaon?',
+        text: 'Message us on WhatsApp with your date and the number of guests, and we will reply with availability.',
+        button: 'View Catarina \u2192',
+        whatsapp: 'WhatsApp Catarina',
+        whatsappText: 'Hello, I read your guide and I would like to check availability at Catarina.',
+    };
+};
 const GURUGRAM_CTA = {
     en: {
         hero: 'Explore Our Gurugram Residences →',
@@ -183,8 +215,9 @@ const BlogPost = () => {
         ? GURUGRAM_CTA[isZh ? 'zh' : post.lang] || GURUGRAM_CTA.en
         : null;
     const ownerCta = getOwnerCta(post);
-    const cta = ownerCta || gurugramCta;
-    const residencesPath = ownerCta ? ownerCta.path : gurugramCta ? GURUGRAM_HUB_PATH : '/residences';
+    const catarinaCta = ownerCta ? null : getCatarinaCta(post);
+    const cta = ownerCta || catarinaCta || gurugramCta;
+    const residencesPath = ownerCta ? ownerCta.path : catarinaCta ? catarinaCta.path : gurugramCta ? GURUGRAM_HUB_PATH : '/residences';
     // Marks owner CTAs so OwnerClickTracker records their clicks as owner events.
     const ownerSource = ownerCta ? 'blog_owner_cta' : undefined;
     const canonical = isZh
@@ -398,7 +431,7 @@ const BlogPost = () => {
                         {cta ? cta.bannerButton : isZh ? '查看所有可预订房源 \u2192' : 'View All Available Residences \u2192'}
                     </Link>
                     {ownerCta && <OwnerContactLine form={ownerSource} />}
-                    {gurugramCta && !ownerCta && (
+                    {gurugramCta && !ownerCta && !catarinaCta && (
                         <p style={{ color: '#777', fontSize: '13px', margin: '20px auto 0', maxWidth: '560px', lineHeight: '1.6' }}>
                             {gurugramCta.noidaText}{' '}
                             <Link to={GREATER_NOIDA_PATH} style={{ color: '#1A3C34', fontWeight: '600', textDecoration: 'underline' }}>
@@ -528,7 +561,7 @@ const BlogPost = () => {
                         {cta ? cta.button : isZh ? '查看精选房源 \u2192' : 'Explore Residences \u2192'}
                     </Link>
                     <a
-                        href={`https://wa.me/${PHONE}?text=${encodeURIComponent(cta ? cta.whatsappText : isZh ? '您好，我了解了贵司大诺伊达服务式公寓博客，想咨询外派住宿预订。' : 'Hello, I read your blog post and I would like to know more about housing in Greater Noida')}`}
+                        href={`https://wa.me/${cta?.phone || PHONE}?text=${encodeURIComponent(cta ? cta.whatsappText : isZh ? '您好，我了解了贵司大诺伊达服务式公寓博客，想咨询外派住宿预订。' : 'Hello, I read your blog post and I would like to know more about housing in Greater Noida')}`}
                         target="_blank" rel="noopener noreferrer"
                         style={{
                             display: 'inline-flex', alignItems: 'center', gap: '12px',
@@ -544,7 +577,7 @@ const BlogPost = () => {
                     </a>
                 </div>
                 {ownerCta && <OwnerContactLine dark form={ownerSource} />}
-                {gurugramCta && !ownerCta && (
+                {gurugramCta && !ownerCta && !catarinaCta && (
                     <p style={{ fontSize: '14px', color: '#B8C4BF', margin: '32px auto 0', maxWidth: '560px', lineHeight: '1.6' }}>
                         {gurugramCta.noidaText}{' '}
                         <Link to={GREATER_NOIDA_PATH} style={{ color: '#C5A572', fontWeight: '600', textDecoration: 'underline' }}>

@@ -1,5 +1,165 @@
 export const blogPosts = [
 {
+  "id": "lohri-party-at-home-gurgaon-2027-guide",
+  "slug": "lohri-party-at-home-gurgaon-2027-guide",
+  "title": "Lohri 2027 Party in Gurgaon: How to Host It at Home or in a Villa",
+  "metaTitle": "Lohri Party 2027 in Gurgaon | Planning Guide",
+  "metaDescription": "Planning a Lohri party in Gurgaon? The 2027 date, the bonfire, food, music, a first Lohri, and how to host up to 20 guests at home or in a private villa.",
+  "excerpt": "Lohri falls midweek in 2027. Here is how to plan the bonfire, the food, the music and a first Lohri, and where to host it in Gurgaon if your flat is too small.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-rooftop-lawn-1200.webp",
+  "tags": [
+    "Lohri Party Gurgaon",
+    "Lohri 2027",
+    "First Lohri",
+    "Bonfire Party Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>When is Lohri in 2027?</h2>\n<p>Lohri is usually celebrated on 13 January, the night before Makar Sankranti. In 2027 that is a Wednesday, so many families light the fire on the night itself with close family and hold the bigger party on the weekend before or after. Decide which early: the weekends around Lohri book up fast.</p>\n\n<h2>The bonfire</h2>\n<ul>\n  <li><strong>Check the rules first.</strong> Most housing societies have rules on open fires. Ask before you plan the evening around one.</li>\n  <li><strong>Keep it contained.</strong> Use a fire pit or metal bowl on a hard surface, away from cars, curtains and overhanging trees.</li>\n  <li><strong>Keep water and sand nearby</strong>, and have one adult in charge of the fire all evening.</li>\n  <li><strong>Watch the children.</strong> Mark a line around the fire that children don't cross, and keep synthetic dupattas and shawls away from the flames.</li>\n</ul>\n\n<h2>The offering and the food</h2>\n<p>The fire gets the traditional offering: <strong>til (sesame), gur (jaggery), rewri, gajak, peanuts and popcorn</strong>, thrown in while walking around the fire. Buy extra, because guests snack on it all evening.</p>\n<p>For dinner, the winter classics: <strong>sarson ka saag with makki ki roti</strong>, with white butter and gur, chole and kulche, pindi chole, and gajar ka halwa or til laddoo for dessert. Hot drinks matter as much as anything else: chai, coffee and hot chocolate for the children.</p>\n\n<h2>Music</h2>\n<p>A dhol player makes the evening, if the venue allows it. Otherwise a Punjabi playlist does the job: old Lohri songs for the elders, bhangra for everyone else, and \"Sunder mundriye\" around the fire. Check the venue's rules on music volume and timings before you book a dhol.</p>\n\n<h2>A first Lohri</h2>\n<p>The first Lohri of a newborn or a newly married couple is the big one, with the extended family invited and gifts of clothes, sweets and rewri. For a first Lohri:</p>\n<ul>\n  <li>Plan a quiet room for the baby, away from the smoke and noise.</li>\n  <li>Keep the newlyweds or the parents near the fire for the photographs.</li>\n  <li>Give elders chairs close to the fire and indoors, not just space to stand.</li>\n</ul>\n\n<h2>When home is too small</h2>\n<p>A flat balcony rarely takes 20 people and a fire. The usual options are a banquet hall (big, but no real bonfire feel), a farmhouse on the city edge (space, but a long drive home in the fog), or a private villa in the city.</p>\n\n<h2>Lohri at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina/party-villa-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests. <strong>A bonfire is allowed:</strong> mention it when you book and we will share the house rules for it.</p>\n<ul>\n  <li>Indoors: a bar lounge, a formal living room, an eight-seat dining room, an island kitchen and a home theatre</li>\n  <li>Outdoors: a rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>Five ensuite bedrooms, a private lift, parking and 100% power backup</li>\n  <li>Bring your own drinks, with no corkage</li>\n</ul>\n<p>Elders can stay warm inside while the younger crowd stays by the fire on the rooftop or in the courtyard, and family travelling in can stay the night. For heaters, ask us when you enquire. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/lohri-party-venue-gurgaon\">Lohri party page</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests.</p>",
+  "faqs": [
+    {
+      "question": "When is Lohri in 2027?",
+      "answer": "Lohri is usually celebrated on 13 January, which is a Wednesday in 2027. Many families hold the bigger party on the weekend before or after."
+    },
+    {
+      "question": "What is offered to the Lohri bonfire?",
+      "answer": "Til (sesame), gur (jaggery), rewri, gajak, peanuts and popcorn, thrown into the fire while walking around it."
+    },
+    {
+      "question": "Can I have a Lohri bonfire at Catarina in Gurgaon?",
+      "answer": "Yes. A bonfire is allowed at Catarina. Mention it when you book and we will share the house rules for it."
+    },
+    {
+      "question": "How many guests can a Lohri party at Catarina have?",
+      "answer": "Up to 20 guests. Family travelling in can stay the night in the five ensuite bedrooms."
+    }
+  ]
+},
+{
+  "id": "kids-birthday-party-venue-gurgaon-villa-guide",
+  "slug": "kids-birthday-party-venue-gurgaon-villa-guide",
+  "title": "Kids' Birthday Party in Gurgaon: Venue Ideas and a Planning Checklist",
+  "metaTitle": "Kids' Birthday Party Venue in Gurgaon | Planning Guide",
+  "metaDescription": "Planning a child's birthday party in Gurgaon? Compare play zones, restaurants and a private villa, with a checklist for food, games, safety and return gifts.",
+  "excerpt": "Play zones, restaurants, banquet rooms or a private villa: how to choose a venue for a child's birthday in Gurgaon, with a checklist for food, games and safety.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+  "tags": [
+    "Kids Birthday Party Gurgaon",
+    "Birthday Party Venue Gurgaon",
+    "Children's Party Ideas",
+    "Private Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Start with the guest list</h2>\n<p>A child's party has two guest lists: the children, and the parents who stay. For a toddler, most parents stay; by eight or nine, many drop off. Count both, because the adults decide how big the venue needs to be, and whether you need food and seating for them too.</p>\n\n<h2>The usual venue options in Gurgaon</h2>\n<ul>\n  <li><strong>Play zones and activity centres:</strong> easy, with the entertainment built in, but you share the space and run to their slot times and packages.</li>\n  <li><strong>Restaurant party rooms:</strong> food handled, but limited room for games and little privacy.</li>\n  <li><strong>Banquet rooms:</strong> space for a big list, but impersonal for a small party, and you bring everything in.</li>\n  <li><strong>Your society clubhouse:</strong> close to home, but booked early and often shared.</li>\n  <li><strong>A private villa:</strong> your own space for the children and the adults, on your own schedule, with room for games inside and out.</li>\n</ul>\n\n<h2>Ideas that work by age</h2>\n<ul>\n  <li><strong>Ages 2–4:</strong> keep it short and simple. Bubbles, balloons, music and a cake. Plan for naps and a quiet corner.</li>\n  <li><strong>Ages 5–8:</strong> a theme, a treasure hunt, musical chairs, a magician or a craft table.</li>\n  <li><strong>Ages 9–12:</strong> a movie or match screening with popcorn, a sleepover with a few close friends, or a games tournament.</li>\n  <li><strong>Teens:</strong> fewer guests, more independence: a film night, a pizza and music evening, and parents out of the way.</li>\n</ul>\n\n<h2>Food</h2>\n<p>Keep the children's food simple and easy to hold: mini pizzas, sliders, pasta, fries, fruit and the cake. Plan proper food for the adults, and ask parents about allergies in the invitation.</p>\n\n<h2>Safety checklist</h2>\n<ul>\n  <li>Know where the stairs, the terrace edges and the kitchen are, and keep an adult near each.</li>\n  <li>Count the children at the start and before anyone leaves.</li>\n  <li>Keep a first-aid kit and the parents' phone numbers to hand.</li>\n  <li>Agree pick-up times and who is collecting each child.</li>\n</ul>\n\n<h2>Return gifts</h2>\n<p>Books, craft kits, stationery and small plants go down better with parents than plastic toys. Pack them by name the day before.</p>\n\n<h2>A kids' birthday at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina/party-villa-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests: tell us how many are children when you enquire. You can book it by the day for the party, or stay the night for a family celebration.</p>\n<ul>\n  <li>A home theatre for a film or cartoon screening with popcorn</li>\n  <li>A rooftop lawn and a courtyard for games, with adults watching from the pergola</li>\n  <li>A formal living room and an eight-seat dining room for the parents, and an island kitchen</li>\n  <li>A private lift for grandparents and prams, parking, and 100% power backup</li>\n</ul>\n<p>Ask us about setting up decorations and bringing in food when you enquire. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/birthday-party-venue-gurgaon\">birthday party page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests.</p>",
+  "faqs": [
+    {
+      "question": "What is a good venue for a kids' birthday party in Gurgaon?",
+      "answer": "Play zones suit younger children who need built-in entertainment, restaurants handle the food, and a private villa gives you your own space for children and parents on your own schedule."
+    },
+    {
+      "question": "How many guests can a kids' party at Catarina have?",
+      "answer": "Up to 20 guests. Tell us how many are children when you enquire."
+    },
+    {
+      "question": "Is there a screen for a movie at Catarina?",
+      "answer": "Yes. Catarina has a home theatre, which works well for a film or cartoon screening with popcorn."
+    },
+    {
+      "question": "Can grandparents get around easily at Catarina?",
+      "answer": "Yes. The villa has a private lift, and parking on site."
+    }
+  ]
+},
+{
+  "id": "farewell-retirement-party-venue-gurgaon-guide",
+  "slug": "farewell-retirement-party-venue-gurgaon-guide",
+  "title": "Farewell and Retirement Party in Gurgaon: Ideas, Speeches and a Venue",
+  "metaTitle": "Farewell & Retirement Party Venue in Gurgaon | Guide",
+  "metaDescription": "Planning a farewell or retirement party in Gurgaon? How to plan it, what to include, speech and gift ideas, and a private villa venue for up to 20 guests.",
+  "excerpt": "A colleague leaving, a parent retiring, a friend moving abroad: how to plan a farewell that feels personal, and where to host it in Gurgaon.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+  "tags": [
+    "Farewell Party Gurgaon",
+    "Retirement Party Venue Gurgaon",
+    "Office Farewell Ideas",
+    "Private Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Who is it for?</h2>\n<p>A farewell is different from a birthday: the evening is about one person, and the best ones feel personal. Gurgaon sees a lot of them: colleagues moving to another company, expats at the end of an assignment, friends moving abroad, and parents retiring after thirty years. Decide first whether it's a team send-off, a family celebration or a friends' night, because that decides the venue and the tone.</p>\n\n<h2>The ingredients of a good send-off</h2>\n<ul>\n  <li><strong>A short speech or two,</strong> planned in advance. Three speakers of three minutes beat an open mic.</li>\n  <li><strong>A slideshow or video:</strong> old photos and messages from people who couldn't come. Collect them two weeks ahead.</li>\n  <li><strong>A memory book or card</strong> that everyone signs.</li>\n  <li><strong>A gift that fits the next chapter:</strong> luggage or a travel voucher for a move, a hobby kit or a framed photo for a retirement.</li>\n  <li><strong>Time to talk.</strong> Leave most of the evening unplanned, so people can actually say goodbye.</li>\n</ul>\n\n<h2>Retirement parties</h2>\n<p>A parent's retirement usually brings together family, old colleagues and friends of decades, often across three generations. Give the elders comfortable seating, keep the speeches warm and short, and plan food that suits everyone, from children to grandparents. A slideshow of their working life is almost always the highlight.</p>\n\n<h2>Office farewells</h2>\n<p>For a team send-off, after-work drinks or a dinner works best. Keep it inclusive: non-alcoholic options, food for vegetarians, and a start time that suits people with long commutes. If the company is paying, check the budget and whether you need a GST invoice before you book.</p>\n\n<h2>Choosing a venue</h2>\n<p>Restaurants are easy but noisy, and hard to give speeches in. Banquet rooms are formal and too big for 15 people. A private space lets you run the slideshow, give the speeches and stay as long as the evening needs.</p>\n\n<h2>A farewell at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina/party-villa-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests, booked by the day or for the night.</p>\n<ul>\n  <li>Indoors: a bar lounge, a formal living room, an eight-seat dining room, an island kitchen and a home theatre</li>\n  <li>Outdoors: a rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>Five ensuite bedrooms, a private lift, parking and 100% power backup</li>\n  <li>Bring your own drinks, with no corkage</li>\n</ul>\n<p>The home theatre is ready for the slideshow, the rooftop lawn for the toast, and the bedrooms for anyone who would rather not drive home. Companies can ask for a GST invoice. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/office-party-venue-gurgaon\">office party page</a> or the <a href=\"/catarina/family-get-together-venue-gurgaon\">family get-together page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests.</p>",
+  "faqs": [
+    {
+      "question": "Where can I host a farewell party in Gurgaon?",
+      "answer": "Restaurants suit a casual dinner, banquet rooms suit large groups, and a private villa suits 10 to 20 people who want speeches, a slideshow and time to talk."
+    },
+    {
+      "question": "How many guests can a farewell at Catarina have?",
+      "answer": "Up to 20 guests, booked by the day or for the night."
+    },
+    {
+      "question": "Can we show a slideshow at Catarina?",
+      "answer": "Yes. Catarina has a home theatre for a slideshow or a video of messages."
+    },
+    {
+      "question": "Can my company get a GST invoice for a farewell at Catarina?",
+      "answer": "Yes. Ask for a GST invoice when you book."
+    }
+  ]
+},
+{
+  "id": "kitty-party-ideas-themes-games-gurgaon",
+  "slug": "kitty-party-ideas-themes-games-gurgaon",
+  "title": "Kitty Party Ideas: Themes, Games and Venues in Gurgaon",
+  "metaTitle": "Kitty Party Ideas, Themes & Games | Gurgaon Venue Guide",
+  "metaDescription": "Fresh kitty party ideas for 2027: monthly themes, easy games, food, how to run the kitty, and a private villa venue in Gurgaon for groups of up to 20.",
+  "excerpt": "Twelve months of kitty party themes, games that work for 10 to 20 women, food ideas, and where to host your kitty in Gurgaon when it's your turn.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 16, 2026",
+  "publishDate": "2026-12-16",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-dining-1200.webp",
+  "tags": [
+    "Kitty Party Ideas",
+    "Kitty Party Themes",
+    "Kitty Party Games",
+    "Kitty Party Venue Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>How a kitty works</h2>\n<p>A kitty is a monthly get-together where each member puts an agreed amount into the pot and one member takes it home, usually by lucky draw. The host changes every month, and so does the theme. The best groups agree the rules once, at the start of the year: the amount, how the draw works, what happens if someone misses a month, and how much the host is expected to spend.</p>\n\n<h2>A theme for every month</h2>\n<ul>\n  <li><strong>January:</strong> Lohri and winter, with phulkari dupattas, gajak and a bonfire if the venue allows.</li>\n  <li><strong>February:</strong> red and pink, or a Bollywood-romance theme.</li>\n  <li><strong>March:</strong> Holi in white, with flower petals instead of colours.</li>\n  <li><strong>April:</strong> spring garden or floral prints.</li>\n  <li><strong>May:</strong> summer whites and mocktails.</li>\n  <li><strong>June:</strong> retro, from the 70s, 80s or 90s.</li>\n  <li><strong>July:</strong> monsoon and green, with pakoras and chai.</li>\n  <li><strong>August:</strong> Teej, in green and with mehendi.</li>\n  <li><strong>September:</strong> movie night, dressed as a favourite character.</li>\n  <li><strong>October:</strong> festive ethnic wear before Diwali.</li>\n  <li><strong>November:</strong> black and gold, or a cocktail evening.</li>\n  <li><strong>December:</strong> Christmas, New Year sparkle, and a secret Santa.</li>\n</ul>\n\n<h2>Games that work</h2>\n<ul>\n  <li><strong>Tambola (housie):</strong> the classic, and it works for any group size.</li>\n  <li><strong>Antakshari or \"guess the song\"</strong> from the first few notes.</li>\n  <li><strong>Dumb charades</strong> with film titles.</li>\n  <li><strong>Couple trivia:</strong> how well do you know your husband's answers?</li>\n  <li><strong>Pass the parcel</strong> with a forfeit or a prize in every layer.</li>\n  <li><strong>One-minute games:</strong> stack the cups, move the bindis, untangle the bangles.</li>\n</ul>\n<p>Keep prizes small and many: everyone likes winning something.</p>\n\n<h2>Food</h2>\n<p>Chaat counters, mini kulchas, paneer tikka and a dessert table cover most groups. Kitties run through the afternoon, so plan for tea and snacks rather than a heavy meal, and ask about fasts and diets in the group chat.</p>\n\n<h2>When it's your turn to host</h2>\n<p>Hosting 15 or 20 women at home means moving the furniture, cooking and cleaning up. Many hosts now book a space for their month, which also gives better photographs.</p>\n\n<h2>A kitty party at Catarina, Gurgaon</h2>\n<p><a href=\"/catarina/party-villa-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests, and can be booked by the day.</p>\n<ul>\n  <li>Indoors: a bar lounge, a formal living room, an eight-seat dining room, an island kitchen and a home theatre</li>\n  <li>Outdoors: a rooftop terrace with a lawn and pergola, and a landscaped courtyard</li>\n  <li>Five ensuite bedrooms, a private lift, parking and 100% power backup</li>\n  <li>Bring your own drinks, with no corkage</li>\n</ul>\n<p>The formal living room seats the group for tambola, the eight-seat dining room and island kitchen take the food, and the rooftop lawn and staircase are made for the group photograph. Ask us about decorations and bringing in food when you enquire. Catarina is in a gated community, so we share the house rules on music, timings and parking when you book. See the <a href=\"/catarina/kitty-party-venue-gurgaon\">kitty party page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests.</p>",
+  "faqs": [
+    {
+      "question": "What are good kitty party themes?",
+      "answer": "Match the month: Lohri in January, red and pink in February, Holi whites in March, retro in June, monsoon green in July, Teej in August, festive ethnic wear in October and Christmas in December."
+    },
+    {
+      "question": "What games can we play at a kitty party?",
+      "answer": "Tambola, antakshari, dumb charades, couple trivia, pass the parcel and one-minute games all work for groups of 10 to 20."
+    },
+    {
+      "question": "Where can I host a kitty party in Gurgaon?",
+      "answer": "At home, in a restaurant party room, or in a private villa such as Catarina in Sushant Lok 3, which can be booked by the day for up to 20 guests."
+    },
+    {
+      "question": "Can a kitty party at Catarina be booked for the day only?",
+      "answer": "Yes. Catarina can be booked by the day for up to 20 guests."
+    }
+  ]
+},
+{
   "id": "gurgaon-winter-guide-japanese-expats-ja",
   "slug": "gurgaon-winter-guide-japanese-expats-ja",
   "title": "グルガオンの冬：駐在員とご家族のための生活ガイド（12月〜2月）",
