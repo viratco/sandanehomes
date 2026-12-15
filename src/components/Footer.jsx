@@ -452,6 +452,9 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                             <li><Link to="/catarina-villa-sushant-lok-3-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Catarina Villa, Sushant Lok 3</Link></li>
                             <li><Link to="/catarina/villa-booking-gurugram" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa Booking in Gurugram</Link></li>
                             <li><Link to="/catarina/party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Villa in Gurgaon</Link></li>
+                            <li><Link to="/catarina/new-year-party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>New Year's Eve Party Villa</Link></li>
+                            <li><Link to="/catarina/christmas-party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Christmas Party Venue</Link></li>
+                            <li><Link to="/catarina/christmas-new-year-staycation-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Christmas & New Year Staycation</Link></li>
                             <li><Link to="/catarina/villa-on-rent-for-one-day-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa on Rent for One Day</Link></li>
                             <li><Link to="/catarina/party-invite-maker" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Invite Maker</Link></li>
                             <li><Link to="/catarina/long-weekends-2027" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Long Weekends 2027</Link></li>

@@ -20,7 +20,7 @@ import { catarinaPages } from '../../data/catarinaPages';
 const VILLA_CARD_PATHS = new Set([
     '/catarina/party-villa-gurgaon', '/catarina/birthday-party-venue-gurgaon', '/catarina/kitty-party-venue-gurgaon',
     '/catarina/baby-shower-venue-gurgaon', '/catarina/staycation-gurgaon', '/catarina/events-gurgaon',
-    '/catarina/new-year-party-villa-gurgaon', '/catarina/corporate-offsite-venue-gurgaon', '/catarina/pet-friendly-villa-gurgaon',
+    '/catarina/new-year-party-villa-gurgaon', '/catarina/christmas-new-year-staycation-gurgaon', '/catarina/corporate-offsite-venue-gurgaon', '/catarina/pet-friendly-villa-gurgaon',
     '/catarina/private-theatre-party-gurgaon', '/catarina/surprise-party-venue-gurgaon',
 ]);
 
@@ -175,6 +175,7 @@ const Catarina = () => {
                         ['/catarina/staycation-gurgaon', 'Staycations', 'A night or a weekend away, with family, friends or pets'],
                         ['/catarina/events-gurgaon', 'Events & shoots', 'Pre-wedding and photo shoots, roka, mehendi, offsites'],
                         ['/catarina/new-year-party-villa-gurgaon', 'New Year\'s Eve', 'A private New Year\'s Eve or Christmas party for up to 20'],
+                        ['/catarina/christmas-new-year-staycation-gurgaon', 'Christmas & New Year stays', 'Two long weekends: the whole villa, or one ensuite room'],
                         ['/catarina/corporate-offsite-venue-gurgaon', 'Corporate offsites', 'Leadership offsites, strategy days and team outings'],
                         ['/catarina/pet-friendly-villa-gurgaon', 'Stays with pets', 'A pet-friendly villa: bring the dog'],
                         ['/catarina/private-theatre-party-gurgaon', 'Private theatre', 'Movie nights and screenings in the home theatre'],

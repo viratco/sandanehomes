@@ -1,4 +1,84 @@
 export const blogPosts = [
+{
+  "id": "new-years-eve-with-family-and-kids-gurgaon-2026",
+  "slug": "new-years-eve-with-family-and-kids-gurgaon-2026",
+  "title": "New Year's Eve 2026 with Family and Kids in Gurgaon: Ideas for a Home Party",
+  "metaTitle": "New Year's Eve with Family & Kids in Gurgaon (2026)",
+  "metaDescription": "Ideas for New Year's Eve 2026 with family and kids in Gurgaon: early countdowns, games, a film night, grandparents' comfort and a sleepover plan.",
+  "excerpt": "Small children won't last till midnight and grandparents don't want a club. Ideas for a family New Year's Eve at home or at a villa in Gurgaon, with early countdowns for the kids.",
+  "category": "Celebrations",
+  "readTime": "5 min read",
+  "date": "December 15, 2026",
+  "publishDate": "2026-12-15",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+  "tags": [
+    "New Year's Eve with Family",
+    "New Year Party Ideas for Kids",
+    "New Year's Eve 2026 Gurgaon",
+    "Family New Year Party Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>A family New Year's Eve is a different party</h2>\n<p>With children and grandparents in the group, most New Year's Eve plans in Gurgaon don't fit. Clubs are out, restaurants are loud and fixed-menu, and a late drive home with sleepy children is nobody's idea of fun. A party at home, or at a house you book for the night, lets each generation see in 2027 in its own way. New Year's Eve 2026 is a Thursday, and New Year's Day is a Friday, so many families get a long weekend after it.</p>\n\n<h2>Early countdowns for the children</h2>\n<p>Small children rarely make it to midnight. The easy answer is to count down with another country whose midnight comes earlier in India time:</p>\n<ul>\n  <li><strong>Sydney:</strong> midnight there is 6:30 pm in India.</li>\n  <li><strong>Tokyo:</strong> 8:30 pm in India.</li>\n  <li><strong>Singapore or Hong Kong:</strong> 9:30 pm in India.</li>\n  <li><strong>Bangkok:</strong> 10:30 pm in India.</li>\n</ul>\n<p>Put a fireworks broadcast from that city on the TV, give the children noisemakers and a countdown of their own, and they go to bed thinking they saw in the new year. The adults keep the real countdown for later.</p>\n\n<h2>Things to do before midnight</h2>\n<ul>\n  <li><strong>A resolution jar.</strong> Everyone writes a wish or resolution for 2027 and you read them out next year.</li>\n  <li><strong>A year-in-photos slideshow.</strong> Ask each family to send ten photos from 2026 and play them after dinner.</li>\n  <li><strong>Family quiz or antakshari.</strong> Mix the teams across generations so grandparents and grandchildren play together.</li>\n  <li><strong>A film night.</strong> A family film for the children after dinner, while the adults talk.</li>\n  <li><strong>A bonfire.</strong> If your venue allows one, sit around it with something warm to drink. Keep children an arm's length back and have water nearby.</li>\n</ul>\n\n<h2>Looking after grandparents</h2>\n<ul>\n  <li>A quiet room to rest in, away from the music.</li>\n  <li>A bathroom close by, and no steep stairs if you can avoid them.</li>\n  <li>Dinner served at their usual time, not at 11 pm.</li>\n  <li>A warm indoor spot for the countdown: December nights in Gurgaon are cold.</li>\n</ul>\n\n<h2>Food that works for every age</h2>\n<p>Plan an early dinner for the children and a later spread for the adults, or one buffet that stays out all evening. Simple finger food, a soup for the cold, something sweet for midnight and plenty of water and non-alcoholic drinks cover most families. If you are ordering in, place the order a few days ahead: New Year's Eve is the busiest night of the year for kitchens.</p>\n\n<h2>Stay the night</h2>\n<p>The safest plan is for nobody to drive after midnight. A sleepover turns the party into a slow family breakfast on New Year's Day. Check the air quality on the day too: if it's poor, keep the evening indoors. Fireworks are often restricted in Delhi NCR in winter and upset pets, so give them a miss.</p>\n\n<h2>A family New Year's Eve at Catarina</h2>\n<p><a href=\"/catarina/new-year-party-villa-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for up to 20 guests. It suits a family New Year's Eve because:</p>\n<ul>\n  <li>Five ensuite bedrooms with walk-in closets, so each family has its own room and bathroom</li>\n  <li>A private lift to every floor, for grandparents</li>\n  <li>A home theatre for the children's film, and a formal living room for the adults</li>\n  <li>An eight-seat dining room and an island kitchen</li>\n  <li>A rooftop lawn and a courtyard where a bonfire is allowed</li>\n  <li>Pets welcome, so the dog doesn't spend the night alone</li>\n</ul>\n<p>Book the whole villa by the night, and stay the long weekend if your office gives 1 January off. See the <a href=\"/catarina/christmas-new-year-staycation-gurgaon\">Christmas and New Year staycation page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> to check the date.</p>",
+  "faqs": [
+    {
+      "question": "How do you celebrate New Year's Eve with small kids?",
+      "answer": "Count down early with a country whose midnight comes first in India time: Sydney's midnight is 6:30 pm in India, Tokyo's is 8:30 pm and Singapore's is 9:30 pm. Put on a fireworks broadcast from there, then put the children to bed."
+    },
+    {
+      "question": "What day is New Year's Eve 2026?",
+      "answer": "Thursday, 31 December 2026. New Year's Day 2027 is a Friday."
+    },
+    {
+      "question": "Where can a family celebrate New Year's Eve privately in Gurgaon?",
+      "answer": "At home, or at a private villa booked for the night. Catarina by Sandane Homes in Sushant Lok 3 (Sector 57) takes up to 20 guests, with five ensuite bedrooms, a private lift and a home theatre."
+    },
+    {
+      "question": "Should we stay overnight after a New Year's Eve party?",
+      "answer": "If you can, yes. Nobody has to drive after midnight, and the party becomes a family breakfast on New Year's Day."
+    }
+  ]
+},
+{
+  "id": "office-year-end-party-gurgaon-small-team-ideas",
+  "slug": "office-year-end-party-gurgaon-small-team-ideas",
+  "title": "Office Christmas or Year-End Party in Gurgaon: Ideas for a Small Team",
+  "metaTitle": "Office Year-End Party Ideas in Gurgaon for a Small Team",
+  "metaDescription": "Planning an office Christmas or year-end party for 10 to 20 people in Gurgaon? Dates for December 2026, venue options, ideas and a planning checklist.",
+  "excerpt": "A team of 10 to 20 is too small for a banquet hall and too big for a restaurant table. Dates, venue options, ideas and a checklist for an office Christmas or year-end party in Gurgaon.",
+  "category": "Celebrations",
+  "readTime": "5 min read",
+  "date": "December 15, 2026",
+  "publishDate": "2026-12-15",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+  "tags": [
+    "Office Party Gurgaon",
+    "Year-End Party Ideas",
+    "Office Christmas Party Gurgaon",
+    "Team Party Venue Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Pick the date first</h2>\n<p>December 2026 fills up fast. Christmas Day is a Friday, so Thursday 24 December is the natural last day before the break, and New Year's Eve is a Thursday too. Many teams find it easier to hold the party a little earlier or later:</p>\n<ul>\n  <li><strong>Friday 18 December:</strong> before people start leaving for the holidays.</li>\n  <li><strong>Wednesday 23 or Thursday 24 December:</strong> a Christmas party on the last working day.</li>\n  <li><strong>The first week of January:</strong> a \"new year kick-off\" when venues are quieter and everyone is back.</li>\n</ul>\n<p>Send a calendar hold now, even before the venue is fixed.</p>\n\n<h2>Where a small team can go</h2>\n<ul>\n  <li><strong>A restaurant or bar:</strong> easy, but you share the room and talking is hard over the music.</li>\n  <li><strong>A banquet hall:</strong> built for 100 or more, so 15 people feel lost in it.</li>\n  <li><strong>The office:</strong> free, but it still feels like work.</li>\n  <li><strong>A private villa:</strong> the whole house for the team, with room to eat, talk, play and stay over if people live far away.</li>\n</ul>\n\n<h2>Ideas that work for 10 to 20 people</h2>\n<ul>\n  <li><strong>Secret Santa.</strong> Set a budget everyone is comfortable with and draw names a week before.</li>\n  <li><strong>Team awards.</strong> Light, funny categories voted on by the team, with a few serious thank-yous.</li>\n  <li><strong>The year in photos.</strong> A slideshow of the team's 2026 on the big screen.</li>\n  <li><strong>Games.</strong> A quiz about the company, charades or a card tournament.</li>\n  <li><strong>A film after dinner.</strong> For the people who would rather sit back.</li>\n  <li><strong>A bonfire.</strong> If the venue allows one, it's the warmest corner of a December party.</li>\n</ul>\n\n<h2>A planning checklist</h2>\n<ul>\n  <li>Headcount, including partners if they're invited</li>\n  <li>Dietary needs: vegetarian, Jain, vegan, allergies</li>\n  <li>Alcohol policy, and enough non-alcoholic drinks</li>\n  <li>Food: order in, or hire a caterer you trust</li>\n  <li>Transport home, or rooms to stay the night</li>\n  <li>An invoice in the company's name, with GST</li>\n  <li>Someone who isn't the boss to run the games</li>\n</ul>\n\n<h2>A team party at Catarina</h2>\n<p><a href=\"/catarina/office-party-venue-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, for teams of up to 20.</p>\n<ul>\n  <li>A bar lounge (bring your own drinks, no corkage), a formal living room and an eight-seat dining room</li>\n  <li>A home theatre and a rooftop lawn</li>\n  <li>A courtyard where a bonfire is allowed</li>\n  <li>Five ensuite bedrooms if people want to stay over</li>\n  <li>Covered parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n  <li>A GST invoice for the company</li>\n</ul>\n<p>Book it for the day or the night. You arrange the food your way. See the <a href=\"/catarina/christmas-party-villa-gurgaon\">Christmas party page</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with the date and headcount.</p>",
+  "faqs": [
+    {
+      "question": "When should we hold the office Christmas party in 2026?",
+      "answer": "Christmas Day 2026 is a Friday, so Wednesday 23 or Thursday 24 December suits a party on the last working day. Friday 18 December or the first week of January are good choices if late December is busy."
+    },
+    {
+      "question": "Where can a small team have a year-end party in Gurgaon?",
+      "answer": "A restaurant, the office, or a private villa. Catarina by Sandane Homes in Sushant Lok 3 (Sector 57) takes teams of up to 20, with a bar lounge, a home theatre, a rooftop lawn and rooms to stay over."
+    },
+    {
+      "question": "Can the company get a GST invoice for a party at Catarina?",
+      "answer": "Yes. Companies get a GST invoice."
+    },
+    {
+      "question": "Can we bring our own drinks to Catarina?",
+      "answer": "Yes. Catarina is BYOB with no corkage."
+    }
+  ]
+},
   {
     "id": "monthly-room-rent-gurgaon-golf-course-road-guide",
     "slug": "monthly-room-rent-gurgaon-golf-course-road-guide",

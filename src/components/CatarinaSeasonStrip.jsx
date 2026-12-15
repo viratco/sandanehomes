@@ -39,14 +39,14 @@ const seasonFor = (now) => {
     const nye = daysUntil(now, 11, 31);
     return {
       days: nye, unit: 'days to New Year\'s Eve',
-      text: <>Christmas is {inDays(xmas)} and New Year&apos;s Eve {inDays(nye)}. New Year dates at Catarina are already being asked for. <Link to="/catarina/christmas-party-villa-gurgaon">Christmas</Link> · <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve</Link> · <Link to="/catarina/long-weekends-2027">Long weekends 2027</Link></>,
+      text: <>Christmas is {inDays(xmas)} and New Year&apos;s Eve {inDays(nye)}. New Year dates at Catarina are already being asked for. <Link to="/catarina/christmas-party-villa-gurgaon">Christmas</Link> · <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve</Link> · <Link to="/catarina/christmas-new-year-staycation-gurgaon">Holiday staycation</Link></>,
     };
   }
   if (m === 11) {
     const nye = daysUntil(now, 11, 31);
     return {
       days: nye, unit: nye === 1 ? 'day to New Year\'s Eve' : 'days to New Year\'s Eve', today: 'New Year\'s Eve is tonight',
-      text: <>New Year&apos;s Eve is {inDays(nye)}. Planning a party for up to 20 guests? Check if Catarina is free. <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve at Catarina</Link> · <Link to="/catarina/long-weekends-2027">Long weekends 2027</Link></>,
+      text: <>New Year&apos;s Eve is {inDays(nye)}. Planning a party for up to 20 guests? Check if Catarina is free. <Link to="/catarina/new-year-party-villa-gurgaon">New Year&apos;s Eve at Catarina</Link> · <Link to="/catarina/new-year-party-for-couples-gurgaon">For couples</Link> · <Link to="/catarina/last-minute-new-year-party-venue-gurgaon">Left it late?</Link></>,
     };
   }
   if (m === 0 && d <= 13) {
