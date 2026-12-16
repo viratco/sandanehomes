@@ -30,7 +30,11 @@ const DEFAULT_FOR = { party: 'day', staycation: 'overnight', shoot: 'day', offsi
 
 const label = (list, key) => (list.find(([k]) => k === key) || [])[1] || '';
 const niceDate = (iso) => (iso ? new Date(`${iso}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
-const today = () => new Date().toISOString().slice(0, 10);
+// Today in the visitor's own time zone (toISOString would give yesterday in India before 5:30 am).
+const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+// No bookings before this date. Remove or change it when the villa opens up earlier dates.
+const OPEN_FROM = '2026-12-23';
+const earliest = () => (today() > OPEN_FROM ? today() : OPEN_FROM);
 
 const track = (plan) => {
     if (typeof window === 'undefined') return;
@@ -105,7 +109,7 @@ const DateField = ({ value, onChange, min, placeholder, caption }) => {
             <input
                 type="date" className="cbf-input cbf-date" data-empty={!value}
                 min={min} value={value}
-                onChange={(e) => onChange(e.target.value)}
+                onChange={(e) => onChange(e.target.value && min && e.target.value < min ? min : e.target.value)}
                 onFocus={(e) => { setFocused(true); if (e.target.showPicker) { try { e.target.showPicker(); } catch { /* not allowed */ } } }}
                 onBlur={() => setFocused(false)}
             />
@@ -140,10 +144,10 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
     const [status, setStatus] = useState('idle'); // idle | sending | sent | error
     const [error, setError] = useState('');
     const photo = catarinaPhoto('rooftop-lawn');
-    // Earliest date: today in the visitor's browser. Set after load, not at build time, so the
-    // prerendered page doesn't carry a stale date.
-    const [minDate, setMinDate] = useState(undefined);
-    useEffect(() => { setMinDate(today()); }, []);
+    // Earliest date: today in the visitor's browser, and never before OPEN_FROM. Set after load,
+    // not at build time, so the prerendered page doesn't carry a stale date.
+    const [minDate, setMinDate] = useState(OPEN_FROM);
+    useEffect(() => { setMinDate(earliest()); }, []);
 
     const choosePlan = (key) => {
         setPlan(key);
@@ -190,8 +194,8 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                     if (p) { setPlan(p); setBookingFor(DEFAULT_FOR[p]); }
                     const b = pick(BOOKING_FOR, input.bookingFor);
                     if (b) setBookingFor(b);
-                    if (isDate(input.date)) setDate(input.date);
-                    if (isDate(input.endDate)) setEndDate(input.endDate);
+                    if (isDate(input.date)) setDate(input.date < earliest() ? earliest() : input.date);
+                    if (isDate(input.endDate) && input.endDate >= earliest()) setEndDate(input.endDate);
                     if (GUESTS.includes(input.guests)) setGuests(input.guests);
                     if (typeof input.name === 'string') setName(input.name.slice(0, 100));
                     if (typeof input.phone === 'string') setPhone(input.phone.slice(0, 30));
@@ -276,7 +280,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                     <h2 id="catarina-booking-title" className="cbf-title">{heading}</h2>
                     <p className="cbf-lead">Tell us what you are planning, and we will call or WhatsApp you with availability and a quote.</p>
                     <ul className="cbf-points">
-                        {['The whole 5 BHK villa, never shared', 'Book for the day, the night or the month', 'No payment needed to enquire'].map((t) => (
+                        {['The whole 5 BHK villa, or one ensuite room', 'Book for the day, the night or the month', 'No payment needed to enquire'].map((t) => (
                             <li key={t}><FaCheckCircle color="#C5A572" /> {t}</li>
                         ))}
                     </ul>
@@ -316,6 +320,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                                         ? <span />
                                         : <DateField caption="To (optional)" placeholder="Choose a date" min={date || minDate} value={endDate} onChange={setEndDate} />}
                                 </div>
+                                {minDate === OPEN_FROM && <p className="cbf-small" style={{ margin: '10px 0 0', fontSize: '12.5px', color: '#8A8172' }}>Bookings open from 23 December 2026.</p>}
                             </div>
 
                             <div className="cbf-step">
