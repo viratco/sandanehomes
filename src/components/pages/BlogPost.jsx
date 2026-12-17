@@ -577,6 +577,21 @@ const BlogPost = () => {
                         <FaWhatsapp size={22} /> {cta ? cta.whatsapp : isZh ? '微信 / WhatsApp 咨询' : 'WhatsApp Us'}
                     </a>
                 </div>
+                {catarinaCta && (
+                    <p style={{ fontSize: '14.5px', color: '#C9D6CF', margin: '34px auto 0', maxWidth: '760px', lineHeight: 2 }}>
+                        Popular at Catarina:{' '}
+                        {[
+                            ['/catarina/party-villa-gurgaon', 'Party villa in Gurgaon'],
+                            ['/catarina/staycation-gurgaon', 'Staycation in Gurgaon'],
+                            ['/catarina/villa-booking-gurugram', 'Villa booking in Gurugram'],
+                            ['/catarina/private-theatre-party-gurgaon', 'Private theatre party'],
+                            ['/catarina/pet-friendly-villa-gurgaon', 'Pet-friendly villa'],
+                            ['/catarina/room-in-villa-gurgaon', 'Rooms by the night'],
+                        ].map(([to, text], i) => (
+                            <React.Fragment key={to}>{i > 0 && ' · '}<Link to={to} style={{ color: '#E8D3A8' }}>{text}</Link></React.Fragment>
+                        ))}
+                    </p>
+                )}
                 {ownerCta && <OwnerContactLine dark form={ownerSource} />}
                 {gurugramCta && !ownerCta && !catarinaCta && (
                     <p style={{ fontSize: '14px', color: '#B8C4BF', margin: '32px auto 0', maxWidth: '560px', lineHeight: '1.6' }}>
