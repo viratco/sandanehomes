@@ -44,6 +44,16 @@ export const catarinaPhotoAlt = (photo) =>
 
 // Guides about Catarina on the blog, linked from the villa's page.
 export const CATARINA_GUIDES = [
+  ['villa-for-rent-in-gurgaon-sectors-complete-guide', 'Private villa across Gurgaon sectors (Sectors 24–67 & Sushant Lok)'],
+  ['party-villa-near-golf-course-road-dlf-phase-1-4-5-gurgaon', 'Party villa near Golf Course Road & DLF Phase 1, 4, 5'],
+  ['party-villa-golf-course-extension-road-sector-58-to-67-gurgaon', 'Villa near Golf Course Extension Road & SPR (Sectors 58–67)'],
+  ['corporate-offsite-team-party-villa-near-cyber-city-udyog-vihar-sector-29-gurgaon', 'Corporate offsite & team villa near Cyber City, Udyog Vihar & Sector 29'],
+  ['villa-stay-near-sohna-road-sector-47-48-49-50-nirvana-country-gurgaon', 'Family villa & lift suites near Sohna Road & Nirvana Country (Sector 50)'],
+  ['house-party-villa-sushant-lok-sector-55-56-57-south-city-gurgaon', 'House party villa in Sushant Lok, Sector 55, 56, 57 & South City'],
+  ['wedding-guest-villa-mehendi-roka-venue-gurgaon-sectors', 'Wedding guest stay, roka & mehendi villa in Gurgaon'],
+  ['shoot-location-villa-in-gurgaon-pre-wedding-fashion-brand-content', 'Luxury villa for pre-wedding, fashion & brand shoots in Gurgaon'],
+  ['private-villa-vs-5-star-hotel-gurgaon-families-groups-expats', '5-star hotel vs serviced apartment vs 5 BHK villa in Gurgaon'],
+  ['private-theatre-movie-night-ipl-screening-villa-gurgaon', 'Private home theatre & match screening villa in Gurgaon'],
   ['birthday-bachelor-party-villa-gurgaon-friends', 'Birthday, bachelor & bachelorette parties'],
   ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
   ['how-to-book-villa-gurugram-guide', 'How to book a villa in Gurugram'],
@@ -130,7 +140,7 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   '@id': `${baseUrl}${CATARINA_PATH}#villa`,
   name: 'Catarina by Sandane Homes',
   alternateName: 'Catarina Villa, Sushant Lok 3, Gurgaon',
-  description: 'An entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
+  description: 'An entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. Book the whole villa (one group, no other guests) or a single ensuite room by the night, week or month (up to 2 adults and 1 child per room; daily housekeeping and parking included, breakfast not included). For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
   url: `${baseUrl}${CATARINA_PATH}`,
   image: CATARINA_PHOTOS.map((p) => ({
     '@type': 'ImageObject',
@@ -157,6 +167,16 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   petsAllowed: true,
   amenityFeature: AMENITIES.map((name) => ({ '@type': 'LocationFeatureSpecification', name, value: true })),
   numberOfBathroomsTotal: 5,
+  numberOfRooms: 5,
+  // The five ensuite suites, which can also be booked one at a time (since December 2026).
+  containsPlace: [1, 2, 3, 4, 5].map((n) => ({
+    '@type': 'Suite',
+    name: `Ensuite bedroom ${n}, Catarina`,
+    description: 'Ensuite bedroom with a walk-in closet. Book it on its own by the night, week or month, with shared use of the living and dining room, island kitchen, bar lounge, home theatre, courtyard and rooftop lawn.',
+    numberOfRooms: 1,
+    occupancy: { '@type': 'QuantitativeValue', maxValue: 3, unitText: 'up to 2 adults and 1 child' },
+    petsAllowed: true,
+  })),
   containedInPlace: { '@type': 'Place', name: 'Sushant Lok 3, Sector 57, Gurugram (gated community near Golf Course Road)' },
   address: { '@type': 'PostalAddress', addressLocality: 'Gurugram', addressRegion: 'Haryana', addressCountry: 'IN' },
 });

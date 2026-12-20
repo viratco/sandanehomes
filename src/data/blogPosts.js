@@ -1,5 +1,426 @@
 export const blogPosts = [
 {
+  "id": "villa-for-rent-in-gurgaon-sectors-complete-guide",
+  "slug": "villa-for-rent-in-gurgaon-sectors-complete-guide",
+  "title": "Private Villa in Gurgaon: Complete Sector-by-Sector Guide to Booking Catarina (Sectors 24–67 & Sushant Lok)",
+  "metaTitle": "Villa in Gurgaon Across All Sectors | Catarina 5 BHK Guide",
+  "metaDescription": "Booking a private 5 BHK villa in Gurgaon from Sector 27, 29, 43, 50, 54, 56, 57, 58, 65, Cyber City or Sohna Road: day parties, staycations and monthly stays at Catarina.",
+  "excerpt": "Looking for a private villa anywhere in Gurgaon—from DLF Cyber City and Golf Course Road to Sohna Road and Golf Course Extension? A sector-by-sector guide to booking Catarina by the day, night or month.",
+  "category": "Staycations",
+  "readTime": "7 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-rooftop-lawn-1200.webp",
+  "tags": [
+    "Villa in Gurgaon",
+    "Gurugram Sectors Guide",
+    "Sector 57 Sushant Lok 3",
+    "Golf Course Road Villa",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where is the best central private villa across Gurgaon's sectors?</h2>\n<p><strong><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is a furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) in Sushant Lok 3, Sector 57, Gurugram, near Golf Course Road.</strong> Because Sector 57 sits at the junction of central, south and extension Gurugram, guests from DLF Phases 1–5, Cyber City, Sector 27, Sector 29, Sohna Road and Sectors 58–67 reach one central address instead of driving out to Manesar or highway farmhouses. Book the whole villa by the day, night or month, or reserve a single ensuite room.</p>\n\n<h2>Why sector location decides whether guests actually turn up</h2>\n<p>Most private party houses and getaway villas around Delhi NCR sit far down Sohna Road, Gurgaon–Faridabad Road or NH-48 towards Manesar. That works for a two-night retreat, not for an evening birthday after office, a midday kitty party or a visiting executive who needs to reach Golf Course Road or Cyber City every morning. Being inside a residential gated community in Sector 57 changes the equation:</p>\n<ul>\n  <li><strong>No highway cab cancellations:</strong> Uber, Ola and company drivers reach Sushant Lok 3 as easily as Golf Course Road or Sector 56.</li>\n  <li><strong>Stilt parking for six cars:</strong> Covered parking on-site for families and teams driving in from different sectors.</li>\n  <li><strong>Stay overnight option:</strong> Five ensuite bedrooms mean guests who do not want a late drive back across Gurgaon stay under one roof.</li>\n</ul>\n\n<h2>Gurugram sector-by-sector fit: when Catarina works best</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Gurugram Corridor &amp; Sectors</th>\n      <th>Common Searches &amp; Need</th>\n      <th>How Catarina Fits</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Sushant Lok 2 &amp; 3 · Sectors 55, 56, 57, 52</th>\n      <td>Neighbourhood party villa, overflow space for flat hosts, winter bonfire</td>\n      <td>Right in the neighbourhood: book by the day for up to 20 guests, rooftop lawn and courtyard.</td>\n    </tr>\n    <tr>\n      <th>Golf Course Road &amp; DLF Phase 1, 4, 5 · Sectors 26, 27, 28, 42, 43, 53, 54</th>\n      <td>Cocktail evenings, milestone birthdays, expat family stays, luxury suite by the month</td>\n      <td>Adjacent to Golf Course Road: BYOB bar lounge with no corkage, five ensuite suites, daily housekeeping.</td>\n    </tr>\n    <tr>\n      <th>DLF Cyber City, Phase 2 &amp; 3, Udyog Vihar, MG Road · Sectors 24, 25</th>\n      <td>Corporate offsites, HQ visitor housing, project teams, office farewells</td>\n      <td>300 Mbps Wi-Fi, 100% power backup, home theatre for presentations and monthly GST invoicing for companies.</td>\n    </tr>\n    <tr>\n      <th>Sector 29, 30, 31, 40, 41, 44, 45 &amp; South City 1</th>\n      <td>Private alternative to loud Sector 29 bars, movie screenings, wedding guest stays</td>\n      <td>Home theatre, private bar lounge, 8-seat dining room and all five ensuite bedrooms together.</td>\n    </tr>\n    <tr>\n      <th>Sohna Road &amp; Nirvana Country · Sectors 38, 47, 48, 49, 50, 51</th>\n      <td>Multi-generational family stays, baby showers, parents visiting or medical family stays</td>\n      <td>Private lift to every floor, private temple, island kitchen and pet-friendly courtyard.</td>\n    </tr>\n    <tr>\n      <th>Golf Course Extension Rd &amp; SPR · Sectors 58–67</th>\n      <td>Weekend staycations, wedding guest villas, house parties without society bans</td>\n      <td>Immediate neighbour across Extension Road; quick access without leaving gated residential security.</td>\n    </tr>\n    <tr>\n      <th>New Gurgaon &amp; IMT Manesar · Sectors 70–95</th>\n      <td>Japanese/Korean engineering team housing, family city-side weekend stay</td>\n      <td>Japanese and Korean support via <a href=\"/residences\">Residences by Sandane Homes</a>, whole villa or single rooms.</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Whole villa vs single room: four ways to book Catarina</h2>\n<ul>\n  <li><strong>By the day (no overnight stay):</strong> Ideal for <a href=\"/catarina/kitty-party-venue-gurgaon\">kitty parties</a>, <a href=\"/catarina/birthday-party-venue-gurgaon\">birthday afternoons</a>, <a href=\"/catarina/baby-shower-venue-gurgaon\">baby showers</a>, <a href=\"/catarina/corporate-offsite-venue-gurgaon\">corporate offsites</a> and <a href=\"/catarina/shoot-location-gurgaon\">brand shoots</a>.</li>\n  <li><strong>By the night (whole villa):</strong> <a href=\"/catarina/staycation-gurgaon\">Staycations</a>, <a href=\"/catarina/party-villa-gurgaon\">house parties for up to 20 guests</a> and <a href=\"/catarina/pet-friendly-villa-gurgaon\">pet-friendly family weekends</a>. Nobody else stays in the house.</li>\n  <li><strong>By the month (whole villa):</strong> <a href=\"/blog/furnished-villa-monthly-rental-gurgaon\">Monthly corporate leases</a> for country heads, expat families and 5-member project teams with one GST invoice.</li>\n  <li><strong>Single ensuite suite (by the night, week or month):</strong> Book one of five ensuite rooms (up to two adults and one child per room) on the <a href=\"/catarina/room-in-villa-gurgaon\">rooms page</a>, with shared living room, island kitchen, home theatre and rooftop lawn.</li>\n</ul>\n\n<h2>What is inside the 6,000 sq ft villa</h2>\n<p>Catarina is an established residence run by <a href=\"/residences/gurgaon\">Residences by Sandane Homes</a>. Inside you have five ensuite bedrooms with walk-in closets, a marble lobby, a double-height curved staircase with a chandelier, a formal living room, an eight-seat dining room, a modular island kitchen with kitchenware, a bar lounge with four stools, a home theatre, a private temple, a private lift to every floor and servant quarters. Outside are a rooftop terrace with a lawn and pergola, a landscaped courtyard and covered stilt parking for six cars.</p>\n<p>Utilities, 300 Mbps Wi-Fi, 100% power backup and housekeeping (linen changed twice a week) are handled by our team. Breakfast is not included, though guests may cook in the island kitchen. Because Catarina sits inside a gated community in Sector 57, house rules on music, timings and parking are confirmed at booking. WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> or submit dates on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina villa page</a> for a quote.</p>",
+  "faqs": [
+    {
+      "question": "Which Gurugram sector is Catarina by Sandane Homes located in?",
+      "answer": "Catarina is in Sushant Lok 3 (Sector 57), Gurugram, inside a gated community near Golf Course Road and Golf Course Extension Road, making it central for Sectors 24 to 67."
+    },
+    {
+      "question": "Can people from DLF Cyber City, Golf Course Road or Sohna Road book Catarina for a single day or night?",
+      "answer": "Yes. Catarina can be booked by the day with no overnight stay (for parties, offsites, shoots and functions), by the night for staycations, or by the month for long corporate and family stays."
+    },
+    {
+      "question": "How many guests and cars can Catarina accommodate?",
+      "answer": "Up to 20 guests can attend a party or gathering, five ensuite bedrooms house overnight guests, and covered stilt parking fits six cars."
+    },
+    {
+      "question": "Can I book just one bedroom instead of the entire 5 BHK villa?",
+      "answer": "Yes. Each of the five ensuite suites can be booked individually by the night, week or month (for up to two adults and one child per room), with shared access to the kitchen, living room, home theatre, courtyard and rooftop lawn."
+    },
+    {
+      "question": "Does Catarina publish fixed room or villa tariffs?",
+      "answer": "No. Rates are quoted on enquiry based on your dates, guest count and booking type (day, night or month). Message +91 88262 69690 on WhatsApp for availability and a quote."
+    }
+  ]
+},
+{
+  "id": "party-villa-near-golf-course-road-dlf-phase-1-4-5-gurgaon",
+  "slug": "party-villa-near-golf-course-road-dlf-phase-1-4-5-gurgaon",
+  "title": "Party Villa Near Golf Course Road & DLF Phase 1, 4, 5 (Sectors 26, 27, 28, 42, 43, 53, 54)",
+  "metaTitle": "Party Villa Near Golf Course Road & DLF Phase 1–5 | Catarina",
+  "metaDescription": "Hosting a birthday, cocktail night or house party near Golf Course Road or DLF Phase 1, 4, 5? Book Catarina, a 5 BHK private villa in Sushant Lok 3 for up to 20 guests. BYOB, no corkage.",
+  "excerpt": "High-rise RWA limits, bar corkage and distant farmhouses make hosting along Golf Course Road difficult. How Catarina in Sushant Lok 3 gives DLF Phase 1–5 and Sector 26–54 hosts a private 5 BHK party home.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+  "tags": [
+    "Golf Course Road Party Villa",
+    "DLF Phase 4 Phase 5 Party",
+    "Sector 43 Sector 53 Sector 54",
+    "BYOB Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can you book a private party villa near Golf Course Road and DLF Phases 1, 4 and 5?</h2>\n<p><strong><a href=\"/catarina/villa-near-golf-course-road-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, right off Golf Course Road, built for intimate celebrations of up to 20 guests.</strong> You get an exclusive 6,000 sq ft house—a rooftop terrace with lawn and pergola, private bar lounge with no BYOB corkage, formal living and eight-seat dining room, home theatre, and five ensuite bedrooms—with no other guests sharing the property.</p>\n\n<h2>Why apartment hosts in Sectors 26, 27, 28, 42, 43, 53 and 54 move parties to a villa</h2>\n<p>Condominiums along Golf Course Road and DLF Phase 1, Phase 4 and Phase 5—from Galleria Market and Hamilton Court to Sector 42, Sector 43, Sector 53 and Sector 54—enforce strict visitor parking caps, lift permissions and early noise complaints from immediate neighbours above and below. Meanwhile, private lounges near CyberHub or One Horizon Center charge per-head cover fees and stop you from bringing your own liquor.</p>\n<ul>\n  <li><strong>Bring your own drinks, zero corkage:</strong> Set up your bottles behind the <a href=\"/catarina/byob-party-villa-gurgaon\">Catarina bar lounge</a> counter with four stools, right beside the island kitchen for ice and mixers.</li>\n  <li><strong>Covered parking for six cars:</strong> Friends driving from DLF Phase 1, DLF Phase 4, Sector 27 or Sector 54 park inside stilt parking rather than fighting for street valet.</li>\n  <li><strong>No one drives home late:</strong> Book overnight so guests take the five ensuite bedrooms, each with a private bathroom and walk-in closet.</li>\n</ul>\n\n<h2>Comparing celebration options around Golf Course Road</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Feature</th>\n      <th>Golf Course Road Lounge / Restaurant</th>\n      <th>Outskirts Farmhouse</th>\n      <th>Catarina Villa (Sushant Lok 3)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Guest Privacy</th>\n      <td>Shared venue with other tables</td>\n      <td>Private, often very large grounds</td>\n      <td>100% exclusive 5 BHK villa for your group of up to 20</td>\n    </tr>\n    <tr>\n      <th>Drinks &amp; Corkage</th>\n      <td>Full restaurant bar markup</td>\n      <td>Varies; often requires catering add-ons</td>\n      <td>BYOB with zero corkage at our bar lounge</td>\n    </tr>\n    <tr>\n      <th>Late-Night Commute</th>\n      <td>Short ride, strict closing times</td>\n      <td>Long foggy highway drive back</td>\n      <td>Central Gurgaon; option to sleep over in 5 ensuite suites</td>\n    </tr>\n    <tr>\n      <th>Entertainment</th>\n      <td>House DJ only</td>\n      <td>Outdoor lawn setup needed</td>\n      <td>Home theatre, formal living room, rooftop lawn &amp; courtyard</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Events that work best at Catarina for DLF &amp; Golf Course Road groups</h2>\n<ul>\n  <li><strong>Milestone birthdays &amp; surprise parties:</strong> Set up the <a href=\"/catarina/surprise-party-venue-gurgaon\">surprise inside the marble foyer or rooftop pergola</a> before guests arrive, or pair dinner with a screening in the <a href=\"/catarina/private-theatre-party-gurgaon\">home theatre</a>.</li>\n  <li><strong>Cocktail evenings &amp; winter bonfires:</strong> Host an indoor-outdoor <a href=\"/catarina/cocktail-party-venue-gurgaon\">cocktail party</a> or request a winter courtyard bonfire (house rules shared at booking).</li>\n  <li><strong>Afternoon kitty parties &amp; baby showers:</strong> Day bookings work seamlessly for <a href=\"/catarina/kitty-party-venue-gurgaon\">Sector 27/43/54 kitty groups</a> and <a href=\"/catarina/baby-shower-venue-gurgaon\">family baby showers</a>, with a private lift serving every floor so older relatives never climb stairs.</li>\n</ul>\n\n<h2>Booking Catarina near Golf Course Road</h2>\n<p>Check the <a href=\"/catarina/party-villa-gurgaon\">party villa page</a> or use our free <a href=\"/catarina/party-cost-splitter\">party cost splitter</a> and <a href=\"/catarina/party-invite-maker\">WhatsApp invite maker</a>. Because Catarina sits inside a gated community, we share exact house rules on music, timings and parking when confirming your booking. Message your preferred date and headcount on WhatsApp at <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> for a custom quote.</p>",
+  "faqs": [
+    {
+      "question": "Is there a private party villa near Golf Course Road and DLF Phase 5 in Gurgaon?",
+      "answer": "Yes. Catarina by Sandane Homes is a 5 BHK private villa in Sushant Lok 3 (Sector 57), Gurgaon, right near Golf Course Road, available by the day or night for up to 20 guests."
+    },
+    {
+      "question": "Can we host a BYOB cocktail party at Catarina with no corkage?",
+      "answer": "Yes. Guests can bring their own drinks with zero corkage and set up at the bar lounge (with four stools and counter) next to the modular island kitchen."
+    },
+    {
+      "question": "Does Catarina work for afternoon kitty parties for DLF Phase 1 and Phase 4 residents?",
+      "answer": "Yes. You can book the villa for the day without an overnight stay, with seating in the formal living room, eight-seat dining room and rooftop lawn, plus a private lift to every floor."
+    },
+    {
+      "question": "How many cars can park inside Catarina?",
+      "answer": "Catarina has covered stilt parking for up to six cars inside the property."
+    },
+    {
+      "question": "Are music and bonfires permitted at Catarina?",
+      "answer": "Bonfires are allowed in the courtyard/outdoors subject to safety guidelines, and because Catarina is in a gated community in Sector 57, house rules on music volume, timings and parking are shared when you book."
+    }
+  ]
+},
+{
+  "id": "party-villa-golf-course-extension-road-sector-58-to-67-gurgaon",
+  "slug": "party-villa-golf-course-extension-road-sector-58-to-67-gurgaon",
+  "title": "Private Villa Near Golf Course Extension Road & SPR (Sectors 58–67): Stays, Parties & Wedding Overflow",
+  "metaTitle": "Villa Near Golf Course Extension Road & Sectors 58–67 | Catarina",
+  "metaDescription": "Need a 5 BHK villa near Sectors 58, 59, 60, 61, 62, 63, 65, 66 or 67 Gurgaon? Catarina in Sushant Lok 3 hosts staycations, wedding guest stays and private parties up to 20.",
+  "excerpt": "Families and wedding hosts across Sectors 58–67 on Golf Course Extension Road and SPR often need a whole private house nearby—without booking ten hotel rooms. Here is how Catarina fills the gap.",
+  "category": "Staycations",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+  "tags": [
+    "Golf Course Extension Road Villa",
+    "Sector 58 62 65 66 67 Gurgaon",
+    "SPR Gurgaon Staycation",
+    "Wedding Guest Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where is the closest whole-villa rental for Golf Course Extension Road and Sectors 58–67?</h2>\n<p><strong>Right across Sector 57 in Sushant Lok 3, <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> gives residents and visitors from Sectors 58 through 67 an entire 6,000 sq ft furnished 5 BHK villa with five ensuite bedrooms, a private lift, courtyard and rooftop lawn.</strong> Whether you live in Sector 58, 61, 62, 65, 66 or 67 and need overflow space for wedding relatives, or want a private celebration away from high-rise lobby restrictions, Catarina is in the neighbouring sector.</p>\n\n<h2>Why Sectors 58–67 households frequently need an entire villa nearby</h2>\n<p>Along Golf Course Extension Road and Southern Peripheral Road (Sectors 58, 59, 60, 61, 62, 63, 64, 65, 66 and 67), luxury high-rise apartments give residents great views—yet pose real constraints whenever life calls for more room or total privacy:</p>\n<ul>\n  <li><strong>Out-of-town wedding family &amp; NRI guests:</strong> Keeping grandparents, siblings and children in five hotel rooms splits the family across corridors. In a <a href=\"/catarina/villa-for-wedding-guests-gurgaon\">5 BHK villa</a>, everyone shares breakfast coffee in the island kitchen and gathers in the formal living room.</li>\n  <li><strong>Home renovation or lease transition stays:</strong> Families moving between societies in Sector 58–67 book Catarina by the week or month—or reserve our <a href=\"/elevate-hines-sector-58-gurgaon\">3BHK residences at Conscient Hines Elevate in Sector 58</a> for 30+ day stays.</li>\n  <li><strong>Pet-friendly staycations:</strong> Many apartments and Extension Road business hotels restrict dogs; Catarina welcomes pets with a landscaped courtyard and rooftop lawn.</li>\n  <li><strong>Private gatherings without resident-welfare interference:</strong> Host up to 20 guests for anniversaries, kids' birthdays or pre-wedding ceremonies with six-car stilt parking.</li>\n</ul>\n\n<h2>Sector-wise convenience along Golf Course Extension &amp; SPR</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Neighbouring Belt</th>\n      <th>Popular Use Cases at Catarina</th>\n      <th>Best Booking Format</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Sectors 58, 59, 60 &amp; 61</th>\n      <td>Visiting parents, corporate consultants, birthday dinners, private theatre nights</td>\n      <td>Single ensuite room or whole villa by the night / month</td>\n    </tr>\n    <tr>\n      <th>Sectors 62, 63 &amp; 64</th>\n      <td>Executive team offsites, small founder meetups, family reunions</td>\n      <td>Day booking (no stay) or 1–2 night offsite stay</td>\n    </tr>\n    <tr>\n      <th>Sectors 65, 66 &amp; 67 (SPR Corridor)</th>\n      <td>Baraat/wedding family base, roka/mehendi gatherings, weekend pet staycation</td>\n      <td>Multi-night whole-villa buyout with all 5 ensuite bedrooms</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Single room vs whole villa: flexible options for Sector 58–67 guests</h2>\n<p>If your visiting parents or a solo consultant only needs one room near Sector 58–65, you do not need to rent all five bedrooms. On the <a href=\"/catarina/room-in-villa-gurgaon\">Catarina rooms page</a>, individual ensuite suites (each with its own bathroom and walk-in closet, for up to two adults and one child) can be booked by the night, week or month—including daily housekeeping, 300 Mbps Wi-Fi, 100% power backup, parking, pets welcome and shared access to the modular island kitchen and home theatre.</p>\n<p>If you are hosting a celebration or putting up a large family, reserve the whole villa so nobody else stays in the building. Read our comparison of <a href=\"/blog/group-stay-gurgaon-hotel-vs-villa\">booking hotel rooms vs one villa for a group</a>, or message <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> on WhatsApp with your Sector 58–67 dates.</p>",
+  "faqs": [
+    {
+      "question": "Is there a luxury 5 BHK villa near Golf Course Extension Road Sectors 58, 62, 65 and 67?",
+      "answer": "Yes. Catarina by Sandane Homes is located right next door in Sushant Lok 3 (Sector 57), Gurugram, offering five ensuite bedrooms, a private lift, courtyard, rooftop lawn, bar lounge and home theatre."
+    },
+    {
+      "question": "Can we rent Catarina for wedding guests attending a venue on SPR or Golf Course Extension Road?",
+      "answer": "Yes. Families book the whole 5 BHK villa by the night so relatives stay together under one roof with walk-in closets, a formal living room, an island kitchen and six-car stilt parking."
+    },
+    {
+      "question": "Is Catarina accessible for elderly parents or grandparents?",
+      "answer": "Yes. Catarina has a private lift serving every floor inside the villa, along with a private prayer room (temple) and a landscaped courtyard."
+    },
+    {
+      "question": "Are pets allowed if our family stays at Catarina during home renovations in Sector 65 or 66?",
+      "answer": "Yes. Pets are welcome whether you book the whole villa or a single ensuite suite by the night, week or month."
+    },
+    {
+      "question": "What services are included in a stay at Catarina?",
+      "answer": "Daily housekeeping (with linen changed twice a week), 300 Mbps Wi-Fi, 100% power backup, covered parking, utilities and maintenance are included. Breakfast is not included, but guests can use the island kitchen."
+    }
+  ]
+},
+{
+  "id": "corporate-offsite-team-party-villa-near-cyber-city-udyog-vihar-sector-29-gurgaon",
+  "slug": "corporate-offsite-team-party-villa-near-cyber-city-udyog-vihar-sector-29-gurgaon",
+  "title": "Corporate Offsite & Team Party Villa Near DLF Cyber City, Udyog Vihar, MG Road & Sector 29 Gurgaon",
+  "metaTitle": "Corporate Offsite & Team Villa Near Cyber City & Sec 29 Gurgaon",
+  "metaDescription": "Need an executive offsite, farewell or team dinner near DLF Cyber City, Udyog Vihar, MG Road or Sector 29? Book Catarina (Sector 57): 20 guests, 300 Mbps Wi-Fi, theatre, BYOB & GST invoice.",
+  "excerpt": "Skip noisy Sector 29 pubs and sterile boardrooms. How teams from DLF Cyber City, Udyog Vihar, MG Road and Sector 44 use Catarina in Sector 57 for offsites, strategy days and office celebrations.",
+  "category": "Corporate Events",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Corporate Mobility Desk",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-dining-1200.webp",
+  "tags": [
+    "Corporate Offsite Cyber City",
+    "Office Party Sector 29 Alternative",
+    "Udyog Vihar Team Outing",
+    "GST Invoice Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can a 10 to 20 person team near DLF Cyber City or Udyog Vihar host a private offsite?</h2>\n<p><strong><a href=\"/catarina/corporate-offsite-venue-gurgaon\">Catarina by Sandane Homes</a> in Sushant Lok 3 (Sector 57), Gurgaon, gives teams from DLF Cyber City, Udyog Vihar, MG Road, Sector 29 and Sector 44 an entire 6,000 sq ft private villa with 300 Mbps Wi-Fi, 100% power backup, a home theatre for decks and slideshows, a bar lounge and a GST invoice.</strong> Book by the day for strategy sessions or stay overnight across five ensuite suites.</p>\n\n<h2>Why Gurgaon corporate teams choose a villa over hotels and Sector 29 bars</h2>\n<p>Company offsites and office parties in Gurgaon usually run into two extremes: sterile hotel banquet rooms where coffee breaks feel rushed, or loud restaurants in CyberHub and Sector 29 where confidential strategy conversations and team recognition speeches are impossible. An exclusive private house changes the rhythm of the day:</p>\n<ul>\n  <li><strong>Boardroom-ready connectivity:</strong> Reliable 300 Mbps Wi-Fi and 100% power backup keep hybrid video calls with headquarters running without interruption.</li>\n  <li><strong>Presentations in the home theatre:</strong> Run quarterly reviews, launch demos or farewell video tributes on a proper screen inside a closed <a href=\"/catarina/private-theatre-party-gurgaon\">home theatre</a>.</li>\n  <li><strong>Smooth transition from work to celebration:</strong> Finish work at the eight-seat dining table or formal living room, then step up to the rooftop lawn or <a href=\"/catarina/office-party-venue-gurgaon\">bar lounge</a> (BYOB with zero corkage) for evening drinks.</li>\n  <li><strong>Company GST billing:</strong> Accounts teams receive a formal GST invoice in the company's name, avoiding personal expense reimbursements.</li>\n</ul>\n\n<h2>Matching corporate teams across Sectors 24, 25, 29, 44 &amp; Golf Course Road</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Team Need</th>\n      <th>Spaces Used at Catarina</th>\n      <th>Recommended Duration</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Leadership Strategy Offsite</th>\n      <td>Formal living room, 8-seat dining room, home theatre, rooftop pergola</td>\n      <td>Full day booking or 1-night retreat</td>\n    </tr>\n    <tr>\n      <th>HQ / Expat Visitor Dinner &amp; Stay</th>\n      <td>Bar lounge, courtyard, 5 ensuite suites (stay overnight)</td>\n      <td>1–7 nights (Form C compliant for foreign nationals)</td>\n    </tr>\n    <tr>\n      <th>Farewell, Milestone or Year-End Party</th>\n      <td>Home theatre for slideshow, bar lounge (BYOB), rooftop lawn (up to 20 guests)</td>\n      <td>Evening day-booking or overnight buyout</td>\n    </tr>\n    <tr>\n      <th>India Launch / Project Team Base</th>\n      <td>All 5 ensuite rooms + modular kitchen + daily housekeeping</td>\n      <td>Monthly corporate lease (<a href=\"/blog/villa-for-india-office-setup-team-gurgaon\">see launch team guide</a>)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Built for international and mixed Indian–expat teams</h2>\n<p>Catarina is operated by <a href=\"/residences\">Residences by Sandane Homes</a>, the same corporate housing desk that accommodates Japanese, Korean and European professionals across Gurugram—including <a href=\"/gurugram/japanese-expat-housing\">Japanese-speaking support</a> and compliant Form C registration for foreign visitors staying the night. Whether you are hosting a welcome dinner for visiting directors from Tokyo or Seoul, or celebrating a quarter close with your Cyber City team, see our <a href=\"/catarina/farewell-party-venue-gurgaon\">farewell &amp; corporate gathering page</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your company dates.</p>",
+  "faqs": [
+    {
+      "question": "Can a company get a GST invoice when booking Catarina for an offsite or team party?",
+      "answer": "Yes. Sandane Homes issues GST invoices directly in the company's name for day offsites, corporate events and monthly villa or room leases."
+    },
+    {
+      "question": "How many employees can attend a corporate offsite or office party at Catarina?",
+      "answer": "Up to 20 people for day offsites, team lunches or office celebrations, with five ensuite bedrooms available if senior leaders or outstation colleagues stay the night."
+    },
+    {
+      "question": "Does Catarina have high-speed internet and power backup for work sessions?",
+      "answer": "Yes. The villa includes 300 Mbps Wi-Fi throughout, 100% power backup and a dedicated home theatre that works for presentations and video screenings."
+    },
+    {
+      "question": "Can visiting international executives from Cyber City or Udyog Vihar stay overnight?",
+      "answer": "Yes. Foreign nationals can stay at Catarina with compliant passport/visa check-in and Form C reporting, and our team can also assist in Japanese."
+    },
+    {
+      "question": "Is catering included in a corporate offsite booking?",
+      "answer": "Catering is not automatically included, though you have an island kitchen and eight-seat dining room. Ask us about bringing in external food or caterers when you enquire."
+    }
+  ]
+},
+{
+  "id": "villa-stay-near-sohna-road-sector-47-48-49-50-nirvana-country-gurgaon",
+  "slug": "villa-stay-near-sohna-road-sector-47-48-49-50-nirvana-country-gurgaon",
+  "title": "Private Villa & Suites Near Sohna Road, Sector 47, 48, 49 & Nirvana Country (Sector 50), Gurgaon",
+  "metaTitle": "Villa & Family Suites Near Sohna Road & Nirvana Country Sec 50",
+  "metaDescription": "Looking for a family stay, elder-friendly villa with lift or pet-friendly room near Sohna Road, Sector 38, 47, 48, 49 or Nirvana Country Sector 50? Discover Catarina in Sector 57.",
+  "excerpt": "Families visiting Sohna Road, Nirvana Country (Sector 50) or Sectors 38–49 often struggle to find spacious, step-free, pet-friendly stays with kitchens. Why Catarina in Sector 57 solves all three.",
+  "category": "Boutique Stays",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-prayer-room-1200.webp",
+  "tags": [
+    "Sohna Road Villa Stay",
+    "Nirvana Country Sector 50",
+    "Sector 47 48 49 Gurgaon",
+    "Villa With Private Lift",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can families stay near Sohna Road and Nirvana Country (Sector 50) with an elevator and a kitchen?</h2>\n<p><strong><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> in neighbouring Sushant Lok 3 (Sector 57), Gurgaon, offers five ensuite suites (booked individually or as an entire 5 BHK villa) with an internal private lift to every floor, a modular island kitchen and pet-friendly outdoor space.</strong> For families travelling from Sector 38, 47, 48, 49, 50 or 51 who want quiet residential living rather than busy Sohna Road hotels, it provides hotel housekeeping with true household comfort.</p>\n\n<h2>Why families along Sohna Road &amp; Sectors 47–51 choose Catarina</h2>\n<ul>\n  <li><strong>Private internal lift:</strong> Unlike three-storey builder floors without elevators in older parts of Nirvana Country or South City, Catarina's <a href=\"/blog/villa-with-private-lift-gurgaon-visiting-parents\">private lift connects every floor</a>, making it straightforward for elderly parents, grandparents and wheelchairs or prams.</li>\n  <li><strong>Home-cooked meals on your schedule:</strong> For families recovering from hospital visits near Sector 38 or Sector 51, or travelling with infants and dietary preferences, having a full modular island kitchen with kitchenware matters far more than a fixed hotel menu.</li>\n  <li><strong>Single room or whole house:</strong> Stay for a few nights in one ensuite suite (<a href=\"/catarina/room-in-villa-gurgaon\">bookable by the night, week or month</a>), or reserve all five rooms so the entire family stays together privately.</li>\n  <li><strong>Private temple &amp; peaceful gated community:</strong> Inside the villa is a dedicated private temple, set within a quiet gated block with 100% power backup and six-car stilt parking.</li>\n</ul>\n\n<h2>Matching Sohna Road &amp; Sector 47–50 stays by duration</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Situation</th>\n      <th>Best Fit at Catarina</th>\n      <th>Key Included Comforts</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Visiting Family / Parents (3–14 nights)</th>\n      <td>1 or 2 ensuite bedrooms by the night or week</td>\n      <td>Private lift, ensuite bathroom, walk-in closet, daily housekeeping, shared island kitchen</td>\n    </tr>\n    <tr>\n      <th>Moving Between Homes in Sector 48 / 50</th>\n      <td>Whole villa or 2+ rooms by the week / month</td>\n      <td>300 Mbps Wi-Fi, 100% power backup, pets welcome, stilt parking</td>\n    </tr>\n    <tr>\n      <th>Intimate Godh Bharai / Family Puja / Anniversary</th>\n      <td>Whole villa day booking or overnight stay</td>\n      <td>Private temple, formal living room, 8-seat dining room, rooftop terrace</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Pet-friendly &amp; extended family friendly</h2>\n<p>Finding temporary accommodation near Sohna Road, Vatika Business Park or Nirvana Country when you have a dog is notoriously hard. Catarina welcomes pets both for single-suite stays and whole-villa buyouts (<a href=\"/blog/pet-friendly-room-stay-gurgaon-guide\">read our pet-stay guide</a>), with a landscaped courtyard and rooftop lawn right on the property. Remember that breakfast is not included—guests use the island kitchen freely—and rates are quoted individually on enquiry. Message <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> on WhatsApp or visit the <a href=\"/catarina/boutique-stay-gurgaon\">boutique stay page</a> to check dates.</p>",
+  "faqs": [
+    {
+      "question": "Is there a family stay with an elevator and kitchen near Sohna Road or Sector 50 Gurgaon?",
+      "answer": "Yes. Catarina by Sandane Homes in nearby Sushant Lok 3 (Sector 57) has an internal private lift serving every floor, a modular island kitchen with kitchenware, and five ensuite bedrooms available individually or as a whole villa."
+    },
+    {
+      "question": "Can we book just one suite at Catarina for two weeks near Sector 48 or Nirvana Country?",
+      "answer": "Yes. Single ensuite suites can be booked by the night, the week or the month for up to two adults and one child per room, with daily housekeeping, parking and pets included."
+    },
+    {
+      "question": "Does Catarina have a temple or puja space for family functions?",
+      "answer": "Yes. Catarina has a dedicated private temple inside the villa, making it convenient for intimate family pujas, baby showers (godh bharai) and roka ceremonies."
+    },
+    {
+      "question": "Are pets allowed in single rooms at Catarina?",
+      "answer": "Yes. Pets are welcome whether you book a single ensuite suite or the entire 5 BHK villa. Tell us about your pet when you enquire so we can share the house rules."
+    },
+    {
+      "question": "Is breakfast served at Catarina?",
+      "answer": "No. Breakfast is not included, though all guests have full access to the modular island kitchen and kitchenware."
+    }
+  ]
+},
+{
+  "id": "house-party-villa-sushant-lok-sector-55-56-57-south-city-gurgaon",
+  "slug": "house-party-villa-sushant-lok-sector-55-56-57-south-city-gurgaon",
+  "title": "House Party & Staycation Villa in Sushant Lok 2 & 3, Sector 55, 56, 57 & South City, Gurgaon",
+  "metaTitle": "Party Villa in Sector 57, 56, 55 & Sushant Lok | Catarina",
+  "metaDescription": "Searching for a house party villa in Sector 57, Sector 56, Sector 55, Sushant Lok 2/3 or South City Gurgaon? Catarina is a 5 BHK gated villa for up to 20 guests: rooftop lawn, BYOB, theatre.",
+  "excerpt": "Your neighbourhood party home in Sector 57 and Sushant Lok: why hosts from Sectors 52, 55, 56, 57 and South City book Catarina by the day or night instead of squeezing guests into a flat.",
+  "category": "Celebrations",
+  "readTime": "5 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-courtyard-1200.webp",
+  "tags": [
+    "Party Villa Sector 57 Gurgaon",
+    "Sushant Lok 3 Villa",
+    "House Party Sector 56 Sector 55",
+    "South City Gurgaon Villa",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can you book a private house for a party in Sector 55, 56, 57 or Sushant Lok?</h2>\n<p><strong>Right inside Sushant Lok 3 (Sector 57), <a href=\"/catarina/party-villa-sector-57-gurgaon\">Catarina by Sandane Homes</a> is an entire 6,000 sq ft furnished 5 BHK villa on a 418 sq yd plot built for intimate gatherings of up to 20 guests.</strong> With a rooftop terrace lawn and pergola, private bar lounge (BYOB with no corkage), home theatre, landscaped courtyard, six-car stilt parking and five ensuite bedrooms, it solves every problem of hosting at home.</p>\n\n<h2>Why local Sector 52, 55, 56, 57 and South City hosts pick Catarina</h2>\n<p>Even if you live in a large builder floor in Sushant Lok 2 or 3, Ardee City (Sector 52), Sector 55, Sector 56 or South City 1 &amp; 2, hosting 15 to 20 people inside your own residence means two days of deep cleaning, tight parking on the lane and family members trying to sleep upstairs while friends talk downstairs. Booking Catarina for the day or the night keeps your own home spotless while giving everyone a nicer space minutes from home:</p>\n<ul>\n  <li><strong>Rooftop lawn &amp; winter bonfire option:</strong> Take drinks up to the pergola-covered rooftop lawn or gather around a courtyard bonfire on winter evenings (ask us when booking for house rules).</li>\n  <li><strong>Six-car covered stilt parking:</strong> Guests from nearby sectors park inside the villa rather than blocking neighbours' gates.</li>\n  <li><strong>Day booking or overnight stay:</strong> Wrap up after dinner on a <a href=\"/catarina/villa-on-rent-for-one-day-gurgaon\">single-day booking</a>, or turn the evening into a sleepover across five ensuite bedrooms.</li>\n</ul>\n\n<h2>Every space included when you book the whole villa</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Area</th>\n      <th>Best Used For</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Rooftop Terrace Lawn &amp; Pergola</th>\n      <td>Sunset drinks, birthday cake cutting, winter evening chats, group photographs</td>\n    </tr>\n    <tr>\n      <th>Bar Lounge &amp; Island Kitchen</th>\n      <td>Setting up your own drinks (no corkage), keeping ice, mixers and snacks flowing</td>\n    </tr>\n    <tr>\n      <th>Home Theatre</th>\n      <td>Late-night films, live cricket/IPL screenings, birthday video montages</td>\n    </tr>\n    <tr>\n      <th>Formal Living &amp; 8-Seat Dining</th>\n      <td>Seated family dinners, kitty tambola games, welcome speeches</td>\n    </tr>\n    <tr>\n      <th>5 Ensuite Suites with Walk-in Closets</th>\n      <td>Comfortable overnight stay for friends, couples or visiting relatives</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Respecting gated community rules in Sushant Lok 3</h2>\n<p>Catarina sits in a quiet residential gated community in Sector 57—not an isolated farmhouse strip. That gives guests real safety, reliable 100% power backup and easy cab access, while meaning outdoor music timings and parking rules are respected. We share the exact house rules upfront when you book so there are zero surprises on the evening of your party. See our <a href=\"/catarina/house-party-place-gurgaon\">house party page</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and guest count.</p>",
+  "faqs": [
+    {
+      "question": "Is there a private villa for house parties inside Sector 57 or near Sector 56 Gurgaon?",
+      "answer": "Yes. Catarina by Sandane Homes is located inside Sushant Lok 3 (Sector 57), Gurgaon, right beside Sector 56 and Golf Course Road, and can be booked exclusively for up to 20 guests."
+    },
+    {
+      "question": "Can we book Catarina just for the afternoon or evening without staying overnight?",
+      "answer": "Yes. Catarina offers day bookings with no overnight stay for birthdays, kitty parties, family lunches and small celebrations, as well as overnight night bookings."
+    },
+    {
+      "question": "Are other guests present when we book the whole villa for a party?",
+      "answer": "No. When you book the entire 5 BHK villa, your group has exclusive use of the house, rooftop lawn, bar lounge, courtyard and theatre."
+    },
+    {
+      "question": "How do I plan drinks and costs for a 15–20 person party at Catarina?",
+      "answer": "Catarina is BYOB with no corkage. You can use our free Party Cost Splitter and WhatsApp Party Invite Maker on the site to organise your guest list and per-person split."
+    }
+  ]
+},
+{
+  "id": "wedding-guest-villa-mehendi-roka-venue-gurgaon-sectors",
+  "slug": "wedding-guest-villa-mehendi-roka-venue-gurgaon-sectors",
+  "title": "Intimate Roka, Mehendi & Wedding Family Villa in Gurgaon: Why Sector 57 Beats Scattered Hotel Rooms",
+  "metaTitle": "Wedding Guest Villa, Roka & Mehendi Venue Gurgaon | Catarina",
+  "metaDescription": "Hosting an intimate roka, haldi, mehendi or putting up wedding guests in Gurgaon? Catarina (Sector 57) gives families a 5 BHK villa with private temple, lift, lawn and 6-car parking.",
+  "excerpt": "When weddings happen across Sector 29, Sohna Road or Chattarpur, putting key family members in one 5 BHK villa beats splitting everyone across noisy hotel floors.",
+  "category": "Events & Shoots",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-staircase-1200.webp",
+  "tags": [
+    "Wedding Guest Accommodation Gurgaon",
+    "Roka Mehendi Venue Gurgaon",
+    "Small Wedding Villa Gurgaon",
+    "Family Wedding House Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can wedding families stay together or host an intimate roka/mehendi in Gurgaon?</h2>\n<p><strong><a href=\"/catarina/mehendi-roka-venue-gurgaon\">Catarina by Sandane Homes</a> is a private 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road—ideal both as an intimate roka, mehendi or haldi venue for up to 20 guests and as a home base for out-of-town wedding family.</strong> Inside are five ensuite bedrooms with walk-in closets, a private temple, a double-height marble staircase for photos and a private lift for elders.</p>\n\n<h2>Why wedding families across Gurugram prefer a villa over five hotel rooms</h2>\n<p>Anyone who has organised a Gurgaon wedding knows the real stress happens between functions—when cousins need to iron outfits, elders need a quiet afternoon nap, panditji needs space for a morning ritual, and bags sit scattered across five separate hotel rooms. A <a href=\"/catarina/villa-for-wedding-guests-gurgaon\">whole-villa stay</a> solves every logistical headache at once:</p>\n<ul>\n  <li><strong>Walk-in closets &amp; spacious suites:</strong> Five ensuite bedrooms with full walk-in wardrobes give everyone space to hang lehengas, sherwanis and jewellery without cramping.</li>\n  <li><strong>Private temple inside the house:</strong> Ideal for small family rituals, morning prayers, shagun ceremonies and blessing corners.</li>\n  <li><strong>Private lift for grandparents &amp; elders:</strong> Older relatives move effortlessly between the courtyard, dining floor and bedrooms.</li>\n  <li><strong>Six-car stilt parking &amp; servant quarters:</strong> Keep family drivers and household staff accommodated right on site.</li>\n</ul>\n\n<h2>Ceremonies &amp; wedding moments suited to Catarina</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Occasion</th>\n      <th>How Families Use Catarina</th>\n      <th>Guest Capacity / Rooms</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Intimate Roka or Ring Ceremony</th>\n      <td>Ceremony in the formal living room &amp; private temple; family meal at the 8-seat dining room</td>\n      <td>Up to 20 guests (day booking or overnight)</td>\n    </tr>\n    <tr>\n      <th>Haldi &amp; Mehendi Morning</th>\n      <td>Open rooftop terrace lawn with pergola and landscaped courtyard</td>\n      <td>Up to 20 guests; natural daylight for photography</td>\n    </tr>\n    <tr>\n      <th>Out-of-Town / NRI Family Base</th>\n      <td>Shared home between banquet events in Sector 29, Sohna Road or Delhi–Gurgaon border</td>\n      <td>5 ensuite rooms booked multi-night</td>\n    </tr>\n    <tr>\n      <th>Pre-Wedding Shoot at Home</th>\n      <td>Curved marble staircase &amp; cascading chandelier, marble foyer, rooftop pergola</td>\n      <td>Whole house exclusive for couple &amp; photo crew</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Important practical notes before booking a wedding stay or function</h2>\n<p>Catarina is an intimate residential villa in a gated Sector 57 community, designed for up to 20 guests—not a 200-guest baraat banquet hall. Decoration and outside food are discussed directly on enquiry so everything respects gated society timings, noise rules and courtyard guidelines. Read our detailed <a href=\"/blog/mehendi-sangeet-villa-gurgaon-planning-guide\">mehendi planning guide</a> and <a href=\"/blog/wedding-guests-accommodation-villa-gurgaon\">wedding guest accommodation checklist</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your wedding dates.</p>",
+  "faqs": [
+    {
+      "question": "Can we hold a small roka, mehendi or haldi ceremony at Catarina in Gurgaon?",
+      "answer": "Yes. Small family ceremonies of up to 20 guests—including roka, mehendi, haldi and baby showers—can be hosted at Catarina, booked either for the day or overnight."
+    },
+    {
+      "question": "How many wedding family members can stay overnight at Catarina?",
+      "answer": "Catarina has five large ensuite bedrooms with walk-in closets, allowing the core family or NRI relatives to stay together comfortably under one roof with servant quarters and six-car stilt parking."
+    },
+    {
+      "question": "Is Catarina suitable for elderly grandparents attending a wedding?",
+      "answer": "Yes. An internal private lift accesses every floor of the villa, and there is a dedicated private temple indoors."
+    },
+    {
+      "question": "Does Catarina handle large weddings of 100+ people?",
+      "answer": "No. Catarina hosts intimate gatherings of up to 20 guests inside a peaceful gated community in Sushant Lok 3. For larger functions, families pair a banquet venue for the reception with Catarina as their private home base and pre-wedding stay."
+    }
+  ]
+},
+{
+  "id": "shoot-location-villa-in-gurgaon-pre-wedding-fashion-brand-content",
+  "slug": "shoot-location-villa-in-gurgaon-pre-wedding-fashion-brand-content",
+  "title": "Rent a Luxury Villa for Pre-Wedding, Fashion & Brand Shoots in Gurgaon (Central Sector 57)",
+  "metaTitle": "Shoot Location Villa in Gurgaon | Pre-Wedding & Brand Productions",
+  "metaDescription": "Need an indoor-outdoor luxury villa for pre-wedding, fashion, interior or commercial shoots in Gurgaon? Rent Catarina (Sector 57) by the day: marble lobby, staircase, rooftop lawn & 6-car parking.",
+  "excerpt": "Photographers and creative directors across Cyber City, MG Road and Golf Course Road skip long highway drives for Catarina: 12 distinct architectural frames inside one 6,000 sq ft Sector 57 villa.",
+  "category": "Events & Shoots",
+  "readTime": "5 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-foyer-1200.webp",
+  "tags": [
+    "Shoot Location Villa Gurgaon",
+    "Pre Wedding Shoot Gurgaon",
+    "Fashion Shoot Location NCR",
+    "Production House Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can photographers and brands rent a luxury villa for shoots in central Gurgaon?</h2>\n<p><strong><a href=\"/catarina/shoot-location-gurgaon\">Catarina by Sandane Homes</a> in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, rents exclusively by the day for pre-wedding shoots, fashion lookbooks, D2C home-and-lifestyle campaigns, interviews and YouTube/digital productions.</strong> Within one 6,000 sq ft house, crews shoot across a marble lobby, double-height curved staircase, bar lounge, island kitchen, rooftop lawn and landscaped courtyard—with 100% power backup and stilt parking for six vehicles.</p>\n\n<h2>Why production teams from Cyber City, Sector 18, Sector 44 and MG Road shoot in Sector 57</h2>\n<p>Every hour spent driving equipment vans to outskirts farmhouses eats into daylight and crew overtime. Having a curated residential architectural backdrop inside central Gurugram keeps production days tight and predictable:</p>\n<ul>\n  <li><strong>Multi-frame efficiency:</strong> Shoot editorial entrance frames in the backlit marble foyer, cocktail mood shots at the <a href=\"/catarina/cocktail-party-venue-gurgaon\">bar lounge</a>, morning lifestyle scenes in the open island kitchen and sunset frames under the rooftop pergola without changing locations.</li>\n  <li><strong>Hair, makeup &amp; wardrobe rooms:</strong> Five ensuite bedrooms with large walk-in closets serve naturally as private green rooms, talent holding suites and steamer/rack zones.</li>\n  <li><strong>100% power backup &amp; 300 Mbps Wi-Fi:</strong> Lighting rigs, tethered shooting and live client review calls stay uninterrupted; upload dailies directly from the house.</li>\n  <li><strong>Private lift for heavy gear:</strong> Roll pelican cases and wardrobe racks smoothly between the stilt parking floor and upper storeys without lugging cases up narrow stairs.</li>\n</ul>\n\n<h2>Shot list map inside Catarina</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Visual Space</th>\n      <th>Lighting &amp; Backdrop Mood</th>\n      <th>Best Shoot Types</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Curved Staircase &amp; Marble Lobby</th>\n      <td>Double-height volume, glass balustrade, cascading chandelier, backlit stone walls</td>\n      <td>Bridal/lehenga portraits, pre-wedding couture, luxury brand reveals</td>\n    </tr>\n    <tr>\n      <th>Island Kitchen &amp; 8-Seat Dining</th>\n      <td>Clean modern cabinetry, central stone island, coved ceiling lighting</td>\n      <td>Cookware, appliances, food reels, family lifestyle commercials</td>\n    </tr>\n    <tr>\n      <th>Bar Lounge &amp; Home Theatre</th>\n      <td>Warm architectural shelving, four bar stools, cinema atmosphere</td>\n      <td>Beverage/hospitality campaigns, founder podcasts, evening couple scenes</td>\n    </tr>\n    <tr>\n      <th>Rooftop Lawn, Pergola &amp; Courtyard</th>\n      <td>Open natural daylight, greenery, sheltered pergola geometry</td>\n      <td>Resortwear lookbooks, wellness, pet-brand shoots, golden-hour portraits</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>Booking Catarina for your next production day</h2>\n<p>Total headcount on-site (including cast, models and production crew) is capped at <strong>20 people</strong> inside the gated community, and house rules on equipment unloading, timings and parking are confirmed upfront. Companies and production agencies receive a GST invoice. Review our <a href=\"/catarina/events-gurgaon\">events &amp; shoots page</a> and <a href=\"/blog/pre-wedding-shoot-roka-content-shoot-villa-gurgaon\">shoot planning guide</a>, or WhatsApp your shoot brief, date and crew size to <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>.</p>",
+  "faqs": [
+    {
+      "question": "Can we rent Catarina in Gurgaon for a one-day pre-wedding or commercial shoot?",
+      "answer": "Yes. Catarina can be booked exclusively for the day (no overnight stay needed) for pre-wedding photography, fashion lookbooks, brand ads and video shoots."
+    },
+    {
+      "question": "What is the maximum crew size allowed for a shoot at Catarina?",
+      "answer": "Up to 20 people total on site (including crew and talent). Tell us your exact crew count and equipment plan when enquiring so we can confirm gated community rules."
+    },
+    {
+      "question": "Does the villa have parking and a lift for camera gear?",
+      "answer": "Yes. There is covered stilt parking for up to six vehicles and a private lift serving every floor inside the villa."
+    },
+    {
+      "question": "Can production houses get a GST invoice for the shoot location fee?",
+      "answer": "Yes. Sandane Homes provides a GST invoice for companies and production agencies."
+    }
+  ]
+},
+{
+  "id": "private-villa-vs-5-star-hotel-gurgaon-families-groups-expats",
+  "slug": "private-villa-vs-5-star-hotel-gurgaon-families-groups-expats",
+  "title": "5-Star Hotel vs Serviced Apartment vs 5 BHK Private Villa in Gurgaon: Complete Comparison (2027)",
+  "metaTitle": "5-Star Hotel vs Villa vs Serviced Apartment Gurgaon | Guide",
+  "metaDescription": "Choosing between a 5-star hotel, a 3–4 BHK serviced apartment and Catarina 5 BHK villa in Gurgaon? Compare space, privacy, pets, kitchens, GST invoices and multi-room stays.",
+  "excerpt": "Should a family, corporate project team or relocating expat in Gurgaon book five hotel suites, a serviced apartment or an entire 5 BHK villa? A clear side-by-side breakdown.",
+  "category": "Expat Stays",
+  "readTime": "6 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Corporate Mobility Desk",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "Hotel vs Villa Gurgaon",
+    "5 BHK Villa vs Serviced Apartment",
+    "Expat Housing Gurgaon",
+    "Golf Course Road Stay Comparison",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Should you book a 5-star hotel, a serviced apartment or a private villa in Gurgaon?</h2>\n<p><strong>Book a 5-star hotel for 1–3 nights as a solo traveller needing 24/7 room service; choose a <a href=\"/residences/gurgaon\">3–4 BHK serviced apartment</a> for 30+ day family postings in a society tower; and choose <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina, a 5 BHK private villa</a> in Sushant Lok 3 (Sector 57), when you need 5 ensuite bedrooms under one roof, flexible day/night/month bookings, a private courtyard, pet-friendly rules or space to host up to 20 guests.</strong></p>\n\n<h2>Side-by-side buyer comparison across Gurugram</h2>\n<table>\n  <thead>\n    <tr>\n      <th>Decision Factor</th>\n      <th>5-Star Hotel (Cyber City / Golf Course Rd)</th>\n      <th>Serviced Apartment (<a href=\"/residences/gurgaon\" style=\"color:#E8D3A8;\">Residences by Sandane</a>)</th>\n      <th>Catarina 5 BHK Villa (Sector 57)</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <th>Minimum Stay</th>\n      <td>1 night</td>\n      <td>30 days minimum</td>\n      <td>1 day (no stay), 1 night, 1 week or monthly (whole villa or 1 room)</td>\n    </tr>\n    <tr>\n      <th>Living Space</th>\n      <td>One enclosed room (~350–600 sq ft)</td>\n      <td>2,095–2,700 sq ft entire flat/floor</td>\n      <td>~6,000 sq ft entire 5 BHK villa on 418 sq yd plot</td>\n    </tr>\n    <tr>\n      <th>Common Social Space</th>\n      <td>Public hotel lobby &amp; dining hall</td>\n      <td>Private flat living &amp; dining room</td>\n      <td>Marble lobby, formal living, 8-seat dining, bar lounge, home theatre &amp; rooftop lawn</td>\n    </tr>\n    <tr>\n      <th>Private Lift &amp; Temple</th>\n      <td>Shared public hotel lifts</td>\n      <td>Private lift landing on 4BHK builder floors</td>\n      <td>Private internal lift to every floor + private temple</td>\n    </tr>\n    <tr>\n      <th>Pets</th>\n      <td>Mostly prohibited or high pet fees</td>\n      <td>Depends on society/apartment</td>\n      <td>Pets welcome (whole villa &amp; single rooms) with courtyard</td>\n    </tr>\n    <tr>\n      <th>Private Gatherings &amp; BYOB</th>\n      <td>No outside alcohol; strict guest limits</td>\n      <td>Quiet residential rules only</td>\n      <td>Up to 20 guests allowed; BYOB with zero corkage</td>\n    </tr>\n    <tr>\n      <th>Housekeeping &amp; Utilities</th>\n      <td>Included daily</td>\n      <td>Included (housekeeping, Wi-Fi, 100% power backup)</td>\n      <td>Included (daily housekeeping, 300 Mbps Wi-Fi, 100% power backup)</td>\n    </tr>\n    <tr>\n      <th>Corporate Billing</th>\n      <td>GST invoice</td>\n      <td>Single monthly GST invoice to company</td>\n      <td>Single GST invoice to company (daily, nightly or monthly)</td>\n    </tr>\n  </tbody>\n</table>\n\n<h2>When Catarina also replaces a hotel for solo travellers</h2>\n<p>Because each of Catarina's five ensuite suites can also be booked <a href=\"/catarina/room-in-villa-gurgaon\">one room at a time</a> by the night, week or month, solo consultants or relocating professionals no longer have to choose between an overpriced hotel room and a rigid 11-month flat lease. You get an ensuite bedroom with walk-in closet, daily housekeeping, parking, 300 Mbps Wi-Fi and access to a shared island kitchen and home theatre in a quiet house of at most five parties.</p>\n<p>Compare our monthly <a href=\"/elevate-hines-sector-58-gurgaon\">3BHK residences in Sector 58</a> and <a href=\"/green-meadows-sector-27-gurgaon\">4BHK builder floors in Sector 27</a> against <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina in Sector 57</a>, or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your group size and dates for a tailored recommendation.</p>",
+  "faqs": [
+    {
+      "question": "Is a private 5 BHK villa better than booking 4 or 5 hotel rooms in Gurgaon?",
+      "answer": "For families, wedding relatives or 4–5 corporate teammates staying together, booking Catarina gives everyone private ensuite bathrooms while adding a formal living room, eight-seat dining room, modular island kitchen, home theatre, courtyard, rooftop lawn and six-car parking—with zero corridor noise from strangers."
+    },
+    {
+      "question": "Can we book Catarina for less than 30 days unlike standard serviced apartments?",
+      "answer": "Yes. While Sandane Homes' Gurgaon apartments have a 30-day minimum stay, Catarina can be booked for a single day, one night, a week or monthly."
+    },
+    {
+      "question": "Does Catarina include breakfast like a 5-star hotel?",
+      "answer": "No. Breakfast is not included at Catarina, but guests have full use of a modular island kitchen stocked with kitchenware."
+    },
+    {
+      "question": "Do expat families and foreign visitors get Form C compliance at Catarina?",
+      "answer": "Yes. All foreign guests complete standard passport/visa check-in and Form C reporting, and companies can sign the lease directly with a monthly GST invoice."
+    }
+  ]
+},
+{
+  "id": "private-theatre-movie-night-ipl-screening-villa-gurgaon",
+  "slug": "private-theatre-movie-night-ipl-screening-villa-gurgaon",
+  "title": "Private Home Theatre & Screening Villa in Gurgaon: Birthday Movie Nights, Match Screenings & Gatherings",
+  "metaTitle": "Private Theatre Villa in Gurgaon | Movie & Match Screening Party",
+  "metaDescription": "Book a private home theatre in Gurgaon inside a 5 BHK villa: Catarina in Sushant Lok 3 hosts movie nights, birthday screenings and IPL match parties for up to 20 with BYOB & rooftop.",
+  "excerpt": "Tiny mall mini-theatres rush your group out after two hours. Why groups from MG Road, Sector 29 and Golf Course Road book Catarina's home theatre inside a private 5 BHK villa.",
+  "category": "Celebrations",
+  "readTime": "5 min read",
+  "date": "December 18, 2026",
+  "publishDate": "2026-12-18",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+  "tags": [
+    "Private Theatre Gurgaon",
+    "Private Movie Screening Gurgaon",
+    "IPL Screening Villa Gurgaon",
+    "Birthday Movie Night Villa",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<h2>Where can you book a private theatre in Gurgaon with space to eat, drink and stay?</h2>\n<p><strong><a href=\"/catarina/private-theatre-party-gurgaon\">Catarina by Sandane Homes</a> in Sushant Lok 3 (Sector 57), Gurgaon, includes an indoor home theatre as part of a private 5 BHK villa for up to 20 guests—paired with a BYOB bar lounge, eight-seat dining room, rooftop terrace lawn and five ensuite bedrooms.</strong> Instead of watching the clock in a tiny commercial screening booth, your friends or family get the entire house for the day or the night.</p>\n\n<h2>Why commercial private screening pods leave groups wanting more</h2>\n<p>Mini-screening rooms in commercial complexes around Sector 29, MG Road or Sohna Road charge by strict 2-to-3 hour blocks, restrict outside food and alcohol, leave nowhere comfortable for parents or non-viewers to chat, and push everyone into the parking lot as soon as credits roll. Booking a villa with its own home theatre solves all of that:</p>\n<ul>\n  <li><strong>Screenings plus social spaces:</strong> Half the group can watch a match on the <a href=\"/catarina/ipl-screening-party-gurgaon\">IPL screening night</a> or movie inside while others catch up on the rooftop lawn or in the courtyard.</li>\n  <li><strong>Bring your own drinks, zero corkage:</strong> Pour drinks at the <a href=\"/catarina/byob-party-villa-gurgaon\">bar lounge</a> without commercial theatre markups.</li>\n  <li><strong>Turn movie night into a staycation:</strong> Stay overnight across five ensuite bedrooms instead of splitting up before midnight.</li>\n</ul>\n\n<h2>Popular ways Gurgaon groups use Catarina's home theatre</h2>\n<ul>\n  <li><strong>Surprise birthday &amp; anniversary tributes:</strong> Play a surprise video montage from friends and family across cities, followed by cake on the rooftop pergola.</li>\n  <li><strong>Kids' movie sleepovers:</strong> Children watch films in the theatre while adults dine in the formal living and dining area.</li>\n  <li><strong>Cricket &amp; tournament screenings:</strong> Gather up to 20 friends with covered stilt parking for six cars and 100% power backup so a power blink never cuts off the final over.</li>\n  <li><strong>Corporate farewells &amp; founder decks:</strong> Present slideshows cleanly before transitioning to dinner and drinks.</li>\n</ul>\n<p>Note that Catarina is inside a Sector 57 gated community, so house rules on music, timings and parking apply and are confirmed on booking. Visit the <a href=\"/catarina/private-theatre-party-gurgaon\">private theatre party page</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> to check your preferred date and time.</p>",
+  "faqs": [
+    {
+      "question": "Is there a private theatre in Gurgaon you can book for a birthday or movie night?",
+      "answer": "Yes. Catarina by Sandane Homes in Sushant Lok 3 (Sector 57) is a private 5 BHK villa with a dedicated indoor home theatre, bar lounge, rooftop lawn and five bedrooms for up to 20 guests."
+    },
+    {
+      "question": "Can we book Catarina just for a daytime or evening screening without staying the night?",
+      "answer": "Yes. Catarina offers day bookings with no overnight stay as well as overnight bookings—ideal for movie marathons, cricket screenings or surprise slideshows."
+    },
+    {
+      "question": "Can we bring our own drinks for a screening party at Catarina?",
+      "answer": "Yes. Catarina is BYOB with no corkage, and has a bar lounge and modular island kitchen."
+    },
+    {
+      "question": "Do other guests share the home theatre when we book the whole villa?",
+      "answer": "No. Whole-villa bookings give your group exclusive use of the entire house, home theatre, rooftop lawn and courtyard."
+    }
+  ]
+},
+
+{
   "id": "company-party-international-team-gurgaon-expats",
   "slug": "company-party-international-team-gurgaon-expats",
   "title": "Hosting a Company Party for an International Team in Gurgaon",
@@ -2531,8 +2952,8 @@ export const blogPosts = [
     "id": "complete-guide-to-living-in-sector-27-and-sushant-lok-1-gurgaon",
     "slug": "complete-guide-to-living-in-sector-27-and-sushant-lok-1-gurgaon",
     "title": "The Complete Guide to Living in Sector 27 & Sushant Lok 1 Gurgaon: Lifestyle, Metro & Housing",
-    "metaTitle": "Living in Sector 27 & Sushant Lok 1 Gurgaon | Complete Guide",
-    "metaDescription": "Comprehensive lifestyle guide to Sector 27 and Sushant Lok 1 Gurgaon. Galleria Market, Millennium City Centre Metro, parks, top schools & luxury serviced apartments.",
+    "metaTitle": "Sector 27 Gurgaon: Nearest Metro, Markets & Living Guide",
+    "metaDescription": "The nearest metro to Sector 27 Gurgaon is Millennium City Centre on the Yellow Line. Our guide covers it, plus Galleria Market, Sushant Lok 1, schools and furnished homes to rent.",
     "excerpt": "Everything you need to know about living in Sector 27 and Sushant Lok 1 Gurgaon. Explore Galleria Market, Metro connectivity, healthcare, and premium serviced living with Sandane Homes.",
     "category": "Neighborhood Guide",
     "readTime": "8 min read",

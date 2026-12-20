@@ -518,6 +518,11 @@ blogPosts.forEach((post) => {
   const pageTitle = post.metaTitle || `${post.title} | Sandane Homes Journal`;
   const pageDescription = post.metaDescription || post.excerpt;
 
+  const isCatarinaPost = Boolean(
+    (post.tags && post.tags.includes('Catarina by Sandane Homes')) ||
+    (typeof post.content === 'string' && post.content.includes('/catarina'))
+  );
+
   const schemas = [
     {
       "@context": "https://schema.org",
@@ -527,6 +532,15 @@ blogPosts.forEach((post) => {
       "image": ogImage,
       "datePublished": isoDate,
       "dateModified": isoDate,
+      ...(post.tags && post.tags.length > 0 && { "keywords": post.tags.join(', ') }),
+      ...(isCatarinaPost && {
+        "about": { "@id": `${BASE_URL}${CATARINA_PATH}#villa` },
+        "spatialCoverage": {
+          "@type": "Place",
+          "name": "Sushant Lok 3, Sector 57, Gurugram, Haryana, India",
+          "address": { "@type": "PostalAddress", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" },
+        },
+      }),
       "author": { "@type": "Organization", "name": post.author || "Sandane Homes" },
       "publisher": {
         "@type": "Organization",
@@ -1110,6 +1124,150 @@ const finalSchemas = (route, pageBlocks, mapBlocks) => {
   return out;
 };
 
+// ── Markdown copies of the Residences pages, for AI assistants and agents ──
+// Same idea as the Catarina copies above: every Gurgaon Residences page also exists as plain
+// Markdown at its address plus ".md", linked from <head> and listed in llms.txt. Built from the
+// page data, so the facts match the HTML. vercel.json marks *.md noindex.
+const RES_CONTACT_MD = [
+  '## Contact',
+  '',
+  '- WhatsApp: +91 88262 69690 (https://wa.me/918826269690)',
+  '- Phone: +91 97117 22273',
+  '- Email: residences@sandanehomes.com',
+  `- Corporate housing quote form: ${BASE_URL}/corporate-housing-quote`,
+  '- LINE (Japanese): https://line.me/ti/p/hrUpm82UQu',
+  '- No prices are published; quotes depend on the home, the dates and the services.',
+].join('\n');
+const RES_FACTS_MD = [
+  '## Residences by Sandane Homes: key facts',
+  '',
+  '| | |',
+  '|---|---|',
+  '| What | Entire furnished 3–5 BHK homes and villas, not hotel rooms or shared flats |',
+  '| Who for | Expat and corporate employees, families and project teams |',
+  '| Minimum stay | 30 days, then month by month, up to multi-year postings |',
+  '| Included | Furniture and kitchenware, daily housekeeping (linen changed twice a week), Wi-Fi, electricity, water, 100% power backup, maintenance and repairs |',
+  '| Billing | Company lease, one monthly GST invoice to the company; no broker fees |',
+  '| Languages | Help in Japanese, and a bilingual city guide on arrival |',
+  '| Where | Gurugram (Gurgaon); on demand also Noida and Greater Noida |',
+  '| Price | Not published; quoted for the home and dates |',
+].join('\n');
+const resHomeUrl = (h) => `${BASE_URL}/${h.slug}`;
+const RES_HOMES_MD = [
+  '## Our homes in Gurgaon',
+  '',
+  '| Home | Where | Type | Size | Nearest metro | To DLF Cyber City |',
+  '|---|---|---|---|---|---|',
+  ...gurugramResidences.filter((h) => h.slug !== CATARINA_SLUG).map((h) =>
+    `| [${h.name}](${resHomeUrl(h)}) | ${h.sector}, ${h.neighbourhood} | ${h.configuration} | ${h.size || ''} | ${h.metro || ''} | ${h.cyberCity || ''} |`),
+  `| [Catarina by Sandane Homes](${BASE_URL}${CATARINA_PATH}) | Sushant Lok 3, Sector 57 | 5 BHK villa, also single ensuite rooms | about 6,000 sq ft | | |`,
+].join('\n');
+const mdQa = (faqs) => faqs.map(({ q, a }) => `### ${q}\n\n${stripHtml(a)}`).join('\n\n');
+// FAQs from the page's FAQPage schema: from SEO_MAP, or else from the finished HTML (some pages
+// add their FAQ block while prerendering). The Markdown files are written after the HTML.
+const faqsFromSeo = (route) => {
+  let fp = (SEO_MAP[route]?.schemas || []).find((s) => s && s['@type'] === 'FAQPage');
+  if (!fp) {
+    try {
+      const html = fs.readFileSync(path.join(distPath, route.substring(1), 'index.html'), 'utf8');
+      for (const m of html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)) {
+        const j = JSON.parse(m[1]);
+        const found = (j['@graph'] || [j]).find((s) => s && s['@type'] === 'FAQPage');
+        if (found) { fp = found; break; }
+      }
+    } catch { /* no HTML yet: no FAQs */ }
+  }
+  return fp ? fp.mainEntity.map((m) => ({ q: m.name, a: m.acceptedAnswer?.text || '' })) : [];
+};
+const resPage = ({ route, heading, intro = [], body = [], faqs = [], related = [] }) => [
+  `# ${heading}`,
+  '',
+  `> ${SEO_MAP[route].description}`,
+  '',
+  `Web page: ${BASE_URL}${route}`,
+  '',
+  ...intro.flatMap((p) => [stripHtml(p), '']),
+  ...body.flatMap((b) => [b, '']),
+  RES_FACTS_MD,
+  '',
+  RES_HOMES_MD,
+  '',
+  ...(faqs.length ? ['## Questions', '', mdQa(faqs), ''] : []),
+  RES_CONTACT_MD,
+  '',
+  ...(related.length ? ['## Related pages', '', related.map(([to, label]) => `- [${label}](${to.startsWith('http') ? to : BASE_URL + to})`).join('\n'), ''] : []),
+].join('\n');
+
+const RESIDENCES_MARKDOWN = [];
+const addResMd = (route, build) => { if (SEO_MAP[route]) RESIDENCES_MARKDOWN.push([route, build]); };
+
+// Keyword pages (src/data/residenceSearchPages.js): full text.
+residenceSearchPages.filter((p) => !p.canonicalPath).forEach((page) => {
+  addResMd(`/${page.slug}`, () => resPage({
+    route: `/${page.slug}`,
+    heading: page.h1,
+    intro: [page.lead],
+    body: page.sections.map((s) => [
+      `## ${s.heading}`,
+      '',
+      ...(s.paragraphs || []).map(stripHtml).flatMap((x) => [x, '']),
+      ...(s.points ? [s.points.map((x) => `- ${stripHtml(x)}`).join('\n')] : []),
+    ].join('\n').trim()),
+    faqs: (page.faqs || []).map((f) => ({ q: f.q || f.question, a: f.a || f.answer })),
+    related: (page.related || []).map((r) => [r.href, r.text]),
+  }));
+});
+
+// The Gurgaon homes hub.
+addResMd(GURUGRAM_HUB_PATH, () => resPage({
+  route: GURUGRAM_HUB_PATH,
+  heading: 'Serviced apartments in Gurgaon for expats: homes by Residences by Sandane Homes',
+  body: gurugramResidences.filter((h) => h.slug !== CATARINA_SLUG).map((h) => [
+    `## ${h.name}, ${h.sector}`,
+    '',
+    `${h.propertyType}, ${h.configuration}${h.size ? `, ${h.size}` : ''}. ${h.neighbourhood}. Nearest metro: ${h.metro}. DLF Cyber City: ${h.cyberCity}. Best for: ${h.bestFor}.`,
+    '',
+    (h.highlights || []).map((x) => `- ${x}`).join('\n'),
+    '',
+    `Page: ${resHomeUrl(h)}`,
+  ].join('\n')),
+  faqs: gurugramHubFaqs,
+  related: [['/gurugram-corporate-housing', 'Corporate housing in Gurgaon'], ['/gurugram/japanese-expat-housing', 'Japanese expat housing in Gurgaon'], ['/residences', 'Residences by Sandane Homes']],
+}));
+
+// Each home we run in Gurgaon (src/data/landingPages.js + gurugramResidences.js).
+gurugramResidences.filter((h) => h.slug !== CATARINA_SLUG).forEach((h) => {
+  const lp = landingPages.find((p) => p.slug === h.slug);
+  if (!lp) return;
+  addResMd(`/${h.slug}`, () => resPage({
+    route: `/${h.slug}`,
+    heading: lp.h1,
+    intro: [lp.intro],
+    body: [
+      ['## This home', '', '| | |', '|---|---|',
+        `| Building | ${h.name}, ${h.sector}, ${h.neighbourhood} |`,
+        `| Type | ${h.propertyType}, ${h.configuration} |`,
+        ...(h.size ? [`| Size | ${h.size} |`] : []),
+        `| Nearest metro | ${h.metro} |`,
+        `| DLF Cyber City | ${h.cyberCity} |`,
+        `| Best for | ${h.bestFor} |`].join('\n'),
+      ...(lp.inclusions?.length ? [['## What is included', '', lp.inclusions.map((x) => `- ${stripHtml(x)}`).join('\n')].join('\n')] : []),
+    ],
+    faqs: (lp.faqs || []).map((f) => ({ q: f.question, a: f.answer })),
+    related: [[GURUGRAM_HUB_PATH, 'All our homes in Gurgaon'], ...(lp.related || []).map((r) => [r.link, r.text])],
+  }));
+});
+
+// Hub and audience pages: their FAQs come from the page's own FAQPage schema.
+[
+  ['/residences', 'Residences by Sandane Homes: furnished homes for expat and corporate employees'],
+  ['/gurugram-corporate-housing', 'Corporate housing in Gurgaon'],
+  ['/gurugram/japanese-expat-housing', 'Japanese expat housing in Gurgaon (日本人駐在員向け住宅)'],
+  ['/gurugram/korean-expat-housing', 'Korean expat housing in Gurgaon'],
+].forEach(([route, heading]) => addResMd(route, () => resPage({ route, heading, faqs: faqsFromSeo(route) })));
+
+RESIDENCES_MARKDOWN.forEach(([route]) => { SEO_MAP[route].markdownPath = `${route}.md`; });
+
 Object.keys(SEO_MAP).forEach((route) => {
   const seo = SEO_MAP[route];
   const canonical = seo.canonicalUrl || `${BASE_URL}${route === '/' ? '' : route}`;
@@ -1222,6 +1380,12 @@ CATARINA_MARKDOWN.forEach(([route, build]) => {
   fs.writeFileSync(file, build(), 'utf8');
 });
 console.log(`Wrote ${CATARINA_MARKDOWN.length} Catarina Markdown pages.`);
+RESIDENCES_MARKDOWN.forEach(([route, build]) => {
+  const file = path.join(distPath, `${route.substring(1)}.md`);
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, build(), 'utf8');
+});
+console.log(`Wrote ${RESIDENCES_MARKDOWN.length} Residences Markdown pages.`);
 
 if (renderApp) {
   console.log(`Prerendered page HTML for ${prerenderedCount} routes.`);
@@ -1532,7 +1696,8 @@ function buildSitemapXml() {
 
   // 8. Blog Posts
   blogPosts.forEach((post) => {
-    const isHighPriority = highPrioritySlugs.includes(post.slug) || /gurgaon|gurugram|daikin/.test(post.slug);
+    const isCatarina = (post.tags || []).includes('Catarina by Sandane Homes') || (typeof post.content === 'string' && post.content.includes('/catarina'));
+    const isHighPriority = highPrioritySlugs.includes(post.slug) || isCatarina || /gurgaon|gurugram|catarina|daikin/.test(post.slug);
     const priority = isHighPriority ? '0.85' : '0.75';
     const rawDate = new Date(post.date);
     const now = new Date();
@@ -1608,7 +1773,7 @@ function buildResidencesSitemapXml() {
 
   // Gurugram & Expat Corporate Housing Blogs
   blogPosts.forEach((post) => {
-    const isGurgaonOrCorporate = /gurgaon|gurugram|daikin|expat|corporate-housing|serviced-apartment|cyber-city/.test(post.slug);
+    const isGurgaonOrCorporate = /gurgaon|gurugram|catarina|daikin|expat|corporate-housing|serviced-apartment|cyber-city/.test(post.slug);
     if (isGurgaonOrCorporate) {
       const rawDate = new Date(post.date);
       const now = new Date();
@@ -1659,8 +1824,8 @@ function buildCatarinaSitemapXml() {
   xml += url(COST_SPLITTER_PATH, '0.7', 'monthly', [catarinaPhoto('bar-lounge').src]);
   // Guides about booking Catarina (English, Japanese, Korean).
   const guideSlugs = new Set([...CATARINA_GUIDES.map(([slug]) => slug), ...catarinaPages.flatMap((p) => (p.guides || []).map(([slug]) => slug))]);
-  blogPosts.filter((post) => guideSlugs.has(post.slug) && !post.noindex).forEach((post) => {
-    xml += url(`/blog/${post.slug}`, '0.8', 'weekly', post.coverImage && !post.coverImage.startsWith('http') ? [post.coverImage] : []);
+  blogPosts.filter((post) => (guideSlugs.has(post.slug) || (post.tags || []).includes('Catarina by Sandane Homes') || (typeof post.content === 'string' && post.content.includes('/catarina'))) && !post.noindex).forEach((post) => {
+    xml += url(`/blog/${post.slug}`, '0.85', 'weekly', post.coverImage && !post.coverImage.startsWith('http') ? [post.coverImage] : []);
   });
   return xml + `</urlset>\n`;
 }
