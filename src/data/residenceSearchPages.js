@@ -27,7 +27,7 @@ export const residenceSearchPages = [
   {
     slug: 'long-stay-serviced-apartments-gurgaon',
     city: 'gurugram',
-    metaTitle: 'Long Stay Serviced Apartments in Gurgaon | Monthly to Multi-Year | Residences by Sandane Homes',
+    metaTitle: 'Long Stay Serviced Apartments in Gurgaon | Monthly to Years',
     metaDescription: 'Long stay serviced apartments in Gurgaon, from one month to several years: entire furnished 3–5 BHK homes and villas in Gurgaon, with housekeeping, Wi-Fi, utilities and power backup in one monthly amount. GST invoice to your company.',
     eyebrow: 'Gurgaon · One month to multi-year',
     h1: 'Long Stay Serviced Apartments in Gurgaon',
@@ -79,7 +79,7 @@ export const residenceSearchPages = [
   {
     slug: 'fully-furnished-house-for-rent-gurgaon',
     city: 'gurugram',
-    metaTitle: 'Fully Furnished House for Rent in Gurgaon | 5 BHK Villa & 4 BHK Floors | Residences by Sandane Homes',
+    metaTitle: 'Fully Furnished House for Rent in Gurgaon | 4–5 BHK',
     metaDescription: 'Fully furnished houses for rent in Gurgaon by the month: a 5 BHK villa in Sushant Lok 3, 4 BHK independent floors in Sector 27 and 3 BHK apartments in Sector 58. Move in with a suitcase: furniture, kitchenware, linen, Wi-Fi, housekeeping and maintenance included.',
     eyebrow: 'Gurgaon · Sushant Lok 3, Sector 27 & Sector 58',
     h1: 'Fully Furnished House for Rent in Gurgaon',
@@ -138,7 +138,7 @@ export const residenceSearchPages = [
   {
     slug: '3-bhk-4-bhk-fully-furnished-flat-for-rent-gurgaon',
     city: 'gurugram',
-    metaTitle: '3 BHK & 4 BHK Fully Furnished Flat for Rent in Gurgaon | Monthly | Residences by Sandane Homes',
+    metaTitle: '3 & 4 BHK Fully Furnished Flat for Rent in Gurgaon, Monthly',
     metaDescription: 'Fully furnished 3 BHK and 4 BHK flats for rent in Gurgaon by the month: a 3 BHK in Sector 58 (2,095–2,595 sq ft) and 4 BHK floors in Sector 27 (2,230 and ~2,700 sq ft), with housekeeping, Wi-Fi, utilities and no brokerage.',
     eyebrow: 'Gurgaon · 3 BHK & 4 BHK · Monthly',
     h1: '3 BHK & 4 BHK Fully Furnished Flats for Rent in Gurgaon',
@@ -198,7 +198,7 @@ export const residenceSearchPages = [
   {
     slug: 'corporate-guest-house-gurgaon',
     city: 'gurugram',
-    metaTitle: 'Corporate Guest House in Gurgaon | Entire Homes for Company Teams | Residences by Sandane Homes',
+    metaTitle: 'Corporate Guest House in Gurgaon on a Monthly Basis',
     metaDescription: 'A corporate guest house in Gurgaon without running one yourself: entire furnished 3–5 BHK homes and villas for visiting staff, project teams and expats, with housekeeping, meals, car service and one monthly GST invoice to your company.',
     eyebrow: 'Gurgaon · For HR, admin and travel desks',
     h1: 'Corporate Guest House in Gurgaon',
@@ -246,10 +246,184 @@ export const residenceSearchPages = [
     ],
   },
   {
+    "slug": "monthly-rental-apartments-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Monthly Rental Apartments in Gurgaon | Fully Furnished",
+    "metaDescription": "Monthly rentals in Gurgaon without an 11-month lease: entire furnished 3 and 4 BHK homes in Sector 58 and Sector 27, with housekeeping, Wi-Fi and utilities. 30-day minimum.",
+    "eyebrow": "Gurgaon · From 30 days",
+    "h1": "Monthly Rental Apartments in Gurgaon",
+    "lead": "For when you need a furnished home for a few months, not an 11-month lease: move in with a suitcase, pay one monthly amount, and stay for as long as the work lasts.",
+    "sections": [
+      {
+        "heading": "A short-term rental without the usual problems",
+        "paragraphs": [
+          "Most flats in Gurgaon are let on 11-month agreements, often unfurnished or semi-furnished, through a broker. Holiday rentals are built for a few nights, and the price and service rarely suit a stay of several months.",
+          "Our homes sit in between: entire furnished apartments and independent floors in settled residential sectors, rented by the month from 30 days, with housekeeping and the bills taken care of. There are no broker fees."
+        ]
+      },
+      {
+        "heading": "What one monthly amount covers",
+        "points": [
+          "An entire furnished home: a 3 BHK at Conscient Hines Elevate, Sector 58, or a 4 BHK independent floor in Sector 27",
+          "Daily housekeeping, with linen changed twice a week",
+          "Wi-Fi, electricity and water",
+          "100% power backup and society maintenance charges",
+          "Repairs handled by our team",
+          "A monthly GST invoice for companies"
+        ]
+      },
+      {
+        "heading": "Who rents by the month",
+        "paragraphs": [
+          "Families who have just moved and are waiting for a long lease or a shipment, expats on assignments of a few months, project teams, and people whose own home is being renovated. Companies often lease the home and pay us directly."
+        ]
+      },
+      {
+        "heading": "Shorter than a month?",
+        "paragraphs": [
+          "Our apartments and floors start at 30 days. For a few nights or weeks, Catarina, our villa in Sushant Lok 3 (Sector 57), rents single ensuite rooms by the night, the week or the month."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the minimum stay?",
+        "a": "One month (30 days), up to multi-year postings."
+      },
+      {
+        "q": "Are the apartments fully furnished?",
+        "a": "Yes. They are furnished and equipped by us, so you can move in with a suitcase."
+      },
+      {
+        "q": "What is included in the monthly amount?",
+        "a": "Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water, 100% power backup, society maintenance charges and repairs. There are no broker fees."
+      },
+      {
+        "q": "Do you have 1 BHK or 2 BHK apartments?",
+        "a": "No. Our Gurgaon homes are 3 BHK apartments and 4 BHK independent floors. For one person, a single ensuite room at Catarina, booked by the month, is the closest option."
+      },
+      {
+        "q": "Can my company pay?",
+        "a": "Yes. The company can lease the home, and we send a GST invoice every month."
+      },
+      {
+        "q": "How much is the monthly rent?",
+        "a": "We do not publish prices. It depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+      }
+    ],
+    "related": [
+      {
+        "text": "Long stay serviced apartments in Gurgaon",
+        "href": "/long-stay-serviced-apartments-gurgaon"
+      },
+      {
+        "text": "Temporary housing for relocating employees",
+        "href": "/temporary-housing-relocating-employees-gurgaon"
+      },
+      {
+        "text": "3 & 4 BHK fully furnished flats for rent",
+        "href": "/3-bhk-4-bhk-fully-furnished-flat-for-rent-gurgaon"
+      },
+      {
+        "text": "A room in a villa by the night or month",
+        "href": "/catarina/room-in-villa-gurgaon"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
+  {
+    "slug": "luxury-serviced-apartments-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Luxury Serviced Apartments in Gurgaon | 3–4 BHK Homes",
+    "metaDescription": "Luxury serviced apartments in Gurgaon: 3 BHK homes of 2,095–2,595 sq ft at Conscient Hines Elevate, Sector 58, with a clubhouse pool, and 4 BHK private floors in Sector 27.",
+    "eyebrow": "Gurgaon · Sector 58 & Sector 27",
+    "h1": "Luxury Serviced Apartments in Gurgaon",
+    "lead": "Space, a good address and someone looking after the home every day: entire 3 and 4 bedroom homes for senior executives and expat families on long stays.",
+    "sections": [
+      {
+        "heading": "Conscient Hines Elevate, Sector 58",
+        "points": [
+          "An international-grade tower developed with Hines, on Golf Course Extension Road",
+          "Clubhouse with a pool and squash courts, included with the stay",
+          "A vehicle-free landscaped podium",
+          "3 BHK apartments of 2,095–2,595 sq ft",
+          "Sector 55-56 Rapid Metro about 8 minutes and Cyber City about 18 minutes by car"
+        ]
+      },
+      {
+        "heading": "Private 4 BHK floors in Sector 27",
+        "points": [
+          "An entire independent floor with four bedrooms at Green Meadows or Sushant Lok Block A",
+          "Green Meadows: Millennium City Centre metro about 8 minutes on foot, Cyber City about 10 minutes by car",
+          "Sushant Lok Block A: the metro about 4 minutes and Cyber City about 12 minutes by car",
+          "Quiet residential lanes, close to Galleria Market"
+        ]
+      },
+      {
+        "heading": "What makes a long stay comfortable",
+        "paragraphs": [
+          "On a posting of months or years, luxury is less about a lobby and more about daily life: a bedroom for everyone, a room to work from, a proper kitchen, reliable power and Wi-Fi, and a team that handles housekeeping and repairs. Every home comes with daily housekeeping, linen changed twice a week, utilities, 100% power backup and a monthly GST invoice for the company.",
+          "Our team also helps in Japanese, which many families moving from Japan appreciate in their first weeks."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which of your homes have a pool?",
+        "a": "Conscient Hines Elevate in Sector 58 has a clubhouse with a pool and squash courts, included with the stay. The Sector 27 floors are independent floors without a pool."
+      },
+      {
+        "q": "How big are the apartments?",
+        "a": "The Elevate apartments are 3 BHK, 2,095–2,595 sq ft. The Sector 27 homes are entire 4 BHK floors."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "One month (30 days), up to multi-year postings."
+      },
+      {
+        "q": "Can the company lease the apartment?",
+        "a": "Yes. We invoice the company each month with a GST invoice."
+      },
+      {
+        "q": "Do you have support in Japanese?",
+        "a": "Yes. Our team can help in Japanese."
+      },
+      {
+        "q": "Do you have a luxury villa as well?",
+        "a": "Yes. Catarina by Sandane Homes is a 5 BHK villa in Sushant Lok 3 (Sector 57), booked by the night or the month, or a single ensuite room at a time."
+      }
+    ],
+    "related": [
+      {
+        "text": "Conscient Hines Elevate, Sector 58",
+        "href": "/elevate-hines-sector-58-gurgaon"
+      },
+      {
+        "text": "Serviced apartments for families in Gurgaon",
+        "href": "/family-serviced-apartments-gurgaon"
+      },
+      {
+        "text": "Serviced apartments near Golf Course Road",
+        "href": "/gurugram/golf-course-road"
+      },
+      {
+        "text": "Corporate housing in Gurgaon",
+        "href": "/gurugram-corporate-housing"
+      },
+      {
+        "text": "Japanese expat housing in Gurgaon",
+        "href": "/gurugram/japanese-expat-housing"
+      }
+    ]
+  },
+  {
     slug: 'serviced-apartments-dlf-cyber-city-gurgaon',
     city: 'gurugram',
     homes: ['green-meadows-sector-27-gurgaon', 'sushant-lok-block-a-sector-27-gurgaon', 'elevate-hines-sector-58-gurgaon'],
-    metaTitle: 'Serviced Apartments near DLF Cyber City Gurgaon | 10–12 Min Drive | Residences by Sandane Homes',
+    metaTitle: 'Serviced Apartments near DLF Cyber City, Gurgaon',
     metaDescription: 'Serviced apartments near DLF Cyber City and Cyber Hub: entire furnished 4 BHK floors in Sector 27, about 10–12 minutes by car, and 3 BHK apartments in Sector 58. For company expats and teams on long stays, with GST billing.',
     eyebrow: 'Gurgaon · Near Cyber City & Cyber Hub',
     h1: 'Serviced Apartments near DLF Cyber City',
@@ -296,7 +470,7 @@ export const residenceSearchPages = [
     slug: 'serviced-apartments-golf-course-road-gurgaon',
     city: 'gurugram',
     homes: ['elevate-hines-sector-58-gurgaon'],
-    metaTitle: 'Serviced Apartments on Golf Course Extension Road Gurgaon | Sector 58 | Residences by Sandane Homes',
+    metaTitle: 'Service Apartments on Golf Course Extension Road, Gurgaon',
     metaDescription: 'Serviced 3 BHK apartments at Conscient Hines Elevate, Sector 58 on Golf Course Extension Road, Gurgaon: 2,095–2,595 sq ft, clubhouse with pool and squash courts, furnished and looked after for long company stays.',
     eyebrow: 'Gurgaon · Sector 58 · Golf Course Extension Road',
     h1: 'Serviced Apartments on Golf Course Extension Road',
@@ -333,6 +507,7 @@ export const residenceSearchPages = [
     related: [
       { text: 'Conscient Hines Elevate, Sector 58', href: '/elevate-hines-sector-58-gurgaon' },
       { text: 'Serviced apartments on Golf Course Road', href: '/gurugram/golf-course-road' },
+      { text: 'Luxury serviced apartments in Gurgaon', href: '/luxury-serviced-apartments-gurgaon' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
     ],
@@ -344,7 +519,7 @@ export const residenceSearchPages = [
       "green-meadows-sector-27-gurgaon",
       "sushant-lok-block-a-sector-27-gurgaon"
     ],
-    "metaTitle": "Furnished Independent Floor for Rent in Gurgaon | 4 BHK | Residences by Sandane Homes",
+    "metaTitle": "Furnished Independent Floor for Rent in Gurgaon | 4 BHK",
     "metaDescription": "Furnished 4 BHK independent floors for rent in Gurgaon by the month, in Sector 27 near HUDA City Centre metro: 2,230 and about 2,700 sq ft, housekeeping included, no brokerage.",
     "eyebrow": "Gurgaon · Sector 27 · 4 BHK floors",
     "h1": "Furnished Independent Floor for Rent in Gurgaon",
@@ -431,7 +606,7 @@ export const residenceSearchPages = [
   {
     "slug": "temporary-housing-relocating-employees-gurgaon",
     "city": "gurugram",
-    "metaTitle": "Temporary Housing for Relocating Employees in Gurgaon | Residences by Sandane Homes",
+    "metaTitle": "Temporary Housing for Relocating Employees in Gurgaon",
     "metaDescription": "Temporary housing in Gurgaon for employees relocating with their families: an entire furnished home from day one, by the month, while they settle in. Company lease, GST invoice.",
     "eyebrow": "Gurgaon · Relocation · From one month",
     "h1": "Temporary Housing for Relocating Employees in Gurgaon",
@@ -514,7 +689,7 @@ export const residenceSearchPages = [
   {
     "slug": "family-serviced-apartments-gurgaon",
     "city": "gurugram",
-    "metaTitle": "Serviced Apartments for Families in Gurgaon | 3–5 BHK | Residences by Sandane Homes",
+    "metaTitle": "Serviced Apartments for Families in Gurgaon | 3–5 BHK",
     "metaDescription": "Serviced apartments for families in Gurgaon: entire furnished 3–5 BHK homes and a villa, with a kitchen, a bedroom for each child and housekeeping, rented by the month.",
     "eyebrow": "Gurgaon · For families · 3–5 BHK",
     "h1": "Serviced Apartments for Families in Gurgaon",
@@ -593,7 +768,7 @@ export const residenceSearchPages = [
   {
     "slug": "employee-accommodation-gurgaon",
     "city": "gurugram",
-    "metaTitle": "Employee Accommodation in Gurgaon | Staff Housing | Residences by Sandane Homes",
+    "metaTitle": "Employee Accommodation in Gurgaon | Staff Housing",
     "metaDescription": "Employee and staff accommodation in Gurgaon: entire furnished 3–5 BHK homes for staff, trainees and visiting teams, leased to the company by the month with one GST invoice.",
     "eyebrow": "Gurgaon · Staff & team housing",
     "h1": "Employee Accommodation in Gurgaon",
@@ -695,6 +870,7 @@ export const residenceSearchPages = [
     ],
     related: [
       { text: 'Serviced apartments on Golf Course Road', href: '/gurugram/golf-course-road' },
+      { text: 'Luxury serviced apartments in Gurgaon', href: '/luxury-serviced-apartments-gurgaon' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
     ],
   },
@@ -721,6 +897,7 @@ export const residenceSearchPages = [
     ],
     related: [
       { text: 'Serviced apartments on Golf Course Road', href: '/gurugram/golf-course-road' },
+      { text: 'Luxury serviced apartments in Gurgaon', href: '/luxury-serviced-apartments-gurgaon' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
     ],
   },
@@ -755,7 +932,7 @@ export const residenceSearchPages = [
   {
     slug: 'fully-furnished-house-for-rent-greater-noida',
     city: 'greater-noida',
-    metaTitle: 'Fully Furnished House & Flat for Rent in Greater Noida | Entire 3–5 BHK Homes | Residences by Sandane Homes',
+    metaTitle: 'Fully Furnished House for Rent in Greater Noida | 3–5 BHK',
     metaDescription: 'Fully furnished houses, villas and flats for rent in Greater Noida: entire 3–5 BHK homes in Jaypee Greens, Ansal Golf Links and Godrej Golf Link, with housekeeping, Wi-Fi and maintenance included. Monthly and long company leases.',
     eyebrow: 'Greater Noida · Entire 3–5 BHK homes and villas',
     h1: 'Fully Furnished House for Rent in Greater Noida',
@@ -804,7 +981,7 @@ export const residenceSearchPages = [
   {
     slug: 'corporate-guest-house-greater-noida',
     city: 'greater-noida',
-    metaTitle: 'Corporate Guest House in Greater Noida | Company Accommodation for Teams | Residences by Sandane Homes',
+    metaTitle: 'Corporate Guest House in Greater Noida for Teams',
     metaDescription: 'A company guest house in Greater Noida for visiting engineers, expats and project teams: entire furnished 3–5 BHK homes and villas with housekeeping, Korean & Japanese meals, car service to the plant or office and one monthly GST invoice.',
     eyebrow: 'Greater Noida · For HR, admin and travel desks',
     h1: 'Corporate Guest House in Greater Noida',
@@ -855,7 +1032,7 @@ export const residenceSearchPages = [
     slug: 'about-residences-by-sandane-homes',
     city: 'ncr',
     about: true, // adds an Organization entry with contact details to the JSON-LD
-    metaTitle: 'Residences by Sandane Homes: Facts, Locations & How It Works | Long Stay Homes in Gurgaon & Greater Noida',
+    metaTitle: 'About Residences by Sandane Homes: Facts & Locations',
     metaDescription: 'Quick facts about Residences by Sandane Homes: entire furnished 3–5 BHK homes and villas in Gurgaon (Sector 27, Sector 58 and the Catarina villa in Sushant Lok 3) and Greater Noida, leased by the month to companies and expats. Minimum stay, what is included, billing and how to contact us.',
     eyebrow: 'Quick facts',
     h1: 'Residences by Sandane Homes: Quick Facts',
@@ -942,7 +1119,7 @@ export const residenceSearchPages = [
   {
     slug: 'expat-employee-housing-guide-gurgaon',
     city: 'gurugram',
-    metaTitle: 'How to House Expat Employees in Gurgaon: A Guide for HR & Admin | Residences by Sandane Homes',
+    metaTitle: 'How to House Expat Employees in Gurgaon: HR Guide',
     metaDescription: 'A practical guide for HR and admin teams housing expat employees in Gurgaon: hotel vs serviced apartment vs company lease, choosing an area by commute, what to check before you sign, and how billing usually works.',
     eyebrow: 'Guide for HR & admin teams',
     h1: 'How to House Expat Employees in Gurgaon',
@@ -1011,7 +1188,7 @@ export const residenceSearchPages = [
   {
     slug: 'company-lease-apartments-delhi-ncr',
     city: 'ncr',
-    metaTitle: 'Company Lease Apartments in Gurgaon & Greater Noida | Furnished Homes for Employees | Residences by Sandane Homes',
+    metaTitle: 'Company Lease Apartments in Gurgaon & Greater Noida',
     metaDescription: 'Furnished 3–5 BHK homes and villas leased to your company for employees and expats in Gurgaon and Greater Noida: one agreement, one monthly GST invoice, and your employee never deals with rent, deposits or landlords. One month to multi-year.',
     eyebrow: 'Gurgaon & Greater Noida · Company leases',
     h1: 'Company Lease Apartments for Your Employees',
@@ -1060,7 +1237,7 @@ export const residenceSearchPages = [
   {
     slug: 'how-it-works-for-hr',
     city: 'ncr',
-    metaTitle: 'How It Works for HR Teams | Housing Relocating Employees | Residences by Sandane Homes',
+    metaTitle: 'How It Works for HR Teams | Residences by Sandane Homes',
     metaDescription: 'How Residences by Sandane Homes houses your relocating employees in Gurugram, Noida and Greater Noida: from your requirement to move-in, one company lease and one monthly GST invoice.',
     eyebrow: 'For HR & admin teams',
     h1: 'How It Works for HR Teams',
@@ -1121,7 +1298,7 @@ export const residenceSearchPages = [
   {
     slug: 'serviced-homes-cyber-city-golf-course-road-gurgaon',
     city: 'gurugram',
-    metaTitle: 'Serviced Homes near Cyber City & Golf Course Road, Gurgaon | Residences by Sandane Homes',
+    metaTitle: 'Serviced Homes near Cyber City & Golf Course Road',
     metaDescription: 'Furnished 3–5 BHK homes and villas for expat and corporate employees working around DLF Cyber City and Golf Course Road, Gurgaon. Company lease, one monthly GST invoice, 30-day minimum.',
     eyebrow: 'Gurgaon · Cyber City & Golf Course Road',
     h1: 'Serviced Homes near Cyber City and Golf Course Road, Gurgaon',
@@ -1161,7 +1338,7 @@ export const residenceSearchPages = [
   {
     slug: 'serviced-homes-near-imt-manesar',
     city: 'gurugram',
-    metaTitle: 'Serviced Homes for IMT Manesar Employees | Furnished Homes in Gurgaon | Residences by Sandane Homes',
+    metaTitle: 'Serviced Homes for IMT Manesar Employees, Gurgaon',
     metaDescription: 'Furnished 3–5 BHK homes and villas in Gurgaon for expat and corporate employees who work at IMT Manesar. Company lease, one monthly GST invoice, 30-day minimum stay.',
     eyebrow: 'Gurgaon · For IMT Manesar',
     h1: 'Serviced Homes for Employees Working at IMT Manesar',
@@ -1198,7 +1375,7 @@ export const residenceSearchPages = [
   {
     slug: 'serviced-homes-greater-noida-industrial-area',
     city: 'greater-noida',
-    metaTitle: 'Serviced Homes near Greater Noida Industrial Areas | Residences by Sandane Homes',
+    metaTitle: 'Serviced Homes near Greater Noida Industrial Areas',
     metaDescription: 'Furnished 3–5 BHK homes and villas in Greater Noida for expat and corporate employees working in its industrial areas and along the Yamuna Expressway. Company lease, monthly GST invoice.',
     eyebrow: 'Greater Noida · Industrial areas',
     h1: 'Serviced Homes near the Greater Noida Industrial Areas',
@@ -1235,7 +1412,7 @@ export const residenceSearchPages = [
   {
     slug: 'serviced-homes-noida-sector-62-81',
     city: 'noida',
-    metaTitle: 'Serviced Homes near Noida Sectors 62–81 | Furnished Homes for Employees | Residences by Sandane Homes',
+    metaTitle: 'Serviced Homes near Noida Sectors 62–81',
     metaDescription: 'Furnished 3–5 BHK homes and villas for expat and corporate employees working in Noida, from Sector 62 to Sector 81 and along the Noida–Greater Noida Expressway. Company lease, monthly GST invoice.',
     eyebrow: 'Noida · Sectors 62–81',
     h1: 'Serviced Homes near Noida Sectors 62 to 81',

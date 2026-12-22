@@ -339,18 +339,18 @@ SEO_MAP['/gurugram/dlf-phase-4'] = {
 };
 
 SEO_MAP['/gurugram/golf-course-road'] = {
-  title: 'Serviced Apartments on Golf Course Road Gurgaon | Entire Homes for Expats | Residences by Sandane Homes',
-  description: 'Entire furnished homes, not hotel rooms: serviced apartments on Golf Course Road, DLF Phase 5 Gurgaon, steps from One Horizon Center, Apple, AMEX & Goldman Sachs offices. For company expats on long stays, with housekeeping, 300 Mbps WiFi & B2B GST billing.',
+  title: 'Service Apartments near Golf Course Road, Gurgaon | Long Stay',
+  description: 'Long-stay service apartments near Golf Course Road, Gurgaon: 4 BHK floors in Sector 27 and a 3 BHK at Hines Elevate, Sector 58, with housekeeping, Wi-Fi and utilities.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   schemas: [
     {
       "@context": "https://schema.org",
       "@type": "ApartmentComplex",
-      "name": "Sandane Homes — Golf Course Road Gurgaon Serviced Apartments",
-      "description": "Luxury serviced apartments on Golf Course Road, DLF Phase 5 Gurgaon. Near One Horizon Center, Two Horizon Center & top corporate offices.",
+      "name": "Residences by Sandane Homes — Serviced Apartments near Golf Course Road, Gurgaon",
+      "description": "Furnished serviced homes for stays of a month or more near Golf Course Road, Gurgaon: 4 BHK private floors in Sector 27 and a 3 BHK at Conscient Hines Elevate, Sector 58, on Golf Course Extension Road.",
       "url": "https://www.sandanehomes.com/gurugram/golf-course-road",
       "telephone": "+919711722273",
-      "address": { "@type": "PostalAddress", "streetAddress": "Golf Course Road, Sector 42-54", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" }
+      "address": { "@type": "PostalAddress", "streetAddress": "Sector 27 and Sector 58", "addressLocality": "Gurugram", "addressRegion": "Haryana", "addressCountry": "IN" }
     },
     {
       "@context": "https://schema.org",
@@ -391,7 +391,7 @@ SEO_MAP['/gurugram/sushant-lok'] = {
 };
 
 SEO_MAP['/gurugram/japanese-expat-housing'] = {
-  title: 'Japanese Expat Housing in Gurgaon | 日本人向けサービスアパートメント',
+  title: 'Japanese Service Apartments in Gurgaon | 日本人向けサービスアパートメント',
   description: 'Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅.',
   ogImage: 'https://www.sandanehomes.com/residences-og.jpg',
   lang: 'ja',

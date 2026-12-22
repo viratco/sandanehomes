@@ -73,9 +73,9 @@ const neighborhoodPages = [
     badge: 'Most Popular'
   },
   {
-    title: 'Golf Course Road',
-    subtitle: 'Sectors 42–54 · Financial District',
-    desc: 'Walk to Horizon Center, DLF Cyber City & top fine-dining. The apex of Gurgaon corporate living.',
+    title: 'Near Golf Course Road',
+    subtitle: 'Sector 27 · Sector 58',
+    desc: 'Private 4 BHK floors in Sector 27 and a 3 BHK on Golf Course Extension Road, Sector 58.',
     img: imgLivingRoom,
     link: '/gurugram/golf-course-road',
     badge: 'Premium'

@@ -116,6 +116,8 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      {question: "Is Catarina good for a staycation in Gurgaon for family?", answer: "Yes. Book the whole villa for the family: five ensuite bedrooms, a private lift, a home theatre, a kitchen and a rooftop lawn, and pets are welcome."},
+      {question: "Does Catarina have a pool?", answer: "No. Catarina has no pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge."},
       { question: 'Can I book just one room?', answer: 'Yes. Catarina\'s five ensuite suites can also be booked one at a time, by the night, the week or the month, for up to two adults and a child per room. See the rooms page or WhatsApp +91 88262 69690 with your dates.' },
       { question: 'Can I book Catarina for just one night?', answer: 'Yes. Catarina can be booked by the night for staycations and weekend getaways, or by the month for longer stays.' },
       { question: 'Is the whole villa ours?', answer: 'Yes. The whole villa goes to one family or group; it is never shared with other guests.' },
@@ -391,6 +393,9 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      {question: "Can we book it for one day?", answer: "Yes. The whole villa can be booked by the day for parties and get-togethers, or by the night if you want to stay over."},
+      {question: "Is it good for a small party?", answer: "Yes. Catarina suits small parties of 10 to 20 guests, with a rooftop lawn, a bar lounge and a home theatre, and you can bring your own drinks with no corkage."},
+      {question: "Does Catarina have a pool like a farmhouse?", answer: "No. Catarina has no pool. It is a private villa in the city, with a rooftop lawn, a courtyard, a home theatre and a bar lounge."},
       { question: 'Is Catarina a farmhouse?', answer: 'No. Catarina is a private 5 BHK villa inside the city, in Sushant Lok 3 (Sector 57), near Golf Course Road. It has a rooftop lawn and a courtyard, and it is booked by people who would otherwise look for a farmhouse for a party.' },
       { question: 'How many guests can come?', answer: 'Up to 20 guests. For a much bigger crowd, a farmhouse is the better choice.' },
       { question: 'Can we book it just for the day?', answer: 'Yes. Day bookings with no overnight stay are available, or add a night so your guests can stay over.' },
@@ -443,6 +448,7 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      {question: "Is it a good birthday party place for adults?", answer: "Yes. Bring your own drinks with no corkage, use the bar lounge and the rooftop lawn, and screen something in the home theatre, for up to 20 guests."},
       { question: 'Can we have a birthday party at Catarina?', answer: 'Yes. Birthday parties are welcome, from a family dinner to a party with friends. Tell us the date and the number of guests.' },
       { question: 'How many guests can come to a birthday party?', answer: 'Up to 20 guests.' },
       { question: 'Can we decorate the villa?', answer: 'Tell us your decoration plans when you book and we will confirm what works in the villa.' },
@@ -766,7 +772,7 @@ export const catarinaPages = [
   {
     slug: 'luxury-villa-stay-gurugram',
     path: '/catarina/luxury-villa-stay-gurugram',
-    metaTitle: 'Luxury Villa Stay in Gurugram | 5 BHK, Rooftop & Theatre',
+    metaTitle: 'Private Luxury Villa in Gurgaon | 5 BHK Stay & Theatre',
     metaDescription: 'Stay in a private 6,000 sq ft villa in Sushant Lok 3, Gurugram: five ensuite bedrooms, a private lift, home theatre and rooftop lawn. By the night, week or month.',
     breadcrumb: 'Villa stay',
     formPlan: 'staycation',
@@ -874,7 +880,7 @@ export const catarinaPages = [
   {
     slug: 'villa-for-wedding-guests-gurgaon',
     path: '/catarina/villa-for-wedding-guests-gurgaon',
-    metaTitle: 'Villa for Wedding Guests in Gurgaon | Family Stay | Catarina',
+    metaTitle: 'Wedding Guest House & Villa in Gurgaon | 5 Ensuite Rooms',
     metaDescription: 'A wedding in Gurgaon this season? Book Catarina, a private 5 BHK villa in Sushant Lok 3, for out-of-town family by the night, with room for a roka, a mehendi or a family dinner.',
     breadcrumb: 'Wedding guests',
     formPlan: 'staycation',
@@ -915,6 +921,7 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      {question: "Can Catarina work as a guest house for wedding guests in Gurgaon?", answer: "Yes. Its five ensuite rooms can be booked together for the wedding family or one room at a time, by the night, in a private villa in Sushant Lok 3 (Sector 57)."},
       { question: 'Can I book just one room?', answer: 'Yes. Catarina\'s five ensuite suites can also be booked one at a time, by the night, the week or the month, for up to two adults and a child per room. See the rooms page or WhatsApp +91 88262 69690 with your dates.' },
       { question: 'Can we book Catarina for wedding guests?', answer: 'Yes. Book it by the night for the wedding dates, and the whole villa is yours. It is never shared with other guests.' },
       { question: 'Can we hold a roka or mehendi at the villa?', answer: 'Yes. Small ceremonies such as a roka or a mehendi are allowed, for up to 20 guests. Catarina is in a gated community, so we share the house rules on music and timings when you book.' },
@@ -2749,6 +2756,7 @@ export const catarinaPages = [
       ['FaLaptop', 'Monthly stays', 'For projects and relocations, with a GST invoice for companies.', '/catarina/luxury-villa-stay-gurugram'],
       ['FaRing', 'Wedding guests', 'A room each for family in town for the wedding.', '/catarina/villa-for-wedding-guests-gurgaon'],
       ['FaHeart', 'Couples', 'A suite for two for a weekend in the city.', '/catarina/valentines-day-gurgaon'],
+      ['FaHome', 'A homestay', 'A home to stay in, not a hotel.', '/catarina/homestay-gurgaon'],
       ['FaPaw', 'With your pet', 'Pets are welcome in the rooms too.', '/catarina/pet-friendly-villa-gurgaon'],
       ['FaHome', 'The whole villa', 'For a group or a party, book all five rooms.', '/catarina/group-stay-gurgaon'],
     ],
@@ -3094,6 +3102,315 @@ export const catarinaPages = [
       { question: 'Can we bring our own drinks and food?', answer: 'You bring your own drinks with no corkage. Ask us about bringing in food when you enquire.' },
       { question: 'How much does it cost?', answer: 'We do not publish prices. WhatsApp +91 88262 69690 with the date and the number of guests for a quote.' },
     ],
+  },
+  {
+    "slug": "homestay-gurgaon",
+    "path": "/catarina/homestay-gurgaon",
+    "metaTitle": "Homestay in Gurgaon | Ensuite Rooms in a Private Villa",
+    "metaDescription": "A homestay in Gurgaon near Golf Course Road: book one ensuite room or the whole of Catarina, a 5 BHK villa in Sushant Lok 3, by the night, week or month.",
+    "breadcrumb": "Homestay",
+    "formPlan": "staycation",
+    "formHeading": "Check Room Availability",
+    "guides": [
+      [
+        "room-in-villa-vs-hotel-gurgaon-golf-course-road",
+        "Hotel or a room in a villa?"
+      ],
+      [
+        "monthly-room-rent-gurgaon-golf-course-road-guide",
+        "Renting a room by the month"
+      ],
+      [
+        "pet-friendly-room-stay-gurgaon-guide",
+        "A pet-friendly room in Gurgaon"
+      ],
+      [
+        "family-staycation-villa-gurgaon-weekend",
+        "A family staycation in Gurgaon"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Homestay",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "ensuite rooms"
+    },
+    "heroPhoto": "living-room",
+    "intro": {
+      "eyebrow": "Sushant Lok 3 · Sector 57 · A room or the whole villa",
+      "title": "A Home to Stay In, <br /> Not a Hotel Corridor",
+      "paragraphs": [
+        "People look for a homestay in Gurgaon when they want somewhere that feels like a home rather than a hotel: a quiet bedroom, a kitchen they can use and someone looking after the house. Catarina by Sandane Homes is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, and it works exactly that way.",
+        "Book a single ensuite room by the night, the week or the month, or book the whole villa for your family or group. Each room has its own bathroom and a walk-in closet and sleeps up to two adults and a child. Room guests share the living and dining rooms, the island kitchen, the bar lounge, the home theatre, the courtyard and the rooftop lawn.",
+        "Daily housekeeping, parking, 300 Mbps Wi-Fi and 100% power backup are included, a private lift serves every floor, and pets are welcome. Breakfast is not included, but the kitchen is yours to use. Companies get a GST invoice.",
+        "Tell us your dates and how many of you are coming on WhatsApp, +91 88262 69690, and we will confirm availability and the rate. Catarina is in a gated community, so we share the house rules when you book."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Work trips",
+        "A room near Golf Course Road instead of a hotel.",
+        "/catarina/villa-near-golf-course-road-gurgaon"
+      ],
+      [
+        "FaLaptop",
+        "Monthly stays",
+        "A room by the month, with a GST invoice for companies.",
+        "/catarina/room-in-villa-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Family visiting",
+        "Rooms for relatives in town, or the whole villa.",
+        "/catarina/family-staycation-gurgaon"
+      ],
+      [
+        "FaRing",
+        "Wedding guests",
+        "A room each for family in town for a wedding.",
+        "/catarina/villa-for-wedding-guests-gurgaon"
+      ],
+      [
+        "FaPaw",
+        "With your pet",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ],
+      [
+        "FaHome",
+        "The whole villa",
+        "All five rooms for your group.",
+        "/catarina/group-stay-gurgaon"
+      ]
+    ],
+    "photos": [
+      "living-room",
+      "bedroom-suite",
+      "kitchen",
+      "walk-in-closet",
+      "rooftop-lawn",
+      "courtyard"
+    ],
+    "highlights": [
+      [
+        "FaBed",
+        "Ensuite rooms with walk-in closets, for 2 adults and a child"
+      ],
+      [
+        "FaSun",
+        "By the night, the week or the month"
+      ],
+      [
+        "FaUtensils",
+        "Shared island kitchen and eight-seat dining room"
+      ],
+      [
+        "FaFilm",
+        "Shared home theatre, bar lounge and living room"
+      ],
+      [
+        "FaLeaf",
+        "Rooftop lawn and landscaped courtyard"
+      ],
+      [
+        "FaHome",
+        "Daily housekeeping and a private lift"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi and 100% power backup"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Is there a homestay in Gurgaon near Golf Course Road?",
+        "answer": "Yes. Catarina by Sandane Homes is a villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Book one ensuite room or the whole villa, by the night, the week or the month."
+      },
+      {
+        "question": "Is Catarina a homestay or a hotel?",
+        "answer": "It is a private villa in a gated community with five ensuite rooms and shared living spaces, not a hotel. There is no restaurant, and breakfast is not included."
+      },
+      {
+        "question": "Can a family stay?",
+        "answer": "Yes. Each room sleeps up to two adults and one child, and a family can book several rooms or the whole villa."
+      },
+      {
+        "question": "Can we cook?",
+        "answer": "Yes. Guests can use the island kitchen and the eight-seat dining room."
+      },
+      {
+        "question": "Is housekeeping included?",
+        "answer": "Yes. Daily housekeeping is included, along with parking, Wi-Fi and power backup."
+      },
+      {
+        "question": "Can I stay for a month?",
+        "answer": "Yes. Rooms can be booked by the month as well as by the night or the week. Companies get a GST invoice."
+      },
+      {
+        "question": "Are pets allowed?",
+        "answer": "Yes. Pets are welcome. Tell us about your pet when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "family-staycation-gurgaon",
+    "path": "/catarina/family-staycation-gurgaon",
+    "metaTitle": "Staycation in Gurgaon for Family | Private 5 BHK Villa",
+    "metaDescription": "A family staycation in Gurgaon: the whole of Catarina, a private 5 BHK villa in Sushant Lok 3 with a rooftop lawn, home theatre, lift and kitchen. Pets welcome.",
+    "breadcrumb": "Family staycation",
+    "formPlan": "staycation",
+    "formHeading": "Plan a Family Staycation",
+    "guides": [
+      [
+        "family-staycation-villa-gurgaon-weekend",
+        "A family staycation in Gurgaon"
+      ],
+      [
+        "private-villa-vs-5-star-hotel-gurgaon-families-groups-expats",
+        "A private villa or a 5-star hotel?"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "Family Staycation",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "ensuite bedrooms"
+    },
+    "heroPhoto": "courtyard",
+    "intro": {
+      "eyebrow": "Sushant Lok 3 · Sector 57 · The whole villa or a few rooms",
+      "title": "A Weekend Away, <br /> Without the Long Drive",
+      "paragraphs": [
+        "A family staycation works when everyone has room: grandparents who would rather not climb stairs, children who need space to play, and parents who want an evening off. Catarina by Sandane Homes is a private 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road.",
+        "Book the whole villa and it is yours alone: five ensuite bedrooms, a private lift to every floor, a formal living room, an eight-seat dining room, an island kitchen, a home theatre for film nights, a courtyard and a rooftop lawn. Or book just a few rooms by the night.",
+        "Daily housekeeping, parking, 300 Mbps Wi-Fi and 100% power backup are included, and the family dog is welcome. Breakfast is not included, so bring food or order in and use the kitchen. In winter, a bonfire is allowed in the courtyard.",
+        "Tell us your dates and how many of you are coming on WhatsApp, +91 88262 69690."
+      ]
+    },
+    "occasions": [
+      [
+        "FaHome",
+        "Grandparents",
+        "A private lift serves every floor."
+      ],
+      [
+        "FaFilm",
+        "Film night",
+        "The home theatre, for the whole family.",
+        "/catarina/private-theatre-party-gurgaon"
+      ],
+      [
+        "FaBirthdayCake",
+        "A birthday",
+        "Celebrate at home, then stay the night.",
+        "/catarina/birthday-party-venue-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Get-togethers",
+        "Cousins and relatives under one roof.",
+        "/catarina/family-get-together-venue-gurgaon"
+      ],
+      [
+        "FaFire",
+        "Winter evenings",
+        "A bonfire is allowed in the courtyard.",
+        "/catarina/winter-party-villa-gurgaon"
+      ],
+      [
+        "FaPaw",
+        "The dog too",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "courtyard",
+      "living-room",
+      "bedroom-suite",
+      "dining",
+      "kitchen",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaBed",
+        "Five ensuite bedrooms"
+      ],
+      [
+        "FaHome",
+        "A private lift to every floor"
+      ],
+      [
+        "FaFilm",
+        "A home theatre"
+      ],
+      [
+        "FaUtensils",
+        "Island kitchen and eight-seat dining room"
+      ],
+      [
+        "FaLeaf",
+        "Rooftop lawn and landscaped courtyard"
+      ],
+      [
+        "FaFire",
+        "A bonfire is allowed in the courtyard"
+      ],
+      [
+        "FaPaw",
+        "Pets welcome"
+      ],
+      [
+        "FaCar",
+        "Covered stilt parking for six cars"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Where can we go for a family staycation in Gurgaon?",
+        "answer": "Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Book the whole villa for the family, or a few ensuite rooms, by the night."
+      },
+      {
+        "question": "Does Catarina have a swimming pool?",
+        "answer": "No. Catarina has no pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge."
+      },
+      {
+        "question": "Is it suitable for elderly parents?",
+        "answer": "A private lift serves every floor, and every bedroom has its own bathroom."
+      },
+      {
+        "question": "How many of us can stay?",
+        "answer": "Each of the five ensuite rooms sleeps up to two adults and one child. For a party during your stay, up to 20 guests."
+      },
+      {
+        "question": "Can we cook our own food?",
+        "answer": "Yes. The island kitchen is yours to use. Breakfast is not included."
+      },
+      {
+        "question": "Can we bring our dog?",
+        "answer": "Yes. Pets are welcome."
+      },
+      {
+        "question": "How much does a family staycation cost?",
+        "answer": "We do not publish prices. The rate depends on the dates and whether you book the whole villa or a few rooms. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
   },
 ];
 

@@ -65,7 +65,7 @@ export default function GurugramJapaneseExpatHousing() {
   return (
     <div className="sandane-homes-page">
       <SEO
-        title="Japanese Expat Housing in Gurgaon | 日本人向けサービスアパートメント"
+        title="Japanese Service Apartments in Gurgaon | 日本人向けサービスアパートメント"
         description="Furnished 3–5 BHK homes and villas for Japanese expats in Gurugram (Gurgaon), near DLF Cyber City. Company lease, monthly GST invoice, LINE support. 日本人駐在員向け住宅."
         canonical="https://www.sandanehomes.com/gurugram/japanese-expat-housing"
         ogImage="https://www.sandanehomes.com/residences-og.jpg"

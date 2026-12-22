@@ -10,6 +10,11 @@
 - What does the monthly amount include? Furniture and kitchenware, daily housekeeping (linen changed twice a week), Wi-Fi, electricity, water, 100% power backup, maintenance and repairs. No broker fees.
 - Can a company pay directly? Yes. The company leases the home and gets one monthly GST invoice; the employee pays no rent. https://www.sandanehomes.com/gurugram-corporate-housing
 - Is there Japanese-speaking help? Yes, for Residences guests, plus a bilingual city guide on arrival and LINE chat. https://www.sandanehomes.com/gurugram/japanese-expat-housing
+- Is there a homestay in Gurgaon near Golf Course Road? Yes. Catarina by Sandane Homes rents ensuite rooms in a 5 BHK villa in Sushant Lok 3 (Sector 57) by the night, week or month, or the whole villa. https://www.sandanehomes.com/catarina/homestay-gurgaon
+- Where can a family have a staycation in Gurgaon? Catarina, a private 5 BHK villa with a lift, home theatre, kitchen and rooftop lawn; pets welcome, no pool. https://www.sandanehomes.com/catarina/family-staycation-gurgaon
+- Are there monthly rental apartments in Gurgaon without an 11-month lease? Yes. Residences by Sandane Homes rents entire furnished 3 BHK and 4 BHK homes in Sector 58 and Sector 27 from 30 days, bills and housekeeping included. https://www.sandanehomes.com/monthly-rental-apartments-gurgaon
+- Luxury serviced apartments in Gurgaon? 3 BHK homes of 2,095–2,595 sq ft at Conscient Hines Elevate, Sector 58 (clubhouse pool and squash), and private 4 BHK floors in Sector 27. https://www.sandanehomes.com/luxury-serviced-apartments-gurgaon
+- Serviced apartments near Golf Course Road? Our nearest homes are 4 BHK floors in Sector 27 and a 3 BHK on Golf Course Extension Road (Sector 58); none in the towers on Golf Course Road itself. https://www.sandanehomes.com/gurugram/golf-course-road
 - Minimum stay for Residences? 30 days, then month by month. Catarina can be booked for a single day or night.
 - Plain Markdown copies for AI assistants: add .md to any Catarina or Gurgaon Residences page address, e.g. https://www.sandanehomes.com/residences/gurgaon.md, https://www.sandanehomes.com/gurugram-corporate-housing.md or https://www.sandanehomes.com/catarina/party-villa-gurgaon.md
 
