@@ -78,6 +78,7 @@ export const catarinaPages = [
     formPlan: 'staycation',
     formHeading: 'Check Availability for Your Staycation',
     guides: [
+      ['staycation-gurgaon-with-activities-weekend-ideas', 'Things to do on a staycation'],
       ['family-staycation-villa-gurgaon-weekend', 'A family staycation in Gurgaon'],
       ['couple-staycation-gurgaon-private-villa', 'A couple staycation: a whole villa for two'],
     ],
@@ -358,6 +359,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Your Party',
     guides: [
+      ['farmhouse-gurgaon-night-stay-checklist', 'What to check before booking a farmhouse'],
       ['birthday-bachelor-party-villa-gurgaon-friends', 'Planning a birthday, bachelor or bachelorette party'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
     ],
@@ -412,6 +414,7 @@ export const catarinaPages = [
     formPlan: 'party',
     formHeading: 'Check Availability for Your Birthday',
     guides: [
+      ['birthday-party-places-gurgaon-for-adults', 'Birthday party ideas for adults'],
       ['kids-birthday-party-venue-gurgaon-villa-guide', "Planning a kids' birthday party"],
       ['birthday-bachelor-party-villa-gurgaon-friends', 'Planning a birthday party at a villa'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
@@ -993,6 +996,7 @@ export const catarinaPages = [
     "formPlan": "party",
     "formHeading": "Check Availability for Your Date",
     "guides": [
+      ['farmhouse-gurgaon-night-stay-checklist', 'What to check before booking a farmhouse'],
       [
         "villa-for-one-day-gurgaon-day-booking",
         "Booking a villa for the day"
@@ -3273,6 +3277,7 @@ export const catarinaPages = [
     "formPlan": "staycation",
     "formHeading": "Plan a Family Staycation",
     "guides": [
+      ['staycation-gurgaon-with-activities-weekend-ideas', 'Things to do on a staycation'],
       [
         "family-staycation-villa-gurgaon-weekend",
         "A family staycation in Gurgaon"

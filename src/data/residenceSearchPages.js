@@ -67,6 +67,7 @@ export const residenceSearchPages = [
       { q: 'Why are prices not shown on the website?', a: 'The monthly amount depends on the home, the length of stay and the services you choose, so we share a quote once we know your dates, the number of people and where they will work.' },
     ],
     related: [
+      { text: 'Renting a service apartment: a 12-point checklist', href: '/blog/service-apartment-gurgaon-for-rent-checklist' },
       { text: 'Housing an expat for 1–3 years: HR guide', href: '/blog/expat-housing-1-3-year-posting-gurugram-hr-guide' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
@@ -312,6 +313,7 @@ export const residenceSearchPages = [
       }
     ],
     "related": [
+      { text: 'PG, holiday rental, serviced apartment or lease?', href: '/blog/monthly-rental-gurgaon-options-compared' },
       {
         "text": "Long stay serviced apartments in Gurgaon",
         "href": "/long-stay-serviced-apartments-gurgaon"
@@ -397,6 +399,7 @@ export const residenceSearchPages = [
       }
     ],
     "related": [
+      { text: 'Renting a service apartment: a 12-point checklist', href: '/blog/service-apartment-gurgaon-for-rent-checklist' },
       {
         "text": "Conscient Hines Elevate, Sector 58",
         "href": "/elevate-hines-sector-58-gurgaon"

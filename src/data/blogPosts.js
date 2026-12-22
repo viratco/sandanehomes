@@ -1,5 +1,205 @@
 export const blogPosts = [
 {
+  "id": "staycation-gurgaon-with-activities-weekend-ideas",
+  "slug": "staycation-gurgaon-with-activities-weekend-ideas",
+  "title": "Staycation in Gurgaon with Activities: Weekend Ideas In and Around the City",
+  "metaTitle": "Staycation in Gurgaon with Activities | Weekend Ideas",
+  "metaDescription": "Things to do on a staycation in Gurgaon: film nights, rooftop evenings and a bonfire at the villa, plus bird-watching, Aravalli walks and markets nearby.",
+  "excerpt": "A staycation doesn't have to mean sitting in a room. Ideas for a weekend in Gurgaon, at the place you stay and around the city.",
+  "category": "Staycations",
+  "readTime": "6 min read",
+  "date": "December 22, 2026",
+  "publishDate": "2026-12-22",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-rooftop-lawn-1200.webp",
+  "tags": [
+    "Staycation in Gurgaon",
+    "Staycation with Activities",
+    "Weekend in Gurgaon",
+    "Things to Do in Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "faqs": [
+    {
+      "question": "What can you do on a staycation in Gurgaon?",
+      "answer": "Plan a mix: a film night, a long lunch at home and an evening on a rooftop or around a bonfire where you stay, and one outing, such as bird-watching at Sultanpur National Park in winter, a walk in Aravalli Biodiversity Park, or dinner at Cyber Hub or Galleria Market."
+    },
+    {
+      "question": "Is there a staycation in Gurgaon with a private theatre?",
+      "answer": "Yes. Catarina by Sandane Homes, a 5 BHK villa in Sushant Lok 3 (Sector 57), has a home theatre, a rooftop lawn and a bar lounge, booked by the night."
+    },
+    {
+      "question": "Does Catarina have a pool?",
+      "answer": "No. Catarina has no swimming pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge."
+    },
+    {
+      "question": "Can we have a bonfire on a winter staycation?",
+      "answer": "Yes. A bonfire is allowed in Catarina's courtyard."
+    }
+  ],
+  "content": "<p>The usual complaint about a staycation in Gurgaon is that there is nothing to do once you have checked in. It doesn't have to be that way. The best weekends mix a few things to do where you are staying with one or two outings, and leave plenty of time to do nothing at all.</p>\n\n<h2>At the place you stay</h2>\n<ul>\n<li><strong>A film or match night.</strong> A home theatre turns an ordinary evening into an event: pick a film everyone agrees on, or screen a cricket match with snacks.</li>\n<li><strong>A rooftop evening.</strong> Winter afternoons in Gurgaon are made for sitting in the sun; evenings are for fairy lights and a playlist.</li>\n<li><strong>A bonfire.</strong> From December to February, a bonfire with peanuts, gajak and something warm to drink is hard to beat. Check that the place allows one.</li>\n<li><strong>Cook together.</strong> With a proper kitchen, a long Sunday lunch becomes the activity. Order the ingredients in and give everyone a dish.</li>\n<li><strong>Games.</strong> Bring cards, board games or a quiz. Teams of mixed ages work best for families.</li>\n<li><strong>A home spa morning.</strong> Book a mobile salon or massage service to come to you, if the place allows it.</li>\n</ul>\n\n<h2>Around Gurgaon</h2>\n<ul>\n<li><strong>Sultanpur National Park.</strong> A bird sanctuary on the Gurgaon side of the city, at its best in winter when migratory birds arrive. Go early in the morning.</li>\n<li><strong>Aravalli Biodiversity Park.</strong> Walking trails through restored Aravalli scrub, a good way to start the day before the city wakes up.</li>\n<li><strong>Damdama Lake.</strong> A lake in the Aravalli hills towards Sohna, for a slow morning outside the city.</li>\n<li><strong>Leisure Valley Park.</strong> A large green park in Sector 29 for an easy walk with children.</li>\n<li><strong>Galleria Market and Cyber Hub.</strong> For dinner, coffee and a wander, without a long drive back.</li>\n</ul>\n<p>Check opening days and timings before you go, especially for the park and the sanctuary.</p>\n\n<h2>A sample weekend</h2>\n<ul>\n<li><strong>Saturday afternoon:</strong> check in, lunch in, a slow afternoon on the rooftop.</li>\n<li><strong>Saturday evening:</strong> dinner at home or out, then a film in the theatre.</li>\n<li><strong>Sunday morning:</strong> an early walk or bird-watching trip, then a long brunch you cook together.</li>\n<li><strong>Sunday afternoon:</strong> games or a nap, and a bonfire before you head home in winter.</li>\n</ul>\n\n<h2>What to check before you book</h2>\n<ul>\n<li>Whether you have the place to yourselves or share it with other guests</li>\n<li>What is included: housekeeping, parking, Wi-Fi, power backup, breakfast</li>\n<li>House rules on music, timings, visitors and pets</li>\n<li>Whether a bonfire, outside food and your own drinks are allowed</li>\n</ul>\n<p>For more ideas, see <a href=\"/blog/family-staycation-villa-gurgaon-weekend\">a family staycation in Gurgaon</a> and <a href=\"/blog/couple-staycation-gurgaon-private-villa\">a couple staycation in a private villa</a>, or the <a href=\"/catarina/staycation-gurgaon\">staycation villa page</a>.</p>\n\n<h2>A private villa in Gurgaon for this</h2>\n<p><strong><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a></strong> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Book the whole villa by the day for a party of up to 20 guests or by the night for a stay, or a single ensuite room by the night, week or month.</p>\n<ul>\n<li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n<li>Rooftop lawn, landscaped courtyard, bar lounge and a home theatre</li>\n<li>Bring your own drinks with no corkage; a bonfire is allowed in the courtyard</li>\n<li>Island kitchen and eight-seat dining room; breakfast is not included</li>\n<li>Daily housekeeping, covered parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n<li>Pets welcome. There is no swimming pool.</li>\n</ul>\n<p>We share the house rules, including music and timings, when you book. Message us on WhatsApp at <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests. We don't publish prices: the rate depends on the date, the plan and the number of guests.</p>"
+},
+{
+  "id": "birthday-party-places-gurgaon-for-adults",
+  "slug": "birthday-party-places-gurgaon-for-adults",
+  "title": "Birthday Party Places in Gurgaon for Adults: Ideas That Actually Work",
+  "metaTitle": "Birthday Party Places in Gurgaon for Adults | Ideas",
+  "metaDescription": "Planning a grown-up birthday in Gurgaon? Compare restaurants, rooftop bars, clubs and a private villa, with ideas for themes, food, drinks and getting home.",
+  "excerpt": "Restaurant, rooftop bar, club or a private villa? How to choose a place for an adult birthday party in Gurgaon, with ideas that work for 10 to 20 friends.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 22, 2026",
+  "publishDate": "2026-12-22",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bar-lounge-1200.webp",
+  "tags": [
+    "Birthday Party Places in Gurgaon",
+    "Adult Birthday Party",
+    "Birthday Party Venue Gurgaon",
+    "Private Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "faqs": [
+    {
+      "question": "What are good birthday party places in Gurgaon for adults?",
+      "answer": "Restaurants with private dining rooms suit a sit-down dinner, rooftop bars and clubs suit a night out, and a private villa suits a group of 10 to 20 who want their own space, their own music and their own drinks."
+    },
+    {
+      "question": "Can we bring our own drinks to a birthday party at Catarina?",
+      "answer": "Yes. Catarina allows you to bring your own drinks with no corkage, and has a bar lounge."
+    },
+    {
+      "question": "How many guests can come to a party at Catarina?",
+      "answer": "Up to 20 guests."
+    },
+    {
+      "question": "Can guests stay over after the party?",
+      "answer": "Yes. Book the villa by the night and use the five ensuite bedrooms."
+    }
+  ],
+  "content": "<p>An adult birthday has different needs from a child's party. People want to talk, eat well, have a drink, and get home safely, and the birthday person wants to enjoy it rather than manage it. The place you pick decides most of that.</p>\n\n<h2>The usual options in Gurgaon</h2>\n<ul>\n<li><strong>A restaurant private dining room.</strong> Good food without the work, but a fixed menu, a time slot and a bill per head that grows quickly with drinks.</li>\n<li><strong>A rooftop bar or lounge.</strong> Atmosphere and music, but you share the space, it gets loud, and a reserved table usually comes with a minimum spend.</li>\n<li><strong>A club night.</strong> Fun for a dancing crowd, less so for a group that wants to talk; entry rules can split a group.</li>\n<li><strong>A banquet or party hall.</strong> Built for bigger numbers; for 15 friends it can feel empty.</li>\n<li><strong>A private villa or house.</strong> Your own space, your own playlist and your own drinks, with room to stay over. You organise the food and the clean-up is handled for you.</li>\n</ul>\n\n<h2>Ideas that work for 10 to 20 friends</h2>\n<ul>\n<li><strong>Cocktail night.</strong> Pick two signature drinks and one mocktail, set up a bar, and let someone who likes mixing run it.</li>\n<li><strong>Movie or match screening.</strong> The birthday person's favourite film, or a big match, on a proper screen.</li>\n<li><strong>Dinner party.</strong> A long table, a cook or caterer you trust, and a cake at the end.</li>\n<li><strong>Theme night.</strong> Retro Bollywood, all white, or a decade the birthday person loves. Keep the dress code simple.</li>\n<li><strong>Winter bonfire.</strong> From December to February, an outdoor bonfire with snacks is the easiest party there is.</li>\n<li><strong>Games night.</strong> A quiz about the birthday person, cards, or a karaoke hour.</li>\n</ul>\n\n<h2>A quick checklist</h2>\n<ul>\n<li>Guest count, including partners and plus-ones</li>\n<li>Food plan: caterer, home cook or order-in, and food for every diet</li>\n<li>Drinks: bring your own and any corkage, plus non-alcoholic options</li>\n<li>Music and the timing rules where you are</li>\n<li>Getting home: cabs booked in advance, or rooms to stay over</li>\n<li>Cake, candles and someone in charge of photos</li>\n</ul>\n<p>For a smaller crowd, see <a href=\"/catarina/small-party-venue-gurgaon\">small party venues for 10 to 20 guests</a>, or the <a href=\"/catarina/birthday-party-venue-gurgaon\">birthday party venue page</a>.</p>\n\n<h2>A private villa in Gurgaon for this</h2>\n<p><strong><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a></strong> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Book the whole villa by the day for a party of up to 20 guests or by the night for a stay, or a single ensuite room by the night, week or month.</p>\n<ul>\n<li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n<li>Rooftop lawn, landscaped courtyard, bar lounge and a home theatre</li>\n<li>Bring your own drinks with no corkage; a bonfire is allowed in the courtyard</li>\n<li>Island kitchen and eight-seat dining room; breakfast is not included</li>\n<li>Daily housekeeping, covered parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n<li>Pets welcome. There is no swimming pool.</li>\n</ul>\n<p>We share the house rules, including music and timings, when you book. Message us on WhatsApp at <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests. We don't publish prices: the rate depends on the date, the plan and the number of guests.</p>"
+},
+{
+  "id": "farmhouse-gurgaon-night-stay-checklist",
+  "slug": "farmhouse-gurgaon-night-stay-checklist",
+  "title": "Farmhouse in Gurgaon for a Night Stay: What to Check Before You Book",
+  "metaTitle": "Farmhouse in Gurgaon for Night Stay: What to Check",
+  "metaDescription": "Booking a farmhouse in Gurgaon for a night stay or a small party? Ten things to check first: beds, bathrooms, power, music rules, deposits and the drive.",
+  "excerpt": "Ten things to ask before you book a farmhouse in Gurgaon for a night stay, a one-day outing or a small party, and when a villa in the city is the better choice.",
+  "category": "Celebrations",
+  "readTime": "6 min read",
+  "date": "December 22, 2026",
+  "publishDate": "2026-12-22",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-courtyard-1200.webp",
+  "tags": [
+    "Farmhouse in Gurgaon",
+    "Farmhouse for Night Stay",
+    "Farmhouse for Party Gurgaon",
+    "Villa Instead of Farmhouse",
+    "Catarina by Sandane Homes"
+  ],
+  "faqs": [
+    {
+      "question": "What should I check before booking a farmhouse in Gurgaon for a night stay?",
+      "answer": "Check the real number of beds and bathrooms, power backup, whether the pool is clean and heated in winter, music and noise rules, the security deposit and what it covers, food and drinks rules, check-in and check-out times, and how long the drive is at night."
+    },
+    {
+      "question": "Is a villa better than a farmhouse for a small party?",
+      "answer": "For 10 to 20 guests, often yes: a villa in the city is closer, easier to get home from, and has proper ensuite bedrooms for anyone staying over. A farmhouse wins if you want a big lawn or a pool."
+    },
+    {
+      "question": "Does Catarina have a pool like a farmhouse?",
+      "answer": "No. Catarina has no pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge, in Sushant Lok 3 (Sector 57), Gurgaon."
+    },
+    {
+      "question": "Can Catarina be booked for one day?",
+      "answer": "Yes. The whole villa can be booked by the day for a party of up to 20 guests, or by the night to stay over."
+    }
+  ],
+  "content": "<p>Farmhouses on the edges of Gurgaon are popular for a night away with friends or a party with a big lawn. Listings tend to look the same in photos, though, and the problems only show up on the night. Ask these questions before you pay.</p>\n\n<h2>Ten things to check</h2>\n<ol>\n<li><strong>Real beds and bathrooms.</strong> \"Sleeps 20\" can mean five beds and a pile of mattresses. Ask how many proper beds there are and how many bathrooms, and whether they are attached.</li>\n<li><strong>Power backup.</strong> Ask whether the backup runs the whole house, including air-conditioning or heaters, or only lights and fans.</li>\n<li><strong>The pool.</strong> If there is one: is it cleaned before your booking, is it heated in winter, and are there pool timings?</li>\n<li><strong>Music and noise rules.</strong> Ask what time music has to stop and whether there are neighbours or a local rule. A cut-off at ten will change your plans.</li>\n<li><strong>Food and drinks.</strong> Can you bring your own food and caterer? Your own drinks? Is there a corkage charge?</li>\n<li><strong>The deposit.</strong> How much, what it covers, and when it comes back.</li>\n<li><strong>Check-in and check-out.</strong> A \"night stay\" that starts at 2 pm and ends at 10 am is very different from one that starts at 6 pm.</li>\n<li><strong>Staff and security.</strong> Is there a caretaker on site? Is the property gated?</li>\n<li><strong>The drive.</strong> Look at the route at night and at the time you plan to leave the next day. Late-night drives on unlit roads are the part most people regret.</li>\n<li><strong>Reviews and photos.</strong> Ask for recent photos or a video call, and read reviews from the last few months.</li>\n</ol>\n\n<h2>When a villa in the city is the better choice</h2>\n<p>A farmhouse is the right call if you want a big lawn or a pool. For a group of 10 to 20 who mainly want their own space, a private villa in the city often works better: proper ensuite bedrooms, no long drive at night, and guests can leave easily if they are not staying over.</p>\n<p>See <a href=\"/catarina/farmhouse-alternative-gurgaon\">a private villa instead of a farmhouse</a> and <a href=\"/catarina/villa-on-rent-for-one-day-gurgaon\">a villa on rent for one day</a>.</p>\n\n<h2>A private villa in Gurgaon for this</h2>\n<p><strong><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a></strong> is a 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road. Book the whole villa by the day for a party of up to 20 guests or by the night for a stay, or a single ensuite room by the night, week or month.</p>\n<ul>\n<li>Five ensuite bedrooms with walk-in closets, and a private lift to every floor</li>\n<li>Rooftop lawn, landscaped courtyard, bar lounge and a home theatre</li>\n<li>Bring your own drinks with no corkage; a bonfire is allowed in the courtyard</li>\n<li>Island kitchen and eight-seat dining room; breakfast is not included</li>\n<li>Daily housekeeping, covered parking for six cars, 300 Mbps Wi-Fi and 100% power backup</li>\n<li>Pets welcome. There is no swimming pool.</li>\n</ul>\n<p>We share the house rules, including music and timings, when you book. Message us on WhatsApp at <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> with your date and the number of guests. We don't publish prices: the rate depends on the date, the plan and the number of guests.</p>"
+},
+{
+  "id": "service-apartment-gurgaon-for-rent-checklist",
+  "slug": "service-apartment-gurgaon-for-rent-checklist",
+  "title": "Service Apartment in Gurgaon for Rent: 12 Questions to Ask Before You Sign",
+  "metaTitle": "Service Apartment in Gurgaon for Rent: 12-Point Checklist",
+  "metaDescription": "Renting a service apartment in Gurgaon? Twelve questions on what the rent covers, housekeeping, power backup, notice, deposits, GST invoices and Form C.",
+  "excerpt": "Two service apartments can look the same on paper and be very different to live in. Twelve questions to ask before you sign in Gurgaon.",
+  "category": "Serviced Apartments",
+  "readTime": "7 min read",
+  "date": "December 22, 2026",
+  "publishDate": "2026-12-22",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/blog/covers/gurugram-elevate-sector-58.webp",
+  "tags": [
+    "Service Apartment in Gurgaon for Rent",
+    "Serviced Apartments Gurgaon",
+    "Long Stay Gurgaon",
+    "Corporate Housing Gurgaon",
+    "Residences by Sandane Homes"
+  ],
+  "faqs": [
+    {
+      "question": "What should I check before renting a service apartment in Gurgaon?",
+      "answer": "What the monthly amount covers, how often housekeeping comes and when linen is changed, whether power backup runs the whole home, the minimum stay and notice period, the deposit, who handles repairs, whether you get a GST invoice, and how the provider reports foreign guests to the FRRO."
+    },
+    {
+      "question": "Do foreigners need anything special to rent a service apartment in India?",
+      "answer": "Whoever provides accommodation to a foreign national has to report the stay to the FRRO through what is known as Form C. Ask the provider how they handle it, and keep your passport and visa ready at check-in."
+    },
+    {
+      "question": "What is the minimum stay at Residences by Sandane Homes?",
+      "answer": "30 days, up to multi-year postings."
+    },
+    {
+      "question": "Do you get a GST invoice?",
+      "answer": "Yes. Companies get a monthly GST invoice."
+    }
+  ],
+  "content": "<p>\"Service apartment\" covers a lot in Gurgaon: a studio in a hotel-style block, a flat in a residential tower with a cleaner who comes by, or an entire furnished home looked after by a team. The listing photos rarely tell you which. These twelve questions do.</p>\n\n<h2>The home</h2>\n<ol>\n<li><strong>Is it the whole home or a room?</strong> Some \"apartments\" are rooms in a shared flat. Ask whether you have the entire home to yourself.</li>\n<li><strong>How many bedrooms and bathrooms, and how big?</strong> Ask for the carpet or super area and recent photos of the exact home, not the building.</li>\n<li><strong>What does the kitchen have?</strong> On a long stay you will cook. Check for a full-size fridge, a hob, a microwave, a washing machine, RO water and basic utensils.</li>\n<li><strong>Is there a place to work?</strong> A desk, a good chair and reliable Wi-Fi matter more than a sofa if you work from home some days.</li>\n</ol>\n\n<h2>The service</h2>\n<ol start=\"5\">\n<li><strong>How often does housekeeping come?</strong> Daily, weekly, or on request? When is linen changed?</li>\n<li><strong>Does power backup run the whole home?</strong> Including air-conditioning in summer and geysers in winter, or only lights and fans?</li>\n<li><strong>Who handles repairs, and how fast?</strong> Ask who you call when the AC stops on a Sunday.</li>\n<li><strong>What does the monthly amount include?</strong> Electricity, water, Wi-Fi, society maintenance and parking are sometimes extra. Get it in writing.</li>\n</ol>\n\n<h2>The paperwork</h2>\n<ol start=\"9\">\n<li><strong>Minimum stay and notice period.</strong> What happens if the assignment is extended, or cut short?</li>\n<li><strong>Deposit.</strong> How much, and when and how it comes back.</li>\n<li><strong>Invoice.</strong> If your company pays, you need a GST invoice in the company's name each month.</li>\n<li><strong>Form C for foreign guests.</strong> In India, whoever provides accommodation to a foreign national has to report the stay to the FRRO (the Form C requirement). Ask how the provider handles it, and keep your passport and visa ready.</li>\n</ol>\n\n<h2>Location, briefly</h2>\n<p>Think about the commute before the building. In Gurgaon, a home 10 minutes from the office beats a nicer one 40 minutes away in traffic. Map the drive at office hours, and check the nearest metro station.</p>\n<p>For more, see <a href=\"/long-stay-serviced-apartments-gurgaon\">long stay serviced apartments in Gurgaon</a>, <a href=\"/monthly-rental-apartments-gurgaon\">monthly rental apartments</a> and <a href=\"/gurugram-corporate-housing\">corporate housing in Gurgaon</a>.</p>\n\n<h2>Our homes in Gurgaon</h2>\n<p><strong>Residences by Sandane Homes</strong> rents entire furnished homes in Gurgaon from 30 days: a 3 BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4 BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water, 100% power backup and society maintenance, with a GST invoice for companies and no broker fees. Our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and who is moving.</p>"
+},
+{
+  "id": "monthly-rental-gurgaon-options-compared",
+  "slug": "monthly-rental-gurgaon-options-compared",
+  "title": "Monthly Rental in Gurgaon: PG, Holiday Rental, Serviced Apartment or a Lease?",
+  "metaTitle": "Monthly Rental in Gurgaon: Which Option Suits You?",
+  "metaDescription": "Need a place in Gurgaon for one to six months? Compare a PG, a holiday rental, a serviced apartment and an 11-month lease on cost, comfort and paperwork.",
+  "excerpt": "For a stay of one to six months in Gurgaon, the usual choices are a PG, a holiday rental, a serviced apartment or an 11-month lease. How they compare.",
+  "category": "Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 22, 2026",
+  "publishDate": "2026-12-22",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/blog/covers/gurugram-green-meadows-sector-27.webp",
+  "tags": [
+    "Monthly Rental Gurgaon",
+    "Short Term Rental Gurgaon",
+    "Furnished Apartment Gurgaon",
+    "Serviced Apartments Gurgaon",
+    "Residences by Sandane Homes"
+  ],
+  "faqs": [
+    {
+      "question": "What is the best monthly rental option in Gurgaon?",
+      "answer": "It depends on who is staying and for how long. A PG suits one person on a budget, a holiday rental suits a few weeks, a serviced apartment suits one to twelve months with no set-up, and an 11-month lease suits someone staying a year or more who is happy to furnish a flat."
+    },
+    {
+      "question": "Can I rent a flat in Gurgaon for less than 11 months?",
+      "answer": "Most standard leases in Gurgaon are 11 months. For shorter stays, serviced apartments and furnished homes rented by the month are the usual choice."
+    },
+    {
+      "question": "What is the minimum stay at Residences by Sandane Homes?",
+      "answer": "30 days. For a few nights or weeks, Catarina, our villa in Sushant Lok 3, rents single ensuite rooms by the night, week or month."
+    },
+    {
+      "question": "Do you have 1 BHK apartments?",
+      "answer": "No. Our Gurgaon homes are 3 BHK apartments and 4 BHK independent floors. For one person, a room at Catarina by the month is the closest option."
+    }
+  ],
+  "content": "<p>If you need somewhere in Gurgaon for one to six months, for a project, a new job, a relocation or while your own home is being renovated, there are four usual routes. Each works for someone; none works for everyone.</p>\n\n<h2>1. A PG or co-living room</h2>\n<p><strong>Good for:</strong> one person, on a budget, who is happy to share. <strong>Watch for:</strong> shared kitchens and bathrooms, house rules on guests and timings, and food plans you can't opt out of. Not a fit for families or senior staff.</p>\n\n<h2>2. A holiday rental</h2>\n<p><strong>Good for:</strong> a few nights to a few weeks. <strong>Watch for:</strong> nightly pricing that adds up over a month, cleaning fees, hosts who are not set up for long stays, and no invoice for your company.</p>\n\n<h2>3. A serviced apartment or furnished home by the month</h2>\n<p><strong>Good for:</strong> one to twelve months, families, and anyone whose company is paying. You move in with a suitcase; housekeeping, utilities and repairs are handled. <strong>Watch for:</strong> what the monthly amount really includes, and whether it is the whole home or a room. Our <a href=\"/blog/service-apartment-gurgaon-for-rent-checklist\">12-point checklist</a> covers the questions to ask.</p>\n\n<h2>4. An 11-month lease</h2>\n<p><strong>Good for:</strong> a year or more, if you are happy to set up a home. <strong>Watch for:</strong> broker fees, a deposit of a few months' rent, an unfurnished or semi-furnished flat, utilities in your name, and a lock-in period if your plans change.</p>\n\n<h2>A quick way to decide</h2>\n<ul>\n<li><strong>Under a month:</strong> a hotel, a holiday rental, or a room in a villa by the night or week.</li>\n<li><strong>One to six months:</strong> a serviced apartment or furnished home by the month.</li>\n<li><strong>Six to twelve months:</strong> a serviced home if the company pays or you want no set-up; a lease if you want to furnish your own.</li>\n<li><strong>More than a year:</strong> a lease, or a corporate housing arrangement your company runs.</li>\n</ul>\n<p>See <a href=\"/monthly-rental-apartments-gurgaon\">monthly rental apartments in Gurgaon</a> and <a href=\"/temporary-housing-relocating-employees-gurgaon\">temporary housing for relocating employees</a>. For a single room by the night or month, Catarina, our villa in Sushant Lok 3, rents ensuite rooms one at a time.</p>\n\n<h2>Our homes in Gurgaon</h2>\n<p><strong>Residences by Sandane Homes</strong> rents entire furnished homes in Gurgaon from 30 days: a 3 BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4 BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water, 100% power backup and society maintenance, with a GST invoice for companies and no broker fees. Our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and who is moving.</p>"
+},
+{
   "id": "villa-for-rent-in-gurgaon-sectors-complete-guide",
   "slug": "villa-for-rent-in-gurgaon-sectors-complete-guide",
   "title": "Private Villa in Gurgaon: Complete Sector-by-Sector Guide to Booking Catarina (Sectors 24–67 & Sushant Lok)",
