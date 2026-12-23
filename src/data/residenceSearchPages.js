@@ -68,6 +68,7 @@ export const residenceSearchPages = [
     ],
     related: [
       { text: 'Renting a service apartment: a 12-point checklist', href: '/blog/service-apartment-gurgaon-for-rent-checklist' },
+      { text: 'Long stays near Medanta, Fortis and Artemis', href: '/serviced-apartments-near-hospitals-gurgaon' },
       { text: 'Housing an expat for 1–3 years: HR guide', href: '/blog/expat-housing-1-3-year-posting-gurugram-hr-guide' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
       { text: 'Fully furnished house for rent in Gurgaon', href: '/fully-furnished-house-for-rent-gurgaon' },
@@ -247,6 +248,127 @@ export const residenceSearchPages = [
     ],
   },
   {
+    "slug": "serviced-apartments-near-hospitals-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Serviced Apartments near Medanta, Fortis & Artemis, Gurgaon",
+    "metaDescription": "Furnished homes in Gurgaon for families on long treatment stays near Medanta, Fortis, Artemis and Paras: 3 and 4 BHK homes by the month, villa rooms by the night or week.",
+    "eyebrow": "Gurgaon · Medical stays",
+    "h1": "Serviced Apartments near Hospitals in Gurgaon",
+    "lead": "Treatment in Gurgaon often means weeks or months near the hospital. A furnished home with a kitchen is easier on the family than a hotel room, and we'll tell you honestly which of our homes suits your hospital.",
+    "sections": [
+      {
+        "heading": "Where the hospitals are",
+        "points": [
+          "Medanta – The Medicity: Sector 38",
+          "Fortis Memorial Research Institute (FMRI): Sector 44, near Millennium City Centre metro",
+          "Artemis Hospital: Sector 51",
+          "Paras Hospitals: Sushant Lok Phase 1, Sector 43"
+        ]
+      },
+      {
+        "heading": "Where our homes are",
+        "points": [
+          "Green Meadows, Sector 27: an entire 4 BHK floor with a private lift landing, 8 minutes' walk from Millennium City Centre metro",
+          "Sushant Lok Block A, Sector 27: an entire 4 BHK independent floor",
+          "Conscient Hines Elevate, Sector 58: a 3 BHK apartment on Golf Course Extension Road",
+          "Catarina, Sushant Lok 3 (Sector 57): a villa with five ensuite rooms, booked one at a time"
+        ],
+        "paragraphs": [
+          "We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest."
+        ]
+      },
+      {
+        "heading": "Why a home works better than a hotel",
+        "points": [
+          "A kitchen with kitchenware, so the family can cook the food the doctor has asked for",
+          "Separate bedrooms, so attendants who take turns at the hospital can rest",
+          "Daily housekeeping, with linen changed twice a week",
+          "Wi-Fi, electricity, water and 100% power backup in one monthly amount",
+          "No 11-month lease and no broker: extend month by month if treatment runs longer"
+        ]
+      },
+      {
+        "heading": "How long are you staying?",
+        "paragraphs": [
+          "From 30 days: rent an entire 3 BHK or 4 BHK home, then month by month.",
+          "Less than a month: the ensuite rooms at Catarina can be booked by the night or the week, each for up to 2 adults and a child, with daily housekeeping and parking. Breakfast is not included; the villa's kitchen is shared."
+        ]
+      },
+      {
+        "heading": "Coming from abroad for treatment?",
+        "paragraphs": [
+          "Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas."
+        ]
+      },
+      {
+        "heading": "What we don't provide",
+        "paragraphs": [
+          "We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before booking and we'll tell you exactly what each home has."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do you have serviced apartments near Medanta The Medicity?",
+        "a": "Medanta is in Sector 38. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. Tell us your appointment times and we'll tell you honestly which is easiest for the daily trip."
+      },
+      {
+        "q": "Which of your homes is closest to Fortis (FMRI)?",
+        "a": "Fortis Memorial Research Institute is in Sector 44, near Millennium City Centre metro. Our Green Meadows floor in Sector 27 is 8 minutes' walk from that station."
+      },
+      {
+        "q": "Do you have homes near Artemis Hospital?",
+        "a": "Artemis is in Sector 51. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58; tell us your appointment times and we'll tell you honestly which is easiest."
+      },
+      {
+        "q": "Can we stay for less than a month?",
+        "a": "Our apartments start at 30 days. For shorter stays, single ensuite rooms at Catarina can be booked by the night or the week."
+      },
+      {
+        "q": "Can the family cook?",
+        "a": "Yes. Every home is furnished with kitchenware."
+      },
+      {
+        "q": "Do you provide nursing care or an ambulance?",
+        "a": "No. We provide the home only."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+      }
+    ],
+    "related": [
+      {
+        "text": "Staying near Medanta The Medicity",
+        "href": "/blog/luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon"
+      },
+      {
+        "text": "Staying near Fortis FMRI, Sector 44",
+        "href": "/blog/serviced-apartments-near-fortis-hospital-sector-44-gurgaon"
+      },
+      {
+        "text": "Staying near Artemis Hospital, Sector 51",
+        "href": "/blog/serviced-apartments-near-artemis-hospital-sector-51-gurgaon"
+      },
+      {
+        "text": "Staying near Paras Hospitals, Sushant Lok",
+        "href": "/blog/furnished-apartments-near-paras-hospitals-sector-53-gurgaon"
+      },
+      {
+        "text": "A room in a villa by the night or week",
+        "href": "/catarina/room-in-villa-gurgaon"
+      },
+      {
+        "text": "Monthly rental apartments in Gurgaon",
+        "href": "/monthly-rental-apartments-gurgaon"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
+  },
+  {
     "slug": "monthly-rental-apartments-gurgaon",
     "city": "gurugram",
     "metaTitle": "Monthly Rental Apartments in Gurgaon | Fully Furnished",
@@ -329,6 +451,10 @@ export const residenceSearchPages = [
       {
         "text": "A room in a villa by the night or month",
         "href": "/catarina/room-in-villa-gurgaon"
+      },
+      {
+        "text": "Serviced apartments near hospitals (Medanta, Fortis, Artemis)",
+        "href": "/serviced-apartments-near-hospitals-gurgaon"
       },
       {
         "text": "All our homes in Gurgaon",

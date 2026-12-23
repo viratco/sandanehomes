@@ -3387,41 +3387,49 @@ export const blogPosts = [
     "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Prime Executive Living near One & Two Horizon Center</h2>\n<p><strong>One Horizon Center</strong> and <strong>Two Horizon Center</strong> along Golf Course Road represent the pinnacle of corporate prestige in Gurugram, hosting Fortune 500 multinationals including Apple, McKinsey & Company, Carlyle Group, Samsung, and Vistara. For senior leadership, visiting management consultants, and expatriate directors, staying in standard business hotels often feels impersonal and restrictive.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides high-end corporate serviced apartments located minutes from Horizon Center, combining five-star hospitality services with the privacy, space, and functionality of an executive home.</p>\n\n<h2>Crafted for High-Performance Executives</h2>\n<ul>\n  <li><strong>Ergonomic Private Workstations:</strong> Spacious desks, comfortable executive seating, high-speed fiber internet (up to 300 Mbps), and multiple international power sockets for seamless hybrid work.</li>\n  <li><strong>Chef-Ready Modular Kitchens:</strong> Gas and induction stoves, microwave ovens, large double-door refrigerators, and premium tableware for preparing healthy meals or hosting private executive dinners.</li>\n  <li><strong>Luxury Linen & Housekeeping:</strong> Five-star daily housekeeping with scheduled linen rotations and professional laundry handling.</li>\n  <li><strong>Rapid Metro & Airport Transit:</strong> Direct access to Sector 42-43 and Sector 53-54 Rapid Metro stations and signal-free connectivity to IGI Airport via the Golf Course Road underpass network.</li>\n</ul>\n\n<p>Explore our premium units at <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A Sector 27</a> and <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate Sector 58</a>, or contact our corporate leasing team at <strong>+91 97117 22273</strong>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
   },
   {
-    "id": "luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon",
-    "slug": "luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon",
-    "title": "Luxury Serviced Apartments near Medanta The Medicity Sector 38 Gurgaon for Patient Families",
-    "metaTitle": "Serviced Apartments near Medanta The Medicity Gurgaon | Sandane",
-    "metaDescription": "Sanitized, peaceful serviced apartments near Medanta The Medicity Sector 38 Gurgaon for patient families. In-suite kitchens, elevator access, 24/7 power backup & daily housekeeping.",
-    "excerpt": "Comfortable, sanitized serviced apartments located minutes from Medanta The Medicity Sector 38 Gurgaon. Private modular kitchens, elevator access, and compassionate guest support by Residences by Sandane Homes.",
-    "category": "Medical Relocation",
-    "readTime": "8 min read",
-    "date": "October 17, 2026",
-    "publishDate": "2026-10-17",
-    "author": "Sandane Healthcare Accommodations",
-    "coverImage": "/images/blog/photo-1512917774080-9991f1c4c750.webp",
-    "tags": [
-      "Medanta The Medicity",
-      "Sector 38 Gurgaon",
-      "Medical Stays Gurgaon",
-      "Residences by Sandane Homes",
-      "Patient Recovery Suites Gurgaon"
-    ],
-    "faqs": [
-      {
-        "question": "How far are the serviced apartments from Medanta The Medicity in Sector 38?",
-        "answer": "Our residences in Sushant Lok, Sector 27, and nearby central Gurugram enclaves are located within a 7 to 10-minute drive from Medanta The Medicity via Rajiv Chowk and Subhash Chowk, ensuring quick hospital access while offering a quiet, restful home environment."
-      },
-      {
-        "question": "Can patient families cook customized meals in the apartment?",
-        "answer": "Yes. Every apartment includes a fully equipped private kitchen featuring an induction/gas stove, microwave, large refrigerator, RO water purifier, electric kettle, and complete cookware and cutlery for special therapeutic diets."
-      },
-      {
-        "question": "Are elevators and wheelchair-friendly access available?",
-        "answer": "Yes, our properties feature modern high-speed elevators, wide doorways, and barrier-free ground-level access designed to accommodate wheelchairs and post-operative patients comfortably."
-      }
-    ],
-    "content": "<h2>Restful, Hygienic Accommodations near Medanta The Medicity Gurgaon</h2>\n<p><strong>Medanta — The Medicity</strong> in Sector 38, Gurugram, is one of India's premier multi-super-specialty medical institutes, drawing tens of thousands of domestic and international patients every year for complex cardiac surgeries, organ transplants, oncology treatments, and orthopedic care. For families accompanying patients during extended medical treatments spanning several weeks or months, staying in cramped hotel rooms is not only costly but also lacks the hygiene, privacy, and kitchen facilities necessary for patient care.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> bridges this critical gap by providing immaculate, fully furnished 1BHK, 2BHK, and 4BHK serviced apartments situated within tranquil residential sectors just minutes from Medanta.</p>\n\n<h2>Purpose-Built Features for Medical Extended Stays</h2>\n<ul>\n  <li><strong>Doctor-Approved Kitchen Independence:</strong> Each suite features a private modular kitchen equipped with RO water purifiers, induction cooktops, microwave ovens, large refrigerators, and sanitized cookware, empowering families to prepare fresh, doctor-prescribed therapeutic meals on schedule.</li>\n  <li><strong>Elevator & Step-Free Accessibility:</strong> High-speed passenger elevators and step-free transitions ensure seamless mobility for elderly individuals and recovering surgical patients traveling to and from OPD appointments.</li>\n  <li><strong>Hospital-Grade Sanitization:</strong> Our dedicated housekeeping staff follows strict hospital-standard disinfection protocols, hypoallergenic linen rotations, and deep sanitization procedures.</li>\n  <li><strong>100% Power Backup & Fiber WiFi:</strong> Uninterrupted 24/7 generator backup and high-speed broadband ensure family members can consult with treating doctors, attend telemedicine sessions, and manage remote work without disruption.</li>\n</ul>\n\n<h2>Compassionate, Round-the-Clock Family Concierge</h2>\n<p>Our empathetic hospitality team assists families with local pharmacy deliveries, 24/7 emergency transport, wheelchair coordination, and airport pick-up services from New Delhi’s IGI Airport. We offer compassionate, non-rigid weekly and monthly medical tariffs with zero brokerage fees.</p>\n\n<p>To reserve a medical extended stay suite, reach our patient concierge at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call/WhatsApp <strong>+91 97117 22273</strong>. Explore our suites at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
-  },
+  "id": "luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon",
+  "slug": "luxury-serviced-apartments-near-medanta-the-medicity-sector-38-gurgaon",
+  "title": "Serviced Apartments near Medanta The Medicity, Sector 38 Gurgaon, for Patient Families",
+  "metaTitle": "Serviced Apartments near Medanta The Medicity Gurgaon | Sandane",
+  "metaDescription": "Furnished 3 and 4 BHK homes in Gurgaon for families on long treatment stays at Medanta The Medicity, Sector 38: own kitchen, daily housekeeping, from 30 days.",
+  "excerpt": "Treatment at Medanta often means weeks in Gurgaon. What families need from a stay, where our homes are, and the honest options for short and long stays.",
+  "category": "Medical Relocation",
+  "readTime": "8 min read",
+  "date": "October 17, 2026",
+  "publishDate": "2026-10-17",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/images/blog/photo-1512917774080-9991f1c4c750.webp",
+  "tags": [
+    "Medanta The Medicity",
+    "Sector 38 Gurgaon",
+    "Medical Stays Gurgaon",
+    "Residences by Sandane Homes",
+    "Patient Recovery Suites Gurgaon"
+  ],
+  "faqs": [
+    {
+      "question": "How far are your homes from Medanta The Medicity?",
+      "answer": "Medanta The Medicity is in Sector 38. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ],
+  "content": "<p><strong>Medanta – The Medicity</strong> is in Sector 38, Gurugram. Many patients come for treatment that lasts weeks: surgery, recovery and follow-up visits. For the family, a hotel room quickly becomes expensive and cramped, and there's nowhere to cook.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month. Here is what we can offer families at Medanta, and what we can't.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>"
+},
   {
     "id": "residences-by-sandane-homes-sandane-rent-co-serviced-apartments-daikin",
     "title": "Residences by Sandane Homes & Sandane Rent Co: Providing Premium Serviced Apartments to Daikin",
@@ -3465,25 +3473,48 @@ export const blogPosts = [
     "content": "<h2>Comfortable, Sanitized Extended Stays near Max Hospital Gurgaon</h2>\n      <p>Max Healthcare located in Sushant Lok 1, Sector 43 Gurgaon, is a premier multi-specialty medical destination renowned for advanced oncology, cardiology, orthopedics, and surgical specialties. For outstation patients and international families accompanying their loved ones, staying in commercial hotels or clinical hospital environments for weeks on end can be deeply fatiguing and economically burdensome.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides peaceful, meticulously sanitized luxury serviced apartments located just 3 to 5 minutes from Max Hospital Sector 43, situated within upscale, tranquil residential surroundings of Sushant Lok and Golf Course Road.</p>\n\n      <h2>Designed Specifically for Medical Care & Patient Comfort</h2>\n      <ul>\n        <li><strong>Doctor-Approved Dietary Independence:</strong> Fully equipped private kitchens with induction stoves, microwaves, refrigerators, electric kettles, and purified RO water filtration allow family members to cook customized, hygienic therapeutic meals.</li>\n        <li><strong>Step-Free Elevator Accessibility:</strong> Barrier-free ground floors and high-speed elevators ensure elderly and recovering surgical patients can transition effortlessly from medical checkups to home.</li>\n        <li><strong>Medical-Grade Sanitization:</strong> Rigorous hospital-standard cleaning protocols, hypoallergenic linen rotations, and whisper-quiet air purification options.</li>\n        <li><strong>High-Speed Connectivity & 100% Power Backup:</strong> Uninterrupted generator backup and fiber WiFi keep remote-working family members and telemedicine consultations running seamlessly.</li>\n      </ul>\n\n      <h2>Supportive Guest Care for Families</h2>\n      <p>Our empathetic on-site hospitality desk assists families with pharmacy deliveries, wheelchair coordination, ambulance access, and local taxi arrangements. For priority reservations or customized medical extended stay packages, please email <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call/WhatsApp <strong>+91 97117 22273</strong>. Explore our suites at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
   },
   {
-    "id": "furnished-apartments-near-paras-hospitals-sector-53-gurgaon",
-    "title": "Furnished Serviced Apartments near Paras Hospitals Sector 53 Gurgaon",
-    "slug": "furnished-apartments-near-paras-hospitals-sector-53-gurgaon",
-    "excerpt": "Quiet, premium serviced apartments located moments from Paras Hospitals Sector 53 Gurgaon. Enjoy private kitchens, 24/7 power backup, and empathetic hospitality with Residences by Sandane Homes.",
-    "category": "Medical Relocation",
-    "readTime": "6 min read",
-    "date": "October 13, 2026",
-    "publishDate": "2026-10-13",
-    "author": "Sandane Healthcare Accommodations",
-    "coverImage": "/images/blog/photo-1584515979956-d9f6e5d09982.webp",
-    "tags": [
-      "Paras Hospitals Gurgaon",
-      "Sector 53 Serviced Apartments",
-      "Medical Housing Gurgaon",
-      "Golf Course Road Stays",
-      "Residences by Sandane Homes"
-    ],
-    "content": "<h2>Calm Healing Environments near Paras Hospitals Sector 53</h2>\n      <p>Paras Hospitals in Sector 53 Gurgaon is a major tertiary healthcare center specializing in neurosciences, cardiac care, joint replacement, and pediatric surgeries. Patients traveling from across Haryana, Rajasthan, Punjab, and international locations frequently need peaceful recuperative housing close to the hospital for pre-op testing and post-op rehabilitation.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> offers private, hygienic 1 BHK and 2 BHK serviced residences located just 400 meters to 1.5 kilometers from Paras Hospitals along Golf Course Road.</p>\n\n      <h2>Key Features for Patient Well-being</h2>\n      <ul>\n        <li><strong>Serene Gated Community Living:</strong> Insulated from highway traffic noise, our residences offer calm, green surroundings that facilitate deep rest and physical recuperation.</li>\n        <li><strong>Homestyle Cooking Facilities:</strong> In-suite modular kitchens complete with cookware, cutlery, microwave, and refrigerator allow accompanying caretakers to prepare fresh, nutritious food without relying on expensive restaurant fare.</li>\n        <li><strong>In-Unit Laundry & Sanitization:</strong> Fully automatic washing machines and daily housekeeping ensure continuous hygiene and fresh clothing throughout extended treatments.</li>\n        <li><strong>Rapid Metro & Pharmacy Proximity:</strong> Quick access to Sector 53-54 Rapid Metro station and 24/7 chemist stores ensure immediate access to medications and city transport.</li>\n      </ul>\n\n      <h2>Personalized Medical Stay Rates</h2>\n      <p>We provide flexible weekly and monthly medical tariffs with zero lock-in periods and compassionate terms. Inquire with our patient care liaison at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call <strong>+91 97117 22273</strong>. Discover peaceful healing spaces on <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
-  },
+  "id": "furnished-apartments-near-paras-hospitals-sector-53-gurgaon",
+  "title": "Furnished Serviced Apartments near Paras Hospitals, Sushant Lok, Gurgaon",
+  "slug": "furnished-apartments-near-paras-hospitals-sector-53-gurgaon",
+  "excerpt": "Staying in Gurgaon for treatment at Paras Hospitals in Sushant Lok? Our furnished homes, and the honest options for short and long stays.",
+  "category": "Medical Relocation",
+  "readTime": "6 min read",
+  "date": "October 13, 2026",
+  "publishDate": "2026-10-13",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/images/blog/photo-1584515979956-d9f6e5d09982.webp",
+  "tags": [
+    "Paras Hospitals Gurgaon",
+    "Sushant Lok Gurgaon",
+    "Medical Stays Gurgaon",
+    "Residences by Sandane Homes"
+  ],
+  "content": "<p><strong>Paras Hospitals Gurugram</strong> is in Sushant Lok Phase 1, Sector 43. Families staying for surgery, recovery and follow-up visits often need a home for several weeks.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>Our Sushant Lok Block A floor is in Sushant Lok too, in Sector 27; ask us how long the drive to the hospital takes at your appointment times.</p>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>",
+  "metaDescription": "Furnished homes for families on long treatment stays at Paras Hospitals, Sushant Lok (Sector 43), Gurgaon: 4 BHK floors in Sector 27 from 30 days.",
+  "metaTitle": "Serviced Apartments near Paras Hospitals, Gurgaon",
+  "faqs": [
+    {
+      "question": "How far are your homes from Paras Hospitals?",
+      "answer": "Paras Hospitals is in Sushant Lok Phase 1, Sector 43. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ]
+},
   {
     "id": "corporate-housing-solutions-dlf-cyber-park-gurgaon",
     "title": "Corporate Housing Solutions near DLF Cyber Park Gurgaon for Tech & Executive Teams",
@@ -3780,24 +3811,48 @@ export const blogPosts = [
     "content": "<h2>The Evolution of Housing & Relocation in Millennium City</h2>\n      <p>Navigating the real estate landscape of Gurgaon can be notoriously challenging for newly arriving corporate leaders and expatriates. Traditional real estate brokers often present non-verified listings, push for exorbitant brokerage commissions, and disappear the moment the tenancy agreement is signed, leaving tenants to deal with faulty plumbing, non-responsive landlords, and power back-up disputes on their own.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> has reimagined the corporate housing agency model. Rather than acting as conventional middlemen, we operate as professional property managers and hospitality hosts, delivering an end-to-end living experience with zero brokerage fees.</p>\n\n      <h2>What Sets Sandane Homes Apart from Traditional Agents?</h2>\n      <ul>\n        <li><strong>Curated Exclusive Inventory:</strong> Every residence in our portfolio is physically inspected, standardized, and professionally managed—guaranteeing 100% genuine photos and accurate amenities.</li>\n        <li><strong>Dedicated On-Call Concierge:</strong> From local SIM card assistance and metro navigation to private chef sourcing and medical appointments, our hospitality desk supports assignees 24/7.</li>\n        <li><strong>Transparent Corporate Contracts:</strong> Flexible lease durations ranging from 30 days to multi-year corporate arrangements with clear exit clauses and no hidden maintenance charges.</li>\n        <li><strong>GST-Compliant Single Invoicing:</strong> Simplifies corporate accounting and expat reimbursement protocols through automated, itemized billing.</li>\n      </ul>\n\n      <h2>Trusted by Multinationals Across Cyber City & Golf Course Road</h2>\n      <p>Whether you are relocating an executive team from Tokyo, Frankfurt, or San Francisco, Sandane Homes provides a welcoming sanctuary that feels like home from day one. Contact our corporate housing division at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call <strong>+91 97117 22273</strong> to arrange tailored corporate viewings.</p>"
   },
   {
-    "id": "serviced-apartments-near-fortis-hospital-sector-44-gurgaon",
-    "title": "Serviced Apartments near Fortis Memorial Research Institute (FMRI) Sector 44 Gurgaon",
-    "slug": "serviced-apartments-near-fortis-hospital-sector-44-gurgaon",
-    "excerpt": "Hygienic, comfortable serviced apartments near Fortis Memorial Research Institute Sector 44 Gurgaon. Complete kitchens, lift access, and calm recovery environments for patients and families.",
-    "category": "Medical Relocation",
-    "readTime": "7 min read",
-    "date": "October 1, 2026",
-    "author": "Sandane Healthcare Accommodations",
-    "coverImage": "/images/blog/photo-1519494026892-80bbd2d6fd0d.webp",
-    "tags": [
-      "Fortis Hospital Gurgaon",
-      "Medical Tourism Gurgaon",
-      "Serviced Apartments Sector 44",
-      "Residences by Sandane Homes",
-      "Patient Accommodations"
-    ],
-    "content": "<h2>Peaceful, Sanitized Living near Fortis Hospital Sector 44 Gurgaon</h2>\n      <p>Fortis Memorial Research Institute (FMRI) in Sector 44 Gurgaon is recognized globally for advanced oncology, cardiology, neurosciences, and organ transplant procedures. International and outstation patients traveling to Fortis require extended stays for pre-operative consultations and post-operative recuperation. Prolonged stays in clinical hospital rooms can become emotionally exhausting and financially prohibitive for accompanying family members.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides compassionate, hygienic, and fully equipped serviced apartments located just 5 to 7 minutes from Fortis FMRI and the HUDA City Centre (Millennium City Centre) Metro Station.</p>\n\n      <h2>Accommodations Designed for Medical Recovery</h2>\n      <ul>\n        <li><strong>Strict Sanitization Protocols:</strong> Hospital-grade disinfectant routines, allergen-free bedding, and HEPA air purification options to safeguard post-op recovery.</li>\n        <li><strong>Private Kitchens for Custom Diets:</strong> Prepare doctor-recommended organic meals, broths, and therapeutic foods with modern induction appliances and pure RO water filtration.</li>\n        <li><strong>Barrier-Free Accessibility:</strong> Elevator access, step-free entrances, and spacious walk-in bathrooms with grab bars suitable for senior citizens and recovering patients.</li>\n        <li><strong>Proximity to Key Pharmacies & Diagnostic Labs:</strong> Rapid access to 24/7 medicine deliveries, pathology clinics, and specialist consultation suites.</li>\n      </ul>\n\n      <h2>Supportive Extended Stay Arrangements</h2>\n      <p>Our empathetic guest relations desk assists families with ambulance bookings, medical visa documentation, and multilingual communication support. For urgent reservations or tailored medical stay quotes, email <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call <strong>+91 97117 22273</strong>. Discover compassionate medical hospitality at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
-  },
+  "id": "serviced-apartments-near-fortis-hospital-sector-44-gurgaon",
+  "title": "Serviced Apartments near Fortis Memorial Research Institute (FMRI), Sector 44 Gurgaon",
+  "slug": "serviced-apartments-near-fortis-hospital-sector-44-gurgaon",
+  "metaTitle": "Serviced Apartments near Fortis FMRI, Sector 44 Gurgaon",
+  "excerpt": "Staying for treatment at Fortis FMRI in Sector 44? Our furnished homes in Gurgaon, which one is near the metro, and options for short and long stays.",
+  "category": "Medical Relocation",
+  "readTime": "7 min read",
+  "date": "October 1, 2026",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/images/blog/photo-1519494026892-80bbd2d6fd0d.webp",
+  "tags": [
+    "Fortis Hospital Gurgaon",
+    "Medical Tourism Gurgaon",
+    "Serviced Apartments Sector 44",
+    "Residences by Sandane Homes",
+    "Patient Accommodations"
+  ],
+  "content": "<p><strong>Fortis Memorial Research Institute (FMRI)</strong> is in Sector 44, near Millennium City Centre (HUDA City Centre) metro. Patients often need several weeks in the city for tests, surgery and recovery, and their families need somewhere to live in the meantime.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>For families at Fortis, Green Meadows is the home closest to the metro: it is 8 minutes' walk from Millennium City Centre station, the end of the Yellow Line near FMRI.</p>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>",
+  "metaDescription": "Furnished homes for families on long treatment stays at Fortis FMRI, Sector 44: a 4 BHK floor in Sector 27, 8 minutes' walk from Millennium City Centre metro.",
+  "faqs": [
+    {
+      "question": "How far are your homes from Fortis Memorial Research Institute?",
+      "answer": "Fortis Memorial Research Institute is in Sector 44, near Millennium City Centre metro. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ]
+},
   {
     "id": "short-stay-apartments-near-horizon-center-golf-course-road",
     "title": "Short Stay Luxury Apartments near One Horizon Center Golf Course Road Gurgaon",
@@ -4054,113 +4109,125 @@ export const blogPosts = [
     ]
   },
   {
-    "slug": "luxury-serviced-apartments-near-medanta-the-medicity-gurgaon",
-    "title": "Luxury Serviced Apartments Near Medanta The Medicity Gurgaon: Clean, Private Post-Op & Family Suites",
-    "metaTitle": "Serviced Apartments Near Medanta The Medicity Gurgaon | Sandane",
-    "metaDescription": "Private, hygienic luxury serviced apartments near Medanta The Medicity in Gurgaon. Fully furnished suites with private kitchens, elevator access & daily housekeeping.",
-    "subtitle": "A peaceful, sanitary alternative to crowded hospital guest houses for international patients, doctors, and visiting families.",
-    "category": "Medical Stay Suites",
-    "date": "October 1, 2026",
-    "readTime": "9 min read",
-    "author": "Sandane Healthcare Stays Desk",
-    "coverImage": "/blog/covers/aesthetic-4.jpg",
-    "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
-    "lang": "en",
-    "excerpt": "Visiting Medanta The Medicity in Sector 38? Discover hygienic, fully-serviced private apartments managed by Sandane Homes for patient recovery and visiting family stays.",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Medanta The Medicity in Sector 38, Gurgaon, is one of the world's leading multi-specialty medical institutions, attracting thousands of international patients and families from the Middle East, Central Asia, the UK, and North America. Recovering from surgery or undergoing specialized treatment requires an environment that is spotlessly clean, whisper-quiet, and equipped with a full private kitchen to prepare customized dietary meals. <b>Sandane Homes</b> provides luxury serviced apartments located just 8 to 12 minutes from Medanta's campus."
-      },
-      {
-        "type": "heading",
-        "text": "Designed for Patient Recovery & Family Comfort"
-      },
-      {
-        "type": "list",
-        "items": [
-          "<b>Hospital-Grade Cleanliness:</b> Rigorous sanitization protocols using medical-grade disinfectants, hypoallergenic beddings, and True HEPA air filtration.",
-          "<b>Private Dietary Kitchens:</b> Cook low-sodium, organic, or culturally specific meals in your private kitchen equipped with RO drinking water and induction stoves.",
-          "<b>Wheelchair & Elevator Accessibility:</b> Flat-floor entrances, modern elevators, and spacious bathroom layouts for easy mobility.",
-          "<b>Flexible Medical Extensions:</b> Extend your stay effortlessly by days or weeks based on your physician's post-operative guidance."
-        ]
-      },
-      {
-        "type": "callout",
-        "text": "Reserve a peaceful, hygienic medical recovery suite near Medanta. Contact our team at <a href='/residences'>Residences by Sandane Homes</a> or WhatsApp <a href='https://wa.me/919711722273'>+91 97117 22273</a>."
-      }
-    ]
-  },
+  "slug": "luxury-serviced-apartments-near-medanta-the-medicity-gurgaon",
+  "title": "Serviced Apartments near Medanta The Medicity Gurgaon: A Guide for Patient Families",
+  "metaTitle": "Serviced Apartments Near Medanta The Medicity Gurgaon | Sandane",
+  "metaDescription": "Staying in Gurgaon for treatment at Medanta The Medicity? Furnished homes by the month with a kitchen and daily housekeeping, and villa rooms for shorter stays.",
+  "subtitle": "What families need for a long treatment stay, and the honest options near Medanta.",
+  "category": "Medical Stay Suites",
+  "date": "October 1, 2026",
+  "readTime": "9 min read",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/blog/covers/aesthetic-4.jpg",
+  "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
+  "lang": "en",
+  "excerpt": "Visiting Medanta The Medicity in Sector 38? How to choose a stay for a long treatment, with our furnished homes and villa rooms in Gurgaon.",
+  "content": "<p>Families who come to <strong>Medanta – The Medicity</strong> in Sector 38 often stay for weeks. The hospital is the fixed point; everything else should make the daily routine easier: a kitchen, rest for the attendants, and someone to call when something breaks.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>",
+  "faqs": [
+    {
+      "question": "How far are your homes from Medanta The Medicity?",
+      "answer": "Medanta The Medicity is in Sector 38. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ]
+},
   {
-    "id": "serviced-apartments-near-artemis-hospital-sector-51-gurgaon",
-    "slug": "serviced-apartments-near-artemis-hospital-sector-51-gurgaon",
-    "title": "Serviced Apartments near Artemis Hospital Sector 51 Gurgaon | Post-Op Recovery & Patient Housing",
-    "metaTitle": "Serviced Apartments near Artemis Hospital Sector 51 Gurgaon",
-    "metaDescription": "Peaceful, hygienic serviced apartments near Artemis Hospital Sector 51 Gurgaon for recuperating patients and their families. Private kitchen, lift access & daily housekeeping.",
-    "excerpt": "Discover quiet, sanitized serviced apartments located moments from Artemis Hospital Sector 51 Gurgaon. Featuring private kitchens, elevator access, and compassionate support by Residences by Sandane Homes.",
-    "category": "Medical Relocation",
-    "readTime": "7 min read",
-    "date": "October 17, 2026",
-    "publishDate": "2026-10-17",
-    "author": "Sandane Healthcare Accommodations",
-    "coverImage": "/images/blog/photo-1584515979956-d9f6e5d09982.webp",
-    "tags": [
-      "Artemis Hospital Gurgaon",
-      "Sector 51 Gurgaon Stays",
-      "Medical Extended Stays Gurgaon",
-      "Residences by Sandane Homes",
-      "Post-Op Recovery Housing"
-    ],
-    "faqs": [
-      {
-        "question": "How close are your residences to Artemis Hospital Sector 51?",
-        "answer": "Our serviced suites are located just a 5 to 8-minute drive from Artemis Hospital Sector 51, providing fast access along Vikas Marg and Golf Course Extension Road."
-      },
-      {
-        "question": "What amenities are provided for long-stay medical patients?",
-        "answer": "Accommodations include complete modular kitchens with induction/gas cooking, purified RO drinking water, automatic washing machines, 24/7 power backup, high-speed WiFi, and daily housekeeping."
-      }
-    ],
-    "content": "<h2>Peaceful Healing Environments near Artemis Hospital Sector 51</h2>\n<p><strong>Artemis Hospital</strong> in Sector 51 Gurugram is a JCI- and NABH-accredited tertiary care facility renowned for excellence in cardiovascular sciences, oncology, neurosciences, and pediatric surgery. Many families traveling from other states across India and international destinations require quiet, supportive accommodations near the hospital for pre-procedure evaluations and post-surgical rehabilitation.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> offers tranquil, sanitized 1BHK, 2BHK, and 3BHK serviced apartments nearby, allowing patients and their caregivers to recuperate in a peaceful residential setting away from commercial hotel chaos.</p>\n\n<h2>Key Amenities for Recovering Patients & Families</h2>\n<ul>\n  <li><strong>In-Suite Dietary Control:</strong> Full private kitchens equipped with microwaves, refrigerators, RO filtration, and induction cooktops allow caretakers to prepare hygienic home-cooked meals tailored to medical dietary guidelines.</li>\n  <li><strong>Quiet Gated Enclaves:</strong> Insulated from traffic noise, our properties feature lush landscaped surroundings that promote restorative sleep and natural healing.</li>\n  <li><strong>In-Unit Laundry:</strong> Fully automatic washing machines allow family members to maintain sterile clothing and linen hygiene throughout multi-week stays.</li>\n  <li><strong>Close Proximity to Pharmacies:</strong> Rapid access to 24-hour medical stores, diagnostic laboratories, and Sector 51/52 commercial markets.</li>\n</ul>\n\n<h2>Personalized Healthcare Stays with Zero Brokerage</h2>\n<p>We work directly with medical travelers, offering flexible weekly and monthly rates with no lock-ins. Contact our healthcare hospitality desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or WhatsApp <strong>+91 97117 22273</strong>. Discover peaceful living at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
-  },
+  "id": "serviced-apartments-near-artemis-hospital-sector-51-gurgaon",
+  "slug": "serviced-apartments-near-artemis-hospital-sector-51-gurgaon",
+  "title": "Serviced Apartments near Artemis Hospital Sector 51 Gurgaon for Patient Families",
+  "metaTitle": "Serviced Apartments near Artemis Hospital Sector 51 Gurgaon",
+  "metaDescription": "Furnished homes for families on long treatment stays at Artemis Hospital, Sector 51, Gurgaon: 3 and 4 BHK homes from 30 days, villa rooms for shorter stays.",
+  "excerpt": "Staying in Gurgaon for treatment at Artemis Hospital? What families need, where our homes are, and the options for short and long stays.",
+  "category": "Medical Relocation",
+  "readTime": "7 min read",
+  "date": "October 17, 2026",
+  "publishDate": "2026-10-17",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/images/blog/photo-1584515979956-d9f6e5d09982.webp",
+  "tags": [
+    "Artemis Hospital Gurgaon",
+    "Sector 51 Gurgaon Stays",
+    "Medical Extended Stays Gurgaon",
+    "Residences by Sandane Homes",
+    "Post-Op Recovery Housing"
+  ],
+  "faqs": [
+    {
+      "question": "How far are your homes from Artemis Hospital?",
+      "answer": "Artemis Hospital is in Sector 51. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ],
+  "content": "<p><strong>Artemis Hospital</strong> is in Sector 51, Gurugram. Families who travel with a patient for surgery or a course of treatment often stay for weeks, and need a quiet place with a kitchen rather than a hotel room.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>"
+},
   {
-    "slug": "medical-relocation-extended-stay-apartments-fortis-gurgaon",
-    "title": "Extended Stay Serviced Apartments Near Fortis Memorial Research Institute (FMRI) Gurgaon",
-    "metaTitle": "Serviced Apartments Near Fortis Hospital Gurgaon | Sandane Homes",
-    "metaDescription": "Luxury extended-stay serviced apartments near Fortis Memorial Research Institute (FMRI) in Sector 44, Gurgaon. Private kitchens, daily housekeeping & 24/7 care.",
-    "subtitle": "Conveniently located near HUDA City Centre and Sector 44 for visiting specialists, international patients, and consulting doctors.",
-    "category": "Medical Stay Suites",
-    "date": "October 1, 2026",
-    "readTime": "8 min read",
-    "author": "Sandane Healthcare Stays Desk",
-    "coverImage": "/blog/covers/aesthetic-6.jpg",
-    "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
-    "lang": "en",
-    "excerpt": "Looking for serviced apartments near Fortis Memorial Research Institute (FMRI) in Gurgaon? Sandane Homes provides clean, private suites for medical travelers.",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Fortis Memorial Research Institute (FMRI) in Sector 44 is among the most prominent multi-super-specialty quaternary care hospitals in India. Located near the Millennium City Centre metro station, the surrounding area is a bustling commercial center. For patients and family caregivers requiring a multi-week or multi-month stay, finding quiet, residential-grade housing is essential. <b>Sandane Homes</b> provides executive serviced residences that ensure restorative rest and complete privacy."
-      },
-      {
-        "type": "heading",
-        "text": "Key Amenities for Fortis Guests"
-      },
-      {
-        "type": "list",
-        "items": [
-          "<b>Quiet Residential Society Locations:</b> Shielded from city noise while remaining just 5 to 10 minutes from the FMRI campus.",
-          "<b>Fully Equipped Private Kitchens:</b> Complete setup for preparing healthy, hygienic home-cooked meals.",
-          "<b>High-Speed WiFi:</b> Redundant fiber internet enabling family members to continue remote work seamlessly.",
-          "<b>On-Call Concierge:</b> Immediate support for grocery delivery, taxi bookings, and pharmacy errands."
-        ]
-      },
-      {
-        "type": "callout",
-        "text": "Reserve your suite near Fortis Memorial Research Institute with <a href='/residences'>Residences by Sandane Homes</a> or contact WhatsApp +91 97117 22273."
-      }
-    ]
-  },
+  "slug": "medical-relocation-extended-stay-apartments-fortis-gurgaon",
+  "title": "Extended Stay Apartments near Fortis Memorial Research Institute (FMRI) Gurgaon",
+  "metaTitle": "Serviced Apartments Near Fortis Hospital Gurgaon | Sandane Homes",
+  "metaDescription": "Long treatment at Fortis FMRI, Sector 44? Furnished 3 and 4 BHK homes in Gurgaon from 30 days with a kitchen and daily housekeeping, plus villa rooms by the week.",
+  "subtitle": "For families on long treatment stays at FMRI, Sector 44.",
+  "category": "Medical Stay Suites",
+  "date": "October 1, 2026",
+  "readTime": "8 min read",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/blog/covers/aesthetic-6.jpg",
+  "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
+  "lang": "en",
+  "excerpt": "Extended stays near Fortis FMRI in Gurgaon: what families need, where our homes are and the honest options for stays of weeks or months.",
+  "content": "<p><strong>Fortis Memorial Research Institute (FMRI)</strong> in Sector 44 sits in a busy commercial area near Millennium City Centre metro. Families staying for weeks usually prefer a quieter residential home and a kitchen of their own.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>Green Meadows is 8 minutes' walk from Millennium City Centre metro, the station near FMRI.</p>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>",
+  "faqs": [
+    {
+      "question": "How far are your homes from Fortis Memorial Research Institute?",
+      "answer": "Fortis Memorial Research Institute is in Sector 44, near Millennium City Centre metro. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ]
+},
   {
     "slug": "dlf-the-crest-serviced-apartments-executive-housing-gurgaon",
     "title": "DLF The Crest Serviced Apartments: Ultra-Luxury Corporate Living in DLF Phase 5 Gurgaon",
@@ -7366,42 +7433,47 @@ export const blogPosts = [
     ]
   },
   {
-    "slug": "serviced-apartments-in-gurugram-near-fortis-medanta-hospitals",
-    "title": "Serviced Apartments in Gurugram Near Medanta & Fortis Hospitals",
-    "metaTitle": "Serviced Apartments in Gurugram Near Medanta & Fortis Hospitals",
-    "metaDescription": "Spacious serviced apartments in Gurugram near Medanta The Medicity & Fortis Memorial Research Institute. Fully furnished kitchens & daily housekeeping.",
-    "subtitle": "Peaceful, hygienic, and fully serviced residences for medical tourists and healthcare professionals.",
-    "category": "Medical Stays Gurugram",
-    "date": "September 23, 2026",
-    "readTime": "8 min read",
-    "author": "Sandane Healthcare Accommodations Desk",
-    "coverImage": "/blog/covers/amaaltash-facade.jpg",
-    "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
-    "lang": "en",
-    "excerpt": "Seeking comfortable, hygienic accommodations near Medanta or Fortis in Gurugram? Stay at fully furnished serviced apartments with private kitchens and daily housekeeping.",
-    "content": [
-      {
-        "type": "paragraph",
-        "text": "Medical travelers, visiting doctors, and families attending Medanta The Medicity or Fortis Memorial Research Institute require quiet, hygienic, and spacious lodging. Sandane Homes manages <b>serviced apartments in Gurugram</b> situated within minutes of major healthcare centers."
-      },
-      {
-        "type": "heading",
-        "text": "Medical Travel Amenities"
-      },
-      {
-        "type": "list",
-        "items": [
-          "<b>Private Modular Kitchens:</b> Prepare doctor-recommended diets and home-cooked meals.",
-          "<b>Elevator & Ramp Access:</b> Wheelchair-accessible buildings with 24/7 DG power backup.",
-          "<b>Strict Sanitization Protocols:</b> Daily deep cleaning and medical-grade hygiene standards."
-        ]
-      },
-      {
-        "type": "callout",
-        "text": "Book medical stay serviced apartments at <a href='/residences'>Residences by Sandane Homes</a> or call 📞 +91 97117 22273."
-      }
-    ]
-  },
+  "slug": "serviced-apartments-in-gurugram-near-fortis-medanta-hospitals",
+  "title": "Serviced Apartments in Gurugram near Medanta and Fortis Hospitals",
+  "metaTitle": "Serviced Apartments in Gurugram Near Medanta & Fortis Hospitals",
+  "metaDescription": "Furnished homes in Gurgaon for families on long treatment stays at Medanta (Sector 38) and Fortis (Sector 44): own kitchen, daily housekeeping, from 30 days.",
+  "subtitle": "For patients' families staying weeks or months near Medanta and Fortis.",
+  "category": "Medical Stays Gurugram",
+  "date": "September 23, 2026",
+  "readTime": "8 min read",
+  "author": "Residences by Sandane Homes",
+  "coverImage": "/blog/covers/amaaltash-facade.jpg",
+  "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
+  "lang": "en",
+  "excerpt": "Long treatment at Medanta or Fortis in Gurgaon? What families need from a stay, where our homes are, and the options for short and long stays.",
+  "content": "<p>Gurgaon's big hospitals are spread across the city: <strong>Medanta – The Medicity</strong> is in Sector 38 and <strong>Fortis Memorial Research Institute</strong> is in Sector 44, near Millennium City Centre metro. Families staying for treatment usually need a home for weeks, not a hotel for nights.</p>\n<p><a href=\"/residences\">Residences by Sandane Homes</a> rents entire furnished homes in Gurgaon by the month.</p>\n\n<h2>Where our homes are</h2>\n<ul>\n<li><strong>Green Meadows, Sector 27:</strong> an entire furnished 4 BHK floor (2,230 sq ft) with a private lift landing, 8 minutes' walk from Millennium City Centre (HUDA City Centre) metro.</li>\n<li><strong>Sushant Lok Block A, Sector 27:</strong> an entire furnished 4 BHK independent floor.</li>\n<li><strong>Conscient Hines Elevate, Sector 58:</strong> a furnished 3 BHK apartment on Golf Course Extension Road, with a clubhouse.</li>\n<li><strong>Catarina, Sushant Lok 3 (Sector 57):</strong> a villa whose five ensuite rooms can be booked one at a time, by the night, the week or the month.</li>\n</ul>\n<p>We don't publish drive times to hospitals, because traffic in Gurgaon changes by the hour. Tell us the hospital and your appointment times, and we'll tell you honestly which home makes the daily trip easiest, including if none of them suits you.</p>\n\n<h2>Why a home works better than a hotel for long treatment</h2>\n<ul>\n<li><strong>A kitchen of your own.</strong> Every home is furnished with kitchenware, so the family can cook the food the doctor has asked for.</li>\n<li><strong>Separate bedrooms.</strong> Attendants who take turns at the hospital can sleep properly between shifts.</li>\n<li><strong>Housekeeping and bills taken care of.</strong> Daily housekeeping with linen changed twice a week, Wi-Fi, electricity, water and 100% power backup are in one monthly amount.</li>\n<li><strong>No lease and no broker.</strong> Stay month by month and extend if treatment takes longer than planned.</li>\n</ul>\n\n<h2>How long are you staying?</h2>\n<p><strong>A month or more:</strong> rent an entire 3 BHK or 4 BHK home from 30 days, then month by month.</p>\n<p><strong>Less than a month:</strong> our apartments start at 30 days, but the ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week. Each room takes up to 2 adults and a child, with daily housekeeping and parking; breakfast is not included.</p>\n\n<h2>Coming from abroad for treatment?</h2>\n<p>Anyone in India who houses a foreign guest must report the stay to the FRRO through Form C, so we ask for passport and visa copies at check-in. Your hospital's international patient desk can advise on medical and attendant visas.</p>\n\n<h2>What we don't provide</h2>\n<p>We provide the home, not medical care: there is no nursing, medical equipment or ambulance service. If someone in the family uses a wheelchair or can't manage stairs, tell us before you book and we'll tell you exactly what each home has.</p>\n\n<h2>Ask us</h2>\n<p>WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with the hospital, the dates and how many people are staying. More on <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near hospitals in Gurgaon</a>, or see <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>.</p>",
+  "faqs": [
+    {
+      "question": "How far are your homes from Medanta The Medicity?",
+      "answer": "Medanta The Medicity is in Sector 38. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "How far are your homes from Fortis Memorial Research Institute?",
+      "answer": "Fortis Memorial Research Institute is in Sector 44, near Millennium City Centre metro. Our homes are in Sector 27, Sector 57 (Catarina) and Sector 58. We don't quote drive times on the website because traffic changes through the day; tell us your appointment times and we'll tell you honestly which home is easiest."
+    },
+    {
+      "question": "Can the family cook in the apartment?",
+      "answer": "Yes. Every home is furnished with kitchenware, so you can cook the meals the doctor has asked for."
+    },
+    {
+      "question": "What is the minimum stay?",
+      "answer": "Our apartments and floors start at 30 days, then month by month. For shorter stays, single ensuite rooms at Catarina, our villa in Sushant Lok 3, can be booked by the night or the week."
+    },
+    {
+      "question": "Do you provide nursing care or an ambulance?",
+      "answer": "No. We provide the home only: there is no nursing, medical equipment or ambulance service."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+    }
+  ]
+},
   {
     "slug": "gurgaon-corporate-guest-house-vs-serviced-apartments",
     "title": "Company Guest House vs Serviced Apartments in Gurgaon: MNC Comparison",

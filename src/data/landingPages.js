@@ -1147,12 +1147,12 @@ export const landingPages = [
     },
     {
         "slug": "elevate-hines-sector-58-gurgaon",
-        "metaTitle": "Elevate by Hines Sector 58 Gurgaon | Serviced Apartments | Residences by Sandane Homes",
-        "metaDescription": "Brand new 3BHK luxury serviced apartments at Conscient Hines Elevate, Sector 58 Gurgaon near Golf Course Ext Road. Managed by Sandane Homes for expats & corporate stays.",
+        "metaTitle": "Elevate Sector 58 Gurgaon | Furnished 3 BHK Serviced Home",
+        "metaDescription": "A furnished 3 BHK at Conscient Hines Elevate, Sector 58, Golf Course Extension Road, Gurgaon: clubhouse with pool, daily housekeeping and bills included. From 30 days.",
         "canonical": "https://www.sandanehomes.com/elevate-hines-sector-58-gurgaon",
         "h1": "Conscient Hines Elevate, Sector 58, Gurgaon",
         "subtitle": "Ultra-Modern 3BHK Architectural Residences by Hines & Sandane Homes — Golf Course Ext Road",
-        "intro": "Conscient Hines Elevate in Sector 58 is Gurugram's new benchmark for international luxury living. Developed in collaboration with international real estate firm Hines, Elevate features vehicle-free ground levels, stone-clad architectural facades, high-ceiling lobbies, and high international expat occupancy. Sandane Homes manages a premium fleet of 3BHK residences ranging from 2,095 to 2,595 sq.ft., providing corporate tenants and expat families with 5-star hotel services, turnkey custom furnishings, daily housekeeping, and concierge care.",
+        "intro": "Conscient Hines Elevate in Sector 58 is Gurugram's new benchmark for international luxury living. Developed in collaboration with international real estate firm Hines, Elevate features vehicle-free ground levels, stone-clad architectural facades, high-ceiling lobbies, and high international expat occupancy. Sandane Homes manages a premium fleet of 3BHK residences ranging from 2,095 to 2,595 sq.ft., providing corporate tenants and expat families with furnishings, daily housekeeping and the bills taken care of.",
         "propertyType": "Luxury Modern Condominium",
         "location": "Sector 58, Gurgaon (Close to Golf Course Ext Road)",
         "access": "5 mins to Golf Course Ext Road & Grand Hyatt Gurgaon corridor",
@@ -1267,14 +1267,10 @@ export const landingPages = [
             {
                 "destination": "Cyber City & Cyber Hub",
                 "time": "18 minutes drive"
-            },
-            {
-                "destination": "IGI Airport Terminal 3",
-                "time": "30 minutes drive"
             }
         ],
         "inclusions": [
-            "Brand new 3BHK floor layouts ranging from 2,095 to 2,595 sq.ft.",
+            "3BHK floor layouts ranging from 2,095 to 2,595 sq.ft.",
             "Custom designer interior fitouts designed for international corporate standards",
             "Daily housekeeping, garbage clearing, and periodic deep cleaning",
             "Complimentary high-speed 300 Mbps Wi-Fi with dual SSID coverage",
@@ -1905,7 +1901,7 @@ export const landingPages = [
     },
     {
         "slug": "sushant-lok-block-a-sector-27-gurgaon",
-        "metaTitle": "Sushant Lok Block A Sector 27 Gurgaon | 4BHK Serviced Floor | Residences by Sandane Homes",
+        "metaTitle": "Sushant Lok Block A, Sector 27 Gurgaon | Furnished 4 BHK",
         "metaDescription": "Luxury 4BHK serviced builder floor (300 sq.yd.) in Sushant Lok Block A, Sector 27 Gurgaon near Huda City Centre Metro. Managed by Sandane Homes with full housekeeping.",
         "canonical": "https://www.sandanehomes.com/sushant-lok-block-a-sector-27-gurgaon",
         "h1": "Sushant Lok Block A, Sector 27, Gurgaon",
