@@ -60,6 +60,7 @@ export const LONG_WEEKENDS_2027 = [
 ];
 
 export const LONG_WEEKENDS_FAQS = [
+  { q: 'What are the long weekends in January 2027?', a: 'Three. New Year\'s Day is a Friday, so 1 to 3 January is a three-day weekend if your office gives the day off. Makar Sankranti is Thursday 14 January: take Friday 15 off for four days, 14 to 17 January. Republic Day is Tuesday 26 January: take Monday 25 off for four days, 23 to 26 January.' },
   { q: 'How many long weekends are there in 2027?', a: 'Using the central government holiday list for Delhi, 2027 has ten long weekends: three that need no leave if your office gives the restricted holidays (New Year, Diwali and Christmas), five that need one day of leave, and two nine-day breaks: Holi with Good Friday in March, and Bakrid with Buddha Purnima in May.' },
   { q: 'Which is the best long weekend of 2027?', a: 'Ram Navami (Thursday 15 April) and Mahavir Jayanti (Monday 19 April): take Friday 16 April off and you get five days, Thursday to Monday, for one day of leave.' },
   { q: 'Which 2027 holidays fall on a weekend?', a: 'Independence Day (Sunday 15 August), Ganesh Chaturthi (Saturday 4 September), Gandhi Jayanti (Saturday 2 October), Dussehra (Saturday 9 October), Guru Nanak Jayanti (Sunday 14 November) and Christmas Day (Saturday 25 December).' },
@@ -93,7 +94,7 @@ const faqSchema = (faqs) => ({
 
 export const PLANNER_PAGES_SEO = {
   [LONG_WEEKENDS_PATH]: {
-    title: 'Long Weekends 2027 in India: Full List & Leave Planner | Catarina, Gurugram',
+    title: 'Long Weekends 2027 List (India): Holidays & Leave Planner',
     description: 'All 10 long weekends of 2027, with the leave to take: two 9-day breaks (Holi and Bakrid), five days for one leave at Ram Navami, and Diwali on a Friday. Plan a staycation in Gurugram.',
     photo: 'rooftop-lawn',
     schemas: [
