@@ -118,6 +118,7 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      { question: 'Is there a staycation near Gurgaon without a long drive?', answer: 'Yes. Catarina is in the city, in Sushant Lok 3 (Sector 57) near Golf Course Road, so there is no highway drive. Book the whole villa, or a single ensuite room by the night.' },
       {question: "Is Catarina good for a staycation in Gurgaon for family?", answer: "Yes. Book the whole villa for the family: five ensuite bedrooms, a private lift, a home theatre, a kitchen and a rooftop lawn, and pets are welcome."},
       {question: "Does Catarina have a pool?", answer: "No. Catarina has no pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge."},
       { question: 'Can I book just one room?', answer: 'Yes. Catarina\'s five ensuite suites can also be booked one at a time, by the night, the week or the month, for up to two adults and a child per room. See the rooms page or WhatsApp +91 88262 69690 with your dates.' },
@@ -2664,6 +2665,7 @@ export const catarinaPages = [
       ['FaPaw', 'Pets welcome'],
     ],
     faqs: [
+      { question: 'Where can I have a bonfire party in Gurgaon?', answer: 'At Catarina, a private villa in Sushant Lok 3 (Sector 57), Gurgaon, a bonfire is allowed in the courtyard. Book the whole villa for up to 20 guests, and bring your own drinks with no corkage.' },
       { question: 'Can we have a bonfire at Catarina?', answer: 'Yes. A bonfire is allowed. Mention it when you book and we will share the house rules for it.' },
       { question: 'Is there somewhere indoors when it gets cold?', answer: 'Yes. Catarina has a bar lounge, a formal living room, an eight-seat dining room and a home theatre, so the party can move inside.' },
       { question: 'Are heaters provided?', answer: 'Ask us when you enquire and we will tell you what is available for your date.' },

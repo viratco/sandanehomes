@@ -60,6 +60,7 @@ export const residenceSearchPages = [
       },
     ],
     faqs: [
+      { q: 'Do you offer extended stay apartments in Gurgaon?', a: 'Yes. An extended stay with us means an entire furnished 3 or 4 BHK home from 30 days, then month by month, with housekeeping, Wi-Fi, utilities and power backup in one monthly amount.' },
       { q: 'What is the minimum stay for a long stay serviced apartment?', a: '30 days. From there, stays run month by month up to multi-year corporate postings, and can be extended as the assignment changes.' },
       { q: 'What is included in the monthly amount?', a: 'The furnished home, daily housekeeping with linen changes twice a week, Wi-Fi, electricity, water, 100% power backup, society maintenance and repairs. There are no broker fees.' },
       { q: 'Can our company pay and get a GST invoice?', a: 'Yes. We invoice your company directly every month with a GST invoice, so your employee never deals with rent, deposits or landlords.' },
@@ -246,6 +247,99 @@ export const residenceSearchPages = [
       { text: 'Corporate guest house in Greater Noida', href: '/corporate-guest-house-greater-noida' },
       { text: 'All our homes in Gurgaon', href: '/residences/gurgaon' },
     ],
+  },
+  {
+    "slug": "serviced-apartments-sector-27-gurgaon",
+    "city": "gurugram",
+    "metaTitle": "Serviced Apartments in Sector 27 Gurgaon | Furnished 4 BHK",
+    "metaDescription": "Two entire furnished 4 BHK floors in Sector 27, Gurgaon: Green Meadows (8 minutes' walk to Millennium City Centre metro) and Sushant Lok Block A. By the month, from 30 days.",
+    "eyebrow": "Gurgaon · Sector 27 & Sushant Lok 1",
+    "h1": "Serviced Apartments in Sector 27, Gurgaon",
+    "lead": "Sector 27 sits between MG Road and Golf Course Road, next to Millennium City Centre metro, the last stop on the Yellow Line. We have two entire furnished 4 BHK floors here, rented by the month to families, project teams and people on assignment.",
+    "sections": [
+      {
+        "heading": "Our two homes in Sector 27",
+        "points": [
+          "Green Meadows: an entire 4 BHK floor of 2,230 sq ft with a private lift landing and four bathrooms. Millennium City Centre (HUDA) metro is 8 minutes' walk; Cyber City about 10 minutes by car.",
+          "Sushant Lok Block A (Sushant Lok 1): an entire 4 BHK independent floor of about 2,700 sq ft. The metro is about 4 minutes by car; Cyber City about 12 minutes. Minutes from Galleria Market and Max Hospital."
+        ]
+      },
+      {
+        "heading": "What the monthly amount covers",
+        "points": [
+          "Furniture, appliances and a kitchen with kitchenware",
+          "Daily housekeeping, with linen changed twice a week",
+          "Wi-Fi, electricity, water and 100% power backup",
+          "One monthly invoice, with GST for companies",
+          "No 11-month lease and no broker: from 30 days, then month by month"
+        ]
+      },
+      {
+        "heading": "Why people pick Sector 27",
+        "paragraphs": [
+          "It is one of the few parts of Gurgaon where you can walk to the metro, to Galleria Market for groceries and cafes, and to parks. Cyber City and Golf Course Road are a short drive, so it works for people who work in either.",
+          "Our team can help in English, Hindi and Japanese."
+        ]
+      },
+      {
+        "heading": "Need something smaller, or for less than a month?",
+        "paragraphs": [
+          "Both Sector 27 homes are entire 4 BHK floors. For one person, or for stays under 30 days, the ensuite rooms at Catarina in Sushant Lok 3 (Sector 57) can be booked by the night, week or month. Breakfast is not included there."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What is the nearest metro station to Sector 27 Gurgaon?",
+        "a": "Millennium City Centre Gurugram (formerly HUDA City Centre), the last stop on the Yellow Line. Our Green Meadows floor is about 8 minutes' walk from it, and Sushant Lok Block A about 4 minutes by car."
+      },
+      {
+        "q": "What is the nearest metro to Sushant Lok Phase 1?",
+        "a": "Millennium City Centre (HUDA City Centre) on the Yellow Line. From our home in Sushant Lok Block A it is about a 4-minute drive."
+      },
+      {
+        "q": "Is Sector 27 a good area for expats?",
+        "a": "For people who want to walk to the metro, shops and parks, yes. It is also a short drive from both Cyber City and Golf Course Road."
+      },
+      {
+        "q": "Do you have 1 BHK or 2 BHK serviced apartments in Sector 27?",
+        "a": "No. Our Sector 27 homes are entire 4 BHK floors. For one person, a single ensuite room at Catarina in Sector 57 can be booked by the week or month."
+      },
+      {
+        "q": "What is the minimum stay?",
+        "a": "30 days, then month by month."
+      },
+      {
+        "q": "How much does it cost?",
+        "a": "We don't publish prices; it depends on the home and the length of stay. WhatsApp +91 88262 69690 or call +91 97117 22273 for a quote."
+      }
+    ],
+    "related": [
+      {
+        "text": "Green Meadows, Sector 27: furnished 4 BHK floor",
+        "href": "/green-meadows-sector-27-gurgaon"
+      },
+      {
+        "text": "Sushant Lok Block A, Sector 27: furnished 4 BHK floor",
+        "href": "/sushant-lok-block-a-sector-27-gurgaon"
+      },
+      {
+        "text": "Living in Sector 27 and Sushant Lok 1: the full guide",
+        "href": "/blog/complete-guide-to-living-in-sector-27-and-sushant-lok-1-gurgaon"
+      },
+      {
+        "text": "Serviced apartments near DLF Cyber City",
+        "href": "/serviced-apartments-dlf-cyber-city-gurgaon"
+      },
+      {
+        "text": "Long stays near Medanta, Fortis and Artemis",
+        "href": "/serviced-apartments-near-hospitals-gurgaon"
+      },
+      {
+        "text": "All our homes in Gurgaon",
+        "href": "/residences/gurgaon"
+      }
+    ]
   },
   {
     "slug": "serviced-apartments-near-hospitals-gurgaon",
