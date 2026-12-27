@@ -3173,24 +3173,42 @@ export const blogPosts = [
   {
     "id": "sohna-road-sector-47-49-gurgaon-serviced-apartments-candor-techspace",
     "slug": "sohna-road-sector-47-49-gurgaon-serviced-apartments-candor-techspace",
-    "title": "Serviced Apartments on Sohna Road Gurgaon for IT & Tech Professionals near Candor TechSpace",
-    "metaTitle": "Serviced Apartments on Sohna Road Gurgaon | Near Candor TechSpace",
-    "metaDescription": "Fully furnished corporate serviced apartments on Sohna Road Gurgaon (Sectors 47-49) near Candor TechSpace & Spaze iTech Park. High-speed WiFi & B2B GST billing.",
-    "excerpt": "Working along the Sohna Road IT corridor in Gurgaon? Discover fully furnished serviced apartments near Candor TechSpace and Spaze iTech Park with private kitchens and corporate billing by Residences by Sandane Homes.",
+    "title": "Housing a Project Team on Sohna Road, Gurgaon (Sectors 47 to 49)",
+    "metaTitle": "Sohna Road Gurgaon: Housing for Project Teams",
+    "metaDescription": "Sending a team to an office on Sohna Road, Sectors 47 to 49? How to house them for a multi-month project: hotel rooms or a shared furnished home, what to check, and how we can help.",
+    "excerpt": "Sending a team to Sohna Road for a few months? Hotel rooms or one shared furnished home, what to check, and how to set it up.",
     "category": "Corporate Housing",
     "readTime": "8 min read",
     "date": "October 17, 2026",
     "publishDate": "2026-10-17",
-    "author": "Sandane Corporate Mobility Desk",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1522708323590-d24dbb6b0267.webp",
     "tags": [
       "Sohna Road Gurgaon",
-      "Candor TechSpace",
-      "Spaze iTech Park",
+      "Project Team Housing",
       "Corporate Housing Gurgaon",
+      "Sector 48 Gurgaon",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Strategic Corporate Living along the Sohna Road Tech Corridor</h2>\n<p>The <strong>Sohna Road corridor</strong> (spanning Sectors 47, 48, and 49) is one of Gurugram’s largest commercial technology clusters, hosting major business parks including <strong>Candor TechSpace</strong>, <strong>Spaze iTech Park</strong>, <strong>Vipul Tech Square</strong>, and <strong>Bestech Business Tower</strong>. For IT architects, management consultants, and implementation teams traveling for multi-month software deployments, booking hotel rooms on Sohna Road quickly becomes isolating and expensive.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> delivers modern, turnkey serviced residences at <a href=\"/serviced-apartments-sohna-road-gurgaon\">Sohna Road Gurgaon</a>, providing spacious home comfort and enterprise convenience.</p>\n\n<h2>Corporate Features on Sohna Road</h2>\n<ul>\n  <li><strong>Spacious Work-from-Home Suites:</strong> Dedicated work desks, ergonomic seating, and high-speed redundant WiFi (up to 300 Mbps).</li>\n  <li><strong>Full Kitchen Autonomy:</strong> Fully equipped private kitchens for cooking healthy meals on your schedule.</li>\n  <li><strong>Transit & Highway Connectivity:</strong> Direct access to the Sohna Elevated Corridor and Rajiv Chowk (NH-48), connecting to Cyber City in 15 minutes.</li>\n  <li><strong>Compliant B2B Billing:</strong> Clean, automated GST invoices for enterprise travel desk reimbursement.</li>\n</ul>\n\n<p>Book your team's stay at <a href=\"/serviced-apartments-sohna-road-gurgaon\">Serviced Apartments on Sohna Road Gurgaon</a> or call <strong>+91 97117 22273</strong>.</p>"
+    "content": "<p>Sohna Road, through <strong>Sectors 47 to 49</strong>, is one of Gurgaon's main office corridors, with business parks such as Candor TechSpace, Spaze iTech Park, Vipul Tech Square and Bestech Business Tower. When a company sends a team there for a few months, for an implementation, a launch or an audit, housing them well is part of getting the work done. Here is how to plan it.</p>\n\n<h2>Hotel rooms or one shared home?</h2>\n<ul>\n<li><strong>Hotel rooms</strong> suit one or two people for a few weeks: nothing to set up, and breakfast included.</li>\n<li><strong>One furnished home for the team</strong> suits three or more people for a month or longer. A bedroom each, a shared kitchen and living room, housekeeping, and one monthly bill usually come to less than separate rooms, and teams tend to work better when they can talk over dinner.</li>\n</ul>\n\n<h2>What to sort out before the team arrives</h2>\n<ol>\n<li><strong>The commute at shift time.</strong> Sohna Road slows down sharply at peak hours; a home a few kilometres away can still mean a long drive. Check it at the times the team will actually travel.</li>\n<li><strong>Transport.</strong> Decide whether the team will use cabs, a hired car and driver, or a company shuttle.</li>\n<li><strong>A bedroom and bathroom each,</strong> where possible, for a stay of more than a few weeks.</li>\n<li><strong>Wi-Fi and power backup</strong> good enough for evening calls (<a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">what to ask about backup</a>).</li>\n<li><strong>Housekeeping and laundry,</strong> so the team doesn't spend weekends on chores.</li>\n<li><strong>One invoice to the company,</strong> with GST, and clear terms if the project runs longer or ends early.</li>\n<li><strong>Foreign team members:</strong> the host must report their stay to the immigration authorities through Form C.</li>\n</ol>\n\n<h2>Where we can help</h2>\n<p>We don't have homes on Sohna Road. For a team that needs to be close to the office, we can find, lease and set up a furnished home near Sohna Road on request. If a short drive is fine, our 4 BHK floors in Sector 27 suit a team of three or four. See also <a href=\"/blog/executive-apartments-near-candor-techspace-sector-48-gurgaon\">where to stay near Candor TechSpace</a> and <a href=\"/blog/serviced-apartments-near-spaze-itech-park-sohna-road-gurgaon\">where to stay near Spaze iTech Park</a>.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "faqs": [
+      {
+        "question": "Is it cheaper to house a project team in a shared home than in hotel rooms?",
+        "answer": "For three or more people staying a month or longer, one furnished home with a bedroom each usually costs less than separate hotel rooms, and comes with a kitchen and living space."
+      },
+      {
+        "question": "Do you have homes on Sohna Road?",
+        "answer": "No. We can find, lease and set up a furnished home near Sohna Road on request, or house the team in one of our 4 BHK floors in Sector 27."
+      },
+      {
+        "question": "Can the company be invoiced directly?",
+        "answer": "Yes. One monthly amount with a GST invoice in the company's name, and no broker."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days."
+      }
+    ]
   },
   {
     "id": "serviced-apartments-in-dlf-phase-5-golf-course-road-gurgaon",
@@ -3645,24 +3663,42 @@ export const blogPosts = [
   {
     "id": "serviced-apartments-near-cyber-hub-and-dlf-phase-2-gurgaon",
     "slug": "serviced-apartments-near-cyber-hub-and-dlf-phase-2-gurgaon",
-    "title": "Best Serviced Apartments near DLF Cyber Hub & DLF Phase 2 Gurgaon for Business Travelers",
+    "title": "Serviced Apartments near DLF Cyber Hub & Cyber City: Where to Stay",
     "metaTitle": "Serviced Apartments near DLF Cyber Hub & Cyber City Gurgaon",
-    "metaDescription": "Turnkey luxury serviced apartments near DLF Cyber Hub and DLF Phase 2 Gurgaon. Fully furnished suites, high-speed fiber internet, modular kitchens & corporate GST invoices.",
-    "excerpt": "Looking for top serviced apartments near DLF Cyber Hub and DLF Phase 2 Gurgaon? Enjoy hotel-grade housekeeping, private chef kitchens, and rapid airport connectivity with Residences by Sandane Homes.",
+    "metaDescription": "Working in Cyber City or near Cyber Hub? Which neighbourhoods suit a stay of a few weeks or months, what to check before you book, and our homes 10 to 18 minutes' drive away.",
+    "excerpt": "Where to stay for a project or posting in DLF Cyber City: the nearby neighbourhoods, how to choose, and what to check before you book.",
     "category": "Corporate Housing",
     "readTime": "8 min read",
     "date": "October 16, 2026",
     "publishDate": "2026-10-16",
-    "author": "Sandane Corporate Mobility Desk",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1522708323590-d24dbb6b0267.webp",
     "tags": [
       "DLF Cyber Hub",
-      "DLF Phase 2 Gurgaon",
-      "Cyber City Corporate Housing",
+      "Cyber City Gurgaon",
       "Serviced Apartments Gurgaon",
+      "Corporate Housing Gurgaon",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Prime Corporate Living Moments from DLF Cyber Hub</h2>\n<p><strong>DLF Cyber Hub</strong> and the adjacent <strong>DLF Cyber City</strong> commercial ecosystem constitute India’s foremost corporate tech hub, home to Google, Microsoft, Deloitte, IBM, American Express, and hundreds of top enterprise employers. For consultants, technical trainers, and visiting regional heads, booking extended hotel rooms in DLF Phase 2 can become prohibitively expensive during peak business quarters.</p>\n\n<p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides an elegant, spacious alternative with bespoke serviced apartments situated just 6 to 10 minutes from Cyber Hub.</p>\n\n<h2>Why Corporate Travelers Choose Our Serviced Suites</h2>\n<ul>\n  <li><strong>Expansive Living Spaces:</strong> 2BHK and 3BHK floorplans offering separate living rooms, dining zones, and private balconies—far more functional than a single 300 sq.ft. hotel room.</li>\n  <li><strong>Walkable Dining & Entertainment:</strong> Easy evening access to world-class dining, craft cafes, and networking hubs inside DLF Cyber Hub.</li>\n  <li><strong>Dedicated Home Office Setup:</strong> High-bandwidth WiFi, ergonomic work chairs, and multi-pin power hubs for global conference calls.</li>\n  <li><strong>Comprehensive B2B Invoicing:</strong> Direct master-leasing contracts, transparent company invoicing, and zero broker commissions.</li>\n</ul>\n\n<p>Check out our nearby residences in <a href=\"/dlf-phase-4-sector-27-gurgaon\">DLF Phase 4</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sector 27 Gurgaon</a>, or speak directly to our enterprise booking desk at <strong><a href=\"tel:+919711722273\">+91 97117 22273</a></strong>.</p>"
+    "content": "<p>DLF Cyber City, with Cyber Hub's restaurants at its centre, is Gurgaon's biggest office district. If you are coming for a project of a few weeks or a posting of a few months, a hotel room soon feels small. Here is where people working in Cyber City usually stay, and how to choose.</p>\n\n<h2>Neighbourhoods near Cyber City</h2>\n<ul>\n<li><strong>DLF Phases 1 to 3:</strong> the closest, with some homes within walking distance of the offices. Mostly independent floors and older societies.</li>\n<li><strong>MG Road, Sector 27 and Sushant Lok:</strong> a short drive away, on the Yellow Line metro, with markets, hospitals and quieter streets. Popular with families.</li>\n<li><strong>Golf Course Road and Golf Course Extension Road:</strong> high-rise towers with clubhouses, connected to Cyber City by the Rapid Metro.</li>\n</ul>\n\n<h2>How to choose</h2>\n<ol>\n<li><strong>Check the commute at peak hours,</strong> not on a map. The roads into Cyber City are slowest between 9 and 11 am and 6 and 9 pm.</li>\n<li><strong>Use the metro if you can.</strong> The Rapid Metro loops through Cyber City and meets the Yellow Line at Sikanderpur, which helps a lot at rush hour.</li>\n<li><strong>Space to work.</strong> If you'll take late calls with another time zone, a separate living room and a proper desk matter more than a hotel lobby.</li>\n<li><strong>What the rent includes:</strong> housekeeping, Wi-Fi, utilities and power backup, or extra?</li>\n<li><strong>Company billing:</strong> a GST invoice in the company's name, with no broker in between.</li>\n</ol>\n\n<h2>Where we can help</h2>\n<p>We don't have homes in DLF Phase 2. Our nearest homes to Cyber City are:</p>\n<ul>\n<li><a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows, Sector 27</a>: a 4 BHK private floor, about 10 minutes' drive to Cyber City and 8 minutes' walk to the Millennium City Centre metro</li>\n<li><a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A, Sector 27</a>: a 4 BHK floor, about 12 minutes' drive</li>\n<li><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a>: a 3 BHK with a clubhouse, about 18 minutes' drive</li>\n</ul>\n<p>A team of three or four often shares one of the 4 BHK floors, with a bedroom each, instead of separate hotel rooms. For one person on a short trip, single rooms at our <a href=\"/catarina/room-in-villa-gurgaon\">Catarina villa</a> can be booked by the night, week or month.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "faqs": [
+      {
+        "question": "Where should I stay if I work in DLF Cyber City?",
+        "answer": "DLF Phases 1 to 3 are closest. MG Road, Sector 27 and Sushant Lok are a short drive away and on the Yellow Line metro; Golf Course Road is connected by the Rapid Metro."
+      },
+      {
+        "question": "Do you have serviced apartments in DLF Phase 2?",
+        "answer": "No. Our nearest homes are Green Meadows (about 10 minutes' drive to Cyber City) and Sushant Lok Block A (about 12 minutes) in Sector 27, and Conscient Hines Elevate in Sector 58 (about 18 minutes)."
+      },
+      {
+        "question": "Can a project team share one home?",
+        "answer": "Yes. Our 4 BHK floors in Sector 27 suit a team of three or four, with one monthly amount and a GST invoice to the company."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days for our furnished homes. Catarina's single rooms can be booked by the night, week or month."
+      }
+    ]
   },
   {
     "id": "executive-housing-near-horizon-center-golf-course-road-gurgaon",
@@ -3764,23 +3800,43 @@ export const blogPosts = [
   },
   {
     "id": "luxury-serviced-apartments-near-max-healthcare-sector-43-gurgaon",
-    "title": "Luxury Serviced Apartments near Max Healthcare Sector 43 Gurgaon for Patient Families",
+    "title": "Staying near Max Hospital Gurgaon (Sector 43): A Guide for Patient Families",
     "slug": "luxury-serviced-apartments-near-max-healthcare-sector-43-gurgaon",
-    "excerpt": "Looking for peaceful, sanitized accommodations near Max Hospital Sushant Lok Sector 43 Gurgaon? Explore fully equipped serviced suites with private kitchens and elevator access by Residences by Sandane Homes.",
+    "excerpt": "Coming to Gurgaon for treatment at Max Hospital, Sector 43? Where families stay for a few nights or a few months, and what to check first.",
     "category": "Medical Relocation",
     "readTime": "7 min read",
     "date": "October 13, 2026",
     "publishDate": "2026-10-13",
-    "author": "Sandane Healthcare Accommodations",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1519494026892-80bbd2d6fd0d.webp",
     "tags": [
-      "Max Healthcare Gurgaon",
-      "Medical Stays Sector 43",
-      "Sushant Lok Serviced Apartments",
-      "Residences by Sandane Homes",
-      "Patient Recovery Suites"
+      "Max Hospital Gurgaon",
+      "Sector 43 Gurgaon",
+      "Stay near Hospital Gurgaon",
+      "Medical Stay Gurgaon",
+      "Residences by Sandane Homes"
     ],
-    "content": "<h2>Comfortable, Sanitized Extended Stays near Max Hospital Gurgaon</h2>\n      <p>Max Healthcare located in Sushant Lok 1, Sector 43 Gurgaon, is a premier multi-specialty medical destination renowned for advanced oncology, cardiology, orthopedics, and surgical specialties. For outstation patients and international families accompanying their loved ones, staying in commercial hotels or clinical hospital environments for weeks on end can be deeply fatiguing and economically burdensome.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides peaceful, meticulously sanitized luxury serviced apartments located just 3 to 5 minutes from Max Hospital Sector 43, situated within upscale, tranquil residential surroundings of Sushant Lok and Golf Course Road.</p>\n\n      <h2>Designed Specifically for Medical Care & Patient Comfort</h2>\n      <ul>\n        <li><strong>Doctor-Approved Dietary Independence:</strong> Fully equipped private kitchens with induction stoves, microwaves, refrigerators, electric kettles, and purified RO water filtration allow family members to cook customized, hygienic therapeutic meals.</li>\n        <li><strong>Step-Free Elevator Accessibility:</strong> Barrier-free ground floors and high-speed elevators ensure elderly and recovering surgical patients can transition effortlessly from medical checkups to home.</li>\n        <li><strong>Medical-Grade Sanitization:</strong> Rigorous hospital-standard cleaning protocols, hypoallergenic linen rotations, and whisper-quiet air purification options.</li>\n        <li><strong>High-Speed Connectivity & 100% Power Backup:</strong> Uninterrupted generator backup and fiber WiFi keep remote-working family members and telemedicine consultations running seamlessly.</li>\n      </ul>\n\n      <h2>Supportive Guest Care for Families</h2>\n      <p>Our empathetic on-site hospitality desk assists families with pharmacy deliveries, wheelchair coordination, ambulance access, and local taxi arrangements. For priority reservations or customized medical extended stay packages, please email <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or call/WhatsApp <strong>+91 97117 22273</strong>. Explore our suites at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
+    "content": "<p>Max Hospital Gurgaon is in <strong>Sushant Lok 1, Sector 43</strong>, close to Golf Course Road. Families who come with a patient for surgery, cancer treatment or a long recovery often need somewhere to stay for weeks, not nights. Here is how to choose, depending on how long treatment will take.</p>\n\n<h2>Your options, by length of stay</h2>\n<ul>\n<li><strong>The first few nights:</strong> ask the hospital's patient services or international patient desk what attendant accommodation it offers, and which hotels nearby it works with.</li>\n<li><strong>One to four weeks:</strong> a hotel nearby, or a room by the week in a serviced home with a kitchen, so the family can cook for the patient.</li>\n<li><strong>A month or more:</strong> a furnished home by the month is usually calmer and better value than a hotel: separate bedrooms, a kitchen, a washing machine and housekeeping.</li>\n</ul>\n\n<h2>What to check before you book</h2>\n<ol>\n<li><strong>Getting to the hospital at any hour.</strong> Drive the route once, and ask how easy it is to get a cab late at night.</li>\n<li><strong>Stairs and lifts.</strong> If the patient will come home between appointments, check for a lift or a ground-floor bedroom, and how many steps there are at the entrance.</li>\n<li><strong>A kitchen.</strong> Doctors often ask for a specific diet after surgery or during chemotherapy; a full kitchen makes that much easier than restaurant food.</li>\n<li><strong>Power backup and air-conditioning.</strong> Recovery in a Gurgaon summer without reliable cooling is hard. See <a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">what to ask about power backup</a>.</li>\n<li><strong>Housekeeping and laundry,</strong> so the family's time goes to the patient.</li>\n<li><strong>Flexible dates.</strong> Treatment plans change; ask what happens if you need to stay longer or leave early.</li>\n</ol>\n\n<h2>Foreign patients and their families</h2>\n<p>Patients usually travel on a medical visa and attendants on a medical attendant visa. Whoever houses a foreign guest must report the stay to the immigration authorities (Form C), so make sure your hotel or landlord does this. The hospital's international patient desk can explain any registration the patient needs for a longer stay.</p>\n\n<h2>Where we can help</h2>\n<p>Our <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A home in Sector 27</a> is a furnished 4 BHK floor a few minutes from Max Hospital and Galleria Market, by the month with a 30-day minimum. For shorter stays, single ensuite rooms at our <a href=\"/catarina/room-in-villa-gurgaon\">Catarina villa in Sushant Lok 3</a>, which has a private lift, can be booked by the night, week or month. See also <a href=\"/serviced-apartments-near-hospitals-gurgaon\">serviced apartments near Gurgaon's hospitals</a>.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "metaTitle": "Stay near Max Hospital Gurgaon, Sector 43 | Family Guide",
+    "metaDescription": "Where families can stay near Max Hospital in Sushant Lok 1, Sector 43, Gurgaon: options by length of treatment, what to check before booking, and paperwork for foreign patients.",
+    "faqs": [
+      {
+        "question": "Where is Max Hospital in Gurgaon?",
+        "answer": "In Sushant Lok 1, Sector 43, close to Golf Course Road."
+      },
+      {
+        "question": "Where can families stay near Max Hospital Gurgaon?",
+        "answer": "For a few nights, ask the hospital about attendant rooms and nearby hotels. For a month or more, a furnished home nearby, with a kitchen and housekeeping, is usually calmer and better value."
+      },
+      {
+        "question": "Do you have a home near Max Hospital?",
+        "answer": "Yes. Our Sushant Lok Block A home in Sector 27 is a furnished 4 BHK floor a few minutes from Max Hospital, by the month with a 30-day minimum. For shorter stays, Catarina's single rooms in Sushant Lok 3 can be booked by the night, week or month."
+      },
+      {
+        "question": "What should foreign patients' families check?",
+        "answer": "The right visa (medical or medical attendant), and that the hotel or landlord reports the stay to the immigration authorities through Form C."
+      }
+    ]
   },
   {
   "id": "furnished-apartments-near-paras-hospitals-sector-53-gurgaon",
@@ -3963,23 +4019,43 @@ export const blogPosts = [
   },
   {
     "id": "monthly-serviced-apartments-near-sikanderpur-metro-interchange-gurgaon",
-    "title": "Monthly Serviced Apartments near Sikanderpur Metro Interchange Gurgaon",
+    "title": "Monthly Stays near Sikanderpur Metro, Gurgaon: Living on the Yellow Line and Rapid Metro",
     "slug": "monthly-serviced-apartments-near-sikanderpur-metro-interchange-gurgaon",
-    "excerpt": "The ultimate transit hub of Delhi NCR. Stay in monthly serviced residences near Sikanderpur Metro Station (Yellow Line & Rapid Metro interchange) by Residences by Sandane Homes.",
+    "excerpt": "Splitting your week between Delhi and Gurgaon? Why Sikanderpur matters, where to live for an easy metro commute, and what to check first.",
     "category": "Corporate Housing",
     "readTime": "7 min read",
     "date": "October 13, 2026",
     "publishDate": "2026-10-13",
-    "author": "Sandane Corporate Accommodations",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1502672260266-1c1ef2d93688.webp",
     "tags": [
-      "Sikanderpur Metro Station",
-      "Monthly Serviced Apartments",
-      "Residences by Sandane Homes",
+      "Sikanderpur Metro",
       "Yellow Line Gurgaon",
-      "Corporate Commute"
+      "Rapid Metro Gurgaon",
+      "Monthly Rental Gurgaon",
+      "Residences by Sandane Homes"
     ],
-    "content": "<h2>Why Sikanderpur Metro Interchange is the Strategic Sweet Spot</h2>\n      <p>Sikanderpur represents the most critical transportation interchange in Millennium City Gurgaon. It seamlessly connects the Delhi Metro Yellow Line (giving 25-minute direct access to Connaught Place, Chanakyapuri, and Central Delhi) with the Gurgaon Rapid Metro (connecting Golf Course Road, Horizon Center, and DLF Cyber City).</p>\n\n      <p>Professionals who divide their workweek between Delhi embassies/ministries and Gurgaon corporate offices find staying near Sikanderpur to be an unbeatable logistics advantage. <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> operates luxury serviced residences within 3 to 6 minutes of the station.</p>\n\n      <h2>Turnkey All-Inclusive Monthly Living</h2>\n      <ul>\n        <li><strong>Consolidated Single Invoice:</strong> Rent, high-speed fiber internet, electricity, water, daily housekeeping, and property maintenance are bundled together with full GST input credits.</li>\n        <li><strong>Full Home Amenities:</strong> Complete private kitchen, automatic washing machine, iron/ironing board, microwave, and split air conditioning in all rooms.</li>\n        <li><strong>Top-Tier Security:</strong> Secure gated entrances, CCTV monitoring, and 24/7 on-call concierge.</li>\n        <li><strong>Zero Middlemen:</strong> Deal directly with Sandane Homes as your hospitality and property management operator.</li>\n      </ul>\n\n      <h2>Check Availability for Monthly Stays</h2>\n      <p>Reserve your transit-accessible serviced suite today. Email <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong>. Discover turnkey living at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
+    "content": "<p><strong>Sikanderpur</strong> is where Gurgaon's <strong>Rapid Metro</strong>, which loops through Cyber City and runs down Golf Course Road, meets the Delhi Metro <strong>Yellow Line</strong> into Delhi. For anyone who splits the week between offices in Delhi and Gurgaon, living near one of these two lines makes daily travel far more predictable than the roads.</p>\n\n<h2>Living near the metro: three ways</h2>\n<ul>\n<li><strong>Next to Sikanderpur itself:</strong> DLF Phase 1 and the MG Road area. The shortest walk to the interchange, but busy roads around the station.</li>\n<li><strong>Further along the Yellow Line:</strong> Sector 27, Sushant Lok and the area around the Millennium City Centre station, a few stops south. Quieter streets, markets and hospitals, and a direct line to Sikanderpur and Delhi.</li>\n<li><strong>Along the Rapid Metro:</strong> Golf Course Road and the Sector 53 to 56 area, with high-rise towers and clubhouses. Change at Sikanderpur for Delhi.</li>\n</ul>\n\n<h2>What to check before you book</h2>\n<ol>\n<li><strong>Walk to the station yourself,</strong> at the hour you'd leave. \"Near the metro\" can mean a long walk across a busy road.</li>\n<li><strong>The last train home,</strong> if you often work late, and how easy it is to get a cab from the station.</li>\n<li><strong>The whole monthly cost:</strong> whether housekeeping, Wi-Fi, electricity and maintenance are included.</li>\n<li><strong>Power backup that runs the air-conditioners</strong> (<a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">questions to ask</a>).</li>\n<li><strong>A GST invoice</strong> if your company is paying.</li>\n</ol>\n\n<h2>Where we can help</h2>\n<p>We don't have homes next to Sikanderpur station. Our homes on the metro lines that meet there are:</p>\n<ul>\n<li><a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows, Sector 27</a>: about 8 minutes' walk to the Millennium City Centre station on the Yellow Line</li>\n<li><a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A, Sector 27</a>: about 4 minutes' drive to the same station</li>\n<li><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a>: about 8 minutes' drive to the Sector 55-56 Rapid Metro station</li>\n</ul>\n<p>See also the <a href=\"/serviced-apartments-sector-27-gurgaon\">Sector 27 serviced apartments page</a>.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "metaTitle": "Monthly Stays near Sikanderpur Metro, Gurgaon",
+    "metaDescription": "Sikanderpur is where Gurgaon's Rapid Metro meets the Yellow Line to Delhi. Where to live for an easy metro commute, what to check, and our homes near the Yellow Line and Rapid Metro.",
+    "faqs": [
+      {
+        "question": "Which metro lines meet at Sikanderpur?",
+        "answer": "The Delhi Metro Yellow Line and Gurgaon's Rapid Metro, which loops through Cyber City and runs along Golf Course Road."
+      },
+      {
+        "question": "Where should I live for a Delhi and Gurgaon commute?",
+        "answer": "Near the Yellow Line, for example around the Millennium City Centre station in Sector 27, or along the Rapid Metro on Golf Course Road, changing at Sikanderpur."
+      },
+      {
+        "question": "Do you have homes near the metro?",
+        "answer": "Yes. Green Meadows in Sector 27 is about 8 minutes' walk to the Millennium City Centre station on the Yellow Line. Sushant Lok Block A is about 4 minutes' drive to it, and Conscient Hines Elevate is about 8 minutes' drive to the Sector 55-56 Rapid Metro station."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days, with housekeeping, Wi-Fi, utilities, power backup and maintenance in one monthly amount."
+      }
+    ]
   },
   {
     "id": "vip-diplomatic-delegation-housing-residences-gurgaon",
