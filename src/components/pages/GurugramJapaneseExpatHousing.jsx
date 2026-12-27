@@ -210,6 +210,8 @@ export default function GurugramJapaneseExpatHousing() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))', gap: '20px' }}>
             {[
               ['/blog/gurgaon-winter-guide-japanese-expats-ja', 'グルガオンの冬：12月〜2月の暮らし方'],
+              ['/blog/gurgaon-weather-by-month-ja', 'グルガオンの月別の気候と赴任時期'],
+              ['/blog/gurgaon-power-backup-rental-guide-ja', '賃貸契約前の停電対策（パワーバックアップ）'],
               ['/blog/hiring-domestic-help-gurgaon-ja', 'メイド・コック・ドライバーの雇い方'],
               ['/blog/leaving-gurgaon-move-out-checklist-ja', '帰任・退去チェックリスト'],
               ['/blog/short-stay-expat-family-gurgaon-ja', '入居前・住み替え時の短期滞在'],

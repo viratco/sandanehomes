@@ -1,5 +1,97 @@
 export const blogPosts = [
 {
+  "id": "gurgaon-power-backup-rental-guide-ja",
+  "slug": "gurgaon-power-backup-rental-guide-ja",
+  "title": "グルガオンの賃貸と停電対策：契約前に確認したい「パワーバックアップ」",
+  "metaTitle": "グルガオン 賃貸の停電対策 | パワーバックアップの確認点",
+  "metaDescription": "グルガオンの賃貸物件の「パワーバックアップ」は、家全体を動かす発電機から照明だけのインバーターまでさまざまです。契約前に大家さんに確認すべき点をまとめました。",
+  "excerpt": "「パワーバックアップあり」と書かれていても、エアコンが動くとは限りません。グルガオンで部屋を借りる前に確認したいポイントです。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 27, 2026",
+  "publishDate": "2026-12-27",
+  "author": "Sandane Local Living Team",
+  "lang": "ja",
+  "coverImage": "/blog/covers/gurugram-sushant-lok-block-a.webp",
+  "tags": [
+    "グルガオン 賃貸",
+    "グルガオン 停電",
+    "グルガオン 駐在",
+    "インド 住宅 選び",
+    "Residences by Sandane Homes"
+  ],
+  "translations": {
+    "en": "power-backup-gurgaon-what-expats-should-ask"
+  },
+  "content": "<p>グルガオンの賃貸物件の広告には、ほぼ必ず「パワーバックアップあり」と書かれています。しかし、その意味は物件によって大きく異なります。家全体（エアコンを含む）を動かす発電機のこともあれば、照明と扇風機だけを数時間動かすインバーターのこともあります。停電が最も起きやすいのは電力需要がピークになる5月〜6月で、まさにエアコンが欠かせない時期です。</p>\n\n<h2>バックアップの2つの種類</h2>\n<ul>\n<li><strong>発電機（DG）バックアップ：</strong>大規模なソサエティ（集合住宅）の多くは、停電時に自動で切り替わるディーゼル発電機を備えています。確認すべきは、各住戸に割り当てられた容量（kW）です。</li>\n<li><strong>インバーター：</strong>独立フロアや古い住宅に多い、バッテリー式の設備です。照明、扇風機、Wi-Fiルーター、場合によっては冷蔵庫を数時間動かせますが、エアコンや給湯器（ギーザー）は通常動きません。</li>\n</ul>\n\n<h2>契約前に確認したい7つのこと</h2>\n<ol>\n<li><strong>100%バックアップか、容量制限ありか。</strong>多くのソサエティでは住戸ごとに発電機の容量上限があります。何kWか、すべてのエアコンを同時に使えるかを確認しましょう。</li>\n<li><strong>何がバックアップで動くか。</strong>エアコン、ギーザー、キッチン、給水ポンプ、エレベーター。</li>\n<li><strong>料金の請求方法。</strong>発電機の電気は別メーターで、通常の電気より高い単価で請求されることが多く、プリペイド式のこともあります。誰が支払うのかも確認を。</li>\n<li><strong>エレベーターは動くか。</strong>高層階で、小さなお子さまや高齢のご家族がいる場合は特に重要です。</li>\n<li><strong>インバーターの持続時間。</strong>インバーターのみの場合は、バッテリーの使用年数と何時間もつかを確認します。</li>\n<li><strong>電圧の保護。</strong>電圧の変動からエアコンや家電を守るスタビライザーがあるか。</li>\n<li><strong>Wi-Fiが止まらないか。</strong>在宅勤務がある方は、ルーターとモデムがバックアップにつながっているかを確認しましょう。</li>\n</ol>\n\n<h2>会社として社員の住居を手配する場合</h2>\n<p>社員の住居を会社で手配する場合は、バックアップの容量、対象となる設備、バックアップ電気代の負担者を契約書に明記しておくと安心です。6月にエアコンが止まる住宅では、在宅勤務もままなりません。</p>\n\n<p>関連記事：<a href=\"/blog/gurgaon-weather-by-month-ja\">グルガオンの月別の気候</a>、<a href=\"/blog/gurgaon-winter-guide-japanese-expats-ja\">グルガオンの冬の暮らし方</a></p>\n\n<h2>Residences by Sandane Homesについて</h2>\n<p>私たちはグルガオンで<strong>家具付きの住宅を一戸まるごと月単位で</strong>ご提供しています。ゴルフコース・エクステンション・ロード（セクター58）の<a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a>の3BHKと、セクター27の4BHKフロア<a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a>、<a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>です。毎月の料金に住居、毎日のハウスキーピング（リネン交換は週2回）、Wi-Fi、光熱費、100%のバックアップ電源、メンテナンスが含まれ、会社宛てにGST請求書を発行します。最短契約期間は30日で、日本語でのご相談にも対応しています。</p>\n<p>日本人駐在員の方向けの詳しいご案内は<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住宅</a>のページをご覧ください。お問い合わせはWhatsApp <strong>+91 88262 69690</strong> まで、ご希望の日程と人数をお知らせください。</p>",
+  "faqs": [
+    {
+      "question": "グルガオンでは停電はよくありますか？",
+      "answer": "電力需要が最も高まる夏（5月〜6月）や嵐の後に起きやすくなります。多くの住宅は発電機かインバーターのバックアップに頼っています。"
+    },
+    {
+      "question": "「100%パワーバックアップ」とは何ですか？",
+      "answer": "停電時も、エアコンやギーザーを含む家全体が発電機の電気で動き続けることです。容量制限があったり、照明と扇風機用のインバーターだけの物件も多くあります。"
+    },
+    {
+      "question": "発電機の電気代は別に請求されますか？",
+      "answer": "多くのソサエティでは別メーターで、通常より高い単価で請求され、プリペイド式のこともあります。契約前に負担者を確認しましょう。"
+    },
+    {
+      "question": "インバーターでエアコンは動きますか？",
+      "answer": "通常は動きません。家庭用インバーターは照明、扇風機、Wi-Fiルーター、場合によっては冷蔵庫を数時間動かす程度です。"
+    },
+    {
+      "question": "Sandane Homesの住宅にはバックアップ電源がありますか？",
+      "answer": "はい。グルガオンの住宅はすべて、100%のバックアップ電源が月額料金に含まれています。"
+    }
+  ]
+},
+{
+  "id": "gurgaon-weather-by-month-ja",
+  "slug": "gurgaon-weather-by-month-ja",
+  "title": "グルガオンの月別の気候：赴任前に知っておきたい季節ごとの暮らし",
+  "metaTitle": "グルガオンの気候・天気（月別）| 駐在員向けガイド",
+  "metaDescription": "霧の冬、40℃を超える夏、モンスーン、大気汚染の秋。グルガオンの気候を月別にまとめ、赴任の時期や住まい選び、家族の暮らしへの影響を解説します。",
+  "excerpt": "グルガオンには性格のまったく違う4つの季節があります。月ごとの気候、赴任に良い時期、季節ごとに住まいで確認したいことをまとめました。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 27, 2026",
+  "publishDate": "2026-12-27",
+  "author": "Sandane Local Living Team",
+  "lang": "ja",
+  "coverImage": "/blog/covers/gurugram-elevate-sector-58.webp",
+  "tags": [
+    "グルガオン 気候",
+    "グルガオン 天気",
+    "グルガオン 駐在",
+    "インド 赴任 準備",
+    "Residences by Sandane Homes"
+  ],
+  "translations": {
+    "en": "gurgaon-weather-by-month-expat-guide"
+  },
+  "content": "<p>グルガオンは暑く乾燥した気候で、性格のまったく違う4つの季節があります。短く寒く霧の多い冬、長く非常に暑い夏、モンスーン、そして過ごしやすい一方で一年で最も大気が悪くなる秋です。月ごとの様子と、ご家族で赴任する場合に意味することをまとめました。</p>\n\n<h2>冬：12月〜1月</h2>\n<p>日中は穏やかで晴れることが多いものの、12月下旬から1月の夜は一桁台まで冷え込みます。住宅に全館暖房がないため、気温以上に寒く感じます。朝は濃い霧が出やすく、飛行機の遅延や高速道路の渋滞の原因になります。大気の状態も悪い日が多い時期です。詳しくは<a href=\"/blog/gurgaon-winter-guide-japanese-expats-ja\">冬の暮らし方ガイド</a>をご覧ください。</p>\n\n<h2>春：2月〜3月</h2>\n<p>一年で最も過ごしやすい季節です。晴れた日中と涼しい夕方が続き、3月にはホーリー（色の祭り）があります。到着、家探し、生活の立ち上げに最適な時期です。</p>\n\n<h2>初夏：4月</h2>\n<p>気温が一気に上がります。午後は暑く、夕方はまだ過ごせる程度。エアコンが必要になり始めます。</p>\n\n<h2>真夏：5月〜6月</h2>\n<p>最も厳しい時期です。日中は40℃を超えることも多く、熱風や砂嵐が起きることもあります。電力需要がピークになるため停電が起きやすく、バックアップ電源が欠かせません（<a href=\"/blog/gurgaon-power-backup-rental-guide-ja\">停電対策の確認点</a>）。この時期に一時帰国や旅行を計画するご家族が多く、屋外の活動は早朝と夕方に移ります。</p>\n\n<h2>モンスーン：7月〜9月</h2>\n<p>モンスーンは通常6月末ごろに始まります。激しい雨で暑さは和らぎますが湿度が高くなり、大雨の後は道路やアンダーパスが冠水して通勤に時間がかかることがあります。9月にかけて雨は減っていきます。</p>\n\n<h2>秋：10月〜11月</h2>\n<p>10月は過ごしやすく、ダシャラーやディワーリーなどの祭りが続きます。10月下旬から11月にかけては、周辺地域の野焼き、祭りの花火、風の弱い冬の空気が重なり、一年で最も大気が悪くなるのが一般的です。この時期は家では空気清浄機、外出時はマスクを使うご家族が多くいます。</p>\n\n<h2>赴任と住まい選びへの影響</h2>\n<ul>\n<li><strong>到着に良い時期：</strong>2月〜4月、または10月。真夏の到着はできれば避けましょう。</li>\n<li><strong>学校の年度：</strong>インターナショナルスクールの多くは8月、インドの学校は4月に新年度が始まるため、暑い時期の引っ越しになるご家族も多くいます。最初の数週間は家具付きの住宅にすると、45℃の中で家探しをせずに済みます。</li>\n<li><strong>内見時に季節ごとに確認：</strong>すべての寝室のエアコン、エアコンを動かせるバックアップ電源、冬用のヒーターとギーザー、窓の気密性、雨季の周辺道路の状況。</li>\n<li><strong>健康：</strong>夏は日焼け止めと水分補給、雨季は虫よけ、10月〜1月は空気清浄機とマスク。</li>\n</ul>\n\n<h2>Residences by Sandane Homesについて</h2>\n<p>私たちはグルガオンで<strong>家具付きの住宅を一戸まるごと月単位で</strong>ご提供しています。ゴルフコース・エクステンション・ロード（セクター58）の<a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a>の3BHKと、セクター27の4BHKフロア<a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a>、<a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>です。毎月の料金に住居、毎日のハウスキーピング（リネン交換は週2回）、Wi-Fi、光熱費、100%のバックアップ電源、メンテナンスが含まれ、会社宛てにGST請求書を発行します。最短契約期間は30日で、日本語でのご相談にも対応しています。</p>\n<p>日本人駐在員の方向けの詳しいご案内は<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住宅</a>のページをご覧ください。お問い合わせはWhatsApp <strong>+91 88262 69690</strong> まで、ご希望の日程と人数をお知らせください。</p>",
+  "faqs": [
+    {
+      "question": "グルガオンに赴任するのに良い時期はいつですか？",
+      "answer": "気候が穏やかな2月〜4月、または10月です。5月〜6月は非常に暑く、7月〜9月はモンスーン、10月下旬〜1月は大気汚染がひどくなりやすい時期です。"
+    },
+    {
+      "question": "グルガオンの夏はどのくらい暑いですか？",
+      "answer": "5月〜6月は日中40℃を超えることが多く、熱風や砂嵐が起きることもあります。"
+    },
+    {
+      "question": "グルガオンのモンスーンはいつですか？",
+      "answer": "通常6月末ごろに始まり、9月にかけて雨が減っていきます。大雨の後は一部の道路が冠水します。"
+    },
+    {
+      "question": "大気汚染が最もひどいのはいつですか？",
+      "answer": "一般的に10月下旬から11月で、12月〜1月も悪い日が多くあります。"
+    }
+  ]
+},
+{
   "id": "holi-2027-date-long-weekend-gurgaon",
   "slug": "holi-2027-date-long-weekend-gurgaon",
   "title": "Holi 2027: Date, Holika Dahan, the Long Weekend and a Safe Holi in Gurgaon",
@@ -165,7 +257,10 @@ export const blogPosts = [
       "question": "What should I check in a home for Gurgaon's weather?",
       "answer": "Air-conditioning in every bedroom, power backup that runs the ACs, heaters and geysers for winter, good window seals, and how the street copes with monsoon rain."
     }
-  ]
+  ],
+  "translations": {
+    "ja": "gurgaon-weather-by-month-ja"
+  }
 },
 {
   "id": "power-backup-gurgaon-what-expats-should-ask",
@@ -209,7 +304,10 @@ export const blogPosts = [
       "question": "Do your homes have power backup?",
       "answer": "Yes. Our Gurgaon homes include 100% power backup in the monthly amount."
     }
-  ]
+  ],
+  "translations": {
+    "ja": "gurgaon-power-backup-rental-guide-ja"
+  }
 },
 {
   "id": "staycation-gurgaon-with-activities-weekend-ideas",
@@ -3749,43 +3847,79 @@ export const blogPosts = [
   },
   {
     "id": "executive-apartments-near-candor-techspace-sector-48-gurgaon",
-    "title": "Executive Serviced Apartments near Candor TechSpace Sector 48 Gurgaon",
+    "title": "Staying near Candor TechSpace, Sector 48 Gurugram: Where to Live",
     "slug": "executive-apartments-near-candor-techspace-sector-48-gurgaon",
-    "excerpt": "Working at Candor TechSpace Sector 48 or Sohna Road? Discover spacious, fully furnished 1, 2 & 3 BHK serviced apartments with housekeeping, gym access, and corporate billing by Residences by Sandane Homes.",
+    "excerpt": "Candor TechSpace in Sector 48 is one of Gurugram's largest IT campuses. Where people working there stay, and what to check before you choose.",
     "category": "Corporate Housing",
     "readTime": "7 min read",
     "date": "October 13, 2026",
     "publishDate": "2026-10-13",
-    "author": "Sandane Corporate Accommodations",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1522708323590-d24dbb6b0267.webp",
     "tags": [
       "Candor TechSpace Sector 48",
-      "Sohna Road Corporate Housing",
-      "Serviced Apartments Gurgaon",
-      "Residences by Sandane Homes",
-      "IT Park Accommodations"
+      "Sohna Road Gurgaon",
+      "Where to Stay in Gurgaon",
+      "Corporate Housing Gurgaon",
+      "Residences by Sandane Homes"
     ],
-    "content": "<h2>Executive Living along the Sohna Road Commercial Hub</h2>\n      <p>Candor TechSpace in Sector 48 stands as one of the largest IT/ITeS SEZ campuses in Gurgaon, hosting thousands of software engineers, analysts, and project managers from global leaders like Capgemini, Cognizant, Wipro, and Accenture. When senior managers and project specialists arrive on 1 to 6-month assignments, conventional hotels on Sohna Road quickly become monotonous and impersonal.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> provides fully furnished, designer serviced residences in gated luxury developments minutes from Candor TechSpace Sector 48.</p>\n\n      <h2>Why Candor TechSpace Professionals Choose Sandane Homes</h2>\n      <ul>\n        <li><strong>Spacious Living Salons:</strong> Over 700 to 1,500 square feet of private living space—far exceeding cramped hotel rooms and fostering superior relaxation after demanding workdays.</li>\n        <li><strong>Turnkey Modular Kitchens:</strong> Fitted with chimney, gas/induction cooking, microwave, refrigerator, RO filter, and comprehensive crockery.</li>\n        <li><strong>Clubhouse & Wellness Access:</strong> Enjoy manicured gardens, swimming pools, tennis courts, and fully equipped fitness centers within gated societies.</li>\n        <li><strong>Zero Brokerage, Zero Lock-In:</strong> Transparent monthly corporate leases without broker fees, hefty security deposits, or complicated tenancy agreements.</li>\n      </ul>\n\n      <h2>Book Your Sohna Road Corporate Apartment</h2>\n      <p>Contact our corporate leasing team today at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or WhatsApp us directly at <strong>+91 97117 22273</strong>. Discover hassle-free business living on <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
+    "content": "<p>Candor TechSpace in <strong>Sector 48, on Sohna Road</strong>, is one of the largest IT and IT-enabled services campuses in Gurugram, with thousands of people working across its towers. If you are joining a team there, visiting on a project or relocating, here is how to choose where to stay.</p>\n\n<h2>Where people working at Candor TechSpace live</h2>\n<ul>\n<li><strong>Sohna Road sectors (47 to 50):</strong> the closest residential towers and societies, including Nirvana Country and South City 2. The shortest commute, but Sohna Road itself is busy at peak hours.</li>\n<li><strong>Golf Course Extension Road (Sectors 58 to 67):</strong> newer high-rise towers with large clubhouses, a drive away across the city.</li>\n<li><strong>Sushant Lok and Sector 27:</strong> established, leafy neighbourhoods near the Millennium City Centre metro, Galleria Market and hospitals, popular with families.</li>\n</ul>\n\n<h2>Your options, by length of stay</h2>\n<ul>\n<li><strong>A few days:</strong> one of the business hotels on or near Sohna Road.</li>\n<li><strong>A few weeks to a few months:</strong> a serviced apartment or a furnished home by the month, with housekeeping and utilities included.</li>\n<li><strong>Six months or more on a budget:</strong> a PG or a shared flat close to the campus.</li>\n<li><strong>A year or more:</strong> an unfurnished lease, usually with an 11-month agreement, a broker fee and a deposit.</li>\n</ul>\n\n<h2>What to check before you book</h2>\n<ol>\n<li><strong>Drive the commute at your shift time.</strong> Distances in Gurgaon say little; a short distance on Sohna Road can take a long time at 9 am or 7 pm.</li>\n<li><strong>Night shifts:</strong> if you work late, check how you will get home, and whether the society has round-the-clock security.</li>\n<li><strong>Power backup:</strong> ask whether it runs the air-conditioners. <a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">What to ask about power backup</a>.</li>\n<li><strong>What the rent includes:</strong> housekeeping, Wi-Fi, electricity and maintenance, or extra?</li>\n<li><strong>Invoices:</strong> if your company is paying, you'll need a GST invoice in the company's name.</li>\n</ol>\n\n<h2>Where we can help</h2>\n<p>We don't have homes on Sohna Road. Our nearest homes are the 3 BHK at Conscient Hines Elevate in Sector 58 and the 4 BHK floors in Sector 27, and for a team that needs to be close to the campus, we can find, lease and set up a furnished home near Sohna Road on request. For short stays, single rooms at our <a href=\"/catarina/room-in-villa-gurgaon\">Catarina villa in Sushant Lok 3</a> are available by the night, week or month.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "metaTitle": "Candor TechSpace Sector 48 Gurugram: Where to Stay Nearby",
+    "metaDescription": "Working at Candor TechSpace on Sohna Road, Sector 48? Where people stay nearby, from hotels and PGs to serviced homes, what to check before you book, and how we can help.",
+    "faqs": [
+      {
+        "question": "Where is Candor TechSpace in Gurugram?",
+        "answer": "In Sector 48, on Sohna Road."
+      },
+      {
+        "question": "Where should I stay if I work at Candor TechSpace Sector 48?",
+        "answer": "The Sohna Road sectors (47 to 50) are closest. Golf Course Extension Road and Sushant Lok or Sector 27 are popular for families, a drive away. Drive the commute at your shift time before you decide."
+      },
+      {
+        "question": "Do you have serviced apartments on Sohna Road?",
+        "answer": "No. Our nearest homes are in Sector 58 and Sector 27. For a team that needs to be close to Sohna Road, we can find, lease and set up a furnished home there on request."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days for our furnished homes. Catarina's single rooms can be booked by the night, week or month."
+      }
+    ]
   },
   {
     "id": "serviced-apartments-near-spaze-itech-park-sohna-road-gurgaon",
-    "title": "Serviced Apartments near Spaze iTech Park Sohna Road Gurgaon for Business Travelers",
+    "title": "Spaze iTech Park, Sohna Road (Sector 49): Where to Stay Nearby",
     "slug": "serviced-apartments-near-spaze-itech-park-sohna-road-gurgaon",
-    "excerpt": "Premium, fully serviced apartments near Spaze iTech Park Sector 49 Gurgaon. Private kitchens, daily housekeeping, 100% power backup, and corporate billing by Residences by Sandane Homes.",
+    "excerpt": "Spaze iTech Park on Sohna Road houses many offices. Where to stay for a few nights, a few months or longer, and what to check first.",
     "category": "Serviced Apartments",
     "readTime": "6 min read",
     "date": "October 13, 2026",
     "publishDate": "2026-10-13",
-    "author": "Sandane Corporate Accommodations",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1502005229762-ee152d3a5e88.webp",
     "tags": [
       "Spaze iTech Park",
-      "Sohna Road Serviced Apartments",
-      "Residences by Sandane Homes",
+      "Sohna Road Gurgaon",
       "Sector 49 Gurgaon",
-      "Business Travel"
+      "Business Travel Gurgaon",
+      "Residences by Sandane Homes"
     ],
-    "content": "<h2>The Strategic Advantage of Sector 49 & Sohna Road</h2>\n      <p>Spaze iTech Park on Sohna Road Sector 49 is a buzzing commercial powerhouse anchoring prominent technology firms, telecom providers, logistics conglomerates, and financial consultancies. For traveling executives, regional sales directors, and auditors, staying close to Spaze iTech Park guarantees zero traffic delays and seamless meetings.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> operates luxury 1 BHK, 2 BHK, and executive studio apartments in prime gated residential towers surrounding Sohna Road and Sector 49.</p>\n\n      <h2>Modern Corporate Amenities</h2>\n      <ul>\n        <li><strong>Dedicated Workspace:</strong> Ergonomic executive chair, clutter-free desk, and high-speed multi-gigabit fiber WiFi.</li>\n        <li><strong>Daily Professional Housekeeping:</strong> Comprehensive sanitization, bed linen renewal, and kitchen cleaning conducted by trained hotel staff.</li>\n        <li><strong>In-House Dining Flexibility:</strong> Prepare your own organic meals in the modular kitchen or order from hundreds of top-rated nearby restaurants with seamless doorstep delivery.</li>\n        <li><strong>Round-the-Clock Security:</strong> Multi-tier security, electronic access, and 100% uninterrupted generator power backup.</li>\n      </ul>\n\n      <h2>Corporate Rates & Booking</h2>\n      <p>Experience the perfect balance of home comfort and hotel luxury. Reserve your stay by writing to <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or calling <strong>+91 97117 22273</strong>. Visit <a href=\"/residences\">Residences by Sandane Homes</a> for real-time availability.</p>"
+    "content": "<p>Spaze iTech Park, in <strong>Sector 49 on Sohna Road</strong>, is an office campus that many companies use for regional and back offices. Whether you are visiting for meetings or posted there for a project, the right place to stay depends mostly on how long you'll be in Gurgaon.</p>\n\n<h2>For a short business trip</h2>\n<p>For a few nights, a business hotel on or near Sohna Road keeps the commute short. Book a cab for your morning meetings in advance, and allow extra time at peak hours, when Sohna Road slows down.</p>\n\n<h2>For a project of a few weeks or months</h2>\n<p>For longer stays, a furnished home by the month is usually more comfortable and better value than a hotel room: a kitchen, space to work, and housekeeping included. If several colleagues are coming, one larger home with a bedroom each often costs less than separate hotel rooms. Before you book, check:</p>\n<ul>\n<li>the commute to Sector 49 at your actual working hours</li>\n<li>that power backup runs the air-conditioners (<a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">questions to ask</a>)</li>\n<li>Wi-Fi speed, if you'll work from home in the evenings</li>\n<li>a GST invoice in the company's name</li>\n</ul>\n\n<h2>For a posting of a year or more</h2>\n<p>Many people start in a furnished home for the first months, then lease a flat in one of the Sohna Road societies or elsewhere in Gurgaon once they know the city. See <a href=\"/blog/monthly-rental-gurgaon-options-compared\">monthly rental options compared</a>.</p>\n\n<h2>Where we can help</h2>\n<p>We don't have homes on Sohna Road. Our nearest homes are in Sector 58 (Golf Course Extension Road) and Sector 27, and we can find, lease and set up a furnished home near Sohna Road on request for a team that needs to be close to the office. Staying near Candor TechSpace instead? See <a href=\"/blog/executive-apartments-near-candor-techspace-sector-48-gurgaon\">where to stay near Candor TechSpace</a>.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "metaTitle": "Spaze iTech Park Sohna Road: Where to Stay Nearby",
+    "metaDescription": "Visiting or working at Spaze iTech Park, Sector 49 on Sohna Road? Where to stay for a short trip or a long project, and what to check before you book.",
+    "faqs": [
+      {
+        "question": "Where is Spaze iTech Park?",
+        "answer": "In Sector 49, on Sohna Road, Gurgaon."
+      },
+      {
+        "question": "Where should I stay for a short trip to Spaze iTech Park?",
+        "answer": "A business hotel on or near Sohna Road keeps the commute short. For stays of a month or more, a furnished home by the month is usually better value."
+      },
+      {
+        "question": "Do you have homes near Spaze iTech Park?",
+        "answer": "Not on Sohna Road. Our nearest homes are in Sector 58 and Sector 27, and we can find, lease and set up a furnished home near Sohna Road on request."
+      }
+    ]
   },
   {
     "id": "expat-housing-near-american-excelsior-and-heritage-school-gurgaon",
@@ -4124,22 +4258,46 @@ export const blogPosts = [
   },
   {
     "id": "3-bhk-luxury-serviced-penthouse-residences-gurgaon",
-    "title": "3 BHK Luxury Serviced Residences & Penthouses in Gurgaon for C-Suite Executives",
+    "title": "3 Bedroom Luxury Residences in Gurgaon: Serviced 3 BHK Homes for Executives",
     "slug": "3-bhk-luxury-serviced-penthouse-residences-gurgaon",
-    "excerpt": "Ultra-luxury 3 BHK serviced apartments and penthouses in Gurgaon for C-suite executives and diplomatic delegations. Enjoy private balconies, designer lounges, and personalized butler support.",
+    "excerpt": "What to look for in a 3 bedroom luxury residence in Gurgaon, where the best ones are, and how a serviced 3 BHK by the month compares with a lease.",
     "category": "Luxury Living",
     "readTime": "8 min read",
     "date": "October 1, 2026",
-    "author": "Sandane Luxury Living Desk",
+    "author": "Sandane Local Living Team",
     "coverImage": "/images/blog/photo-1600585154340-be6161a56a0c.webp",
     "tags": [
-      "Luxury Serviced Apartments",
-      "3 BHK Penthouse Gurgaon",
-      "Residences by Sandane Homes",
-      "C-Suite Relocation",
-      "Golf Course Road Luxury"
+      "3 Bedroom Luxury Residences Gurgaon",
+      "3 BHK Serviced Apartment Gurgaon",
+      "Luxury Apartments Gurgaon",
+      "Executive Housing Gurgaon",
+      "Residences by Sandane Homes"
     ],
-    "content": "<p><strong>Where our homes are:</strong> the homes we run in Gurugram are Conscient Hines Elevate (Sector 58), Green Meadows and Sushant Lok Block A (Sector 27), and <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina</a>, a 5 BHK villa in Sushant Lok 3. In other areas, including those in this article, we find, lease and set up a furnished home on request; we don't keep homes there. See <a href=\"/residences/gurgaon\">our homes in Gurugram</a>.</p>\n<h2>Uncompromising Grandeur for Global Corporate Leadership</h2>\n      <p>When Managing Directors, Country Heads, and C-Suite executives relocate with their families to Gurgaon, standard serviced accommodations fall short of their expectations. They demand generous architectural proportions, elite residential security, expansive entertaining areas, and an ambiance that reflects their executive stature.</p>\n\n      <p><strong><a href=\"/residences\">Residences by Sandane Homes</a></strong> curates premier 3 BHK luxury residences and penthouses spanning 2,200 to 3,500 square feet across landmark developments along Golf Course Road and DLF Phase 5.</p>\n\n      <h2>Distinctive Highlights of Our 3 BHK Executive Residences</h2>\n      <ul>\n        <li><strong>Expansive Master Suites:</strong> King-size plush beds, walk-in dressing wardrobes, Italian marble en-suite bathrooms with rain showers and jacuzzi fittings.</li>\n        <li><strong>Grand Dining & Living Salons:</strong> Elegant 8-seater dining tables, custom Italian sofas, and dedicated acoustic media lounges ideal for hosting executive dinners.</li>\n        <li><strong>Gourmet Kitchens:</strong> Dual refrigerators, convection ovens, dishwashers, wine chillers, and imported marble counter islands.</li>\n        <li><strong>Bespoke Hospitality:</strong> Dedicated on-demand concierge, private chauffeur coordination, personal chef options, and discreet daily housekeeping.</li>\n      </ul>\n\n      <h2>A Pristine Sanctuary for Executive Families</h2>\n      <p>Surrounded by manicured landscaped gardens, private clubhouse privileges, Olympic-length swimming pools, and tennis courts, these residences provide the ultimate lifestyle foundation while you spearhead enterprise growth in Gurgaon.</p>\n\n      <h2>Private Portfolio Viewings</h2>\n      <p>Due to the exclusive nature of our luxury penthouse portfolio, bookings and viewings are arranged strictly via private appointment. Contact our executive concierge desk at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong>. Explore our premier residences at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>\n<p><strong>Need a whole house?</strong> <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurugram, with a private garden, private lift, open terrace and parking. Book it by the night or by the month.</p>"
+    "content": "<p>For a senior executive moving to Gurgaon with a family, a <strong>3 bedroom luxury residence</strong> is usually the sweet spot: enough room for children or a home office, without the upkeep of a large house. Here is what \"luxury\" really means in Gurgaon, where to look, and how a serviced 3 BHK by the month compares with signing a lease.</p>\n\n<h2>What makes a 3 BHK in Gurgaon luxury</h2>\n<ul>\n<li><strong>Size:</strong> a good 3 BHK in a premium tower is usually 2,000 square feet or more, with a bathroom for each bedroom and a separate utility area.</li>\n<li><strong>The society:</strong> gated towers with 24-hour security, a staffed reception and visitor management, and a clubhouse.</li>\n<li><strong>Power backup that covers the whole home:</strong> including every air-conditioner, not just lights and fans. Read <a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">what to ask about power backup</a>.</li>\n<li><strong>Quiet and green:</strong> landscaped grounds and a car-free podium matter more than a marble lobby when you have children.</li>\n<li><strong>Location:</strong> a reasonable drive to the office, the school and the airport.</li>\n</ul>\n\n<h2>Where luxury 3 BHK homes are in Gurgaon</h2>\n<p>Most premium towers are along <strong>Golf Course Road</strong>, <strong>Golf Course Extension Road</strong> (Sectors 58 to 67) and in the DLF Phases. Golf Course Road is the most established and the most expensive; Golf Course Extension Road has newer towers with larger clubhouses. If you'd rather have a whole floor than an apartment in a tower, the independent floors of Sector 27 and Sushant Lok are the other option.</p>\n\n<h2>Our serviced 3 BHK: Conscient Hines Elevate, Sector 58</h2>\n<p><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> is a high-rise tower developed with Hines on Golf Course Extension Road. Our 3 BHK there is 2,095 to 2,595 square feet, and the stay includes the clubhouse with its pool and squash courts, and a vehicle-free landscaped podium.</p>\n<ul>\n<li>Sector 55-56 Rapid Metro: about 8 minutes' drive</li>\n<li>Cyber City: about 18 minutes' drive</li>\n<li>Best for expat families and senior executives who want a resort-style clubhouse</li>\n</ul>\n<p>Need four bedrooms? Our 4 BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>, are near the Millennium City Centre metro. We don't offer penthouses.</p>\n\n<h2>Serviced 3 BHK or a lease?</h2>\n<ul>\n<li><strong>Serviced, by the month:</strong> furnished and ready, housekeeping, utilities and backup in one amount, no broker, a GST invoice to the company, and you can leave after 30 days. Best for the first months, or assignments under a year.</li>\n<li><strong>Unfurnished lease:</strong> usually cheaper per month over two or three years, but with a broker fee, a deposit, an 11-month agreement and furniture to buy.</li>\n</ul>\n<p>Many families start in a serviced home and lease later, once they know which neighbourhood and school suit them.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
+    "metaTitle": "3 Bedroom Luxury Residences in Gurgaon | Serviced 3 BHK",
+    "metaDescription": "What makes a 3 bedroom residence in Gurgaon luxury, where to look, and our serviced 3 BHK at Conscient Hines Elevate, Sector 58, with a clubhouse, pool and squash courts, by the month.",
+    "faqs": [
+      {
+        "question": "Where are the best 3 bedroom luxury residences in Gurgaon?",
+        "answer": "Mostly along Golf Course Road, Golf Course Extension Road (Sectors 58 to 67) and in the DLF Phases. Golf Course Extension Road has newer towers with larger clubhouses."
+      },
+      {
+        "question": "Do you have a serviced 3 BHK in Gurgaon?",
+        "answer": "Yes, at Conscient Hines Elevate, Sector 58, on Golf Course Extension Road: 2,095 to 2,595 square feet, with the clubhouse, pool and squash courts."
+      },
+      {
+        "question": "Do you offer penthouses?",
+        "answer": "No. Our Gurgaon homes are a 3 BHK at Elevate and two 4 BHK private floors in Sector 27."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days. One monthly amount covers the home, housekeeping, Wi-Fi, utilities, power backup and maintenance, with a GST invoice to the company."
+      },
+      {
+        "question": "How much does a serviced 3 BHK cost?",
+        "answer": "We don't publish prices: the rate depends on the dates and length of stay. WhatsApp +91 88262 69690 with your dates."
+      }
+    ]
   },
   {
     "id": "gurgaon-property-owners-lease-to-sandane-homes-guaranteed-rent",

@@ -1411,10 +1411,10 @@ export const residenceSearchPages = [
   {
     slug: 'company-lease-apartments-delhi-ncr',
     city: 'ncr',
-    metaTitle: 'Company Lease Apartments in Gurgaon & Greater Noida',
+    metaTitle: 'Corporate Housing in Delhi NCR | Company Lease Homes',
     metaDescription: 'Furnished 3–5 BHK homes and villas leased to your company for employees and expats in Gurgaon and Greater Noida: one agreement, one monthly GST invoice, and your employee never deals with rent, deposits or landlords. One month to multi-year.',
     eyebrow: 'Gurgaon & Greater Noida · Company leases',
-    h1: 'Company Lease Apartments for Your Employees',
+    h1: 'Corporate Housing in Delhi NCR: Company Lease Homes',
     lead: 'Your company leases the home from us; your employee simply moves in. Furnished 3–5 BHK homes and villas in Gurgaon and Greater Noida, one agreement and one monthly invoice.',
     sections: [
       {
@@ -1446,6 +1446,8 @@ export const residenceSearchPages = [
       { q: 'Can the home move to another employee?', a: 'Yes. When one posting ends, the next employee can move into the same home.' },
       { q: 'What is the shortest lease?', a: 'One month (30 days). Most company leases run for six months or longer.' },
       { q: 'What do you need from us to start?', a: 'The dates, how many people, the city and where they will work. We then share homes that fit.' },
+      { q: 'Do you offer corporate housing in New Delhi?', a: 'Our homes are in Gurgaon and Greater Noida, both in Delhi NCR; we don\'t have homes inside Delhi itself. Many companies with teams in Delhi house people in Gurgaon: our two Sector 27 homes are near the Millennium City Centre station on the Yellow Line metro, which runs into Delhi.' },
+      { q: 'Do you offer corporate housing across India?', a: 'No. We work only in Delhi NCR: Gurgaon, Noida and Greater Noida.' },
     ],
     related: [
       { text: 'Gurugram corporate housing', href: '/gurugram-corporate-housing' },
