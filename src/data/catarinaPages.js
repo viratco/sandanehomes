@@ -2256,6 +2256,7 @@ export const catarinaPages = [
     formPlan: 'staycation',
     formHeading: 'Check Availability for Valentine\'s Weekend',
     guides: [
+      ['valentines-day-2027-gurgaon-ideas', 'Valentine\'s Day 2027 ideas in Gurgaon'],
       ['couple-staycation-gurgaon-private-villa', 'A couple staycation for two'],
       ['villa-for-one-day-gurgaon-day-booking', 'Booking a villa for the day'],
     ],
@@ -3018,6 +3019,7 @@ export const catarinaPages = [
     formPlan: 'staycation',
     formHeading: 'Check the Holi Weekend',
     guides: [
+      ['holi-2027-date-long-weekend-gurgaon', 'Holi 2027: date, long weekend and a safe Holi'],
       ['staycation-gurgaon-with-activities-weekend-ideas', 'A staycation in Gurgaon with things to do'],
       ['couple-staycation-gurgaon-private-villa', 'A couple staycation for two'],
     ],
@@ -3124,6 +3126,7 @@ export const catarinaPages = [
     formPlan: 'staycation',
     formHeading: 'Check the Republic Day Weekend',
     guides: [
+      ['republic-day-2027-long-weekend-things-to-do-gurgaon', 'Things to do on the Republic Day long weekend'],
       ['lohri-party-at-home-gurgaon-2027-guide', 'Planning a Lohri party in January'],
       ['winter-house-party-gurgaon-bonfire-guide', 'A winter house party with a bonfire'],
     ],

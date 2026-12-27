@@ -2,6 +2,45 @@ import React, { useState } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import './Footer.css';
 
+/* global __BUILD_DATE__ */
+// Catarina's seasonal footer links follow the build date, so they move on from New Year's Eve
+// to Lohri, Republic Day, Valentine's Day and Holi without anyone editing the footer.
+const seasonalCatarinaLinks = () => {
+    const now = new Date(`${typeof __BUILD_DATE__ !== 'undefined' ? __BUILD_DATE__ : '2026-12-27'}T12:00:00`);
+    const m = now.getMonth();
+    const d = now.getDate();
+    if (m === 11) return [
+        ['/catarina/new-year-party-villa-gurgaon', "New Year's Eve Party Villa"],
+        ['/catarina/last-minute-new-year-party-venue-gurgaon', 'Last-Minute New Year Party'],
+        ['/catarina/christmas-new-year-staycation-gurgaon', 'Christmas & New Year Staycation'],
+    ];
+    if (m === 0 && d <= 13) return [
+        ['/catarina/lohri-party-venue-gurgaon', 'Lohri Party Venue'],
+        ['/catarina/republic-day-long-weekend-staycation-gurgaon', 'Republic Day Long Weekend'],
+        ['/catarina/winter-party-villa-gurgaon', 'Bonfire Party Villa'],
+    ];
+    if (m === 0 && d <= 26) return [
+        ['/catarina/republic-day-long-weekend-staycation-gurgaon', 'Republic Day Long Weekend'],
+        ['/catarina/valentines-day-gurgaon', "Valentine's Day in Gurgaon"],
+        ['/catarina/winter-party-villa-gurgaon', 'Bonfire Party Villa'],
+    ];
+    if (m === 0 || (m === 1 && d <= 14)) return [
+        ['/catarina/valentines-day-gurgaon', "Valentine's Day in Gurgaon"],
+        ['/catarina/holi-long-weekend-staycation-gurgaon', 'Holi Long Weekend 2027'],
+        ['/catarina/kids-birthday-party-venue-gurgaon', "Kids' Birthday Party Venue"],
+    ];
+    if (m === 1 || (m === 2 && d <= 23)) return [
+        ['/catarina/holi-long-weekend-staycation-gurgaon', 'Holi Long Weekend 2027'],
+        ['/catarina/kids-birthday-party-venue-gurgaon', "Kids' Birthday Party Venue"],
+        ['/catarina/birthday-party-venue-gurgaon', 'Birthday Party Venue'],
+    ];
+    return [
+        ['/catarina/birthday-party-venue-gurgaon', 'Birthday Party Venue'],
+        ['/catarina/kids-birthday-party-venue-gurgaon', "Kids' Birthday Party Venue"],
+        ['/catarina/staycation-gurgaon', 'Staycation in Gurgaon'],
+    ];
+};
+
 const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isResidences = false }) => {
     const location = useLocation();
     const isResidenceRoute = isResidences || 
@@ -446,22 +485,23 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
                         </h4>
                         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '14px', lineHeight: '1.6' }}>
                             <li><Link to="/residences/gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Serviced Apartments in Gurgaon</Link></li>
+                            <li><Link to="/serviced-apartments-sector-27-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Serviced Apartments in Sector 27</Link></li>
                             <li><Link to="/elevate-hines-sector-58-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Conscient Hines Elevate, Sector 58</Link></li>
                             <li><Link to="/green-meadows-sector-27-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Green Meadows, Sector 27</Link></li>
                             <li><Link to="/sushant-lok-block-a-sector-27-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Sushant Lok Block A, Sector 27</Link></li>
                             <li><Link to="/catarina-villa-sushant-lok-3-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Catarina Villa, Sushant Lok 3</Link></li>
                             <li><Link to="/catarina/villa-booking-gurugram" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa Booking in Gurugram</Link></li>
                             <li><Link to="/catarina/party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Villa in Gurgaon</Link></li>
-                            <li><Link to="/catarina/new-year-party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>New Year's Eve Party Villa</Link></li>
-                            <li><Link to="/catarina/christmas-party-villa-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Christmas Party Venue</Link></li>
-                            <li><Link to="/catarina/christmas-new-year-staycation-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Christmas & New Year Staycation</Link></li>
+                            {seasonalCatarinaLinks().map(([to, label]) => (
+                                <li key={to}><Link to={to} style={{ color: '#D0C5B0', textDecoration: 'none' }}>{label}</Link></li>
+                            ))}
                             <li><Link to="/catarina/villa-on-rent-for-one-day-gurgaon" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Villa on Rent for One Day</Link></li>
                             <li><Link to="/catarina/party-invite-maker" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Invite Maker</Link></li>
                             <li><Link to="/catarina/long-weekends-2027" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Long Weekends 2027</Link></li>
                             <li><Link to="/catarina/party-cost-splitter" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Party Cost Splitter</Link></li>
                             <li><Link to="/gurugram-corporate-housing" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Gurugram Corporate Housing</Link></li>
                             <li><Link to="/gurugram/dlf-phase-4" style={{ color: '#D0C5B0', textDecoration: 'none' }}>DLF Phase 4 Serviced Apartments</Link></li>
-                            <li><Link to="/gurugram/golf-course-road" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Golf Course Road Luxury Suites</Link></li>
+                            <li><Link to="/gurugram/golf-course-road" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Homes near Golf Course Road</Link></li>
                             <li><Link to="/gurugram/sushant-lok" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Sushant Lok Corporate Stays</Link></li>
                             <li><Link to="/gurugram/japanese-expat-housing" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Gurugram Japanese Expat Housing</Link></li>
                             <li><Link to="/gurugram/korean-expat-housing" style={{ color: '#D0C5B0', textDecoration: 'none' }}>Gurugram Korean Expat Housing</Link></li>

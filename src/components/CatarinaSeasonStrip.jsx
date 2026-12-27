@@ -3,8 +3,9 @@ import { Link } from 'react-router-dom';
 import { CATARINA_FORM_ANCHOR } from '../data/catarina';
 
 // A countdown strip at the top of the Catarina pages while the party season is on:
-// Christmas and New Year's Eve (1–31 December), then Lohri (1–13 January). Hidden the rest of
-// the year. It is prerendered with the build date (__BUILD_DATE__, vite.config.js) so the page
+// Christmas and New Year's Eve (1–31 December), Lohri (1–13 January), the Republic Day long
+// weekend (to 23 January), Valentine's Day (to 14 February) and Holi (to 23 March, 2027 only).
+// Hidden the rest of the year. It is prerendered with the build date (__BUILD_DATE__, vite.config.js) so the page
 // doesn't jump when it loads, then updates to today's date in the browser.
 /* global __BUILD_DATE__ */
 const CSS = `
@@ -61,7 +62,23 @@ const seasonFor = (now) => {
     const start = daysUntil(now, 0, 23);
     return {
       days: start, unit: start === 1 ? 'day to the Republic Day long weekend' : 'days to the Republic Day long weekend', today: 'The long weekend starts today',
-      text: <>Republic Day is a Tuesday: take Monday off for four days, 23 to 26 January. Spend it at a private villa in Gurugram. <Link to="/catarina/long-weekends-2027">All long weekends of 2027</Link> · <Link to="/catarina/staycation-gurgaon">Staycation at Catarina</Link></>,
+      text: <>Republic Day is a Tuesday: take Monday off for four days, 23 to 26 January. Spend it at a private villa in Gurugram. <Link to="/catarina/republic-day-long-weekend-staycation-gurgaon">Republic Day weekend at Catarina</Link> · <Link to="/blog/republic-day-2027-long-weekend-things-to-do-gurgaon">Things to do</Link> · <Link to="/catarina/long-weekends-2027">All long weekends of 2027</Link></>,
+    };
+  }
+  // Valentine's Day 2027 is a Sunday.
+  if (now.getFullYear() === 2027 && (m === 0 || (m === 1 && d <= 14))) {
+    const val = daysUntil(now, 1, 14);
+    return {
+      days: val, unit: val === 1 ? 'day to Valentine\'s Day' : 'days to Valentine\'s Day', today: 'Valentine\'s Day is today',
+      text: <>Valentine&apos;s Day is a Sunday this year, {inDays(val)}. A suite for two by the night, or the whole villa for a group of couples. <Link to="/catarina/valentines-day-gurgaon">Valentine&apos;s at Catarina</Link> · <Link to="/blog/valentines-day-2027-gurgaon-ideas">Ideas for the weekend</Link></>,
+    };
+  }
+  // Holi 2027: Holika Dahan Monday 22 March, Holi Tuesday 23 March; Good Friday 26 March.
+  if (now.getFullYear() === 2027 && (m === 1 || (m === 2 && d <= 23))) {
+    const holi = daysUntil(now, 2, 23);
+    return {
+      days: holi, unit: holi === 1 ? 'day to Holi' : 'days to Holi', today: 'Holi is today',
+      text: <>Holi is Tuesday 23 March, {inDays(holi)}: three days of leave give you nine days off, 20 to 28 March. <Link to="/catarina/holi-long-weekend-staycation-gurgaon">Holi long weekend at Catarina</Link> · <Link to="/blog/holi-2027-date-long-weekend-gurgaon">Holi 2027 guide</Link></>,
     };
   }
   return null;
