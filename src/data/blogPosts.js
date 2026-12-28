@@ -1,5 +1,197 @@
 export const blogPosts = [
 {
+  "id": "room-in-boutique-villa-gurgaon-long-stay-guide",
+  "slug": "room-in-boutique-villa-gurgaon-long-stay-guide",
+  "title": "A Room in a Boutique Villa in Gurgaon: What a Long Stay Includes",
+  "metaTitle": "Room in a Boutique Villa, Gurgaon | Long Stay Guide",
+  "metaDescription": "What a long stay in a room at a boutique villa in Gurgaon includes: the suite, shared spaces, amenities, house rules and what to ask, with Catarina in Sushant Lok 3 as the example.",
+  "excerpt": "Thinking of a room in a fully furnished villa instead of a hotel or a lease? What you get, what you share, what is included, and what to ask.",
+  "category": "Boutique Stays",
+  "readTime": "6 min read",
+  "date": "December 28, 2026",
+  "publishDate": "2026-12-28",
+  "author": "Sandane Local Living Team",
+  "lang": "en",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "Room in Boutique Villa Gurgaon",
+    "Long Stay Room Gurgaon",
+    "Boutique Villa Stay",
+    "Fully Furnished Villa Gurgaon",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "ja": "boutique-villa-room-gurgaon-long-stay-ja",
+    "ko": "boutique-villa-room-gurgaon-long-stay-ko",
+    "zh-Hans": "boutique-villa-room-gurgaon-long-stay-zh"
+  },
+  "content": "<p>Between a hotel room and a leased flat there is a third way to stay in Gurgaon for weeks or months: <strong>a room in a boutique villa</strong>. You get a private suite in a fully furnished house, share the kitchen and living spaces with a handful of other guests, and someone else looks after the cleaning, the Wi-Fi and the power. Here is what that means in practice, using <a href=\"/catarina/room-in-villa-gurgaon\">Catarina</a> in Sushant Lok 3 as the example.</p>\n\n<h2>What \"boutique villa\" means</h2>\n<p>A boutique villa is a private house with only a few rooms for guests, not a hotel block. Catarina by Sandane Homes is a 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), near Golf Course Road, with five ensuite suites. With so few rooms, the house stays quiet and the staff know every guest.</p>\n\n<h2>Your room</h2>\n<ul>\n<li>An ensuite bathroom and a walk-in closet</li>\n<li>Space for up to two adults and a child</li>\n<li>Booked by the night, the week or the month</li>\n</ul>\n\n<h2>What you share</h2>\n<p>Room guests share the formal living room, the eight-seat dining room, the island kitchen, the bar lounge, the home theatre, the landscaped courtyard and the rooftop lawn. If your family or team takes all five rooms, the whole house is yours.</p>\n\n<h2>The amenities that matter on a long stay</h2>\n<ul>\n<li><strong>Daily housekeeping,</strong> so you come back to a clean room every day</li>\n<li><strong>300 Mbps Wi-Fi,</strong> enough for video calls and working from home</li>\n<li><strong>100% power backup,</strong> so a power cut doesn't stop work or the air in summer</li>\n<li><strong>A kitchen you can cook in,</strong> which matters more than a hotel menu after the first week</li>\n<li><strong>Parking</strong> in the covered stilt parking</li>\n<li><strong>A private lift</strong> to every floor</li>\n<li><strong>Pets welcome</strong></li>\n<li><strong>A GST invoice</strong> if your company is paying</li>\n</ul>\n<p>Breakfast is not included.</p>\n\n<h2>Who a long-stay room suits</h2>\n<ul>\n<li>People on a project of a few weeks or months near Golf Course Road</li>\n<li>New arrivals who want a furnished base while they look for a home (see <a href=\"/blog/relocating-to-gurgaon-temporary-stay-guide\">where to stay while house hunting</a>)</li>\n<li>Expats on a short assignment who would rather live in a house than a hotel</li>\n<li>Family in town for a wedding or a hospital stay</li>\n</ul>\n\n<h2>What to ask before you book any long-stay room</h2>\n<ol>\n<li>Exactly what the rate includes, and what is extra</li>\n<li>How many other guests share the house, and the house rules</li>\n<li>How often the room and linen are cleaned</li>\n<li>What happens if you need to extend or leave early</li>\n<li>Whether the host reports foreign guests' stays through Form C, as the law requires</li>\n</ol>\n\n<h2>Prefer the whole villa?</h2>\n<p>A family or a team can book all five suites, by the night or by the month, and have the house to themselves. See <a href=\"/catarina/luxury-villa-stay-gurugram\">the whole villa</a>, or for a room by the week or month, <a href=\"/catarina/long-stay-room-furnished-villa-gurgaon\">the long-stay room page</a>.</p>\n\n<p>For dates and a rate, WhatsApp <strong>+91 88262 69690</strong> with your dates and the number of guests. Our team can also help in Japanese.</p>",
+  "faqs": [
+    {
+      "question": "What is a room in a boutique villa?",
+      "answer": "A private ensuite suite in a small villa with only a few guest rooms, with a shared kitchen and living spaces and housekeeping, instead of a room in a large hotel."
+    },
+    {
+      "question": "Can I book a room at Catarina for a month?",
+      "answer": "Yes. Catarina's five ensuite rooms can be booked one at a time by the night, week or month."
+    },
+    {
+      "question": "What amenities are included?",
+      "answer": "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup, parking, a private lift and shared use of the kitchen, dining room, living room, bar lounge, home theatre, courtyard and rooftop lawn. Breakfast is not included."
+    },
+    {
+      "question": "How many people can stay in one room?",
+      "answer": "Up to two adults and one child."
+    },
+    {
+      "question": "Can my family book the whole villa for a long stay?",
+      "answer": "Yes. All five suites can be booked together by the month, so the whole house is yours."
+    }
+  ]
+},
+{
+  "id": "boutique-villa-room-gurgaon-long-stay-ja",
+  "slug": "boutique-villa-room-gurgaon-long-stay-ja",
+  "title": "グルガオンのブティックヴィラに長期滞在：家具付きヴィラの個室で暮らすという選択",
+  "metaTitle": "グルガオン ブティックヴィラの個室｜長期滞在・設備付き",
+  "metaDescription": "グルガオン（スシャント・ロク3）の家具付き5BHKヴィラ「Catarina」の個室に、週単位・月単位で長期滞在。専用バスルーム、毎日のハウスキーピング、Wi-Fi、バックアップ電源付き。",
+  "excerpt": "ホテルでも賃貸でもない、ブティックヴィラの個室という滞在方法。お部屋、共用スペース、含まれる設備、予約前の確認点をまとめました。",
+  "category": "Japanese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 28, 2026",
+  "publishDate": "2026-12-28",
+  "author": "Sandane Local Living Team",
+  "lang": "ja",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "グルガオン 長期滞在",
+    "グルガオン ヴィラ",
+    "ブティックヴィラ",
+    "グルガオン 個室",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "room-in-boutique-villa-gurgaon-long-stay-guide",
+    "ko": "boutique-villa-room-gurgaon-long-stay-ko",
+    "zh-Hans": "boutique-villa-room-gurgaon-long-stay-zh"
+  },
+  "content": "<p>グルガオンに数週間から数か月滞在する場合、ホテルの部屋と賃貸アパートの間に、もう一つの選択肢があります。<strong>ブティックヴィラの個室</strong>です。家具の整った一軒家の中に専用バスルーム付きのお部屋を持ち、キッチンやリビングを少人数のゲストと共有し、掃除・Wi-Fi・電源の管理はスタッフに任せられます。ここでは、スシャント・ロク3の <a href=\"/catarina/room-in-villa-gurgaon\">Catarina</a> を例にご紹介します。</p>\n\n<h2>ブティックヴィラとは</h2>\n<p>ゲスト用の部屋が数室だけの、ホテルではない個人の邸宅です。Catarina by Sandane Homes は、ゴルフコース・ロードに近いスシャント・ロク3（Sector 57）のゲーテッドコミュニティにある、延床約6,000平方フィートの5BHKヴィラで、専用バスルーム付きのスイートが5室あります。部屋数が少ないため、家の中は静かです。</p>\n\n<h2>お部屋</h2>\n<ul>\n<li>専用バスルームとウォークインクローゼット付き</li>\n<li>大人2名とお子様1名まで</li>\n<li>1泊単位、週単位、月単位でご予約いただけます</li>\n</ul>\n\n<h2>共用スペース</h2>\n<p>リビングルーム、8人掛けのダイニング、アイランドキッチン、バーラウンジ、ホームシアター、中庭、屋上の芝生テラスを、他のお部屋のゲストと共有します。ご家族やチームで5室すべてをご予約の場合は、家全体を専用でお使いいただけます。</p>\n\n<h2>長期滞在で大切な設備</h2>\n<ul>\n<li><strong>毎日のハウスキーピング</strong></li>\n<li><strong>300 Mbps の Wi-Fi</strong>（ビデオ会議や在宅勤務に十分）</li>\n<li><strong>100% のバックアップ電源</strong>（停電でも仕事が止まりません）</li>\n<li><strong>料理ができるキッチン</strong>（日本食を作りたい方にも）</li>\n<li><strong>駐車場</strong>、全フロアに通じる<strong>専用エレベーター</strong></li>\n<li><strong>ペット可</strong></li>\n<li>会社でお支払いの場合は <strong>GST請求書</strong> を発行</li>\n</ul>\n<p>朝食は含まれません。</p>\n\n<h2>こんな方に向いています</h2>\n<ul>\n<li>ゴルフコース・ロード周辺で数週間〜数か月のプロジェクトに参加される方</li>\n<li>ご家族の到着前に先行赴任される方、住まい探しの間の拠点が必要な方</li>\n<li>短期の出向で、ホテルより落ち着いた住まいを希望される方</li>\n</ul>\n\n<h2>予約前に確認したいこと</h2>\n<ol>\n<li>料金に何が含まれ、何が別料金か</li>\n<li>家を共有するゲストの人数とハウスルール</li>\n<li>お部屋とリネンの清掃の頻度</li>\n<li>延長や早期退去の場合の扱い</li>\n<li>外国人ゲストの滞在届（フォームC）を宿泊先が提出するか</li>\n</ol>\n\n<h2>ヴィラ一棟での長期滞在も可能です</h2>\n<p>ご家族やチームで5室すべてを月単位でご予約いただくこともできます。詳しくは <a href=\"/blog/catarina-5bhk-villa-gurgaon-ja\">Catarina ヴィラ一棟の長期滞在</a> をご覧ください。長期滞在全般については <a href=\"/blog/long-stay-expats-gurgaon-villa-room-ja\">グルガオンでの長期滞在の選び方</a> もどうぞ。</p>\n\n<p>ご希望の日程と人数を、LINE（<a href=\"https://line.me/ti/p/hrUpm82UQu\">こちら</a>）または WhatsApp（<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>）でお知らせください。日本語でご相談いただけます。</p>",
+  "faqs": [
+    {
+      "question": "Catarina の個室に1か月滞在できますか？",
+      "answer": "はい。5室のスイートは1室ずつ、1泊・週単位・月単位でご予約いただけます。"
+    },
+    {
+      "question": "どんな設備が含まれますか？",
+      "answer": "毎日のハウスキーピング、300 Mbps の Wi-Fi、100% のバックアップ電源、駐車場、専用エレベーター、そしてキッチン、ダイニング、リビング、バーラウンジ、ホームシアター、中庭、屋上テラスの共用です。朝食は含まれません。"
+    },
+    {
+      "question": "1室に何人まで泊まれますか？",
+      "answer": "大人2名とお子様1名までです。"
+    },
+    {
+      "question": "日本語で問い合わせできますか？",
+      "answer": "はい。LINE、WhatsApp、メールで日本語でご相談いただけます。"
+    },
+    {
+      "question": "料金はいくらですか？",
+      "answer": "料金は公開しておりません。日程と滞在期間に応じてお見積りします。"
+    }
+  ]
+},
+{
+  "id": "boutique-villa-room-gurgaon-long-stay-ko",
+  "slug": "boutique-villa-room-gurgaon-long-stay-ko",
+  "title": "구르가온 부티크 빌라의 객실에서 장기 체류하기: 가구 완비 빌라의 개인실",
+  "metaTitle": "구르가온 부티크 빌라 객실 | 장기 체류·편의시설 포함",
+  "metaDescription": "구르가온 수샨트 록 3의 가구 완비 5BHK 빌라 Catarina의 객실을 주 단위, 월 단위로. 전용 욕실, 매일 하우스키핑, Wi-Fi, 100% 백업 전원, 주차 포함.",
+  "excerpt": "호텔도 임대 아파트도 아닌, 부티크 빌라의 객실. 객실, 공용 공간, 포함된 편의시설, 예약 전 확인할 점을 정리했습니다.",
+  "category": "Korean Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 28, 2026",
+  "publishDate": "2026-12-28",
+  "author": "Sandane Local Living Team",
+  "lang": "ko",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "구르가온 장기 체류",
+    "구르가온 빌라",
+    "부티크 빌라",
+    "구르가온 숙소",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "room-in-boutique-villa-gurgaon-long-stay-guide",
+    "ja": "boutique-villa-room-gurgaon-long-stay-ja",
+    "zh-Hans": "boutique-villa-room-gurgaon-long-stay-zh"
+  },
+  "content": "<p>구르가온에 몇 주에서 몇 달 머무를 때, 호텔 객실과 임대 아파트 사이에 또 하나의 선택지가 있습니다. 바로 <strong>부티크 빌라의 객실</strong>입니다. 가구가 완비된 단독 주택 안에 전용 욕실이 딸린 객실을 쓰고, 주방과 거실은 소수의 다른 투숙객과 함께 사용하며, 청소와 Wi-Fi, 전기는 직원이 관리합니다. 수샨트 록 3의 <a href=\"/catarina/room-in-villa-gurgaon\">Catarina</a>를 예로 소개합니다.</p>\n\n<h2>부티크 빌라란</h2>\n<p>투숙객 객실이 몇 개뿐인 개인 저택으로, 호텔이 아닙니다. Catarina by Sandane Homes는 골프 코스 로드 근처 수샨트 록 3(Sector 57) 게이티드 커뮤니티에 있는 약 6,000평방피트의 5BHK 빌라이며, 전용 욕실이 있는 스위트룸 5개가 있습니다. 객실이 적어 집 안이 조용합니다.</p>\n\n<h2>객실</h2>\n<ul>\n<li>전용 욕실과 워크인 클로젯</li>\n<li>성인 2명과 어린이 1명까지</li>\n<li>1박, 주 단위, 월 단위로 예약 가능</li>\n</ul>\n\n<h2>공용 공간</h2>\n<p>거실, 8인용 다이닝룸, 아일랜드 주방, 바 라운지, 홈시어터, 중정, 옥상 잔디 테라스를 다른 객실 투숙객과 함께 사용합니다. 가족이나 팀이 5개 객실을 모두 예약하면 집 전체를 단독으로 사용할 수 있습니다.</p>\n\n<h2>장기 체류에 중요한 편의시설</h2>\n<ul>\n<li><strong>매일 하우스키핑</strong></li>\n<li><strong>300 Mbps Wi-Fi</strong> (화상 회의와 재택근무에 충분)</li>\n<li><strong>100% 백업 전원</strong></li>\n<li><strong>요리할 수 있는 주방</strong> (한식을 직접 해 드시기 좋습니다)</li>\n<li><strong>주차</strong>와 모든 층으로 연결되는 <strong>전용 엘리베이터</strong></li>\n<li><strong>반려동물 동반 가능</strong></li>\n<li>회사가 결제하는 경우 <strong>GST 인보이스</strong> 발행</li>\n</ul>\n<p>조식은 포함되어 있지 않습니다.</p>\n\n<h2>이런 분께 맞습니다</h2>\n<ul>\n<li>골프 코스 로드 인근에서 몇 주~몇 달간 프로젝트를 하시는 분</li>\n<li>가족보다 먼저 부임하시거나, 집을 구하는 동안 머물 곳이 필요한 분</li>\n<li>단기 파견으로 호텔보다 편안한 숙소를 원하시는 분</li>\n</ul>\n\n<h2>예약 전 확인할 점</h2>\n<ol>\n<li>요금에 포함된 것과 별도인 것</li>\n<li>집을 함께 쓰는 투숙객 수와 하우스 룰</li>\n<li>객실 청소와 린넨 교체 주기</li>\n<li>연장하거나 일찍 떠날 때의 조건</li>\n<li>외국인 투숙객의 체류 신고(Form C)를 숙소가 하는지</li>\n</ol>\n\n<h2>빌라 전체 장기 체류도 가능합니다</h2>\n<p>가족이나 팀이 5개 객실을 모두 월 단위로 예약할 수도 있습니다. 자세한 내용은 <a href=\"/blog/catarina-5bhk-villa-gurgaon-ko\">Catarina 빌라 전체 장기 체류</a>를 참고하세요.</p>\n\n<p>희망 날짜와 인원을 카카오톡(<a href=\"https://qr.kakao.com/talk/c2qbkrfJEP2YU5LqoffN7IeOuWU-\">여기</a>) 또는 WhatsApp(<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>)으로 보내 주세요. 상담은 영어로 진행됩니다.</p>",
+  "faqs": [
+    {
+      "question": "Catarina 객실에 한 달 머물 수 있나요?",
+      "answer": "네. 5개 스위트룸을 한 개씩 1박, 주 단위, 월 단위로 예약할 수 있습니다."
+    },
+    {
+      "question": "어떤 편의시설이 포함되나요?",
+      "answer": "매일 하우스키핑, 300 Mbps Wi-Fi, 100% 백업 전원, 주차, 전용 엘리베이터, 그리고 주방, 다이닝룸, 거실, 바 라운지, 홈시어터, 중정, 옥상 테라스 공용 사용이 포함됩니다. 조식은 포함되지 않습니다."
+    },
+    {
+      "question": "객실 하나에 몇 명까지 묵을 수 있나요?",
+      "answer": "성인 2명과 어린이 1명까지입니다."
+    },
+    {
+      "question": "요금은 얼마인가요?",
+      "answer": "요금은 공개하지 않습니다. 날짜와 체류 기간에 따라 견적을 드립니다."
+    }
+  ]
+},
+{
+  "id": "boutique-villa-room-gurgaon-long-stay-zh",
+  "slug": "boutique-villa-room-gurgaon-long-stay-zh",
+  "title": "在古尔冈精品别墅长住：全套家具别墅里的独立客房",
+  "metaTitle": "古尔冈精品别墅客房｜长住·设施齐全",
+  "metaDescription": "古尔冈 Sushant Lok 3 全套家具 5BHK 别墅 Catarina 的独立套房，可按周或按月长住。独立卫浴、每日客房清洁、300 Mbps Wi-Fi、100% 备用电源和停车位均已包含。",
+  "excerpt": "既不是酒店，也不是租公寓：精品别墅里的独立客房。客房、共用空间、包含的设施，以及预订前要问的问题。",
+  "category": "Chinese Expat Housing",
+  "readTime": "6 min read",
+  "date": "December 28, 2026",
+  "publishDate": "2026-12-28",
+  "author": "Sandane Local Living Team",
+  "lang": "zh-Hans",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "古尔冈 长住",
+    "古尔冈 别墅",
+    "精品别墅",
+    "古尔冈 住宿",
+    "Catarina by Sandane Homes"
+  ],
+  "translations": {
+    "en": "room-in-boutique-villa-gurgaon-long-stay-guide",
+    "ja": "boutique-villa-room-gurgaon-long-stay-ja",
+    "ko": "boutique-villa-room-gurgaon-long-stay-ko"
+  },
+  "content": "<p>在古尔冈（Gurgaon）住几周或几个月，除了酒店和租公寓，还有第三种选择：<strong>精品别墅里的独立客房</strong>。您住在一栋全套家具的别墅里，拥有带独立卫浴的套房，与少数其他住客共用厨房和客厅，清洁、Wi-Fi 和供电都有人打理。下面以 Sushant Lok 3 的 <a href=\"/catarina/room-in-villa-gurgaon\">Catarina</a> 为例介绍。</p>\n\n<h2>什么是精品别墅</h2>\n<p>精品别墅是只有几间客房的私人住宅，而不是酒店。Catarina by Sandane Homes 是一栋约 6,000 平方英尺的 5BHK 别墅，位于高尔夫球场路（Golf Course Road）附近 Sushant Lok 3（Sector 57）的封闭式社区内，共有五间带独立卫浴的套房。客房少，所以房子很安静。</p>\n\n<h2>您的客房</h2>\n<ul>\n<li>独立卫浴和步入式衣帽间</li>\n<li>最多入住两位成人和一名儿童</li>\n<li>可按晚、按周或按月预订</li>\n</ul>\n\n<h2>共用空间</h2>\n<p>客厅、八人餐厅、岛台厨房、酒吧休息区、家庭影院、庭院和屋顶草坪由各间客房的住客共用。如果您的家人或团队订下全部五间，整栋别墅就归您使用。</p>\n\n<h2>长住最重要的设施</h2>\n<ul>\n<li><strong>每日客房清洁</strong></li>\n<li><strong>300 Mbps Wi-Fi</strong>，足够视频会议和居家办公</li>\n<li><strong>100% 备用电源</strong>，停电也不影响工作</li>\n<li><strong>可以做饭的厨房</strong>，想吃家乡菜也方便</li>\n<li><strong>停车位</strong>，以及通往各层的<strong>私人电梯</strong></li>\n<li><strong>可携带宠物</strong></li>\n<li>公司付款可开具 <strong>GST 发票</strong></li>\n</ul>\n<p>不含早餐。</p>\n\n<h2>适合哪些人</h2>\n<ul>\n<li>在高尔夫球场路一带做几周到几个月项目的人</li>\n<li>先行赴任、在找房期间需要落脚处的人</li>\n<li>短期外派、希望住得比酒店更舒适的人</li>\n</ul>\n\n<h2>预订前要问的问题</h2>\n<ol>\n<li>价格包含什么，哪些另外收费</li>\n<li>共住的住客人数和住宿规定</li>\n<li>客房和床品多久清洁一次</li>\n<li>延期或提前退房如何处理</li>\n<li>房东是否按规定为外国住客提交 Form C 住宿登记</li>\n</ol>\n\n<h2>也可以整栋长住</h2>\n<p>家人或团队可以按月订下全部五间套房，独享整栋别墅。详情请看 <a href=\"/catarina/luxury-villa-stay-gurugram\">整栋别墅</a>（英文）。</p>\n\n<p>请通过 WhatsApp（<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>）或邮件（<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>）告诉我们入住日期和人数。我们以英语沟通。</p>",
+  "faqs": [
+    {
+      "question": "可以在 Catarina 的客房住一个月吗？",
+      "answer": "可以。五间套房可单独按晚、按周或按月预订。"
+    },
+    {
+      "question": "包含哪些设施？",
+      "answer": "每日客房清洁、300 Mbps Wi-Fi、100% 备用电源、停车位、私人电梯，以及共用厨房、餐厅、客厅、酒吧休息区、家庭影院、庭院和屋顶草坪。不含早餐。"
+    },
+    {
+      "question": "一间客房最多住几人？",
+      "answer": "两位成人和一名儿童。"
+    },
+    {
+      "question": "价格是多少？",
+      "answer": "我们不公开价格，会根据日期和入住时长报价。"
+    }
+  ]
+},
+{
   "id": "gurgaon-power-backup-rental-guide-ja",
   "slug": "gurgaon-power-backup-rental-guide-ja",
   "title": "グルガオンの賃貸と停電対策：契約前に確認したい「パワーバックアップ」",
@@ -2482,10 +2674,10 @@ export const blogPosts = [
       "en": "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
       "ko": "catarina-5bhk-villa-gurgaon-ko"
     },
-    "title": "グルガオンの5BHKヴィラ「カタリナ（Catarina by Sandane Homes）」：日本人ご家族・駐在員の方へ",
-    "metaTitle": "グルガオン 5BHK ヴィラ 賃貸｜Catarina（スシャント・ロク3）",
-    "metaDescription": "グルガオン（グルグラム）スシャント・ロク3の家具付き5BHKヴィラ「Catarina」。専用庭・専用エレベーター・テラス・駐車場付き。1泊から長期滞在まで、法人契約・GST請求書に対応。LINEでご相談ください。",
-    "excerpt": "グルガオンのスシャント・ロク3にある、家具付きの5BHKヴィラ「カタリナ」。専用の庭とエレベーター、テラスを備えた一戸建てを、一つのご家族・一つの企業様に丸ごとお貸しします。",
+    "title": "グルガオンのヴィラを一棟まるごと長期滞在で：5BHK「カタリナ（Catarina）」日本人ご家族・駐在員の方へ",
+    "metaTitle": "グルガオン ヴィラ一棟貸し・長期滞在｜Catarina 5BHK",
+    "metaDescription": "グルガオン（スシャント・ロク3）の家具付き5BHKヴィラ「Catarina」を一棟まるごと、月単位の長期滞在で。5つのスイート、専用エレベーター、屋上テラス、毎日のハウスキーピング。法人契約・GST請求書、LINEで日本語相談可。",
+    "excerpt": "グルガオンのスシャント・ロク3にある家具付き5BHKヴィラ「カタリナ」を、ご家族や企業様に一棟まるごと、月単位の長期滞在でお貸しします。",
     "category": "Expat Housing",
     "readTime": "4 min read",
     "date": "December 3, 2026",
@@ -2499,7 +2691,7 @@ export const blogPosts = [
       "Catarina by Sandane Homes",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>カタリナ（Catarina）とは</h2>\n<p><strong>Catarina by Sandane Homes</strong> は、グルガオン（グルグラム）のスシャント・ロク3（Sector 57）にある、家具付きの5BHKヴィラです。延床面積は約6,000平方フィート（敷地418平方ヤード）。専用の庭、専用エレベーター、屋外テラス、駐車場を備えた一戸建てを、一つのご家族・一つの企業様に丸ごとお貸しします。他の入居者と共有することはありません。</p>\n<p>運営は、グルガオンで企業様の駐在員とそのご家族の住まいを手がける <a href=\"/residences\">Residences by Sandane Homes</a> です。写真と詳細は <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina のページ</a>をご覧ください。</p>\n\n<h2>こんな方におすすめです</h2>\n<ul>\n  <li>日本からご家族で赴任される方</li>\n  <li>お子様の多いご家族、ご両親が同居・長期滞在されるご家族（専用エレベーターで全フロアに移動できます）</li>\n  <li>在宅勤務や来客の多い経営幹部の方</li>\n  <li>少人数のプロジェクトチーム（5つの寝室があります）</li>\n</ul>\n\n<h2>料金に含まれるもの</h2>\n<ul>\n  <li>家具一式と、キッチン用品のそろったキッチン</li>\n  <li>ハウスキーピング（リネン交換は週2回）</li>\n  <li>300 Mbps の Wi-Fi</li>\n  <li>100% のバックアップ電源</li>\n  <li>光熱費とメンテナンス</li>\n</ul>\n<p>キッチンが整っているので、ご自宅での食事作りにも便利です。グルガオンの日本食品店や日本食レストランもご案内します。</p>\n\n<h2>ご契約について</h2>\n<p>1泊からの短期滞在にも、数年の赴任までの月単位の長期滞在にも対応しています（延長可）。法人様がご契約の場合は会社名義でご契約いただき、毎月1通のGST請求書を発行します。社員の方に家賃・敷金・仲介手数料のご負担はありません。個人名義でのご契約も可能です。</p>\n<p>料金は公開しておりません。ご希望の期間とサービス内容に応じてお見積りします。</p>\n\n<h2>ご連絡方法</h2>\n<p>ご入居予定日、ご家族の人数、勤務先の場所をお知らせください。空き状況とお見積りをお送りします。</p>\n<p>LINE（<a href=\"https://line.me/ti/p/hrUpm82UQu\">こちら</a>）、WhatsApp（<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>）、メール（<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>）でご連絡いただけます。</p>\n<p>グルガオンでの住まい選び全般については、<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住居</a>のページもご覧ください。</p>",
+    "content": "<h2>カタリナ（Catarina）とは</h2>\n<p><strong>Catarina by Sandane Homes</strong> は、グルガオン（グルグラム）のスシャント・ロク3（Sector 57）にある、家具付きの5BHKヴィラです。延床面積は約6,000平方フィート（敷地418平方ヤード）。中庭、専用エレベーター、屋上テラス、駐車場を備えた一戸建てで、<strong>ヴィラ一棟まるごと</strong>を一つのご家族・一つの企業様に、1泊から月単位の長期滞在までお貸しします。一棟でご予約の場合、他のゲストが滞在することはありません。お一人の方には、専用バスルーム付きの<a href=\"/blog/boutique-villa-room-gurgaon-long-stay-ja\">個室単位でのご滞在</a>もご用意しています。</p>\n<p>運営は、グルガオンで企業様の駐在員とそのご家族の住まいを手がける <a href=\"/residences\">Residences by Sandane Homes</a> です。写真と詳細は <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina のページ</a>をご覧ください。</p>\n\n<h2>こんな方におすすめです</h2>\n<ul>\n  <li>日本からご家族で赴任される方</li>\n  <li>お子様の多いご家族、ご両親が同居・長期滞在されるご家族（専用エレベーターで全フロアに移動できます）</li>\n  <li>在宅勤務や来客の多い経営幹部の方</li>\n  <li>少人数のプロジェクトチーム（5つの寝室があります）</li>\n</ul>\n\n<h2>料金に含まれるもの</h2>\n<ul>\n  <li>家具一式と、キッチン用品のそろったキッチン</li>\n  <li>毎日のハウスキーピング</li>\n  <li>300 Mbps の Wi-Fi</li>\n  <li>100% のバックアップ電源</li>\n  <li>駐車場とメンテナンス</li>\n</ul>\n<p>月単位の長期滞在で料金に含まれる内容（光熱費など）は、お見積りの際に詳しくご案内します。朝食は含まれません。</p>\n<p>キッチンが整っているので、ご自宅での食事作りにも便利です。グルガオンの日本食品店や日本食レストランもご案内します。</p>\n\n<h2>ヴィラ一棟で長期滞在するメリット</h2>\n<ul>\n<li><strong>5つのスイート</strong>：すべての寝室に専用バスルームとウォークインクローゼットがあり、ご家族それぞれ、またはチームの一人ひとりに一部屋ずつ使えます。</li>\n<li><strong>家族全員が一つ屋根の下に</strong>：ご両親の来訪やお子様連れでも、全員が同じ家で過ごせます。全フロアに専用エレベーターで移動できます。</li>\n<li><strong>暮らしのためのスペース</strong>：アイランドキッチン、8人掛けのダイニング、リビング、ホームシアター、バーラウンジ、屋上の芝生テラス。</li>\n<li><strong>仕事にも対応</strong>：300 Mbps の Wi-Fi と100%のバックアップ電源で、在宅勤務やビデオ会議も安心です。</li>\n<li><strong>ペット可</strong>：日本からペットを連れて来られるご家族にも。</li>\n</ul>\n\n<h2>ご契約について</h2>\n<p>1泊からの短期滞在にも、数年の赴任までの月単位の長期滞在にも対応しています（延長可）。法人様がご契約の場合は会社名義でご契約いただき、毎月1通のGST請求書を発行します。社員の方に家賃・敷金・仲介手数料のご負担はありません。個人名義でのご契約も可能です。</p>\n<p>料金は公開しておりません。ご希望の期間とサービス内容に応じてお見積りします。</p>\n\n<h2>ご連絡方法</h2>\n<p>ご入居予定日、ご家族の人数、勤務先の場所をお知らせください。空き状況とお見積りをお送りします。</p>\n<p>LINE（<a href=\"https://line.me/ti/p/hrUpm82UQu\">こちら</a>）、WhatsApp（<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>）、メール（<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>）でご連絡いただけます。</p>\n<p>グルガオンでの住まい選び全般については、<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住居</a>のページもご覧ください。</p>",
     "faqs": [
       {
         "question": "Catarina はどこにありますか？",
@@ -2520,6 +2712,18 @@ export const blogPosts = [
       {
         "question": "LINEで問い合わせできますか？",
         "answer": "はい。LINE、WhatsApp、メールでご連絡いただけます。"
+      },
+      {
+        "question": "ヴィラ一棟を月単位で借りられますか？",
+        "answer": "はい。5室すべてを一つのご家族・一つの企業様に、月単位の長期滞在でお貸しします。一棟でご予約の場合、他のゲストは滞在しません。"
+      },
+      {
+        "question": "何人まで住めますか？",
+        "answer": "5つのスイートがあり、各スイートは大人2名とお子様1名までです。"
+      },
+      {
+        "question": "朝食は含まれますか？",
+        "answer": "いいえ。朝食は含まれませんが、アイランドキッチンをご自由にお使いいただけます。"
       }
     ]
   },
@@ -2548,7 +2752,7 @@ export const blogPosts = [
       "Catarina by Sandane Homes",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>카타리나(Catarina)는 어떤 곳인가요</h2>\n<p><strong>Catarina by Sandane Homes</strong>는 구르가온(구루그람) 수샨트 록 3(Sector 57)에 있는 가구 완비 5BHK 빌라입니다. 연면적은 약 6,000평방피트(대지 418평방야드)이며, 전용 정원, 전용 엘리베이터, 야외 테라스, 주차 공간을 갖춘 단독 주택을 한 가족 또는 한 기업에 통째로 임대합니다. 다른 입주자와 공유하지 않습니다.</p>\n<p>운영은 구르가온에서 기업 주재원과 가족의 주거를 담당하는 <a href=\"/residences\">Residences by Sandane Homes</a>가 맡고 있습니다. 사진과 자세한 정보는 <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina 페이지</a>에서 확인하세요.</p>\n\n<h2>이런 분께 추천합니다</h2>\n<ul>\n  <li>한국에서 가족과 함께 부임하시는 분</li>\n  <li>자녀가 많거나 부모님이 함께 지내시는 가족 (전용 엘리베이터로 모든 층을 편하게 이동할 수 있습니다)</li>\n  <li>재택근무나 손님 접대가 많은 임원</li>\n  <li>소규모 프로젝트 팀 (침실이 5개입니다)</li>\n</ul>\n\n<h2>요금에 포함된 것</h2>\n<ul>\n  <li>가구 일체와 주방용품을 갖춘 주방</li>\n  <li>하우스키핑 (린넨 교체 주 2회)</li>\n  <li>300 Mbps Wi-Fi</li>\n  <li>100% 백업 전원</li>\n  <li>공과금과 유지보수</li>\n</ul>\n<p>주방이 갖춰져 있어 집에서 한식을 요리하기에도 좋습니다. 구르가온에는 한국 식료품을 파는 마트와 한식당이 있으며, 가까운 곳을 안내해 드립니다.</p>\n\n<h2>계약 안내</h2>\n<p>1박 단기 숙박부터 수년간의 부임 기간까지의 월 단위 장기 체류까지 가능하며, 연장도 가능합니다. 기업이 계약하는 경우 회사 명의로 계약하고 매월 1건의 GST 인보이스를 발행합니다. 직원은 월세, 보증금, 중개 수수료를 부담하지 않습니다. 개인 명의 계약도 가능합니다.</p>\n<p>요금은 공개하지 않습니다. 희망 기간과 서비스에 따라 견적을 드립니다.</p>\n\n<h2>문의 방법</h2>\n<p>입주 예정일, 가족 인원, 근무지를 알려 주시면 이용 가능 여부와 견적을 보내 드립니다.</p>\n<p>카카오톡(<a href=\"https://qr.kakao.com/talk/c2qbkrfJEP2YU5LqoffN7IeOuWU-\">여기</a>), WhatsApp(<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>), 이메일(<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>)로 문의하실 수 있습니다.</p>\n<p>구르가온 주거 전반에 대해서는 <a href=\"/gurugram/korean-expat-housing\">구르가온 한국인 주재원 숙소</a> 페이지도 참고하세요.</p>",
+    "content": "<h2>카타리나(Catarina)는 어떤 곳인가요</h2>\n<p><strong>Catarina by Sandane Homes</strong>는 구르가온(구루그람) 수샨트 록 3(Sector 57)에 있는 가구 완비 5BHK 빌라입니다. 연면적은 약 6,000평방피트(대지 418평방야드)이며, 중정, 전용 엘리베이터, 옥상 테라스, 주차 공간을 갖춘 단독 주택으로, <strong>빌라 전체</strong>를 한 가족 또는 한 기업에 1박부터 월 단위 장기 체류까지 임대합니다. 빌라 전체로 예약하시면 다른 투숙객은 머물지 않습니다. 혼자 오시는 분은 전용 욕실이 있는 <a href=\"/blog/boutique-villa-room-gurgaon-long-stay-ko\">객실 단위 숙박</a>도 가능합니다.</p>\n<p>운영은 구르가온에서 기업 주재원과 가족의 주거를 담당하는 <a href=\"/residences\">Residences by Sandane Homes</a>가 맡고 있습니다. 사진과 자세한 정보는 <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina 페이지</a>에서 확인하세요.</p>\n\n<h2>이런 분께 추천합니다</h2>\n<ul>\n  <li>한국에서 가족과 함께 부임하시는 분</li>\n  <li>자녀가 많거나 부모님이 함께 지내시는 가족 (전용 엘리베이터로 모든 층을 편하게 이동할 수 있습니다)</li>\n  <li>재택근무나 손님 접대가 많은 임원</li>\n  <li>소규모 프로젝트 팀 (침실이 5개입니다)</li>\n</ul>\n\n<h2>요금에 포함된 것</h2>\n<ul>\n  <li>가구 일체와 주방용품을 갖춘 주방</li>\n  <li>매일 하우스키핑</li>\n  <li>300 Mbps Wi-Fi</li>\n  <li>100% 백업 전원</li>\n  <li>주차와 유지보수</li>\n</ul>\n<p>월 단위 장기 체류 시 요금에 포함되는 항목(공과금 등)은 견적 때 자세히 안내해 드립니다. 조식은 포함되지 않습니다.</p>\n<p>주방이 갖춰져 있어 집에서 한식을 요리하기에도 좋습니다. 구르가온에는 한국 식료품을 파는 마트와 한식당이 있으며, 가까운 곳을 안내해 드립니다.</p>\n\n<h2>계약 안내</h2>\n<p>1박 단기 숙박부터 수년간의 부임 기간까지의 월 단위 장기 체류까지 가능하며, 연장도 가능합니다. 기업이 계약하는 경우 회사 명의로 계약하고 매월 1건의 GST 인보이스를 발행합니다. 직원은 월세, 보증금, 중개 수수료를 부담하지 않습니다. 개인 명의 계약도 가능합니다.</p>\n<p>요금은 공개하지 않습니다. 희망 기간과 서비스에 따라 견적을 드립니다.</p>\n\n<h2>문의 방법</h2>\n<p>입주 예정일, 가족 인원, 근무지를 알려 주시면 이용 가능 여부와 견적을 보내 드립니다.</p>\n<p>카카오톡(<a href=\"https://qr.kakao.com/talk/c2qbkrfJEP2YU5LqoffN7IeOuWU-\">여기</a>), WhatsApp(<a href=\"https://wa.me/918826269690\">+91 88262 69690</a>), 이메일(<a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>)로 문의하실 수 있습니다. 상담은 영어로 진행됩니다.</p>\n<p>구르가온 주거 전반에 대해서는 <a href=\"/gurugram/korean-expat-housing\">구르가온 한국인 주재원 숙소</a> 페이지도 참고하세요.</p>",
     "faqs": [
       {
         "question": "Catarina는 어디에 있나요?",
@@ -2569,6 +2773,10 @@ export const blogPosts = [
       {
         "question": "카카오톡으로 문의할 수 있나요?",
         "answer": "네. 카카오톡, WhatsApp, 이메일로 문의하실 수 있습니다."
+      },
+      {
+        "question": "빌라 전체를 월 단위로 빌릴 수 있나요?",
+        "answer": "네. 5개 객실 전체를 한 가족 또는 한 기업에 월 단위로 임대합니다. 빌라 전체로 예약하시면 다른 투숙객은 머물지 않습니다."
       }
     ]
   },
