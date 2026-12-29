@@ -1986,11 +1986,11 @@ export const landingPages = [
     },
     {
         "slug": "catarina-villa-sushant-lok-3-gurgaon",
-        "metaTitle": "Catarina by Sandane Homes | Luxury 5 BHK Villa in Gurgaon",
-        "metaDescription": "Book Catarina, a private 6,000 sq ft 5 BHK luxury villa in Sushant Lok 3, Gurgaon, by the night or month, for staycations, parties and long stays. Pets welcome.",
+        "metaTitle": "Catarina by Sandane Homes | 5 BHK Villa, Gurugram (Gurgaon)",
+        "metaDescription": "Catarina by Sandane Homes: a 6,000 sq ft 5 BHK villa in Sushant Lok 3 (Sector 57), Gurugram. Book the whole villa or one ensuite room, by the night or month.",
         "ogImage": "/images/catarina/catarina-villa-gurgaon-living-foyer.webp",
         "canonical": "https://www.sandanehomes.com/catarina-villa-sushant-lok-3-gurgaon",
-        "h1": "Catarina by Sandane Homes, Sushant Lok 3, Gurgaon",
+        "h1": "Catarina by Sandane Homes: 5 BHK Villa in Sushant Lok 3, Gurugram",
         "subtitle": "An Entire Furnished 5 BHK Villa with a Private Garden, Lift and Terrace",
         "intro": "Catarina by Sandane Homes is an entire 5 BHK villa of 6,000 sq ft (built-up, on a 418 sq yd plot) in Sushant Lok 3 (Sector 57), Gurugram, furnished and run by Residences by Sandane Homes. It has a private garden, a private lift, an open terrace and car parking. Expat families, companies housing senior employees, and individuals on long stays can book the whole villa by the month, from 30 days up to multi-year postings. Companies sign the lease and receive one monthly GST invoice.",
         "propertyType": "Private 5 BHK Villa",
@@ -2028,12 +2028,24 @@ export const landingPages = [
             "Private garden and an open terrace",
             "Car parking at the villa",
             "Furnished home with kitchenware",
-            "Housekeeping, with linen changed twice a week",
+            "Daily housekeeping and fresh linen",
             "300 Mbps Wi-Fi and 100% power backup",
             "Utilities and maintenance included",
             "One monthly GST invoice for companies"
         ],
         "faqs": [
+            {
+                "question": "What is Catarina by Sandane Homes?",
+                "answer": "Catarina by Sandane Homes is a private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram (Gurgaon), near Golf Course Road. It is run by Sandane Homes, the company behind Residences by Sandane Homes. You can book the whole villa or one of its five ensuite rooms, by the day, the night, the week or the month."
+            },
+            {
+                "question": "Is Catarina by Sandane Homes a hotel?",
+                "answer": "No. Catarina is a private villa with five ensuite bedrooms, not a hotel. There is no reception desk or restaurant; our team runs the house, with daily housekeeping, and you can use the island kitchen."
+            },
+            {
+                "question": "How do I book Catarina by Sandane Homes?",
+                "answer": "Send your dates and the number of guests on WhatsApp to +91 88262 69690, or use the booking form on this page. We confirm availability and send a quote; we do not publish prices."
+            },
             {
                 "question": "Where is Catarina by Sandane Homes?",
                 "answer": "Catarina is a villa in Sushant Lok 3 (Sector 57), Gurugram (Gurgaon), in a gated community near Golf Course Road, well connected to DLF Cyber City and CyberHub. It is run by Residences by Sandane Homes."

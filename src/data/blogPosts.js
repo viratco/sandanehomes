@@ -1,5 +1,131 @@
 export const blogPosts = [
 {
+  "id": "catarina-whole-villa-or-single-room-which-to-book",
+  "slug": "catarina-whole-villa-or-single-room-which-to-book",
+  "title": "Catarina: Book the Whole Villa or a Single Room? How to Choose",
+  "metaTitle": "Catarina Gurugram: Whole Villa or a Single Room?",
+  "metaDescription": "At Catarina by Sandane Homes in Sushant Lok 3, Gurugram, you can book the whole 5 BHK villa or one ensuite room. How the two differ, and which suits your stay.",
+  "excerpt": "Catarina can be booked as a whole 5 BHK villa or room by room. What each option includes, who it suits and the questions to ask before you choose.",
+  "category": "Boutique Stays",
+  "readTime": "6 min read",
+  "date": "December 29, 2026",
+  "publishDate": "2026-12-29",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-bedroom-suite-1200.webp",
+  "tags": [
+    "Catarina by Sandane Homes",
+    "Room in a villa Gurgaon",
+    "5 BHK villa Gurugram",
+    "Sushant Lok 3"
+  ],
+  "content": "<p>Catarina by Sandane Homes, the 5 BHK villa in Sushant Lok 3 (Sector 57), Gurugram, can be booked in two ways: the <strong>whole villa</strong>, or <strong>one ensuite room</strong> at a time. Here is how they differ and how to pick.</p>\n\n<h2>The two options side by side</h2>\n<table>\n<thead><tr><th></th><th>Whole villa</th><th>One room</th></tr></thead>\n<tbody>\n<tr><td>What you get</td><td>All five ensuite bedrooms and the whole house</td><td>One ensuite bedroom with a walk-in closet</td></tr>\n<tr><td>Shared with</td><td>Nobody outside your group</td><td>Guests in the other rooms</td></tr>\n<tr><td>People</td><td>Your family, group or team; up to 20 for a day booking</td><td>Up to two adults and a child</td></tr>\n<tr><td>Kitchen, living room, theatre, rooftop</td><td>Yours alone</td><td>Shared with the other room guests</td></tr>\n<tr><td>Booked by</td><td>The day, night, week or month</td><td>The night, week or month</td></tr>\n<tr><td>Included</td><td colspan=\"2\">Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking. Breakfast is not included.</td></tr>\n</tbody>\n</table>\n\n<h2>Book the whole villa if</h2>\n<ul>\n<li>You are a family or group of more than three people.</li>\n<li>You want the kitchen, living room and rooftop to yourselves.</li>\n<li>You are holding a day event, an offsite or a family gathering.</li>\n<li>A company is housing a team, or a senior executive and their family, for a long stay.</li>\n</ul>\n<p>More on <a href=\"/catarina/5-bhk-villa-gurugram\">the whole 5 BHK villa</a>.</p>\n\n<h2>Book a single room if</h2>\n<ul>\n<li>You are travelling alone or as a couple, perhaps with a child.</li>\n<li>You need a few weeks or months near Golf Course Road and a hotel feels too small.</li>\n<li>You have just moved to Gurgaon and want a furnished base while you find a home.</li>\n<li>You want your own bathroom and a quiet house, and don't mind sharing the kitchen and living room.</li>\n</ul>\n<p>More on <a href=\"/catarina/room-in-villa-gurgaon\">a room at Catarina</a> and <a href=\"/catarina/long-stay-room-furnished-villa-gurgaon\">long stays in a room</a>.</p>\n\n<h2>A few rooms, not all five</h2>\n<p>You can also book two or three rooms, for colleagues or relatives in town for a wedding. The remaining rooms may go to other guests, so if you need the house to yourselves, book all five.</p>\n\n<h2>Questions to ask before you book</h2>\n<ol>\n<li>Are the dates free for the whole villa, or only for some rooms?</li>\n<li>How many guests in total, including children?</li>\n<li>Will you bring a pet? (Pets are welcome; just tell us.)</li>\n<li>Do you need a GST invoice in a company's name?</li>\n<li>Is anyone a foreign national? We need passport details to file Form C, which the law requires.</li>\n</ol>\n\n<h2>Check dates at Catarina</h2>\n<p>Tell us your dates, how many of you are coming and whether you want the whole villa or a room, and we will confirm availability and send a quote. We don't publish prices: the rate depends on the dates, the number of rooms and the length of stay.</p>\n<p>WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> or email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>. Photos and the booking form are on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page.</p>",
+  "faqs": [
+    {
+      "question": "Can I book only one room at Catarina?",
+      "answer": "Yes. Each of the five ensuite rooms can be booked on its own by the night, week or month."
+    },
+    {
+      "question": "If I book a room, who else stays in the villa?",
+      "answer": "Guests in the other rooms, unless one group has booked the whole villa. With five rooms, it stays quiet."
+    },
+    {
+      "question": "How many people can stay in one room?",
+      "answer": "Up to two adults and one child."
+    },
+    {
+      "question": "How many guests can the whole villa take?",
+      "answer": "Five ensuite bedrooms for overnight stays, and up to 20 guests for a day booking."
+    },
+    {
+      "question": "Is breakfast included?",
+      "answer": "No. The kitchen is available to cook in."
+    }
+  ]
+},
+{
+  "id": "what-is-a-5-bhk-villa-gurugram-guide",
+  "slug": "what-is-a-5-bhk-villa-gurugram-guide",
+  "title": "What Is a 5 BHK Villa? Size, Layout and Who It Suits in Gurugram",
+  "metaTitle": "What Is a 5 BHK Villa? A Gurugram Guide",
+  "metaDescription": "What 5 BHK means, how big a 5 BHK villa usually is, villa vs builder floor vs apartment, and what to check before renting a 5 BHK villa in Gurugram.",
+  "excerpt": "5 BHK explained: what the letters mean, how villas differ from builder floors and apartments, who needs five bedrooms, and what to check before you rent one in Gurugram.",
+  "category": "Boutique Stays",
+  "readTime": "6 min read",
+  "date": "December 29, 2026",
+  "publishDate": "2026-12-29",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-living-room-1200.webp",
+  "tags": [
+    "5 BHK villa Gurugram",
+    "5 BHK villa Gurgaon",
+    "Villa for rent Gurugram",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<p>In Indian property listings, <strong>BHK</strong> stands for bedroom, hall and kitchen. A <strong>5 BHK</strong> has five bedrooms, a living area (the \"hall\") and a kitchen. A <strong>5 BHK villa</strong> is a house with all of that over several floors, usually with its own entrance, outdoor space and parking. This guide explains what to expect and what to check in Gurugram.</p>\n\n<h2>Villa, builder floor or apartment?</h2>\n<ul>\n<li><strong>Villa (independent house):</strong> the whole building is one home, often with a garden, terrace and parking. Many in Gurugram are in gated communities.</li>\n<li><strong>Builder floor:</strong> one floor of a low-rise building, with other households on the other floors. Common in DLF phases and Sushant Lok.</li>\n<li><strong>Apartment:</strong> a flat in a tower, with shared lifts, a clubhouse and society facilities.</li>\n</ul>\n<p>A 5 BHK can be any of the three, but a 5 BHK villa gives you the whole house: no neighbours above or below, and space for everyone.</p>\n\n<h2>How big is a 5 BHK villa?</h2>\n<p>Sizes vary a lot. Two useful numbers are the <strong>plot</strong> (the land, often given in square yards in Gurugram) and the <strong>built-up area</strong> (the floor space across all floors, in square feet). Ask for both, and for the number of floors. Catarina by Sandane Homes, for example, is about 6,000 sq ft built-up on a 418 sq yd plot.</p>\n\n<h2>Who needs five bedrooms?</h2>\n<ul>\n<li>Large or joint families, or a family with parents visiting</li>\n<li>Expat families on a posting who want a study and a guest room</li>\n<li>Companies housing a senior executive, or a small project team, under one roof</li>\n<li>Groups of relatives in town for a wedding or a festival</li>\n</ul>\n\n<h2>What to check before you rent a 5 BHK villa</h2>\n<ol>\n<li><strong>Bathrooms:</strong> are all five bedrooms ensuite, or do some share?</li>\n<li><strong>A lift:</strong> on three or four floors, a lift matters for older parents, children and luggage.</li>\n<li><strong>Power backup:</strong> does it run the air-conditioners on every floor, or only lights and fans?</li>\n<li><strong>Furnished or not:</strong> most villas for rent are unfurnished on an 11-month lease. A furnished, serviced villa costs more per month but has nothing to set up.</li>\n<li><strong>Housekeeping and repairs:</strong> who cleans, and who fixes things when they break?</li>\n<li><strong>Parking and staff rooms:</strong> how many cars, and is there a room for a driver or cook?</li>\n<li><strong>The community:</strong> is it gated, and what are the rules on guests, pets and noise?</li>\n</ol>\n\n<h2>Renting one for a short stay</h2>\n<p>If you need a 5 BHK villa for days, weeks or a few months rather than a year, look for a furnished, serviced villa that can be booked by the night or month. <a href=\"/catarina/5-bhk-villa-gurugram\">Catarina</a> in Sushant Lok 3 (Sector 57) is one: five ensuite bedrooms with walk-in closets, an island kitchen, a home theatre, a rooftop lawn, a private lift and stilt parking for six cars, with daily housekeeping, 300 Mbps Wi-Fi and 100% power backup included. You can also book a single room.</p>\n\n<h2>Check dates at Catarina</h2>\n<p>Tell us your dates, how many of you are coming and whether you want the whole villa or a room, and we will confirm availability and send a quote. We don't publish prices: the rate depends on the dates, the number of rooms and the length of stay.</p>\n<p>WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> or email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>. Photos and the booking form are on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page.</p>",
+  "faqs": [
+    {
+      "question": "What does 5 BHK mean?",
+      "answer": "Five bedrooms, a hall (living area) and a kitchen."
+    },
+    {
+      "question": "What is the difference between a 5 BHK villa and a 5 BHK builder floor?",
+      "answer": "A villa is a whole independent house; a builder floor is one floor of a low-rise building shared with other households."
+    },
+    {
+      "question": "Is there a furnished 5 BHK villa for rent in Gurugram?",
+      "answer": "Yes. Catarina by Sandane Homes is a furnished, serviced 5 BHK villa in Sushant Lok 3 (Sector 57), Gurugram, booked by the night or the month."
+    },
+    {
+      "question": "What should I check before renting a 5 BHK villa?",
+      "answer": "Whether every bedroom is ensuite, whether there is a lift, what the power backup runs, who handles housekeeping and repairs, parking, staff rooms and the community's rules."
+    }
+  ]
+},
+{
+  "id": "sushant-lok-3-sector-57-gurugram-area-guide",
+  "slug": "sushant-lok-3-sector-57-gurugram-area-guide",
+  "title": "Sushant Lok 3 (Sector 57), Gurugram: An Area Guide for Visitors and Long Stays",
+  "metaTitle": "Sushant Lok 3, Sector 57 Gurugram: Area Guide",
+  "metaDescription": "A guide to Sushant Lok 3 in Sector 57, Gurugram: what the area is like, getting around, hospitals, everyday needs, and where to stay for a short or long visit.",
+  "excerpt": "What Sushant Lok 3 in Sector 57, Gurugram is like, how to get around, the nearest large hospitals, everyday needs and where to stay.",
+  "category": "Boutique Stays",
+  "readTime": "6 min read",
+  "date": "December 29, 2026",
+  "publishDate": "2026-12-29",
+  "author": "Sandane Local Living Team",
+  "coverImage": "/images/catarina/catarina-villa-gurgaon-courtyard-1200.webp",
+  "tags": [
+    "Sushant Lok 3",
+    "Sector 57 Gurugram",
+    "Sushant Lok 3 Gurgaon",
+    "Villa in Sushant Lok 3",
+    "Catarina by Sandane Homes"
+  ],
+  "content": "<p><strong>Sushant Lok 3</strong> is a residential area in <strong>Sector 57, Gurugram</strong> (Gurgaon), close to Golf Course Road and Golf Course Extension Road. It should not be confused with Sushant Lok 1, which lies further north near MG Road and Galleria. Here is what to know if you are visiting, working nearby or staying for a few months.</p>\n\n<h2>What the area is like</h2>\n<p>Sushant Lok 3 is mostly homes: independent houses, builder floors and gated communities, with tree-lined internal roads. It is quieter than the office towers and malls on Golf Course Road, but close enough to reach them easily. Families, professionals working around Golf Course Road and people visiting relatives in the newer sectors all stay here.</p>\n\n<h2>Getting around</h2>\n<ul>\n<li><strong>Ride apps and autos</strong> are the easiest way to get around, and are easy to find in the area.</li>\n<li><strong>Rapid Metro:</strong> the Rapid Metro runs along Golf Course Road, with its southern end at the Sector 55–56 station. It connects to the Yellow Line at Sikanderpur for Delhi.</li>\n<li><strong>Driving:</strong> Golf Course Road and Golf Course Extension Road are the main routes to Cyber City, DLF phases and the newer sectors. Traffic at office hours makes a big difference, so check your commute at the time you will travel.</li>\n<li><strong>The airport:</strong> allow plenty of time at peak hours, and more on foggy winter mornings.</li>\n</ul>\n\n<h2>Hospitals</h2>\n<p>The large hospitals usually used by people in this part of Gurugram include <strong>Artemis Hospital</strong> in Sector 51 and <strong>Medanta – The Medicity</strong> in Sector 38. For families with a patient in hospital, our <a href=\"/serviced-apartments-near-hospitals-gurgaon\">guide to stays near Gurgaon hospitals</a> has more.</p>\n\n<h2>Everyday needs</h2>\n<ul>\n<li>Groceries, medicines and meals are delivered quickly by the usual apps.</li>\n<li>Golf Course Road has malls, restaurants and cafés for evenings out.</li>\n<li>Most gated communities have their own security and rules on visitors, deliveries and pets, so ask when you book.</li>\n</ul>\n\n<h2>Weather</h2>\n<p>Summers (April to June) are very hot, so power backup for the air-conditioning matters. Winters (December and January) bring cold nights and morning fog. Our <a href=\"/blog/gurgaon-weather-by-month-expat-guide\">Gurgaon weather by month</a> guide has the details.</p>\n\n<h2>Where to stay in Sushant Lok 3</h2>\n<p>Hotels are mostly on Golf Course Road and in Cyber City, so staying inside Sushant Lok 3 itself usually means a house or a room in one. <a href=\"/catarina/villa-sushant-lok-3-sector-57-gurugram\">Catarina by Sandane Homes</a> is a furnished 5 BHK villa in a gated community here. Book the whole villa for your family or team, or one ensuite room, by the night, week or month. Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking are included, and pets are welcome.</p>\n\n<h2>Check dates at Catarina</h2>\n<p>Tell us your dates, how many of you are coming and whether you want the whole villa or a room, and we will confirm availability and send a quote. We don't publish prices: the rate depends on the dates, the number of rooms and the length of stay.</p>\n<p>WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> or email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>. Photos and the booking form are on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page.</p>",
+  "faqs": [
+    {
+      "question": "Which sector is Sushant Lok 3 in?",
+      "answer": "Sushant Lok 3 is in Sector 57, Gurugram, close to Golf Course Road and Golf Course Extension Road."
+    },
+    {
+      "question": "Is Sushant Lok 3 the same as Sushant Lok 1?",
+      "answer": "No. Sushant Lok 1 is further north, near MG Road and Galleria Market. Sushant Lok 3 is in Sector 57."
+    },
+    {
+      "question": "What is the nearest metro to Sushant Lok 3?",
+      "answer": "The Rapid Metro on Golf Course Road, whose southern end is the Sector 55–56 station. It connects to the Yellow Line at Sikanderpur."
+    },
+    {
+      "question": "Which large hospitals are near Sushant Lok 3?",
+      "answer": "Artemis Hospital in Sector 51 and Medanta – The Medicity in Sector 38 are the large hospitals usually used in this part of Gurugram."
+    },
+    {
+      "question": "Where can I stay in Sushant Lok 3?",
+      "answer": "Catarina by Sandane Homes is a furnished 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57). Book the whole villa or one ensuite room by the night, week or month."
+    }
+  ]
+},
+{
   "id": "room-in-boutique-villa-gurgaon-long-stay-guide",
   "slug": "room-in-boutique-villa-gurgaon-long-stay-guide",
   "title": "A Room in a Boutique Villa in Gurgaon: What a Long Stay Includes",
@@ -829,7 +955,7 @@ export const blogPosts = [
     },
     {
       "question": "What services are included in a stay at Catarina?",
-      "answer": "Daily housekeeping (with linen changed twice a week), 300 Mbps Wi-Fi, 100% power backup, covered parking, utilities and maintenance are included. Breakfast is not included, but guests can use the island kitchen."
+      "answer": "Daily housekeeping and fresh linen, 300 Mbps Wi-Fi, 100% power backup, covered parking, utilities and maintenance are included. Breakfast is not included, but guests can use the island kitchen."
     }
   ]
 },
@@ -2787,36 +2913,44 @@ export const blogPosts = [
       "ja": "catarina-5bhk-villa-gurgaon-ja",
       "ko": "catarina-5bhk-villa-gurgaon-ko"
     },
-    "title": "Introducing Catarina by Sandane Homes: A 5 BHK Villa in Sushant Lok 3, Gurgaon",
-    "metaTitle": "Catarina by Sandane Homes | 5 BHK Villa, Sushant Lok 3 Gurgaon",
-    "metaDescription": "Meet Catarina by Sandane Homes, an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Gurgaon, with a private garden, private lift, terrace and parking, by the night or by the month.",
-    "excerpt": "Our newest Gurugram residence is a whole house: Catarina, a furnished 5 BHK villa in Sushant Lok 3 with its own garden, lift and terrace, run by Residences by Sandane Homes.",
-    "category": "Residences Showcase",
-    "readTime": "4 min read",
+    "title": "Catarina by Sandane Homes: The 5 BHK Villa in Sushant Lok 3, Gurugram (Guide & FAQs)",
+    "metaTitle": "Catarina by Sandane Homes: 5 BHK Villa Guide & FAQs",
+    "metaDescription": "Everything about Catarina by Sandane Homes, the 5 BHK villa in Sushant Lok 3 (Sector 57), Gurugram: size, rooms, what is included, how long you can stay and how to book.",
+    "excerpt": "What Catarina by Sandane Homes is, where it is, what the 5 BHK villa has, the two ways to stay (whole villa or one room) and how to book.",
+    "category": "Boutique Stays",
+    "readTime": "6 min read",
     "date": "December 3, 2026",
     "publishDate": "2026-12-03",
     "author": "Sandane Local Living Team",
     "coverImage": "/blog/covers/catarina-villa-sushant-lok-3-living.webp",
     "tags": [
-      "5 BHK Villa Gurgaon",
-      "Sushant Lok 3",
-      "Villa for Rent Gurgaon",
       "Catarina by Sandane Homes",
-      "Residences by Sandane Homes"
+      "Catarina 5 BHK Villa Gurugram",
+      "5 BHK Villa Gurugram",
+      "Sushant Lok 3",
+      "Sector 57 Gurugram"
     ],
-    "content": "<h2>Our newest home in Gurugram</h2>\n<p>Catarina by Sandane Homes is a villa in Sushant Lok 3, Sector 57, Gurugram. It is the largest home we run in the city, and the first villa: a whole house for one family, one executive or one company team, rather than an apartment in a tower or a floor in a building.</p>\n\n<h2>What Catarina has</h2>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n<p>Inside, an open living and dining area with marble floors leads through the ground floor, furnished for everyday family life.</p>\n\n<h2>Who it is for</h2>\n<ul>\n  <li><strong>Expat families</strong> on postings of a year or more who want space, a garden and a home that feels like a house.</li>\n  <li><strong>Companies</strong> housing a senior employee and their family, or a small team, with one lease and one monthly GST invoice.</li>\n  <li><strong>Individuals</strong> relocating to Gurgaon who want a furnished, fully run home from the first night.</li>\n</ul>\n\n<h2>How a stay works</h2>\n<p>The whole villa is booked by the night or by the month. Book it by the night for a staycation or celebration, or by the month for long stays up to multi-year postings. When a company books, the company signs the lease and receives one monthly GST invoice, and the employee pays no rent, deposit or brokerage. Our team handles housekeeping, linen, repairs and the day-to-day running of the house.</p>\n<p>See photos and details on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page.</p>\n\n<h2>Book Catarina</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>",
+    "content": "<p><strong>Catarina by Sandane Homes</strong> is a private 5 BHK villa in a gated community in <strong>Sushant Lok 3 (Sector 57), Gurugram</strong>, near Golf Course Road. It is about 6,000 sq ft, built on a 418 sq yd plot, fully furnished and run by Sandane Homes, the company behind Residences by Sandane Homes. This page answers the questions people ask most before they book.</p>\n\n<h2>Catarina at a glance</h2>\n<ul>\n<li><strong>What it is:</strong> an independent 5 BHK villa, not a hotel or an apartment.</li>\n<li><strong>Where:</strong> Sushant Lok 3, Sector 57, Gurugram (Gurgaon), Haryana, in a gated community near Golf Course Road.</li>\n<li><strong>Size:</strong> about 6,000 sq ft built-up on a 418 sq yd plot.</li>\n<li><strong>Bedrooms:</strong> five, all ensuite, each with a walk-in closet.</li>\n<li><strong>Inside:</strong> a marble lobby, a formal living room, an eight-seat dining room, a modular island kitchen, a bar lounge, a home theatre and a private temple.</li>\n<li><strong>Outside:</strong> a landscaped courtyard and a rooftop lawn with a pergola.</li>\n<li><strong>Getting around the house:</strong> a private lift to every floor.</li>\n<li><strong>Parking and staff:</strong> covered stilt parking for six cars, and servant quarters.</li>\n<li><strong>Included:</strong> daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking. Breakfast is not included.</li>\n<li><strong>Pets:</strong> welcome.</li>\n</ul>\n\n<h2>Two ways to stay</h2>\n<p><strong>The whole villa.</strong> One family, group or company books all five bedrooms and has the house to themselves, with no other guests. It takes up to 20 people for a day booking and suits family visits, staycations, offsites and long stays by the month. See <a href=\"/catarina/5-bhk-villa-gurugram\">the 5 BHK villa</a>.</p>\n<p><strong>One ensuite room.</strong> Since December 2026 each of the five rooms can be booked on its own, by the night, the week or the month, for up to two adults and a child. Room guests share the living and dining room, kitchen, bar lounge, home theatre, courtyard and rooftop lawn. See <a href=\"/catarina/room-in-villa-gurgaon\">a room at Catarina</a>, or our guide to <a href=\"/blog/catarina-whole-villa-or-single-room-which-to-book\">choosing between the two</a>.</p>\n\n<h2>Who stays at Catarina</h2>\n<ul>\n<li>Families visiting relatives in Gurgaon, or in town for a wedding</li>\n<li>People who have just moved to Gurgaon and need a furnished base while they find a home</li>\n<li>Consultants and project teams working around Golf Course Road</li>\n<li>Expat families and senior executives who want a house rather than an apartment</li>\n<li>Companies holding an offsite or housing visiting colleagues, with a GST invoice</li>\n</ul>\n\n<h2>How long you can stay</h2>\n<p>From a single day or night to many months. Long stays are billed by the month, and companies can pay directly with a GST invoice.</p>\n\n<h2>The area</h2>\n<p>Sushant Lok 3 is a residential part of Sector 57, close to Golf Course Road and Golf Course Extension Road. Our <a href=\"/blog/sushant-lok-3-sector-57-gurugram-area-guide\">Sushant Lok 3 area guide</a> covers getting around, hospitals and everyday needs.</p>\n\n<h2>How Catarina differs from our serviced apartments</h2>\n<p>Residences by Sandane Homes rents furnished 3 and 4 BHK homes in Sectors 27 and 58 for stays of 30 days or more. Catarina is a whole villa, and it can also be booked for a single night or a single room.</p>\n\n<h2>Languages</h2>\n<p>We can help in English and in Japanese. Japanese and Korean guests can also message us on LINE and KakaoTalk.</p>\n\n<h2>Check dates at Catarina</h2>\n<p>Tell us your dates, how many of you are coming and whether you want the whole villa or a room, and we will confirm availability and send a quote. We don't publish prices: the rate depends on the dates, the number of rooms and the length of stay.</p>\n<p>WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a> or email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a>. Photos and the booking form are on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page.</p>",
     "faqs": [
       {
         "question": "What is Catarina by Sandane Homes?",
-        "answer": "Catarina is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3, Sector 57, Gurugram, with a private garden, a private lift, an open terrace and car parking, run by Residences by Sandane Homes."
+        "answer": "A private 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road, run by Sandane Homes. Book the whole villa or one ensuite room."
       },
       {
-        "question": "Can I book Catarina for just one night?",
-        "answer": "Yes. Catarina can be booked by the night for staycations and celebrations, or by the month for long stays up to multi-year postings."
+        "question": "Where exactly is Catarina?",
+        "answer": "In Sushant Lok 3, Sector 57, Gurugram (Gurgaon), Haryana, in a gated community near Golf Course Road and Golf Course Extension Road."
       },
       {
-        "question": "Who can book Catarina?",
-        "answer": "Expat families, companies housing their employees, and individuals relocating to Gurgaon. The whole villa is booked by one guest or company."
+        "question": "Can I book just one room at Catarina?",
+        "answer": "Yes. Each of the five ensuite rooms can be booked on its own by the night, week or month, for up to two adults and a child."
+      },
+      {
+        "question": "Is Catarina a hotel?",
+        "answer": "No. It is a private villa with five ensuite bedrooms, run by our team with daily housekeeping. There is no restaurant, and breakfast is not included."
+      },
+      {
+        "question": "How do I book Catarina by Sandane Homes?",
+        "answer": "WhatsApp +91 88262 69690 with your dates and the number of guests, or use the booking form on the Catarina page. We send availability and a quote."
       }
     ]
   },
@@ -2968,7 +3102,7 @@ export const blogPosts = [
       "Catarina by Sandane Homes",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>A house without the setup</h2>\n<p>Renting an unfurnished house in Gurgaon means a long lease, a deposit, brokerage, and weeks of buying furniture and setting up utilities. A furnished villa rented by the night or by the month skips all of that: you move in with your suitcases and the house is ready.</p>\n\n<h2>How it works at Catarina</h2>\n<ol>\n  <li><strong>Send your dates.</strong> Tell us when you arrive, how long you expect to stay, and who is moving.</li>\n  <li><strong>Get a quote.</strong> We reply with availability and the price. We don't publish prices because the amount depends on the dates and services.</li>\n  <li><strong>See the home.</strong> Visit the villa, or ask us for more photos.</li>\n  <li><strong>Sign.</strong> Individuals sign in their own name; companies sign and receive one monthly GST invoice, and their employee pays no rent, deposit or brokerage.</li>\n  <li><strong>Move in.</strong> The house is cleaned, the beds made and the Wi-Fi on before you arrive.</li>\n</ol>\n\n<h2>What the price includes</h2>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n\n<h2>How long can you stay?</h2>\n<p>As long as you like. Catarina can be booked by the night, and for a month or more we bill by the month, up to multi-year postings. You can extend if your plans change.</p>\n\n<h2>Questions to ask before you book any villa</h2>\n<ul>\n  <li>What exactly is included each month, and what is billed extra?</li>\n  <li>Who handles repairs, and how quickly?</li>\n  <li>Is there power backup for the whole house?</li>\n  <li>What are the notice terms if you need to leave early?</li>\n</ul>\n<p>See the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page for photos and details.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Book Catarina</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>",
+    "content": "<h2>A house without the setup</h2>\n<p>Renting an unfurnished house in Gurgaon means a long lease, a deposit, brokerage, and weeks of buying furniture and setting up utilities. A furnished villa rented by the night or by the month skips all of that: you move in with your suitcases and the house is ready.</p>\n\n<h2>How it works at Catarina</h2>\n<ol>\n  <li><strong>Send your dates.</strong> Tell us when you arrive, how long you expect to stay, and who is moving.</li>\n  <li><strong>Get a quote.</strong> We reply with availability and the price. We don't publish prices because the amount depends on the dates and services.</li>\n  <li><strong>See the home.</strong> Visit the villa, or ask us for more photos.</li>\n  <li><strong>Sign.</strong> Individuals sign in their own name; companies sign and receive one monthly GST invoice, and their employee pays no rent, deposit or brokerage.</li>\n  <li><strong>Move in.</strong> The house is cleaned, the beds made and the Wi-Fi on before you arrive.</li>\n</ol>\n\n<h2>What the price includes</h2>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with daily housekeeping, fresh linen, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n\n<h2>How long can you stay?</h2>\n<p>As long as you like. Catarina can be booked by the night, and for a month or more we bill by the month, up to multi-year postings. You can extend if your plans change.</p>\n\n<h2>Questions to ask before you book any villa</h2>\n<ul>\n  <li>What exactly is included each month, and what is billed extra?</li>\n  <li>Who handles repairs, and how quickly?</li>\n  <li>Is there power backup for the whole house?</li>\n  <li>What are the notice terms if you need to leave early?</li>\n</ul>\n<p>See the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page for photos and details.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Book Catarina</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>\n<p>More: <a href=\"/catarina/serviced-villa-gurgaon\">a serviced villa in Gurgaon</a>, <a href=\"/catarina/villa-sushant-lok-3-sector-57-gurugram\">staying in Sushant Lok 3, Sector 57</a>, and <a href=\"/blog/catarina-whole-villa-or-single-room-which-to-book\">the whole villa or a single room</a>.</p>",
     "faqs": [
       {
         "question": "Can individuals rent Catarina, or only companies?",
@@ -2980,7 +3114,7 @@ export const blogPosts = [
       },
       {
         "question": "What is included in the price?",
-        "answer": "The furnished villa with kitchenware, housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance."
+        "answer": "The furnished villa with kitchenware, daily housekeeping, fresh linen, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance."
       }
     ]
   },
@@ -3100,7 +3234,7 @@ export const blogPosts = [
       "Catarina by Sandane Homes",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Why 5 BHK homes are hard to find</h2>\n<p>Most furnished homes for rent in Gurgaon are 2 to 4 BHK apartments. Larger households, such as a family with three children, a family with live-in parents, or a small company team, often end up squeezing into a 4 BHK or renting two flats. Furnished 5 BHK homes that are ready to move into are much harder to find.</p>\n\n<h2>Who needs five bedrooms</h2>\n<ul>\n  <li>Families with three or more children.</li>\n  <li>Families whose parents live with them or visit for long stays.</li>\n  <li>Households that need one or two home offices.</li>\n  <li>Companies housing a small team together.</li>\n</ul>\n\n<h2>Catarina by Sandane Homes</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire 5 BHK villa in Sushant Lok 3, Sector 57, Gurugram:</p>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with housekeeping, linen changed twice a week, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n<p>It is rented as a whole house, by the night or by the month, to families, individuals and companies. Book it by the night for a staycation or celebration, or by the month for long stays up to multi-year postings. Companies receive one monthly GST invoice, and their employees pay no rent, deposit or brokerage.</p>\n<p>See more on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page, or read about <a href=\"/fully-furnished-house-for-rent-gurgaon\">fully furnished houses for rent in Gurgaon</a>.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Book Catarina</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>",
+    "content": "<h2>Why 5 BHK homes are hard to find</h2>\n<p>Most furnished homes for rent in Gurgaon are 2 to 4 BHK apartments. Larger households, such as a family with three children, a family with live-in parents, or a small company team, often end up squeezing into a 4 BHK or renting two flats. Furnished 5 BHK homes that are ready to move into are much harder to find.</p>\n\n<h2>Who needs five bedrooms</h2>\n<ul>\n  <li>Families with three or more children.</li>\n  <li>Families whose parents live with them or visit for long stays.</li>\n  <li>Households that need one or two home offices.</li>\n  <li>Companies housing a small team together.</li>\n</ul>\n\n<h2>Catarina by Sandane Homes</h2>\n<p><a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> is an entire 5 BHK villa in Sushant Lok 3, Sector 57, Gurugram:</p>\n<ul>\n  <li>An <strong>entire 5 BHK villa of 6,000 sq ft</strong> (built-up, on a 418 sq yd plot): the whole house is yours, not a floor or a room.</li>\n  <li>A <strong>private garden</strong> and an <strong>open terrace</strong>.</li>\n  <li>A <strong>private lift</strong> inside the villa.</li>\n  <li><strong>Car parking</strong> at the villa.</li>\n  <li>Furnished with kitchenware, with daily housekeeping, fresh linen, 300 Mbps Wi-Fi, 100% power backup, utilities and maintenance included in the price.</li>\n</ul>\n<p>It is rented as a whole house, by the night or by the month, to families, individuals and companies. Book it by the night for a staycation or celebration, or by the month for long stays up to multi-year postings. Companies receive one monthly GST invoice, and their employees pay no rent, deposit or brokerage.</p>\n<p>See more on the <a href=\"/catarina-villa-sushant-lok-3-gurgaon\">Catarina by Sandane Homes</a> page, or read about <a href=\"/fully-furnished-house-for-rent-gurgaon\">fully furnished houses for rent in Gurgaon</a>.</p>\n<p>If a villa is more than you need, see our other <a href=\"/residences/gurgaon\">homes in Gurugram</a>: 3 BHK apartments at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a> (Sector 58) and 4 BHK floors at <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a> (Sector 27).</p>\n\n<h2>Book Catarina</h2>\n<p>Tell us your dates, who is moving and where you will work, and we will reply with availability and a quote. We don't publish prices: the rate depends on the dates, the number of guests and the services you choose.</p>\n<p>Email <a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a> or WhatsApp <a href=\"https://wa.me/918826269690\">+91 88262 69690</a>. Japanese and Korean guests can also reach us on LINE and KakaoTalk.</p>\n<p>More: <a href=\"/catarina/5-bhk-villa-gurugram\">the 5 BHK villa in Gurugram</a>, <a href=\"/catarina/independent-villa-for-rent-gurgaon\">an independent villa for rent</a>, and <a href=\"/blog/what-is-a-5-bhk-villa-gurugram-guide\">what to check before renting a 5 BHK villa</a>.</p>",
     "faqs": [
       {
         "question": "Is there a 5 BHK furnished villa for rent in Gurgaon?",
