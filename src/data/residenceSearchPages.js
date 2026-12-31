@@ -240,6 +240,8 @@ export const residenceSearchPages = [
       { q: 'How is it billed?', a: 'One monthly GST invoice to your company, covering the home, housekeeping, Wi-Fi, utilities and maintenance.' },
     ],
     related: [
+      { text: 'An executive guest house in a villa', href: '/catarina/executive-guest-house-villa-gurgaon' },
+      { text: 'Employee housing and accommodation in Gurgaon', href: '/employee-accommodation-gurgaon' },
       { text: 'Housing a project team for 6–18 months', href: '/blog/project-team-accommodation-gurugram-shared-4bhk-homes' },
       { text: 'Gurugram corporate housing', href: '/gurugram-corporate-housing' },
       { text: 'Company lease apartments', href: '/company-lease-apartments-delhi-ncr' },
@@ -991,10 +993,10 @@ export const residenceSearchPages = [
   {
     "slug": "employee-accommodation-gurgaon",
     "city": "gurugram",
-    "metaTitle": "Employee Accommodation in Gurgaon | Staff Housing",
+    "metaTitle": "Employee Housing & Accommodation in Gurgaon | Furnished",
     "metaDescription": "Employee and staff accommodation in Gurgaon: entire furnished 3–5 BHK homes for staff, trainees and visiting teams, leased to the company by the month with one GST invoice.",
     "eyebrow": "Gurgaon · Staff & team housing",
-    "h1": "Employee Accommodation in Gurgaon",
+    "h1": "Employee Housing and Accommodation in Gurgaon",
     "lead": "Whether it is one senior hire, a project team or a group of trainees, we house your people in entire furnished homes near where they work, leased to the company by the month.",
     "sections": [
       {
@@ -1024,6 +1026,11 @@ export const residenceSearchPages = [
       }
     ],
     "faqs": [
+      {"q": "Do you provide furnished employee housing in Gurgaon?", "a": "Yes. We rent entire furnished 3 and 4 BHK homes in Sectors 27 and 58 to companies for their employees, from 30 days, on one monthly GST invoice."},
+      {"q": "Is this long-term corporate housing?", "a": "It can be. The minimum is 30 days, and companies keep homes for as long as the posting or project lasts, extending month by month."},
+      {"q": "Are you a corporate accommodation company or a broker?", "a": "An operator, not a broker: we run the homes ourselves, so there is no brokerage and HR has one point of contact."},
+      {"q": "Can you house foreign employees?", "a": "Yes. We register every foreign guest with the FRRO through Form C, and our team can help in Japanese."},
+      {"q": "What about a single employee for a few weeks?", "a": "For stays under a month, single ensuite rooms at Catarina, our villa in Sushant Lok 3 (Sector 57), can be booked by the night, week or month with a GST invoice."},
       {
         "q": "Can several employees share one home?",
         "a": "Yes. A 4 BHK floor or the 5 BHK villa gives each person their own bedroom."
@@ -1042,6 +1049,8 @@ export const residenceSearchPages = [
       }
     ],
     "related": [
+      {"text": "Employee housing policy: a guide for HR", "href": "/blog/employee-housing-policy-gurgaon-hr-guide"},
+      {"text": "Corporate housing in a villa (rooms by the week or month)", "href": "/catarina/corporate-housing-villa-gurgaon"},
       {
         "text": "Corporate guest house in Gurgaon",
         "href": "/corporate-guest-house-gurgaon"
