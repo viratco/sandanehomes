@@ -1,4 +1,49 @@
 export const blogPosts = [
+  {
+    "id": "gurgaon-rental-guide-japanese-expats-ja",
+    "slug": "gurgaon-rental-guide-japanese-expats-ja",
+    "title": "グルガオンで賃貸を借りる：駐在員のための家探しの流れと契約の基本",
+    "metaTitle": "グルガオン 賃貸の借り方｜駐在員の家探しと契約の基本",
+    "metaDescription": "グルガオン（グルグラム）で駐在員がマンションやフロアを借りるときの流れ。物件の探し方、11か月契約、敷金・仲介手数料、警察への入居者登録、入居前のチェックポイント。",
+    "excerpt": "インドの賃貸は日本と仕組みがかなり違います。グルガオンで家を借りるときの流れと、契約前に知っておきたい基本をまとめました。",
+    "category": "Japanese Expat Housing",
+    "readTime": "7 min read",
+    "date": "December 31, 2026",
+    "publishDate": "2026-12-31",
+    "author": "Sandane Local Living Team",
+    "lang": "ja",
+    "coverImage": "/blog/covers/gurugram-green-meadows-sector-27.webp",
+    "tags": [
+      "グルガオン 賃貸",
+      "グルガオン 駐在 マンション",
+      "グルガオン 駐在",
+      "インド 賃貸 契約",
+      "Residences by Sandane Homes"
+    ],
+    "content": "<p>グルガオン（グルグラム）で家を借りる仕組みは、日本とはかなり違います。契約期間、敷金、仲介手数料、光熱費の払い方まで、知らないと入居後に困ることも少なくありません。ここでは、駐在員の方がグルガオンでマンション（ソサエティ内のアパートメント）やビルダーフロアを借りるときの一般的な流れをまとめました。条件は物件や大家さんによって異なるため、目安としてご覧ください。</p>\n\n<h2>グルガオンの住宅の種類</h2>\n<ul>\n<li><strong>ソサエティ（ゲーテッドの高層マンション）：</strong>警備員、クラブハウス、プールなどがあり、駐在員に最も選ばれています。管理費（メンテナンス費）が別にかかるのが一般的です。</li>\n<li><strong>ビルダーフロア（独立フロア）：</strong>低層の建物のワンフロアを一戸として借ります。広く、隣人が少ないのが利点ですが、警備や管理は建物ごとに差があります。</li>\n<li><strong>サービスアパート（家具付き住宅）：</strong>家具・光熱費・ハウスキーピング込みで月単位で借りられます。赴任直後や期間が読めない方に向いています。</li>\n</ul>\n\n<h2>家探しの流れ</h2>\n<ol>\n<li><strong>条件を決める：</strong>職場、お子さまの学校、予算、必要な寝室数、家具の有無、入居希望日。</li>\n<li><strong>物件を探す：</strong>多くの方は不動産仲介業者（ブローカー）を通じて探します。会社が提携する仲介業者や、リロケーション会社を使う場合もあります。</li>\n<li><strong>内見する：</strong>写真だけで決めず、浴室、水圧、キッチン、エアコン、日当たりを実際に確認しましょう。</li>\n<li><strong>条件を交渉する：</strong>家賃、敷金、家具の追加、修理の範囲、入居日を書面で合意します。</li>\n<li><strong>契約・入居：</strong>契約書に署名し、敷金と初月家賃を支払い、鍵と設備の状態を確認して入居します。</li>\n</ol>\n\n<h2>契約の基本</h2>\n<ul>\n<li><strong>契約期間：</strong>11か月の「リーブ・アンド・ライセンス」契約が一般的で、更新時に家賃が上がることがよくあります。最低入居期間（ロックイン期間）が設けられることも多いです。</li>\n<li><strong>敷金：</strong>家賃の数か月分を預けるのが一般的です。退去時の返還条件と、差し引かれる場合の基準を事前に確認しましょう。</li>\n<li><strong>仲介手数料：</strong>仲介業者を通した場合、家賃の半月〜1か月分程度を支払うのが一般的です。</li>\n<li><strong>警察への入居者登録：</strong>ハリヤナ州では、入居者の情報を警察に届け出る「テナント・ベリフィケーション」が求められます。外国人の場合は、FRROへの「Form C」の届け出も必要です。</li>\n<li><strong>家賃以外の費用：</strong>ソサエティの管理費、電気代（プリペイド式のメーターも多い）、発電機によるバックアップ電気代、水道代、インターネット代が別にかかるのが一般的です。</li>\n</ul>\n\n<h2>入居前のチェックポイント</h2>\n<ul>\n<li>パワーバックアップがエアコンまで動くか（<a href=\"/blog/gurgaon-power-backup-rental-guide-ja\">停電対策の詳しい解説</a>）</li>\n<li>すべての浴室にギーザーがあり、お湯が十分に出るか</li>\n<li>浄水器と、水道の水圧</li>\n<li>エアコンの台数と年式、冬に備えたヒーターの有無</li>\n<li>故障時の連絡先と、修理費をどちらが負担するか</li>\n<li>家具・家電の一覧と状態を、写真付きで記録しておく</li>\n</ul>\n\n<h2>家具付きの住宅を月単位で借りるという選択肢</h2>\n<p>11か月契約、家具の購入、光熱費やネット回線の手配をすべて自分で行うのは、赴任直後には負担が大きいものです。会社で社員の住居を手配する場合も、契約と支払いをひとつにまとめられる家具付き住宅のほうが管理しやすいことがあります。</p>\n\n<h2>Residences by Sandane Homesの住宅</h2>\n<p>私たちはグルガオンで<strong>家具付きの住宅を一戸まるごと月単位で</strong>ご提供しています。現在ご案内できるのは次の3軒です。</p>\n<table>\n<thead><tr><th>住宅</th><th>間取り・広さ</th><th>立地</th></tr></thead>\n<tbody>\n<tr><td><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a>（セクター58）</td><td>3BHK、2,095〜2,595平方フィート。プールとスカッシュコートのあるクラブハウス付き</td><td>ゴルフコース・エクステンション・ロード沿い。セクター55-56のラピッドメトロ駅まで車で約8分、サイバーシティまで約18分</td></tr>\n<tr><td><a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a>（セクター27）</td><td>4BHKのフロア一戸、2,230平方フィート。専用エレベーターホール付き</td><td>メトロのミレニアム・シティ・センター駅（HUDAシティ・センター）まで徒歩8分、サイバーシティまで車で約10分</td></tr>\n<tr><td><a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>（セクター27）</td><td>4BHKのフロア一戸、約2,700平方フィート</td><td>ギャラリア・マーケットとマックス病院の近く。ミレニアム・シティ・センター駅まで車で4分、サイバーシティまで約12分</td></tr>\n</tbody>\n</table>\n<p>毎月の料金に住居、毎日のハウスキーピング（リネン交換は週2回）、Wi-Fi、光熱費、100%のバックアップ電源、メンテナンスが含まれ、会社宛てにGST請求書を発行します。最短契約期間は30日で、仲介手数料はかかりません。日本語でのご相談にも対応しています。</p>\n\n<p>関連記事：<a href=\"/blog/gurugaon-nihonjin-muke-saabisu-apaato-fudousan-chuuzai-guido\">グルガオンの日本人向けサービスアパート：住まい選びガイド</a>、<a href=\"/blog/gurgaon-weather-by-month-ja\">グルガオンの月別の気候</a>、<a href=\"/blog/leaving-gurgaon-move-out-checklist-ja\">帰任時の退去チェックリスト</a></p>\n\n<p>日本人駐在員の方向けの詳しいご案内は<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住宅</a>のページをご覧ください。お問い合わせはWhatsApp <strong>+91 88262 69690</strong>（お電話は +91 97117 22273）まで。入居希望日、ご家族の人数、勤務先のエリアをお知らせいただければ、合う住宅を正直にご提案します。</p>",
+    "faqs": [
+      {
+        "question": "グルガオンの賃貸契約は何か月単位ですか？",
+        "answer": "11か月の「リーブ・アンド・ライセンス」契約が一般的で、更新時に家賃が上がることがよくあります。最低入居期間が設けられることも多いです。"
+      },
+      {
+        "question": "敷金はどのくらい必要ですか？",
+        "answer": "家賃の数か月分を預けるのが一般的ですが、物件や大家さんによって異なります。退去時の返還条件を事前に確認しましょう。"
+      },
+      {
+        "question": "仲介手数料はかかりますか？",
+        "answer": "仲介業者を通した場合、家賃の半月〜1か月分程度が一般的です。Residences by Sandane Homesの住宅は仲介手数料がかかりません。"
+      },
+      {
+        "question": "外国人が家を借りるときに必要な手続きはありますか？",
+        "answer": "警察への入居者登録（テナント・ベリフィケーション）に加え、外国人を住まわせる側がFRROに「Form C」で届け出る義務があります。パスポートとビザのコピーを求められます。"
+      },
+      {
+        "question": "家具付きの家を月単位で借りられますか？",
+        "answer": "はい。Residences by Sandane Homesでは、家具付きの住宅を一戸まるごと30日から月単位でご提供しています。"
+      }
+    ]
+  },
 {
   "id": "corporate-housing-villa-vs-serviced-apartment-vs-hotel-gurgaon",
   "slug": "corporate-housing-villa-vs-serviced-apartment-vs-hotel-gurgaon",
@@ -474,6 +519,10 @@ export const blogPosts = [
   "content": "<p>グルガオンは暑く乾燥した気候で、性格のまったく違う4つの季節があります。短く寒く霧の多い冬、長く非常に暑い夏、モンスーン、そして過ごしやすい一方で一年で最も大気が悪くなる秋です。月ごとの様子と、ご家族で赴任する場合に意味することをまとめました。</p>\n\n<h2>冬：12月〜1月</h2>\n<p>日中は穏やかで晴れることが多いものの、12月下旬から1月の夜は一桁台まで冷え込みます。住宅に全館暖房がないため、気温以上に寒く感じます。朝は濃い霧が出やすく、飛行機の遅延や高速道路の渋滞の原因になります。大気の状態も悪い日が多い時期です。詳しくは<a href=\"/blog/gurgaon-winter-guide-japanese-expats-ja\">冬の暮らし方ガイド</a>をご覧ください。</p>\n\n<h2>春：2月〜3月</h2>\n<p>一年で最も過ごしやすい季節です。晴れた日中と涼しい夕方が続き、3月にはホーリー（色の祭り）があります。到着、家探し、生活の立ち上げに最適な時期です。</p>\n\n<h2>初夏：4月</h2>\n<p>気温が一気に上がります。午後は暑く、夕方はまだ過ごせる程度。エアコンが必要になり始めます。</p>\n\n<h2>真夏：5月〜6月</h2>\n<p>最も厳しい時期です。日中は40℃を超えることも多く、熱風や砂嵐が起きることもあります。電力需要がピークになるため停電が起きやすく、バックアップ電源が欠かせません（<a href=\"/blog/gurgaon-power-backup-rental-guide-ja\">停電対策の確認点</a>）。この時期に一時帰国や旅行を計画するご家族が多く、屋外の活動は早朝と夕方に移ります。</p>\n\n<h2>モンスーン：7月〜9月</h2>\n<p>モンスーンは通常6月末ごろに始まります。激しい雨で暑さは和らぎますが湿度が高くなり、大雨の後は道路やアンダーパスが冠水して通勤に時間がかかることがあります。9月にかけて雨は減っていきます。</p>\n\n<h2>秋：10月〜11月</h2>\n<p>10月は過ごしやすく、ダシャラーやディワーリーなどの祭りが続きます。10月下旬から11月にかけては、周辺地域の野焼き、祭りの花火、風の弱い冬の空気が重なり、一年で最も大気が悪くなるのが一般的です。この時期は家では空気清浄機、外出時はマスクを使うご家族が多くいます。</p>\n\n<h2>赴任と住まい選びへの影響</h2>\n<ul>\n<li><strong>到着に良い時期：</strong>2月〜4月、または10月。真夏の到着はできれば避けましょう。</li>\n<li><strong>学校の年度：</strong>インターナショナルスクールの多くは8月、インドの学校は4月に新年度が始まるため、暑い時期の引っ越しになるご家族も多くいます。最初の数週間は家具付きの住宅にすると、45℃の中で家探しをせずに済みます。</li>\n<li><strong>内見時に季節ごとに確認：</strong>すべての寝室のエアコン、エアコンを動かせるバックアップ電源、冬用のヒーターとギーザー、窓の気密性、雨季の周辺道路の状況。</li>\n<li><strong>健康：</strong>夏は日焼け止めと水分補給、雨季は虫よけ、10月〜1月は空気清浄機とマスク。</li>\n</ul>\n\n<h2>Residences by Sandane Homesについて</h2>\n<p>私たちはグルガオンで<strong>家具付きの住宅を一戸まるごと月単位で</strong>ご提供しています。ゴルフコース・エクステンション・ロード（セクター58）の<a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a>の3BHKと、セクター27の4BHKフロア<a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a>、<a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>です。毎月の料金に住居、毎日のハウスキーピング（リネン交換は週2回）、Wi-Fi、光熱費、100%のバックアップ電源、メンテナンスが含まれ、会社宛てにGST請求書を発行します。最短契約期間は30日で、日本語でのご相談にも対応しています。</p>\n<p>日本人駐在員の方向けの詳しいご案内は<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住宅</a>のページをご覧ください。お問い合わせはWhatsApp <strong>+91 88262 69690</strong> まで、ご希望の日程と人数をお知らせください。</p>",
   "faqs": [
     {
+      "question": "グルガオンで一番寒い月はいつですか？気温は？",
+      "answer": "1月です。日中は晴れて過ごしやすい日が多いものの、夜は一桁台の気温まで下がることがあります。住宅にはセントラルヒーティングがないため、気温以上に寒く感じます。12月下旬も同じくらい寒く、朝は濃い霧が出やすくなります。"
+    },
+    {
       "question": "グルガオンに赴任するのに良い時期はいつですか？",
       "answer": "気候が穏やかな2月〜4月、または10月です。5月〜6月は非常に暑く、7月〜9月はモンスーン、10月下旬〜1月は大気汚染がひどくなりやすい時期です。"
     },
@@ -637,6 +686,10 @@ export const blogPosts = [
   ],
   "content": "<p>Gurgaon has a hot, semi-arid climate with four distinct seasons: a short, cold and foggy winter, a long and very hot summer, the monsoon, and an autumn that is pleasant but brings the worst air of the year. Here is what each month is like and what it means if you are moving here with a family.</p>\n\n<h2>Winter: December and January</h2>\n<p>Days are mild and often sunny; nights in late December and January can fall into single digits Celsius. Homes have no central heating, so they feel colder than the temperature suggests. Dense fog is common in the mornings and can delay flights and slow highways. Air quality is often poor. See our full <a href=\"/blog/winter-in-gurgaon-expat-guide\">winter guide for expats</a>.</p>\n\n<h2>Spring: February and March</h2>\n<p>The best weeks of the year: clear, sunny days and cool evenings. Holi falls in March. This is the easiest time to arrive, house-hunt and settle in.</p>\n\n<h2>Early summer: April</h2>\n<p>Temperatures climb quickly. Afternoons are hot, evenings still bearable. Air-conditioning starts to matter.</p>\n\n<h2>Peak summer: May and June</h2>\n<p>The hardest months. Daytime temperatures are often above 40°C, with hot, dry winds and occasional dust storms. Electricity demand peaks, so power cuts are more likely and power backup becomes essential. Most families plan home leave or travel in these months, and outdoor activity moves to early mornings and evenings.</p>\n\n<h2>Monsoon: July to September</h2>\n<p>The monsoon usually arrives around the end of June. Heavy showers bring relief from the heat but also humidity, and some roads and underpasses flood after a downpour, so commutes can take much longer. The rain tapers off through September.</p>\n\n<h2>Autumn: October and November</h2>\n<p>October starts pleasantly, with festivals including Dussehra and Diwali. From late October into November, crop-stubble burning in the region, festival fireworks and still winter air combine, and air quality is usually at its worst of the year. Air purifiers at home and masks outdoors are normal for many expat families in these weeks.</p>\n\n<h2>What this means for moving and housing</h2>\n<ul>\n<li><strong>Best months to arrive:</strong> February to April, or October. Avoid arriving in peak summer if you can.</li>\n<li><strong>School calendars:</strong> many international schools start their year in August, and Indian schools in April, so families often move in summer despite the heat. Plan a furnished home for the first weeks so you aren't house-hunting at 45°C.</li>\n<li><strong>Ask about each season when you view a home:</strong> air-conditioning in every bedroom, power backup that runs the ACs, heaters and geysers for winter, how the street handles monsoon rain, and whether windows seal well for the smog season.</li>\n<li><strong>Health:</strong> keep sunscreen and water for summer, mosquito repellent for the monsoon, and air purifiers and masks for October to January.</li>\n</ul>\n<p>Related reading: <a href=\"/blog/power-backup-gurgaon-what-expats-should-ask\">power cuts and power backup in Gurgaon</a>, and <a href=\"/blog/first-two-weeks-in-gurgaon-expat-checklist\">your first two weeks in Gurgaon</a>.</p>\n\n<h2>Where Residences by Sandane Homes fits in</h2>\n<p>We lease <strong>entire furnished homes by the month</strong> in Gurgaon: a 3BHK at <a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road, and two 4BHK private floors in Sector 27, <a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a> and <a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>. One monthly amount covers the home, daily housekeeping with linen changes twice a week, Wi-Fi, utilities, 100% power backup and maintenance, with a GST invoice to the company. Minimum stay is 30 days, and our team can help in Japanese.</p>\n<p>See all three on <a href=\"/residences/gurgaon\">our Gurgaon homes page</a>, or WhatsApp <strong>+91 88262 69690</strong> or call <strong>+91 97117 22273</strong> with your dates and the number of people.</p>",
   "faqs": [
+    {
+      "question": "What is the coldest month in Gurgaon?",
+      "answer": "January. Days are mild and often sunny, but nights can fall into single digits Celsius, and homes have no central heating, so they feel colder than the temperature suggests. Late December is almost as cold, with dense morning fog."
+    },
     {
       "question": "What is the best time of year to move to Gurgaon?",
       "answer": "February to April, or October, when the weather is pleasant. May and June are very hot, the monsoon runs from July to September, and air quality is usually worst from late October to January."
@@ -4543,14 +4596,14 @@ export const blogPosts = [
   },
   {
     "id": "best-neighborhoods-to-live-in-gurgaon-for-foreign-expats",
-    "title": "The Best Neighborhoods to Live in Gurgaon for Foreign Expats: Complete 2026 Guide",
+    "title": "Gurugram Neighborhoods for Expats: Where to Live in Gurgaon",
     "slug": "best-neighborhoods-to-live-in-gurgaon-for-foreign-expats",
-    "excerpt": "Comparing DLF Phase 5, Golf Course Road, Sushant Lok 1, and Golf Course Extension Road. A definitive neighborhood guide for international expatriates relocating to Gurgaon.",
+    "excerpt": "Golf Course Road, Golf Course Extension Road, Sector 27 and Sushant Lok 1, Cyber City and Sohna Road: what each Gurugram neighborhood is like and who it suits.",
     "category": "Expat Living",
     "readTime": "10 min read",
     "date": "October 13, 2026",
     "publishDate": "2026-10-13",
-    "author": "Sandane Editorial Team",
+    "author": "Residences by Sandane Homes",
     "coverImage": "/images/blog/photo-1545324418-cc1a3fa10c00.webp",
     "tags": [
       "Best Neighborhoods Gurgaon",
@@ -4559,7 +4612,31 @@ export const blogPosts = [
       "Golf Course Road Apartments",
       "Residences by Sandane Homes"
     ],
-    "content": "<h2>Where Should International Expats Live in Gurgaon?</h2>\n      <p>Gurgaon has evolved into India's most cosmopolitan business hub, hosting thousands of expatriates from Japan, South Korea, Europe, North America, and Australia. Choosing the right neighborhood is the single most critical factor determining an expat's quality of life, safety, and daily happiness.</p>\n\n      <p>Here is an in-depth breakdown of the top residential enclaves curated by <strong><a href=\"/residences\">Residences by Sandane Homes</a></strong>.</p>\n\n      <h2>1. Golf Course Road & DLF Phase 5: The Gold Standard</h2>\n      <p>Home to flagship societies like DLF The Crest, DLF Park Place, The Camellias, and The Aralias, this area offers unmatched infrastructure: 16-lane signal-free expressway, Rapid Metro stations, lush golf courses, and upscale dining complexes like One Horizon Center.</p>\n      <ul>\n        <li><strong>Vibe:</strong> Ultra-luxury, secure, green, and vibrant.</li>\n        <li><strong>Ideal For:</strong> C-suite leaders, senior directors, expat families with children attending international schools.</li>\n      </ul>\n\n      <h2>2. Sushant Lok 1 & DLF Phase 4: Established Leafy Charm</h2>\n      <p>Located right next to Golf Course Road, Sushant Lok 1 and DLF Phase 4 offer serene, tree-lined residential avenues with immediate proximity to Galleria Market, Max Healthcare, and Fortis Hospital.</p>\n      <ul>\n        <li><strong>Vibe:</strong> Quiet, community-oriented, walkable, and convenient.</li>\n        <li><strong>Ideal For:</strong> Independent consultants, healthcare assignees, and small expat families seeking tranquility.</li>\n      </ul>\n\n      <h2>3. Golf Course Extension Road: Contemporary Luxury</h2>\n      <p>Featuring modern architectural landmarks like Emaar Palm Drive, Pioneer Araya, and M3M Golfestate, the Extension corridor delivers expansive resort-style clubhouses and rapid access to Sohna Road and Cyber City.</p>\n      <ul>\n        <li><strong>Vibe:</strong> High-rise resort living, state-of-the-art sports facilities.</li>\n        <li><strong>Ideal For:</strong> Tech leaders, corporate couples, and executives seeking modern architecture.</li>\n      </ul>\n\n      <h2>Discover Your Ideal Gurgaon Home with Sandane Homes</h2>\n      <p>We provide verified, fully furnished serviced residences across all top expat enclaves with zero broker fees. Connect with our expat concierge team at <strong><a href=\"mailto:residences@sandanehomes.com\">residences@sandanehomes.com</a></strong> or telephone <strong>+91 97117 22273</strong>. Explore all neighborhoods at <a href=\"/residences\">Residences by Sandane Homes</a>.</p>"
+    "content": "<p>Gurugram (Gurgaon) is a city of numbered sectors, and the neighborhood you choose decides how long you spend in traffic, how far the school run is and what an evening walk looks like. Here is a plain guide to the areas most expats consider, and how to choose between them.</p>\n\n<h2>First, choose by commute, not by map</h2>\n<p>Distances in Gurugram are short, but peak-hour traffic is not. Start with the office you will go to most days and, if you have children, the school. Then drive the route at 9 am on a weekday before you decide. A home 6 km away on the wrong side of a busy junction can take longer than one 10 km away along the Rapid Metro or an expressway.</p>\n\n<h2>Golf Course Road and DLF Phases 1–5</h2>\n<p>The address most people picture when they think of expat Gurgaon. Large gated societies line the road, the Rapid Metro runs along it, and malls, restaurants and clubs are close by. It suits senior executives and families who want a high-rise with security, a clubhouse and staff on site. It is also the most in demand, so the best homes go quickly.</p>\n\n<h2>Golf Course Extension Road (Sectors 58–66)</h2>\n<p>The newer continuation of Golf Course Road, with modern towers, larger floor plans and resort-style clubhouses. It suits families who want space and amenities, and people working along Golf Course Road or Sohna Road. Some stretches are still being built up, so check the immediate surroundings as well as the tower.</p>\n\n<h2>Sector 27 and Sushant Lok 1</h2>\n<p>Established, tree-lined residential streets near MG Road, with independent builder floors rather than towers. Galleria Market and hospitals are close, and the Yellow Line metro at Millennium City Centre (HUDA City Centre) connects to Delhi. It suits people who want an entire floor with more rooms, a quieter street and an easy metro ride into Delhi.</p>\n\n<h2>Cyber City and DLF Phases 2 and 3</h2>\n<p>Closest to the offices of Cyber City and Cyber Hub's restaurants. It suits people who put a short commute first, especially those without children at school. Homes here are a mix of older societies and builder floors.</p>\n\n<h2>Sohna Road and South City</h2>\n<p>Popular with people working in the tech parks along Sohna Road. Rents are usually lower than Golf Course Road, and the area has its own malls and schools nearby. The trade-off is heavier traffic towards Cyber City.</p>\n\n<h2>Questions to ask in any neighborhood</h2>\n<ul>\n<li>How long is the commute at peak hours, both ways?</li>\n<li>Does the power backup run the air-conditioning, or only lights and fans?</li>\n<li>Is there hot water in every bathroom, and how is the water pressure?</li>\n<li>Who looks after repairs, and how fast?</li>\n<li>For foreign residents: will the landlord or operator file the FRRO Form C?</li>\n</ul>\n\n<h2>Where our homes are</h2>\n<p>Residences by Sandane Homes rents three entire furnished homes in Gurugram by the month, with daily housekeeping (linen changed twice a week), Wi-Fi, utilities, 100% power backup and maintenance in one monthly amount, a GST invoice to the company and a 30-day minimum:</p>\n<ul>\n<li><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate, Sector 58</a> on Golf Course Extension Road: a 3 BHK of 2,095–2,595 sq ft with a clubhouse, pool and squash courts. Sector 55-56 Rapid Metro is about 8 minutes by car and Cyber City about 18.</li>\n<li><a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows, Sector 27</a>: an entire 4 BHK floor of 2,230 sq ft, 8 minutes' walk from Millennium City Centre metro and about 10 minutes from Cyber City.</li>\n<li><a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A, Sector 27</a>: an entire 4 BHK floor of about 2,700 sq ft near Galleria Market and Max Hospital, about 12 minutes from Cyber City.</li>\n</ul>\n<p>We don't have homes in the other neighborhoods above, and we'll tell you honestly if none of ours suits your commute. For a stay of under a month, the ensuite rooms at <a href=\"/catarina/room-in-villa-gurgaon\">Catarina, our villa in Sushant Lok 3</a>, can be booked by the night or week.</p>\n<p>See <a href=\"/residences/gurgaon\">all our homes in Gurgaon</a>, or WhatsApp <strong>+91 88262 69690</strong> (call +91 97117 22273) with your office location and dates.</p>",
+    "metaTitle": "Gurugram Neighborhoods: Where Expats Live in Gurgaon",
+    "metaDescription": "A plain guide to the Gurugram neighborhoods expats choose: Golf Course Road and DLF Phases 1–5, Golf Course Extension Road, Sector 27 and Sushant Lok 1, Cyber City and Sohna Road, and how to pick by commute.",
+    "faqs": [
+      {
+        "question": "Which is the best neighborhood in Gurgaon for expats?",
+        "answer": "It depends on the commute. Golf Course Road and DLF Phases 1–5 are the most popular, Golf Course Extension Road has newer towers with large clubhouses, and Sector 27 and Sushant Lok 1 offer quieter streets and independent floors near the Yellow Line metro."
+      },
+      {
+        "question": "Which Gurugram neighborhoods are close to the metro?",
+        "answer": "Golf Course Road has the Rapid Metro along it, and Sector 27 and Sushant Lok 1 are near Millennium City Centre (HUDA City Centre) on the Yellow Line to Delhi."
+      },
+      {
+        "question": "Where do expat families with children live in Gurgaon?",
+        "answer": "Most choose Golf Course Road or Golf Course Extension Road for gated societies with clubhouses, close to the international schools. Check the school run at peak hours before deciding."
+      },
+      {
+        "question": "Do you have homes in every neighborhood?",
+        "answer": "No. Residences by Sandane Homes has three homes: Elevate in Sector 58 on Golf Course Extension Road, and Green Meadows and Sushant Lok Block A in Sector 27."
+      },
+      {
+        "question": "What is the minimum stay?",
+        "answer": "30 days, then month by month. For shorter stays, Catarina's villa rooms in Sushant Lok 3 can be booked by the night or week."
+      }
+    ]
   },
   {
     "id": "studio-apartments-rent-cyber-city-gurgaon",
@@ -10474,39 +10551,51 @@ export const blogPosts = [
   },
   {
     "slug": "gurugaon-nihonjin-muke-saabisu-apaato-fudousan-chuuzai-guido",
-    "title": "グルガオン日本人向けサービスアパートガイド：駐在員・出張者用高級住居",
-    "metaTitle": "グルガオン日本人向けサービスアパート | 駐在員・法人契約住居 | Sandane Homes",
-    "metaDescription": "グルガオンの日本人駐在員向け高級サービスアパート案内。Golf Course Road及びCyber City近く。日本食朝食、FRRO登録サポート、高速Wi-Fi、法人GST請求対応。",
-    "subtitle": "デリーNCRグルガオンにおける日本人駐在員・法人出張者のための5つ星クオリティサービスアパートメント。",
+    "title": "グルガオンの日本人向けサービスアパート：駐在員・出張者の住まい選びガイド",
+    "metaTitle": "グルガオン 日本人向けサービスアパート｜駐在員の住まい選び",
+    "metaDescription": "グルガオン（グルグラム）で日本人駐在員・出張者が住まいを選ぶポイント。主なエリア、サービスアパートと一般賃貸の違い、停電対策や契約前の確認点、家具付き住宅のご案内。",
+    "subtitle": "エリアの選び方から、サービスアパートと一般賃貸の違い、契約前に確認したいことまで。",
     "category": "Japanese Expat Housing",
     "date": "September 15, 2026",
+    "publishDate": "2026-09-15",
     "readTime": "8 min read",
-    "author": "Sandane Homes Japan Expat Desk",
-    "coverImage": "/blog/covers/amaaltash-facade.jpg",
+    "author": "Residences by Sandane Homes",
+    "coverImage": "/blog/covers/gurugram-elevate-sector-58.webp",
     "coverGradient": "linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #C5A572 100%)",
     "lang": "ja",
-    "excerpt": "グルガオンで日本人向けサービスアパートをお探しですか？Sandane Homesはゴルフコースロード沿いに完全家具付きの高級アパートメントを提供しています。",
-    "content": [
+    "excerpt": "グルガオンに赴任・出張する日本人の方向けに、住むエリアの選び方、サービスアパートと一般賃貸の違い、契約前に確認したいポイントをまとめました。",
+    "tags": [
+      "グルガオン 駐在",
+      "グルガオン サービスアパートメント 日本人",
+      "グルガオン 駐在 マンション",
+      "グルガオン 賃貸",
+      "Residences by Sandane Homes"
+    ],
+    "content": "<p>インドのグルガオン（グルグラム）は、日系企業の拠点が多いデリー首都圏のビジネス都市です。赴任や長期出張が決まったとき、最初に悩むのが住まいです。ここでは、日本人駐在員の方が住まいを選ぶときに知っておきたいことを、エリア、住宅の種類、契約前の確認点の順にまとめました。</p>\n\n<h2>日本人駐在員が住むことの多いエリア</h2>\n<ul>\n<li><strong>ゴルフコース・ロード周辺（DLFフェーズ1〜5、セクター42〜54）：</strong>高層の大規模ソサエティが並ぶ、駐在員に最も人気のあるエリアです。ラピッドメトロが通り、ショッピングモールやレストランも充実しています。</li>\n<li><strong>ゴルフコース・エクステンション・ロード（セクター58〜66）：</strong>比較的新しい高層住宅が多く、クラブハウスやプールなどの共用施設が充実しています。</li>\n<li><strong>セクター27・スシャント・ロク1周辺：</strong>落ち着いた住宅街で、ギャラリア・マーケットや病院が近く、メトロのイエローラインでデリー方面にも出やすいエリアです。</li>\n<li><strong>サイバーシティ周辺（DLFフェーズ2・3）：</strong>オフィスに近いことを最優先する方に向いています。</li>\n</ul>\n<p>グルガオンは距離が短くても朝夕の渋滞がひどいため、地図上の近さより「毎日通う職場までの実際の通勤時間」でエリアを選ぶのがおすすめです。可能であれば、平日の朝9時ごろに実際のルートを走ってみてください。</p>\n\n<h2>サービスアパートと一般賃貸の違い</h2>\n<p>インドの一般的な賃貸は、家具なしまたは一部家具付きで、11か月単位の契約、敷金、仲介手数料、光熱費やメンテナンス費の個別支払いが必要です。一方、サービスアパート（家具付きの住宅）は次のような違いがあります。</p>\n<ul>\n<li>家具・家電・キッチン用品がそろっており、スーツケースひとつで入居できる</li>\n<li>家賃、ハウスキーピング、Wi-Fi、光熱費などが毎月ひとつの料金にまとまる</li>\n<li>月単位で契約でき、赴任期間が延びても短くなっても調整しやすい</li>\n<li>会社名義で契約し、GST請求書を受け取れる場合が多い</li>\n</ul>\n<p>赴任期間が1〜3年と決まっていて、ご家族で家具をそろえる余裕がある場合は一般賃貸、赴任直後や期間が読めない場合、出張者や単身赴任の場合はサービスアパートが向いています。</p>\n\n<h2>契約前に確認したいこと</h2>\n<ul>\n<li><strong>パワーバックアップ：</strong>停電時にエアコンまで動くのか、照明と扇風機だけなのか。5月〜6月の猛暑期には大きな差になります。</li>\n<li><strong>お湯と水：</strong>すべての浴室にギーザー（電気温水器）があるか、水圧は十分か、浄水器はあるか。</li>\n<li><strong>Wi-Fi：</strong>実際の通信速度と、障害時の予備回線の有無。日本とのオンライン会議が多い方は特に重要です。</li>\n<li><strong>キッチン：</strong>日本食を作れる設備（コンロの口数、冷蔵庫の大きさ、炊飯器を置く場所）があるか。</li>\n<li><strong>修理の連絡先：</strong>故障したときに誰に連絡し、どのくらいで対応してもらえるか。</li>\n<li><strong>FRRO（外国人登録）：</strong>インドでは外国人を宿泊させる側が「Form C」で滞在を届け出る義務があります。手続きをしてもらえるか確認しましょう。</li>\n<li><strong>解約条件：</strong>赴任が早く終わった場合の予告期間と、敷金の返還条件。</li>\n</ul>\n\n<h2>赴任直後の仮住まい</h2>\n<p>到着してすぐに本契約の家を決める必要はありません。最初の数週間はホテルや週単位で借りられる住まいに滞在し、街を見てから決める方も多くいます。私たちが運営する<a href=\"/catarina/room-in-villa-gurgaon\">スシャント・ロク3のヴィラ「Catarina」</a>では、専用バスルーム付きの個室を1泊・1週間・1か月単位でご利用いただけます（朝食は含まれません）。</p>\n\n<h2>Residences by Sandane Homesの住宅</h2>\n<p>私たちはグルガオンで<strong>家具付きの住宅を一戸まるごと月単位で</strong>ご提供しています。現在ご案内できるのは次の3軒です。</p>\n<table>\n<thead><tr><th>住宅</th><th>間取り・広さ</th><th>立地</th></tr></thead>\n<tbody>\n<tr><td><a href=\"/elevate-hines-sector-58-gurgaon\">Conscient Hines Elevate</a>（セクター58）</td><td>3BHK、2,095〜2,595平方フィート。プールとスカッシュコートのあるクラブハウス付き</td><td>ゴルフコース・エクステンション・ロード沿い。セクター55-56のラピッドメトロ駅まで車で約8分、サイバーシティまで約18分</td></tr>\n<tr><td><a href=\"/green-meadows-sector-27-gurgaon\">Green Meadows</a>（セクター27）</td><td>4BHKのフロア一戸、2,230平方フィート。専用エレベーターホール付き</td><td>メトロのミレニアム・シティ・センター駅（HUDAシティ・センター）まで徒歩8分、サイバーシティまで車で約10分</td></tr>\n<tr><td><a href=\"/sushant-lok-block-a-sector-27-gurgaon\">Sushant Lok Block A</a>（セクター27）</td><td>4BHKのフロア一戸、約2,700平方フィート</td><td>ギャラリア・マーケットとマックス病院の近く。ミレニアム・シティ・センター駅まで車で4分、サイバーシティまで約12分</td></tr>\n</tbody>\n</table>\n<p>毎月の料金に住居、毎日のハウスキーピング（リネン交換は週2回）、Wi-Fi、光熱費、100%のバックアップ電源、メンテナンスが含まれ、会社宛てにGST請求書を発行します。最短契約期間は30日で、仲介手数料はかかりません。日本語でのご相談にも対応しています。</p>\n\n<p>関連記事：<a href=\"/blog/gurgaon-rental-guide-japanese-expats-ja\">グルガオンで賃貸を借りる：家探しの流れと契約の基本</a>、<a href=\"/blog/gurgaon-power-backup-rental-guide-ja\">賃貸契約前の停電対策</a>、<a href=\"/blog/gurgaon-weather-by-month-ja\">グルガオンの月別の気候</a></p>\n\n<p>日本人駐在員の方向けの詳しいご案内は<a href=\"/gurugram/japanese-expat-housing\">グルガオンの日本人駐在員向け住宅</a>のページをご覧ください。お問い合わせはWhatsApp <strong>+91 88262 69690</strong>（お電話は +91 97117 22273）まで。入居希望日、ご家族の人数、勤務先のエリアをお知らせいただければ、合う住宅を正直にご提案します。</p>",
+    "faqs": [
       {
-        "type": "paragraph",
-        "text": "インド・グルガオン（Gurugram / Gurgaon）に赴任・出張する日本人駐在員や法人担当者が <b>グルガオン日本人向けサービスアパート</b> を探す際、安心できるセキュリティ、清潔な住環境、日本食朝食の対応、そしてFRRO外国人登録の手続きサポートが重要視されます。"
+        "question": "グルガオンで日本人駐在員に人気のエリアはどこですか？",
+        "answer": "ゴルフコース・ロード周辺（DLFフェーズ1〜5）、ゴルフコース・エクステンション・ロード、セクター27・スシャント・ロク1周辺、サイバーシティ周辺が主なエリアです。職場までの実際の通勤時間で選ぶのがおすすめです。"
       },
       {
-        "type": "heading",
-        "text": "Sandane Homes グルガオン日本人住居の特徴"
+        "question": "サービスアパートと一般賃貸のどちらが良いですか？",
+        "answer": "赴任直後や期間が読めない場合、出張者や単身赴任の場合はサービスアパート、期間が1〜3年と決まっていて家具をそろえられる場合は一般賃貸が向いています。"
       },
       {
-        "type": "list",
-        "items": [
-          "<b>日本食朝食・調理器具対応:</b> 炊飯器や日本人に合わせた朝食メニューの提供。",
-          "<b>FRRO登録（Form C）24時間対応:</b> チェックイン後即座に居住証明書を発行。",
-          "<b>300 Mbps 高速光回線Wi-Fi:</b> 日本本社とのリモート会議も快適に行える通信環境。",
-          "<b>法人契約・GST請求書対応:</b> 企業直接契約および税務対応のインボイス発行。"
-        ]
+        "question": "最短でどのくらいの期間から借りられますか？",
+        "answer": "Residences by Sandane Homesの住宅は30日からご利用いただけます。それより短い滞在には、ヴィラCatarinaの個室を1泊・1週間単位でご案内できます。"
       },
       {
-        "type": "callout",
-        "text": "日本人駐在員向けサービスアパートのお問い合わせ：B2B@sandanehomes.com または <a href='/residences'>Residences by Sandane Homes</a>。"
+        "question": "日本語で相談できますか？",
+        "answer": "はい。Residences by Sandane Homesでは日本語でのご相談に対応しています。"
+      },
+      {
+        "question": "会社名義で契約し、GST請求書を受け取れますか？",
+        "answer": "はい。会社名義でのご契約と、毎月のGST請求書の発行に対応しています。"
+      },
+      {
+        "question": "料金はいくらですか？",
+        "answer": "住宅と期間によって異なるため、ご希望の日程と人数をお知らせいただければお見積もりをお送りします。"
       }
     ]
   },

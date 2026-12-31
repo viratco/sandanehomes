@@ -211,6 +211,8 @@ export default function GurugramJapaneseExpatHousing() {
             {[
               ['/blog/gurgaon-winter-guide-japanese-expats-ja', 'グルガオンの冬：12月〜2月の暮らし方'],
               ['/blog/gurgaon-weather-by-month-ja', 'グルガオンの月別の気候と赴任時期'],
+              ['/blog/gurugaon-nihonjin-muke-saabisu-apaato-fudousan-chuuzai-guido', '日本人向けサービスアパートの選び方'],
+              ['/blog/gurgaon-rental-guide-japanese-expats-ja', 'グルガオンで賃貸を借りる：家探しの流れと契約の基本'],
               ['/blog/gurgaon-power-backup-rental-guide-ja', '賃貸契約前の停電対策（パワーバックアップ）'],
               ['/blog/boutique-villa-room-gurgaon-long-stay-ja', 'ブティックヴィラの個室で長期滞在'],
               ['/blog/catarina-5bhk-villa-gurgaon-ja', 'ヴィラ一棟まるごとの長期滞在'],
