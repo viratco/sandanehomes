@@ -1,3 +1,4 @@
+import { sendForm } from './sendForm';
 // Property-owner (supply side) lead tracking and delivery.
 // Kept separate from guest booking conversions (`ads_conversion_Purchase_1`) so owner
 // leads can be counted, reported and optimised on their own.
@@ -5,7 +6,6 @@
 export const OWNER_PHONE = '919711722273';
 export const OWNER_PHONE_DISPLAY = '+91 97117 22273';
 
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 
 // Shown on the page after a form is sent. The owner also gets a thank-you email, sent from
 // our own Google account by the Apps Script behind OWNER_LEAD_WEBHOOK
@@ -92,13 +92,7 @@ export const submitOwnerLead = async (fields, { form, city, property_type, email
 
   let delivered = false;
   try {
-    const response = await fetch(FORM_ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-      body: JSON.stringify({ _captcha: 'false', _template: 'table', ...payload }),
-    });
-    const data = await response.json().catch(() => ({}));
-    delivered = response.ok && String(data.success) === 'true';
+    delivered = await sendForm(payload);
   } catch (error) {
     console.error('Owner lead submission failed:', error);
   }

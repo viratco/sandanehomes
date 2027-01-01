@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { FaArrowRight, FaCircleCheck, FaEnvelope } from 'react-icons/fa6';
 import './HrUpdatesSignup.css';
+import { sendForm } from '../utils/sendForm';
 
 // "Planning ahead" signup for HR / admin teams who don't need a home yet.
 // Visitors who need a home now use the Residences popup; this band only collects
@@ -8,7 +9,6 @@ import './HrUpdatesSignup.css';
 // Signups arrive in the same inbox as popup enquiries (FormSubmit), and also go to
 // the "HR monthly list" Google Sheet (scripts/hr-updates-sheet.gs), which keeps the
 // list and emails each new subscriber a thank-you from our Gmail.
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 // The Sheet's Apps Script web app URL (ends in /exec).
 const SHEET_WEBHOOK = import.meta.env.VITE_HR_UPDATES_WEBHOOK
   || 'https://script.google.com/macros/s/AKfycbzXLBDQQ84mT-qzHpJsJEBMnR0C2oEHt8h2EGwRIQnyWtNfh4YWoHm789P3rMxYAfJcpg/exec';
@@ -54,10 +54,7 @@ const HrUpdatesSignup = ({ id = 'hru', className = '' }) => {
       }).catch(() => {});
     }
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
+      const ok = await sendForm({
           _subject: `HR monthly updates signup: ${value}`,
           _template: 'table',
           _captcha: 'false',
@@ -65,10 +62,8 @@ const HrUpdatesSignup = ({ id = 'hru', className = '' }) => {
           email: value,
           page: window.location.href,
           message: `Add to the monthly availability list: ${value}\nSigned up on: ${window.location.href}`,
-        }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || String(data.success) !== 'true') throw new Error('send failed');
+    });
+      if (!ok) throw new Error('send failed');
       setStatus('done');
       track('hr_updates_signup');
       try { localStorage.setItem(DONE_KEY, '1'); } catch { /* storage blocked */ }

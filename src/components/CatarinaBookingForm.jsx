@@ -1,14 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { FaWhatsapp, FaCheckCircle, FaCheck } from 'react-icons/fa';
 import { catarinaPhoto, catarinaSized, catarinaPhotoAlt, CATARINA_FORM_ANCHOR, CATARINA_FACTS } from '../data/catarina';
+import { sendForm } from '../utils/sendForm';
 
 // Booking enquiry form for Catarina by Sandane Homes only (not the site-wide contact form), so every
 // Catarina enquiry arrives clearly labelled: the email subject starts with "CATARINA BOOKING" and
-// the details come as a table. Sent through FormSubmit to the same inbox as the other site forms.
+// the details come as labelled rows. Sent through src/utils/sendForm.js to the same inbox as the other site forms.
 // Phone is required and email optional, to keep it quick to fill on a phone.
 // Design: a white card on the brand green, tap-to-choose buttons instead of dropdowns, and date
 // fields that stay empty until chosen (Safari otherwise shows today's date greyed out).
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 const WHATSAPP_NUMBER = '918826269690';
 
 export const CATARINA_FORM_ID = CATARINA_FORM_ANCHOR;
@@ -293,31 +293,26 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
         const when = date ? `${niceDate(date)}${endDate ? ` to ${niceDate(endDate)}` : ''}` : 'Date not decided';
         setStatus('sending');
         try {
-            const res = await fetch(FORM_ENDPOINT, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-                body: JSON.stringify({
-                    _subject: `CATARINA BOOKING (${isRoom ? 'ROOM' : 'WHOLE VILLA'}): ${isRoom ? stayLabel : label(PLANS, plan)}, ${when}${guests ? `, ${guests}${isRoom ? '' : ' guests'}` : ''} – ${name.trim()}`,
-                    _template: 'table',
-                    _captcha: 'false',
-                    ...(email.trim() && { _replyto: email.trim() }),
-                    'Property': 'Catarina by Sandane Homes (5 BHK villa, Sushant Lok 3, Gurugram)',
-                    'Booking': isRoom ? 'A room (one ensuite room)' : 'The whole villa',
-                    'Occasion': isRoom ? '-' : label(PLANS, plan),
-                    'Stay': stayLabel || 'Not specified',
-                    [isRoom ? 'Check-in' : 'Date']: date ? niceDate(date) : 'Not decided yet',
-                    [isRoom ? 'Check-out' : 'Until']: endDate ? niceDate(endDate) : '-',
-                    'Guests': guests || 'Not specified',
-                    'Name': name.trim(),
-                    'Phone / WhatsApp': phone.trim(),
-                    'Email': email.trim() || 'Not provided',
-                    'Message': message.trim() || '-',
-                    'Page': window.location.pathname,
-                    'Submitted': new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
-                }),
+            const ok = await sendForm({
+                _subject: `CATARINA BOOKING (${isRoom ? 'ROOM' : 'WHOLE VILLA'}): ${isRoom ? stayLabel : label(PLANS, plan)}, ${when}${guests ? `, ${guests}${isRoom ? '' : ' guests'}` : ''} – ${name.trim()}`,
+                _template: 'table',
+                _captcha: 'false',
+                ...(email.trim() && { _replyto: email.trim() }),
+                'Property': 'Catarina by Sandane Homes (5 BHK villa, Sushant Lok 3, Gurugram)',
+                'Booking': isRoom ? 'A room (one ensuite room)' : 'The whole villa',
+                'Occasion': isRoom ? '-' : label(PLANS, plan),
+                'Stay': stayLabel || 'Not specified',
+                [isRoom ? 'Check-in' : 'Date']: date ? niceDate(date) : 'Not decided yet',
+                [isRoom ? 'Check-out' : 'Until']: endDate ? niceDate(endDate) : '-',
+                'Guests': guests || 'Not specified',
+                'Name': name.trim(),
+                'Phone / WhatsApp': phone.trim(),
+                'Email': email.trim() || 'Not provided',
+                'Message': message.trim() || '-',
+                'Page': window.location.pathname,
+                'Submitted': new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
             });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || data.success === 'false' || data.success === false) throw new Error('send failed');
+            if (!ok) throw new Error('send failed');
             track(isRoom ? 'room' : plan);
             setStatus('sent');
         } catch {

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useLocation, Link } from 'react-router-dom';
 import './Footer.css';
+import { sendForm } from '../utils/sendForm';
 
 /* global __BUILD_DATE__ */
 // Catarina's seasonal footer links follow the build date, so they move on from New Year's Eve
@@ -90,7 +91,6 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
 
         setIsSubmitting(true);
 
-        const targetEmail = "residencesbysandanehomes@gmail.com";
         const messageBody = `New Enquiry from ${isResidenceRoute ? 'Residences' : 'Website'}!\n` +
             `Name: ${fullName.trim()}\n` +
             (company.trim() ? `Company: ${company.trim()}\n` : '') +
@@ -100,26 +100,17 @@ const Footer = ({ customPhone = "+91 9711722273", hideContactForm = false, isRes
             (messageText.trim() ? `Message: ${messageText.trim()}\n` : 'Message: None provided\n');
 
         try {
-            const response = await fetch(`https://formsubmit.co/ajax/${targetEmail}`, {
-                method: "POST",
-                headers: {
-                    'Content-Type': 'application/json',
-                    'Accept': 'application/json'
-                },
-                body: JSON.stringify({
-                    _subject: `New Enquiry from ${fullName.trim()} (${isResidenceRoute ? 'Residences' : 'Website'})`,
-                    _honey: honeypot,
-                    name: fullName.trim(),
-                    company: company.trim() || 'Not specified',
-                    email: email.trim(),
-                    phone: phone.trim() ? `${countryCode} ${phone.trim()}` : 'Not provided',
-                    stay_length: duration,
-                    message: messageBody
-                })
+            const ok = await sendForm({
+                _subject: `New Enquiry from ${fullName.trim()} (${isResidenceRoute ? 'Residences' : 'Website'})`,
+                _honey: honeypot,
+                name: fullName.trim(),
+                company: company.trim() || 'Not specified',
+                email: email.trim(),
+                phone: phone.trim() ? `${countryCode} ${phone.trim()}` : 'Not provided',
+                stay_length: duration,
+                message: messageBody,
             });
-
-            const data = await response.json();
-            if (response.ok && (data.success === "true" || data.success === true || data.message)) {
+            if (ok) {
                 if (typeof window !== 'undefined' && typeof window.gtag === 'function') {
                     window.gtag('event', 'ads_conversion_Purchase_1', {});
                 }

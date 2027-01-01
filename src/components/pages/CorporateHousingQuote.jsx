@@ -4,9 +4,9 @@ import { FaArrowRight, FaWhatsapp } from 'react-icons/fa6';
 import HrPageShell from './HrPageShell';
 import { getHrToolPage, HR_QUOTE_PATH, HR_POLICY_PATH, HR_CALCULATOR_PATH } from '../../data/hrToolPages';
 import { whatsappUrl, WHATSAPP_DISPLAY, CALL_DISPLAY } from '../../utils/contact';
+import { sendForm } from '../../utils/sendForm';
 
 // Quote request (RFQ) form for HR, admin, travel and procurement teams.
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 
 const ROLES = ['HR', 'Admin & facilities', 'Travel desk', 'Procurement', 'Relocation partner', 'Other'];
 const PEOPLE = ['1', '2–3', '4–10', 'More than 10'];
@@ -74,10 +74,7 @@ export default function CorporateHousingQuote() {
 
     setSending(true);
     try {
-      const res = await fetch(FORM_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify({
+      const ok = await sendForm({
           _subject: `Corporate housing quote request: ${fields.company} (${fields.people_to_house} people)`,
           _template: 'table',
           _captcha: 'false',
@@ -85,10 +82,8 @@ export default function CorporateHousingQuote() {
           enquiry_type: 'Corporate quote request (HR / company)',
           ...fields,
           page: window.location.href,
-        }),
-      });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok || data.success === 'false' || data.success === false) throw new Error('send failed');
+    });
+      if (!ok) throw new Error('send failed');
       setDone(true);
       setForm(EMPTY);
     } catch {

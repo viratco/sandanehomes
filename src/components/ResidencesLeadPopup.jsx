@@ -3,6 +3,7 @@ import { FaXmark, FaCarSide, FaBowlRice, FaUserTie, FaFileInvoice, FaCouch, FaBr
 import { SiKakaotalk, SiLine } from 'react-icons/si';
 import { WHATSAPP_DISPLAY, CALL_NUMBER, CALL_DISPLAY, whatsappUrl, showCallHelp, showKakaoHelp, LINE_URL, KAKAO_URL } from '../utils/contact';
 import './ResidencesLeadPopup.css';
+import { sendForm } from '../utils/sendForm';
 
 // Two-step enquiry popup for the Residences page.
 // Step 1 asks whether the visitor is HR/admin booking for their company, step 2 shows what
@@ -14,7 +15,6 @@ export const openResidencesEnquiry = () => {
     if (typeof window !== 'undefined') window.dispatchEvent(new Event(OPEN_EVENT));
 };
 
-const FORM_ENDPOINT = 'https://formsubmit.co/ajax/residencesbysandanehomes@gmail.com';
 const SEEN_KEY = 'res_lead_popup_seen';
 const SENT_KEY = 'res_lead_popup_sent';
 const AUTO_OPEN_MS = 8000;
@@ -223,25 +223,20 @@ const ResidencesLeadPopup = () => {
 
         setSending(true);
         try {
-            const res = await fetch(FORM_ENDPOINT, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-                body: JSON.stringify({
-                    _subject: `Residences enquiry (${isHr ? 'HR/Admin' : 'Individual'}): ${form.name.trim()}${isHr ? ` – ${form.company.trim()}` : ''}`,
-                    _template: 'table',
-                    _captcha: 'false',
-                    enquiry_type: who,
-                    name: form.name.trim(),
-                    company: isHr ? form.company.trim() : 'N/A',
-                    phone: form.phone.trim(),
-                    email: form.email.trim() || 'Not provided',
-                    city: form.city,
-                    [isHr ? 'people_to_house' : 'length_of_stay']: form.size || 'Not specified',
-                    message: lines.join('\n'),
-                }),
+            const ok = await sendForm({
+                _subject: `Residences enquiry (${isHr ? 'HR/Admin' : 'Individual'}): ${form.name.trim()}${isHr ? ` – ${form.company.trim()}` : ''}`,
+                _template: 'table',
+                _captcha: 'false',
+                enquiry_type: who,
+                name: form.name.trim(),
+                company: isHr ? form.company.trim() : 'N/A',
+                phone: form.phone.trim(),
+                email: form.email.trim() || 'Not provided',
+                city: form.city,
+                [isHr ? 'people_to_house' : 'length_of_stay']: form.size || 'Not specified',
+                message: lines.join('\n'),
             });
-            const data = await res.json().catch(() => ({}));
-            if (!res.ok || data.success === 'false' || data.success === false) throw new Error('send failed');
+            if (!ok) throw new Error('send failed');
             track('generate_lead', { form: 'residences_popup', audience });
             if (typeof window.gtag === 'function') window.gtag('event', 'ads_conversion_Purchase_1', {});
             setFlag('localStorage', SENT_KEY);
