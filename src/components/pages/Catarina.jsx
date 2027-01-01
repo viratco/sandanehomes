@@ -173,7 +173,7 @@ const Catarina = () => {
                         </button>
                         {roomMenu && <RoomMenu onClose={() => setRoomMenu(false)} />}
                     </div>
-                    <button className="btn-book" onClick={() => document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' })}>
+                    <button className="btn-book" onClick={() => { window.dispatchEvent(new CustomEvent('catarina:plan', { detail: 'villa' })); document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' }); }}>
                         Book the Villa
                     </button>
                     <button className="btn-contact" onClick={() => { trackCatarinaLead('whatsapp'); window.open(WHATSAPP, '_blank'); }}>

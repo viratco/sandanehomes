@@ -2741,7 +2741,7 @@ export const catarinaPages = [
     metaTitle: 'Room in a Boutique Villa, Gurgaon | Night, Week or Month',
     metaDescription: 'Book one ensuite room in Catarina, a boutique 5 BHK villa in Sushant Lok 3, Gurgaon, by the night, week or month, with housekeeping, Wi-Fi, power backup and parking included.',
     breadcrumb: 'Rooms in the villa',
-    formPlan: 'staycation',
+    formPlan: 'room',
     formHeading: 'Check Room Availability',
     guides: [
       ['room-in-boutique-villa-gurgaon-long-stay-guide', 'What a long stay in a room includes'],
@@ -2804,7 +2804,7 @@ export const catarinaPages = [
     metaTitle: 'Long-Stay Room in a Fully Furnished Villa, Gurgaon',
     metaDescription: 'A room for a long stay in a fully furnished boutique villa in Gurgaon: an ensuite suite at Catarina, Sushant Lok 3, by the week or month, with all amenities and housekeeping included.',
     breadcrumb: 'Long-stay room',
-    formPlan: 'staycation',
+    formPlan: 'room',
     formHeading: 'Check Room Availability for Your Dates',
     guides: [
       ['room-in-boutique-villa-gurgaon-long-stay-guide', 'What a long stay in a room includes'],
@@ -3316,7 +3316,7 @@ export const catarinaPages = [
     metaTitle: "1 Room for Corporate Stays in Gurgaon | Ensuite, Monthly",
     metaDescription: "A single furnished ensuite room for a corporate stay in Gurgaon, by the week or month: an alternative to a 1 BHK service apartment, with housekeeping, Wi-Fi and a GST invoice.",
     breadcrumb: "Single room for work",
-    formPlan: "staycation",
+    formPlan: "room",
     formHeading: "Check Room Availability for Your Dates",
     guides: [
       ["room-in-boutique-villa-gurgaon-long-stay-guide", "What a long stay in a room includes"],

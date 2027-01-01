@@ -13,13 +13,24 @@ const WHATSAPP_NUMBER = '918826269690';
 
 export const CATARINA_FORM_ID = CATARINA_FORM_ANCHOR;
 
+// Step 1: a single ensuite room, or the whole villa. Each shows only its own questions.
+const KINDS = [
+    ['room', 'A room', 'One ensuite room for up to 2 adults and a child, by the night, week or month'],
+    ['villa', 'The whole villa', 'All five bedrooms for your group, up to 20 guests, by the day, night or month'],
+];
+const KIND_LABEL = { room: 'A room', villa: 'The whole villa' };
+// Whole-villa occasions. 'room' stays a valid plan so pages and links that preset it still work.
 const PLANS = [
-    ['room', 'A room (night, week or month)'],
     ['party', 'Party or celebration'],
     ['staycation', 'Staycation'],
     ['shoot', 'Shoot or small function'],
     ['offsite', 'Corporate offsite'],
     ['long-stay', 'Long stay (monthly)'],
+];
+const ROOM_STAY = [
+    ['night', 'By the night'],
+    ['week', 'By the week'],
+    ['month', 'By the month'],
 ];
 const BOOKING_FOR = [
     ['day', 'Day only'],
@@ -28,7 +39,7 @@ const BOOKING_FOR = [
 ];
 const GUESTS = ['1–5', '6–10', '11–15', '16–20']; // 20 guests is the villa's limit
 const ROOM_GUESTS = ['1', '2', '2 adults + 1 child']; // a room takes up to 2 adults and 1 child
-const DEFAULT_FOR = { room: 'overnight', party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
+const DEFAULT_FOR = { party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
 
 const label = (list, key) => (list.find(([k]) => k === key) || [])[1] || '';
 const niceDate = (iso) => (iso ? new Date(`${iso}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
@@ -68,6 +79,13 @@ const CSS = `
 .cbf-chip { display: inline-flex; align-items: center; gap: 7px; padding: 10px 16px; border-radius: 999px; border: 1px solid #E3DACB; background: #fff; color: #2B3A35; font-size: 14px; font-family: inherit; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
 .cbf-chip:hover { border-color: #C5A572; }
 .cbf-chip[aria-checked="true"] { background: #1A3C34; border-color: #1A3C34; color: #fff; }
+.cbf-kinds { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.cbf-kind { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 16px 16px 15px; border-radius: 16px; border: 1px solid #E3DACB; background: #fff; color: #2B3A35; font-family: inherit; cursor: pointer; transition: border-color .15s, background .15s, color .15s; }
+.cbf-kind:hover { border-color: #C5A572; }
+.cbf-kind-title { display: inline-flex; align-items: center; gap: 8px; font-size: 16px; font-weight: 600; }
+.cbf-kind-sub { font-size: 13px; line-height: 1.45; color: #8A8172; }
+.cbf-kind[aria-checked="true"] { background: #1A3C34; border-color: #1A3C34; color: #fff; }
+.cbf-kind[aria-checked="true"] .cbf-kind-sub { color: #CFE0D8; }
 .cbf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .cbf-field { display: block; position: relative; }
 .cbf-field span.cbf-small { display: block; font-size: 12px; color: #8A8172; margin: 0 0 6px; }
@@ -99,6 +117,7 @@ textarea.cbf-input { height: auto; padding: 12px 14px; resize: vertical; }
 }
 @media (max-width: 420px) {
   .cbf-row { grid-template-columns: 1fr; }
+  .cbf-kinds { grid-template-columns: 1fr; }
 }
 `;
 
@@ -133,8 +152,11 @@ const Chips = ({ options, value, onChange, labelText }) => (
 // defaultDate / defaultEndDate / defaultMessage pre-fill the form (the long weekends planner remounts
 // it with a new key when the visitor picks a break).
 const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability', defaultDate = '', defaultEndDate = '', defaultMessage = '' }) => {
-    const [plan, setPlan] = useState(defaultPlan);
+    const startKind = defaultPlan === 'room' ? 'room' : (defaultPlan === 'villa' || DEFAULT_FOR[defaultPlan] ? 'villa' : '');
+    const [kind, setKind] = useState(startKind);
+    const [plan, setPlan] = useState(DEFAULT_FOR[defaultPlan] ? defaultPlan : '');
     const [bookingFor, setBookingFor] = useState(DEFAULT_FOR[defaultPlan] || '');
+    const [roomStay, setRoomStay] = useState(startKind === 'room' ? 'night' : '');
     const [date, setDate] = useState(defaultDate);
     const [endDate, setEndDate] = useState(defaultEndDate);
     const [guests, setGuests] = useState('');
@@ -151,15 +173,27 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
     const [minDate, setMinDate] = useState(OPEN_FROM);
     useEffect(() => { setMinDate(earliest()); }, []);
 
+    const chooseKind = (key) => {
+        if (key !== kind) setGuests('');
+        setKind(key);
+        if (key === 'room' && !roomStay) setRoomStay('night');
+    };
     const choosePlan = (key) => {
         setPlan(key);
         setBookingFor(DEFAULT_FOR[key]);
-        if ((key === 'room') !== (plan === 'room')) setGuests('');
     };
 
-    // Other parts of the page (the "Book a Room" button) can preselect a plan.
+    // Other parts of the page (the "Book a Room" and "Book the Villa" buttons) can preselect
+    // 'room', 'villa' or a whole-villa occasion.
     useEffect(() => {
-        const onPlan = (e) => { if (e.detail) { setPlan(e.detail); setBookingFor(DEFAULT_FOR[e.detail]); setGuests(''); } };
+        const onPlan = (e) => {
+            const key = e.detail;
+            if (!key) return;
+            setGuests('');
+            if (key === 'room') { setKind('room'); setRoomStay((s) => s || 'night'); return; }
+            setKind('villa');
+            if (DEFAULT_FOR[key]) { setPlan(key); setBookingFor(DEFAULT_FOR[key]); }
+        };
         window.addEventListener('catarina:plan', onPlan);
         return () => window.removeEventListener('catarina:plan', onPlan);
     }, []);
@@ -188,11 +222,13 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                 inputSchema: {
                     type: 'object',
                     properties: {
-                        plan: { type: 'string', enum: PLANS.map(([k]) => k), description: 'What the user is planning' },
-                        bookingFor: { type: 'string', enum: BOOKING_FOR.map(([k]) => k), description: 'Day only, overnight, or monthly' },
+                        booking: { type: 'string', enum: ['room', 'villa'], description: 'A single ensuite room (up to 2 adults and 1 child) or the whole villa (up to 20 guests)' },
+                        roomStay: { type: 'string', enum: ROOM_STAY.map(([k]) => k), description: 'For a room: by the night, week or month' },
+                        plan: { type: 'string', enum: PLANS.map(([k]) => k), description: 'For the whole villa: the occasion' },
+                        bookingFor: { type: 'string', enum: BOOKING_FOR.map(([k]) => k), description: 'For the whole villa: day only, overnight, or monthly' },
                         date: { type: 'string', format: 'date', description: 'Date, or first date, as YYYY-MM-DD' },
                         endDate: { type: 'string', format: 'date', description: 'Last date for overnight or monthly stays, as YYYY-MM-DD' },
-                        guests: { type: 'string', enum: GUESTS, description: 'Number of guests' },
+                        guests: { type: 'string', enum: [...GUESTS, ...ROOM_GUESTS], description: 'Number of guests: 1, 2 or "2 adults + 1 child" for a room; a range for the whole villa' },
                         name: { type: 'string', description: 'The user\'s name' },
                         phone: { type: 'string', description: 'Phone or WhatsApp number, e.g. +91 98100 00000' },
                         email: { type: 'string', description: 'Email address (optional)' },
@@ -200,13 +236,17 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                     },
                 },
                 execute: async (input = {}) => {
+                    const k = input.booking === 'room' || input.plan === 'room' ? 'room' : (input.booking === 'villa' || pick(PLANS, input.plan) ? 'villa' : '');
+                    if (k) setKind(k);
                     const p = pick(PLANS, input.plan);
                     if (p) { setPlan(p); setBookingFor(DEFAULT_FOR[p]); }
                     const b = pick(BOOKING_FOR, input.bookingFor);
                     if (b) setBookingFor(b);
+                    const rs = pick(ROOM_STAY, input.roomStay);
+                    if (rs || k === 'room') setRoomStay(rs || 'night');
                     if (isDate(input.date)) setDate(input.date < earliest() ? earliest() : input.date);
                     if (isDate(input.endDate) && input.endDate >= earliest()) setEndDate(input.endDate);
-                    if (GUESTS.includes(input.guests)) setGuests(input.guests);
+                    if ((k === 'room' ? ROOM_GUESTS : GUESTS).includes(input.guests)) setGuests(input.guests);
                     if (typeof input.name === 'string') setName(input.name.slice(0, 100));
                     if (typeof input.phone === 'string') setPhone(input.phone.slice(0, 30));
                     if (typeof input.email === 'string') setEmail(input.email.slice(0, 120));
@@ -227,10 +267,13 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
         return () => controller.abort();
     }, []);
 
+    const isRoom = kind === 'room';
+    const stayLabel = isRoom ? label(ROOM_STAY, roomStay) : label(BOOKING_FOR, bookingFor);
     const summary = () => [
         'Catarina booking enquiry',
-        plan && `Planning: ${label(PLANS, plan)}`,
-        bookingFor && `Booking for: ${label(BOOKING_FOR, bookingFor)}`,
+        kind && `Booking: ${KIND_LABEL[kind]}`,
+        !isRoom && plan && `Occasion: ${label(PLANS, plan)}`,
+        stayLabel && `Stay: ${stayLabel}`,
         date && `Date: ${niceDate(date)}${endDate ? ` to ${niceDate(endDate)}` : ''}`,
         guests && `Guests: ${guests}`,
         name && `Name: ${name.trim()}`,
@@ -240,7 +283,8 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
     const submit = async (e) => {
         e.preventDefault();
         setError('');
-        if (!plan) return setError('Please choose what you are planning.');
+        if (!kind) return setError('Please choose a room or the whole villa.');
+        if (!isRoom && !plan) return setError('Please choose what you are planning.');
         if (!name.trim()) return setError('Please enter your name.');
         if (phone.replace(/\D/g, '').length < 8) return setError('Please enter a phone or WhatsApp number we can reach you on.');
         if (email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) return setError('Please check the email address, or leave it empty.');
@@ -253,15 +297,16 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
                 body: JSON.stringify({
-                    _subject: `CATARINA BOOKING: ${label(PLANS, plan)}, ${when}${guests ? `, ${guests} guests` : ''} – ${name.trim()}`,
+                    _subject: `CATARINA BOOKING (${isRoom ? 'ROOM' : 'WHOLE VILLA'}): ${isRoom ? stayLabel : label(PLANS, plan)}, ${when}${guests ? `, ${guests}${isRoom ? '' : ' guests'}` : ''} – ${name.trim()}`,
                     _template: 'table',
                     _captcha: 'false',
                     ...(email.trim() && { _replyto: email.trim() }),
                     'Property': 'Catarina by Sandane Homes (5 BHK villa, Sushant Lok 3, Gurugram)',
-                    'Planning': label(PLANS, plan),
-                    'Booking for': label(BOOKING_FOR, bookingFor) || 'Not specified',
-                    'Date': date ? niceDate(date) : 'Not decided yet',
-                    'Until': endDate ? niceDate(endDate) : '-',
+                    'Booking': isRoom ? 'A room (one ensuite room)' : 'The whole villa',
+                    'Occasion': isRoom ? '-' : label(PLANS, plan),
+                    'Stay': stayLabel || 'Not specified',
+                    [isRoom ? 'Check-in' : 'Date']: date ? niceDate(date) : 'Not decided yet',
+                    [isRoom ? 'Check-out' : 'Until']: endDate ? niceDate(endDate) : '-',
                     'Guests': guests || 'Not specified',
                     'Name': name.trim(),
                     'Phone / WhatsApp': phone.trim(),
@@ -273,13 +318,17 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
             });
             const data = await res.json().catch(() => ({}));
             if (!res.ok || data.success === 'false' || data.success === false) throw new Error('send failed');
-            track(plan);
+            track(isRoom ? 'room' : plan);
             setStatus('sent');
         } catch {
             setStatus('error');
             setError('Sorry, that didn\'t go through. Please send the same details on WhatsApp instead.');
         }
     };
+
+    const openNote = minDate === OPEN_FROM
+        ? <p className="cbf-small" style={{ margin: '10px 0 0', fontSize: '12.5px', color: '#8A8172' }}>Bookings open from 23 December 2026.</p>
+        : null;
 
     return (
         <section id={CATARINA_FORM_ID} className="cbf" aria-labelledby="catarina-booking-title">
@@ -317,29 +366,60 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                             <p className="cbf-sub">Takes under a minute.</p>
 
                             <div className="cbf-step">
-                                <p className="cbf-step-label"><span className="cbf-num">1</span>What are you planning?</p>
-                                <Chips options={PLANS} value={plan} onChange={choosePlan} labelText="What are you planning?" />
-                            </div>
-
-                            <div className="cbf-step">
-                                <p className="cbf-step-label"><span className="cbf-num">2</span>When?</p>
-                                <Chips options={BOOKING_FOR} value={bookingFor} onChange={setBookingFor} labelText="Booking for" />
-                                <div className="cbf-row" style={{ marginTop: '14px' }}>
-                                    <DateField caption={bookingFor === 'day' ? 'Date' : 'From'} placeholder="Choose a date" min={minDate} value={date} onChange={setDate} />
-                                    {bookingFor === 'day'
-                                        ? <span />
-                                        : <DateField caption="To (optional)" placeholder="Choose a date" min={date || minDate} value={endDate} onChange={setEndDate} />}
+                                <p className="cbf-step-label"><span className="cbf-num">1</span>What would you like to book?</p>
+                                <div role="radiogroup" aria-label="What would you like to book?" className="cbf-kinds">
+                                    {KINDS.map(([key, title, sub]) => (
+                                        <button key={key} type="button" role="radio" aria-checked={kind === key} className="cbf-kind" onClick={() => chooseKind(key)}>
+                                            <span className="cbf-kind-title">{kind === key && <FaCheck size={12} />}{title}</span>
+                                            <span className="cbf-kind-sub">{sub}</span>
+                                        </button>
+                                    ))}
                                 </div>
-                                {minDate === OPEN_FROM && <p className="cbf-small" style={{ margin: '10px 0 0', fontSize: '12.5px', color: '#8A8172' }}>Bookings open from 23 December 2026.</p>}
+                                {!kind && <p className="cbf-small" style={{ margin: '12px 0 0', fontSize: '13px', color: '#8A8172' }}>Choose one to see the questions for it.</p>}
                             </div>
 
-                            <div className="cbf-step">
-                                <p className="cbf-step-label"><span className="cbf-num">3</span>How many guests?</p>
-                                <Chips options={(plan === 'room' ? ROOM_GUESTS : GUESTS).map((g) => [g, g])} value={guests} onChange={setGuests} labelText="Number of guests" />
-                            </div>
+                            {isRoom && (<>
+                                <div className="cbf-step">
+                                    <p className="cbf-step-label"><span className="cbf-num">2</span>How long, and when?</p>
+                                    <Chips options={ROOM_STAY} value={roomStay} onChange={setRoomStay} labelText="Length of stay" />
+                                    <div className="cbf-row" style={{ marginTop: '14px' }}>
+                                        <DateField caption="Check-in" placeholder="Choose a date" min={minDate} value={date} onChange={setDate} />
+                                        <DateField caption="Check-out (optional)" placeholder="Choose a date" min={date || minDate} value={endDate} onChange={setEndDate} />
+                                    </div>
+                                    {openNote}
+                                </div>
+                                <div className="cbf-step">
+                                    <p className="cbf-step-label"><span className="cbf-num">3</span>Who is staying?</p>
+                                    <Chips options={ROOM_GUESTS.map((g) => [g, g === '1' ? '1 guest' : g === '2' ? '2 guests' : g])} value={guests} onChange={setGuests} labelText="Guests in the room" />
+                                    <p className="cbf-small" style={{ margin: '10px 0 0', fontSize: '12.5px', color: '#8A8172' }}>Each room has its own bathroom and daily housekeeping. Need more than one room? Tell us below.</p>
+                                </div>
+                            </>)}
 
+                            {kind === 'villa' && (<>
+                                <div className="cbf-step">
+                                    <p className="cbf-step-label"><span className="cbf-num">2</span>What are you planning?</p>
+                                    <Chips options={PLANS} value={plan} onChange={choosePlan} labelText="What are you planning?" />
+                                </div>
+                                <div className="cbf-step">
+                                    <p className="cbf-step-label"><span className="cbf-num">3</span>When?</p>
+                                    <Chips options={BOOKING_FOR} value={bookingFor} onChange={setBookingFor} labelText="Booking for" />
+                                    <div className="cbf-row" style={{ marginTop: '14px' }}>
+                                        <DateField caption={bookingFor === 'day' ? 'Date' : 'From'} placeholder="Choose a date" min={minDate} value={date} onChange={setDate} />
+                                        {bookingFor === 'day'
+                                            ? <span />
+                                            : <DateField caption="To (optional)" placeholder="Choose a date" min={date || minDate} value={endDate} onChange={setEndDate} />}
+                                    </div>
+                                    {openNote}
+                                </div>
+                                <div className="cbf-step">
+                                    <p className="cbf-step-label"><span className="cbf-num">4</span>How many guests?</p>
+                                    <Chips options={GUESTS.map((g) => [g, g])} value={guests} onChange={setGuests} labelText="Number of guests" />
+                                </div>
+                            </>)}
+
+                            {kind && (<>
                             <div className="cbf-step">
-                                <p className="cbf-step-label"><span className="cbf-num">4</span>Your details</p>
+                                <p className="cbf-step-label"><span className="cbf-num">{isRoom ? 4 : 5}</span>Your details</p>
                                 <div className="cbf-row" style={{ marginBottom: '12px' }}>
                                     <label className="cbf-field">
                                         <span className="cbf-small">Name *</span>
@@ -356,7 +436,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                                 </label>
                                 <label className="cbf-field">
                                     <span className="cbf-small">Anything else? (optional)</span>
-                                    <textarea className="cbf-input" rows={3} value={message} onChange={(e) => setMessage(e.target.value)} placeholder="Occasion, timings, pets, special requests…" />
+                                    <textarea className="cbf-input" rows={3} value={message} onChange={(e) => setMessage(e.target.value)} placeholder={isRoom ? 'Arrival time, purpose of stay, more than one room, pets…' : 'Occasion, timings, pets, special requests…'} />
                                 </label>
                             </div>
 
@@ -371,6 +451,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                                 {status === 'sending' ? 'Sending…' : 'Check Availability'}
                             </button>
                             <p className="cbf-note">We reply on WhatsApp or by phone. No payment needed.</p>
+                            </>)}
                         </form>
                     )}
                 </div>
