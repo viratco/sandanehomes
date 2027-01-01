@@ -34,7 +34,39 @@ export const CATARINA_PHOTOS = [
   { key: 'stilt-parking', src: `${IMG}stilt-parking.webp`, title: 'Stilt Parking', desc: 'Covered stilt parking for six cars.' },
 ];
 export const CATARINA_HERO = CATARINA_PHOTOS[0].src;
-export const catarinaPhoto = (key) => CATARINA_PHOTOS.find((p) => p.key === key);
+
+// The professional shoot of the furnished villa (Dec 2026), used on the main villa page.
+// Same file naming and -800/-1200 copies as above.
+export const CATARINA_SHOOT = [
+  { key: 'living-lounge', src: `${IMG}living-lounge.webp`, title: 'Living Room', desc: 'The living room, with a marble inlay floor, opening through to the games lounge.' },
+  { key: 'sitting-area', src: `${IMG}sitting-area.webp`, title: 'Sitting Area', desc: 'Armchairs beside the glass partition, with the games lounge beyond.' },
+  { key: 'tv-lounge-dining', src: `${IMG}tv-lounge-dining.webp`, title: 'TV Lounge', desc: 'A TV lounge under a lit, coved ceiling, open to the dining area.' },
+  { key: 'games-lounge', src: `${IMG}games-lounge.webp`, title: 'Games Lounge', desc: 'A billiards table, Chesterfield sofas and a backlit marble wall.' },
+  { key: 'billiards-table', src: `${IMG}billiards-table.webp`, title: 'Billiards', desc: 'The billiards table, racked and ready for a game.' },
+  { key: 'island-kitchen', src: `${IMG}island-kitchen.webp`, title: 'Island Kitchen', desc: 'A modular kitchen with a marble-finish island and open shelving.' },
+  { key: 'kitchen-appliances', src: `${IMG}kitchen-appliances.webp`, title: 'Kitchen', desc: 'A built-in oven and microwave, a double-door fridge and a curved counter.' },
+  { key: 'lift-staircase', src: `${IMG}lift-staircase.webp`, title: 'Lift & Staircase', desc: 'The private lift beside the staircase, serving every floor.' },
+  { key: 'chandelier-stairwell', src: `${IMG}chandelier-stairwell.webp`, title: 'Stairwell', desc: 'A cascading chandelier through the curved glass stairwell.' },
+  { key: 'chandelier-detail', src: `${IMG}chandelier-detail.webp`, title: 'Chandelier', desc: 'The chandelier against the backlit stone wall.', portrait: true },
+  { key: 'upstairs-lounge', src: `${IMG}upstairs-lounge.webp`, title: 'Upstairs Lounge', desc: 'An upstairs sitting room with a lit display wall.' },
+  { key: 'upstairs-landing', src: `${IMG}upstairs-landing.webp`, title: 'Upstairs Landing', desc: 'The upstairs landing, looking across the stairwell to the lounge.' },
+  { key: 'bedroom-king', src: `${IMG}bedroom-king.webp`, title: 'Ensuite Bedroom', desc: 'One of five ensuite bedrooms, with a tufted headboard and bedside lamps.' },
+  { key: 'bedroom-balcony', src: `${IMG}bedroom-balcony.webp`, title: 'Bedroom with Balcony', desc: 'A bedroom with glass doors out to a balcony.' },
+  { key: 'bedroom-lamp', src: `${IMG}bedroom-lamp.webp`, title: 'Bedroom', desc: 'A calm, warm-lit room with space to unpack.' },
+  { key: 'ensuite-bathroom', src: `${IMG}ensuite-bathroom.webp`, title: 'Ensuite Bathroom', desc: 'A vessel basin, a round mirror and a shaving mirror.' },
+  { key: 'tea-tray', src: `${IMG}tea-tray.webp`, title: 'Tea & Coffee Tray', desc: 'A kettle, mugs and a tea and coffee tray in the room.' },
+];
+
+// Booking platforms for a single room, shown by the "Book a Room" button on the villa page.
+// Placeholders until the owner sends the listing links: an entry with no url shows as "Link coming soon".
+export const CATARINA_ROOM_OTAS = [
+  { name: 'Booking.com', url: '' },
+  { name: 'Airbnb', url: '' },
+  { name: 'MakeMyTrip', url: '' },
+  { name: 'Agoda', url: '' },
+];
+
+export const catarinaPhoto = (key) => CATARINA_PHOTOS.find((p) => p.key === key) || CATARINA_SHOOT.find((p) => p.key === key);
 // Smaller copies (made with sharp: -800 and -1200 widths) so phones don't download the 2000px
 // originals. The originals stay for structured data and the image sitemap.
 export const catarinaSized = (photo, w) => photo.src.replace('.webp', `-${w}.webp`);
@@ -145,7 +177,7 @@ export const catarinaHouseSchema = (baseUrl = 'https://www.sandanehomes.com') =>
   alternateName: ['Catarina', 'Catarina Villa', 'Catarina 5 BHK Villa, Gurugram', 'Catarina Villa, Sushant Lok 3, Gurgaon', 'Catarina by Sandane Homes, Sector 57, Gurugram'],
   description: 'An entire furnished 5 BHK villa of about 6,000 sq ft (on a 418 sq yd plot) to book by the day, the night or the month in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. Five ensuite bedrooms with walk-in closets, a private lift, rooftop terrace and lawn, landscaped courtyard, stilt parking for six cars and servant quarters. Home theatre, pets welcome. Book the whole villa (one group, no other guests) or a single ensuite room by the night, week or month (up to 2 adults and 1 child per room; daily housekeeping and parking included, breakfast not included). For staycations, parties, shoots, small ceremonies, offsites and long stays, run by Residences by Sandane Homes.',
   url: `${baseUrl}${CATARINA_PATH}`,
-  image: CATARINA_PHOTOS.map((p) => ({
+  image: [...CATARINA_SHOOT, ...CATARINA_PHOTOS].map((p) => ({
     '@type': 'ImageObject',
     contentUrl: `${baseUrl}${p.src}`,
     name: `${p.title}, Catarina by Sandane Homes`,

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'url';
 import { blogPosts } from './src/data/blogPosts.js';
 import { landingPages } from './src/data/landingPages.js';
 import { koreanStayPages, koreanStayRoutes, stayPath } from './src/data/koreanStays.js';
-import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_GLANCE, CATARINA_FORM_ANCHOR, CATARINA_WHATSAPP, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
+import { CATARINA_SLUG, CATARINA_PATH, CATARINA_PHOTOS, CATARINA_SHOOT, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_GLANCE, CATARINA_FORM_ANCHOR, CATARINA_WHATSAPP, catarinaHouseSchema, catarinaPhoto } from './src/data/catarina.js';
 import { catarinaPages } from './src/data/catarinaPages.js';
 import { INVITE_PAGES_SEO, INVITE_MAKER_PATH } from './src/data/catarinaInvite.js';
 import { PLANNER_PAGES_SEO, LONG_WEEKENDS_PATH, COST_SPLITTER_PATH, LONG_WEEKENDS_2027, LONG_WEEKENDS_FAQS, HOLIDAYS_2027, HOLIDAY_SOURCE, longDate, dayMonth, weekdayOf, daysBetween, holidayName } from './src/data/catarinaPlanners.js';
@@ -1603,7 +1603,7 @@ const highPrioritySlugs = [
 
 // Photos of a page, for Google Images (only Catarina has stable public photo URLs so far).
 const sitemapImages = (slug) => (slug === CATARINA_SLUG
-  ? CATARINA_PHOTOS.map((p) => `    <image:image>\n      <image:loc>${BASE_URL}${p.src}</image:loc>\n    </image:image>\n`).join('')
+  ? [...CATARINA_SHOOT, ...CATARINA_PHOTOS].map((p) => `    <image:image>\n      <image:loc>${BASE_URL}${p.src}</image:loc>\n    </image:image>\n`).join('')
   : '');
 
 const catarinaPagesXml = (currentDate) => catarinaPages.map((page) =>
@@ -1814,7 +1814,7 @@ function buildCatarinaSitemapXml() {
     `  <url>\n    <loc>${BASE_URL}${loc}</loc>\n    <lastmod>${today}</lastmod>\n    <changefreq>${freq}</changefreq>\n    <priority>${priority}</priority>\n${images.map(img).join('')}  </url>\n`;
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n`;
   // The villa page: day, night and monthly bookings, every photo.
-  xml += url(CATARINA_PATH, '1.0', 'daily', CATARINA_PHOTOS.map((p) => p.src));
+  xml += url(CATARINA_PATH, '1.0', 'daily', [...CATARINA_SHOOT, ...CATARINA_PHOTOS].map((p) => p.src));
   // Booking pages: parties, staycations (per night), events and shoots.
   catarinaPages.forEach((page) => { xml += url(page.path, '0.95', 'weekly', page.photos.map((k) => catarinaPhoto(k).src)); });
   // Free party invite maker for Catarina hosts.

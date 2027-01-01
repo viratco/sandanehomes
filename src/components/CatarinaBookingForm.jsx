@@ -14,6 +14,7 @@ const WHATSAPP_NUMBER = '918826269690';
 export const CATARINA_FORM_ID = CATARINA_FORM_ANCHOR;
 
 const PLANS = [
+    ['room', 'A room (night, week or month)'],
     ['party', 'Party or celebration'],
     ['staycation', 'Staycation'],
     ['shoot', 'Shoot or small function'],
@@ -26,7 +27,8 @@ const BOOKING_FOR = [
     ['monthly', 'Monthly'],
 ];
 const GUESTS = ['1–5', '6–10', '11–15', '16–20']; // 20 guests is the villa's limit
-const DEFAULT_FOR = { party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
+const ROOM_GUESTS = ['1', '2', '2 adults + 1 child']; // a room takes up to 2 adults and 1 child
+const DEFAULT_FOR = { room: 'overnight', party: 'day', staycation: 'overnight', shoot: 'day', offsite: 'day', 'long-stay': 'monthly' };
 
 const label = (list, key) => (list.find(([k]) => k === key) || [])[1] || '';
 const niceDate = (iso) => (iso ? new Date(`${iso}T00:00:00`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
@@ -152,7 +154,15 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
     const choosePlan = (key) => {
         setPlan(key);
         setBookingFor(DEFAULT_FOR[key]);
+        if ((key === 'room') !== (plan === 'room')) setGuests('');
     };
+
+    // Other parts of the page (the "Book a Room" button) can preselect a plan.
+    useEffect(() => {
+        const onPlan = (e) => { if (e.detail) { setPlan(e.detail); setBookingFor(DEFAULT_FOR[e.detail]); setGuests(''); } };
+        window.addEventListener('catarina:plan', onPlan);
+        return () => window.removeEventListener('catarina:plan', onPlan);
+    }, []);
 
     // WebMCP (Chrome's tools for AI agents, in origin trial): an agent helping the visitor can read
     // Catarina's key facts and fill in this form for them. The agent never sends the enquiry: the
@@ -325,7 +335,7 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
 
                             <div className="cbf-step">
                                 <p className="cbf-step-label"><span className="cbf-num">3</span>How many guests?</p>
-                                <Chips options={GUESTS.map((g) => [g, g])} value={guests} onChange={setGuests} labelText="Number of guests" />
+                                <Chips options={(plan === 'room' ? ROOM_GUESTS : GUESTS).map((g) => [g, g])} value={guests} onChange={setGuests} labelText="Number of guests" />
                             </div>
 
                             <div className="cbf-step">

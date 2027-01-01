@@ -1,13 +1,14 @@
-import React from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../SEO';
 import Header from '../Header';
 import SubpageNav from '../SubpageNav';
 import Footer from '../Footer';
 import './SandaneHomes.css';
+import './Catarina.css';
 import { getLandingPage } from '../../data/landingPages';
 import {
-    CATARINA_SLUG, CATARINA_PHOTOS, CATARINA_GUIDES, CATARINA_FACTS, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
+    CATARINA_SLUG, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_ROOM_OTAS, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
@@ -53,7 +54,67 @@ const ServiceCard = ({ icon: Icon, desc }) => (
 const prose = { fontSize: '17px', color: '#444', lineHeight: 1.8, margin: '0 0 18px' };
 const linkStyle = { color: '#8B7355', fontWeight: 600 };
 
+// The gallery on this page, grouped by part of the house. New shoot first; the older photos
+// cover the rooms the shoot didn't (dining, bar, closet, temple, courtyard, rooftop, parking).
+const GALLERY = [
+    ['Living & Entertaining', ['living-lounge', 'sitting-area', 'tv-lounge-dining', 'games-lounge', 'billiards-table', 'bar-lounge']],
+    ['Kitchen & Dining', ['island-kitchen', 'kitchen-appliances', 'dining']],
+    ['Bedrooms & Bathrooms', ['bedroom-king', 'bedroom-balcony', 'bedroom-lamp', 'ensuite-bathroom', 'tea-tray', 'walk-in-closet']],
+    ['Stairs, Lift & Upstairs', ['lift-staircase', 'chandelier-stairwell', 'upstairs-lounge']],
+    ['Outdoors & More', ['rooftop-lawn', 'courtyard', 'prayer-room', 'stilt-parking']],
+];
+const MOSAIC = ['chandelier-detail', 'games-lounge', 'island-kitchen', 'bedroom-king', 'ensuite-bathroom'];
+
+const Photo = ({ photo, sizes, className, loading = 'lazy', ...rest }) => (
+    <img
+        src={catarinaSized(photo, photo.portrait ? 800 : 1200)}
+        srcSet={catarinaSrcSet(photo)}
+        sizes={sizes}
+        alt={catarinaPhotoAlt(photo)}
+        className={className}
+        loading={loading}
+        width={photo.portrait ? 800 : 1200}
+        height={photo.portrait ? 1200 : 800}
+        {...rest}
+    />
+);
+
+// "Book a Room": a list of booking platforms for a single room, plus a direct enquiry that
+// preselects "A room" in the booking form below.
+const RoomMenu = ({ onClose }) => {
+    const ref = useRef(null);
+    useEffect(() => {
+        const away = (e) => { if (ref.current && !ref.current.parentElement.contains(e.target)) onClose(); };
+        const esc = (e) => { if (e.key === 'Escape') onClose(); };
+        document.addEventListener('mousedown', away);
+        document.addEventListener('keydown', esc);
+        return () => { document.removeEventListener('mousedown', away); document.removeEventListener('keydown', esc); };
+    }, [onClose]);
+    const direct = () => {
+        window.dispatchEvent(new CustomEvent('catarina:plan', { detail: 'room' }));
+        document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' });
+        onClose();
+    };
+    return (
+        <div className="cat-room-menu" ref={ref} role="dialog" aria-label="Book a room at Catarina">
+            <h3>Book a room</h3>
+            <p>One ensuite room for up to 2 adults and a child, by the night, week or month.</p>
+            {CATARINA_ROOM_OTAS.map((ota) => (ota.url ? (
+                <a key={ota.name} className="cat-ota" href={ota.url} target="_blank" rel="noopener noreferrer"
+                    onClick={() => trackCatarinaLead(`ota_${ota.name.toLowerCase().replace(/[^a-z]/g, '')}`)}>
+                    {ota.name} <FaArrowRight size={12} />
+                </a>
+            ) : (
+                <span key={ota.name} className="cat-ota is-soon" aria-disabled="true">{ota.name} <small>Link coming soon</small></span>
+            )))}
+            <button type="button" className="cat-room-direct" onClick={direct}>Or enquire with us directly</button>
+        </div>
+    );
+};
+
 const Catarina = () => {
+    const [roomMenu, setRoomMenu] = useState(false);
+    const hero = catarinaPhoto('living-lounge');
     const page = getLandingPage(CATARINA_SLUG);
 
     const services = [
@@ -85,7 +146,7 @@ const Catarina = () => {
                     {/* Lifted so the keyword line above the name doesn't push it into the stats card. */}
                     <h1 className="sandane-hero-title" style={{ marginTop: '-48px' }}>
                         <span style={{ display: 'block', fontFamily: "'Montserrat', sans-serif", fontSize: '12px', letterSpacing: '1.5px', lineHeight: 1.6, textTransform: 'uppercase', color: '#8B7355', fontWeight: 600, marginBottom: '12px' }}>
-                            Luxury 5 BHK Villa in Gurgaon · Book by the Day, Night or Month
+                            Luxury 5 BHK Villa in Gurgaon · A Room or the Whole Villa
                         </span>
                         Catarina<br />
                         <span style={{ fontSize: '32px', fontWeight: '400' }}>by Sandane Homes</span>
@@ -93,16 +154,7 @@ const Catarina = () => {
                 </div>
 
                 <div className="sandane-hero-image">
-                    <img
-                        src={catarinaSized(CATARINA_PHOTOS[0], 1200)}
-                        srcSet={catarinaSrcSet(CATARINA_PHOTOS[0])}
-                        sizes="(max-width: 900px) 100vw, 50vw"
-                        alt={catarinaPhotoAlt(CATARINA_PHOTOS[0])}
-                        className="sandane-hero-img-el"
-                        width="2000"
-                        height="1500"
-                        fetchpriority="high"
-                    />
+                    <Photo photo={hero} sizes="(max-width: 900px) 100vw, 50vw" className="sandane-hero-img-el" loading="eager" fetchpriority="high" style={{ objectPosition: 'center' }} />
                 </div>
 
                 {/* Stats Bar Overlay */}
@@ -113,10 +165,16 @@ const Catarina = () => {
                     </div>
                 </div>
 
-                <div className="sandane-floating-buttons">
-                    {/* Book Now opens the Catarina booking form below; WhatsApp stays one tap away. */}
+                <div className="sandane-floating-buttons cat-hero-buttons">
+                    {/* Book a Room opens the list of booking platforms; Book the Villa opens the form below. */}
+                    <div className="cat-room-wrap">
+                        <button className="btn-book btn-room" aria-expanded={roomMenu} onClick={() => setRoomMenu((o) => !o)}>
+                            Book a Room
+                        </button>
+                        {roomMenu && <RoomMenu onClose={() => setRoomMenu(false)} />}
+                    </div>
                     <button className="btn-book" onClick={() => document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' })}>
-                        Book Now
+                        Book the Villa
                     </button>
                     <button className="btn-contact" onClick={() => { trackCatarinaLead('whatsapp'); window.open(WHATSAPP, '_blank'); }}>
                         WhatsApp Us
@@ -163,6 +221,19 @@ const Catarina = () => {
                 </div>
             </div>
 
+            {/* Photo mosaic */}
+            <div className="cat-mosaic">
+                {MOSAIC.map((key) => {
+                    const photo = catarinaPhoto(key);
+                    return (
+                        <figure key={key}>
+                            <Photo photo={photo} sizes="(max-width: 900px) 50vw, 420px" />
+                            <figcaption>{photo.title}</figcaption>
+                        </figure>
+                    );
+                })}
+            </div>
+
             {/* Ways to book: links to the keyword pages */}
             <div className="sandane-rooms-section" style={{ paddingTop: 0 }}>
                 <h4 className="section-subtitle">Book Catarina For</h4>
@@ -207,28 +278,33 @@ const Catarina = () => {
             <div className="sandane-rooms-section">
                 <h4 className="section-subtitle">Inside the Villa</h4>
                 <h2 className="section-title">
-                    A Whole House to Yourself <br /> Explore Catarina
+                    Explore Catarina <br /> Room by Room
                 </h2>
 
-                <div className="rooms-grid rooms-grid-3">
-                    {CATARINA_PHOTOS.map((photo) => (
-                        <div key={photo.title} className="room-card">
-                            <div className="room-image-container">
-                                <img
-                                    src={catarinaSized(photo, 800)}
-                                    srcSet={catarinaSrcSet(photo)}
-                                    sizes="(max-width: 768px) 100vw, 400px"
-                                    alt={catarinaPhotoAlt(photo)}
-                                    className="room-image"
-                                    loading="lazy"
-                                    width="600"
-                                    height="450"
-                                />
-                            </div>
-                            <h3 className="room-title">{photo.title}</h3>
-                            <p className="room-desc">{photo.desc}</p>
+                {GALLERY.map(([group, keys]) => (
+                    <div key={group} className="cat-gallery-group">
+                        <h3>{group}</h3>
+                        <div className="rooms-grid rooms-grid-3">
+                            {keys.map(catarinaPhoto).map((photo) => (
+                                <div key={photo.key} className="room-card">
+                                    <div className="room-image-container">
+                                        <Photo photo={photo} sizes="(max-width: 768px) 100vw, 400px" className="room-image" />
+                                    </div>
+                                    <h4 className="room-title">{photo.title}</h4>
+                                    <p className="room-desc">{photo.desc}</p>
+                                </div>
+                            ))}
                         </div>
-                    ))}
+                    </div>
+                ))}
+            </div>
+
+            {/* Full-width photo */}
+            <div className="cat-banner">
+                <Photo photo={catarinaPhoto('upstairs-landing')} sizes="100vw" />
+                <div className="cat-banner-text">
+                    <span>Catarina by Sandane Homes</span>
+                    <h2>Five ensuite rooms, a private lift and a whole house around you</h2>
                 </div>
             </div>
 
