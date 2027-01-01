@@ -118,6 +118,8 @@ export const catarinaPages = [
       ['FaBolt', '100% power backup'],
     ],
     faqs: [
+      { question: 'What can you do on a staycation in Gurgaon?', answer: 'At Catarina: watch a film in the home theatre, cook together in the island kitchen, relax on the rooftop lawn or in the courtyard, and have a bonfire on a winter evening. Nearby, Galleria Market, Cyber Hub, Leisure Valley Park and the Aravalli trails make easy outings. See our guide to a staycation in Gurgaon with activities.' },
+      { question: 'Where can I go for a staycation in Gurgaon?', answer: 'Catarina by Sandane Homes is a private 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road: book the whole villa for family or friends, up to 20 guests, or a single ensuite room, by the night.' },
       { question: 'Is there a staycation near Gurgaon without a long drive?', answer: 'Yes. Catarina is in the city, in Sushant Lok 3 (Sector 57) near Golf Course Road, so there is no highway drive. Book the whole villa, or a single ensuite room by the night.' },
       {question: "Is Catarina good for a staycation in Gurgaon for family?", answer: "Yes. Book the whole villa for the family: five ensuite bedrooms, a private lift, a home theatre, a kitchen and a rooftop lawn, and pets are welcome."},
       {question: "Does Catarina have a pool?", answer: "No. Catarina has no pool. It has a rooftop lawn, a courtyard, a home theatre and a bar lounge."},

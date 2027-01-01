@@ -119,7 +119,7 @@ export const gurugramHubFaqs = [
   },
   {
     q: 'Do you have a villa for rent in Gurgaon?',
-    a: 'Yes. Catarina by Sandane Homes is an entire furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), with a private garden, private lift, open terrace and car parking, booked by the night or by the month.',
+    a: 'Yes. Catarina by Sandane Homes is a furnished 5 BHK villa of 6,000 sq ft in Sushant Lok 3 (Sector 57), with a courtyard, rooftop lawn, private lift and car parking. Book the whole villa by the night or by the month, or a single ensuite room by the night, week or month.',
   },
   {
     q: 'Can I book a villa in Gurgaon for a party or for one night?',
