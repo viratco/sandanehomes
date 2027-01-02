@@ -6,7 +6,7 @@ import sandaneHomeImg from '../assets/sandane-night-facade.jpg';
 import pineTalesImg from '../assets/IMG_6598.JPG';
 import glamMainImg from '../assets/glam_main.jpg'; // New Glam image
 import amaraImg from '../assets/amara_facade.jpg';
-import catarinaImg from '../assets/catarina-living-foyer.webp'; // Catarina villa, Sushant Lok 3
+import catarinaImg from '../assets/catarina-living-lounge.webp'; // Catarina villa, Sushant Lok 3 (living lounge, professional shoot)
 import cocoFacadeImg from '../assets/coco_facade.jpg'; // CoCo House facade image
 import './ApartmentTypes.css'; // Import the new CSS
 
