@@ -57,15 +57,6 @@ export const CATARINA_SHOOT = [
   { key: 'tea-tray', src: `${IMG}tea-tray.webp`, title: 'Tea & Coffee Tray', desc: 'A kettle, mugs and a tea and coffee tray in the room.' },
 ];
 
-// Booking platforms for a single room, shown by the "Book a Room" button on the villa page.
-// Placeholders until the owner sends the listing links: an entry with no url shows as "Link coming soon".
-export const CATARINA_ROOM_OTAS = [
-  { name: 'Booking.com', url: '' },
-  { name: 'Airbnb', url: '' },
-  { name: 'MakeMyTrip', url: '' },
-  { name: 'Agoda', url: '' },
-];
-
 export const catarinaPhoto = (key) => CATARINA_PHOTOS.find((p) => p.key === key) || CATARINA_SHOOT.find((p) => p.key === key);
 // Smaller copies (made with sharp: -800 and -1200 widths) so phones don't download the 2000px
 // originals. The originals stay for structured data and the image sitemap.

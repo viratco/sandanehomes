@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { FaWhatsapp, FaCheckCircle, FaCheck } from 'react-icons/fa';
+import { FaWhatsapp, FaCheckCircle, FaCheck, FaPhoneAlt } from 'react-icons/fa';
 import { catarinaPhoto, catarinaSized, catarinaPhotoAlt, CATARINA_FORM_ANCHOR, CATARINA_FACTS } from '../data/catarina';
 import { sendForm } from '../utils/sendForm';
 
@@ -343,6 +343,9 @@ const CatarinaBookingForm = ({ defaultPlan = '', heading = 'Check Availability',
                     </div>
                     <a className="cbf-wa" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
                         <FaWhatsapp size={18} color="#25D366" /> Prefer WhatsApp? +91 88262 69690
+                    </a>
+                    <a className="cbf-wa" href="tel:+918826269690" style={{ display: 'flex', width: 'fit-content', marginTop: '14px' }}>
+                        <FaPhoneAlt size={15} color="#8B7355" /> Or call us: +91 88262 69690
                     </a>
                 </div>
 

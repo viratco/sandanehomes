@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../SEO';
 import Header from '../Header';
@@ -8,7 +8,7 @@ import './SandaneHomes.css';
 import './Catarina.css';
 import { getLandingPage } from '../../data/landingPages';
 import {
-    CATARINA_SLUG, CATARINA_GUIDES, CATARINA_FACTS, CATARINA_ROOM_OTAS, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
+    CATARINA_SLUG, CATARINA_GUIDES, CATARINA_FACTS, catarinaPhoto, catarinaPhotoAlt, catarinaSized, catarinaSrcSet,
 } from '../../data/catarina';
 import { GURUGRAM_HUB_PATH } from '../../data/gurugramResidences';
 import CatarinaBookingForm, { CATARINA_FORM_ID } from '../CatarinaBookingForm';
@@ -79,41 +79,7 @@ const Photo = ({ photo, sizes, className, loading = 'lazy', ...rest }) => (
     />
 );
 
-// "Book a Room": a list of booking platforms for a single room, plus a direct enquiry that
-// preselects "A room" in the booking form below.
-const RoomMenu = ({ onClose }) => {
-    const ref = useRef(null);
-    useEffect(() => {
-        const away = (e) => { if (ref.current && !ref.current.parentElement.contains(e.target)) onClose(); };
-        const esc = (e) => { if (e.key === 'Escape') onClose(); };
-        document.addEventListener('mousedown', away);
-        document.addEventListener('keydown', esc);
-        return () => { document.removeEventListener('mousedown', away); document.removeEventListener('keydown', esc); };
-    }, [onClose]);
-    const direct = () => {
-        window.dispatchEvent(new CustomEvent('catarina:plan', { detail: 'room' }));
-        document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' });
-        onClose();
-    };
-    return (
-        <div className="cat-room-menu" ref={ref} role="dialog" aria-label="Book a room at Catarina">
-            <h3>Book a room</h3>
-            <p>One ensuite room for up to 2 adults and a child, by the night, week or month.</p>
-            {CATARINA_ROOM_OTAS.map((ota) => (ota.url ? (
-                <a key={ota.name} className="cat-ota" href={ota.url} target="_blank" rel="noopener noreferrer"
-                    onClick={() => trackCatarinaLead(`ota_${ota.name.toLowerCase().replace(/[^a-z]/g, '')}`)}>
-                    {ota.name} <FaArrowRight size={12} />
-                </a>
-            ) : (
-                <span key={ota.name} className="cat-ota is-soon" aria-disabled="true">{ota.name} <small>Link coming soon</small></span>
-            )))}
-            <button type="button" className="cat-room-direct" onClick={direct}>Or enquire with us directly</button>
-        </div>
-    );
-};
-
 const Catarina = () => {
-    const [roomMenu, setRoomMenu] = useState(false);
     const hero = catarinaPhoto('living-lounge');
     const page = getLandingPage(CATARINA_SLUG);
 
@@ -166,13 +132,10 @@ const Catarina = () => {
                 </div>
 
                 <div className="sandane-floating-buttons cat-hero-buttons">
-                    {/* Book a Room opens the list of booking platforms; Book the Villa opens the form below. */}
-                    <div className="cat-room-wrap">
-                        <button className="btn-book btn-room" aria-expanded={roomMenu} onClick={() => setRoomMenu((o) => !o)}>
-                            Book a Room
-                        </button>
-                        {roomMenu && <RoomMenu onClose={() => setRoomMenu(false)} />}
-                    </div>
+                    {/* Both booking buttons open the form below, with "A room" or "The whole villa" already picked. */}
+                    <button className="btn-book btn-room" onClick={() => { window.dispatchEvent(new CustomEvent('catarina:plan', { detail: 'room' })); document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' }); }}>
+                        Book a Room
+                    </button>
                     <button className="btn-book" onClick={() => { window.dispatchEvent(new CustomEvent('catarina:plan', { detail: 'villa' })); document.getElementById(CATARINA_FORM_ID)?.scrollIntoView({ behavior: 'smooth' }); }}>
                         Book the Villa
                     </button>
