@@ -215,6 +215,7 @@ export default function GurugramJapaneseExpatHousing() {
               ['/blog/gurgaon-rental-guide-japanese-expats-ja', 'グルガオンで賃貸を借りる：家探しの流れと契約の基本'],
               ['/blog/gurgaon-power-backup-rental-guide-ja', '賃貸契約前の停電対策（パワーバックアップ）'],
               ['/blog/boutique-villa-room-gurgaon-long-stay-ja', 'ブティックヴィラの個室で長期滞在'],
+              ['/blog/business-trip-gurgaon-foreign-visitors-where-to-stay-ja', 'グルガオン出張の滞在先ガイド'],
               ['/blog/catarina-5bhk-villa-gurgaon-ja', 'ヴィラ一棟まるごとの長期滞在'],
               ['/blog/hiring-domestic-help-gurgaon-ja', 'メイド・コック・ドライバーの雇い方'],
               ['/blog/leaving-gurgaon-move-out-checklist-ja', '帰任・退去チェックリスト'],

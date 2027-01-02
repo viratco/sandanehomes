@@ -4050,6 +4050,1632 @@ export const catarinaPages = [
       }
     ]
   },
+  {
+    "slug": "15-day-stay-gurgaon",
+    "path": "/catarina/15-day-stay-gurgaon",
+    "metaTitle": "15 Days Stay in Gurgaon | Room or Villa for Two Weeks",
+    "metaDescription": "Staying 15 days in Gurgaon? Book an ensuite room or the whole 5 BHK villa at Catarina, Sushant Lok 3, with daily housekeeping, 300 Mbps Wi-Fi and power backup.",
+    "breadcrumb": "15-day stay",
+    "formPlan": "room",
+    "formHeading": "Check Dates for a 15-Day Stay",
+    "guides": [
+      [
+        "two-week-stay-gurgaon-hotel-serviced-apartment-or-villa-room",
+        "Hotel, serviced apartment or villa room for two weeks?"
+      ],
+      [
+        "room-in-boutique-villa-gurgaon-long-stay-guide",
+        "What a long stay in a villa room includes"
+      ],
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Business trip to Gurgaon: where to stay"
+      ],
+      [
+        "catarina-whole-villa-or-single-room-which-to-book",
+        "Whole villa or a single room?"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A 15-Day Stay",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "ensuite suites"
+    },
+    "heroPhoto": "bedroom-king",
+    "intro": {
+      "eyebrow": "Two weeks, without living out of a suitcase",
+      "title": "Long Enough to Settle In, <br /> Short Enough to Skip the Lease",
+      "paragraphs": [
+        "Fifteen days is an awkward length for a stay in Gurgaon. It is long for a hotel room, and far too short for a flat on an 11-month lease. Catarina by Sandane Homes suits stays like this: a furnished 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, where you can book one ensuite room or the whole house.",
+        "A room gives you a private suite with its own bathroom and walk-in closet, and shared use of the island kitchen, dining room, living room, home theatre, courtyard and rooftop lawn. Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking are included.",
+        "Two weeks is long enough to want your own space to cook, work and unwind. The kitchen is fully equipped, the Wi-Fi holds up for video calls, and with only five suites the house stays quiet. For longer stays our team can also wash, iron or dry clean your clothes.",
+        "It suits consultants on a project, visiting executives, families between homes and guests in Gurgaon for treatment or a family event. Foreign guests are registered through Form C, companies get a GST invoice, and our team can help in Japanese."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Company visits",
+        "A quiet base for a business trip.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Project teams",
+        "Five suites under one roof.",
+        "/catarina/project-team-accommodation-gurgaon"
+      ],
+      [
+        "FaLaptop",
+        "Longer stays",
+        "By the week or the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One room",
+        "A private ensuite suite.",
+        "/catarina/room-in-villa-gurgaon"
+      ],
+      [
+        "FaHome",
+        "Families",
+        "Space, a kitchen and a lift.",
+        "/catarina/family-staycation-gurgaon"
+      ],
+      [
+        "FaCrown",
+        "The whole villa",
+        "All five suites, just for you.",
+        "/catarina/luxury-villa-stay-gurugram"
+      ]
+    ],
+    "photos": [
+      "bedroom-king",
+      "ensuite-bathroom",
+      "island-kitchen",
+      "living-room",
+      "upstairs-lounge",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can I book a room in Gurgaon for 15 days?",
+        "answer": "Yes. Catarina's ensuite rooms are booked by the night, the week or the month, so a 15-day stay is easy to arrange. You can also book the whole villa."
+      },
+      {
+        "question": "What is included?",
+        "answer": "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup, parking and shared use of the kitchen, dining room, living room, home theatre, courtyard and rooftop lawn. Breakfast and meals are not included."
+      },
+      {
+        "question": "Can I cook during my stay?",
+        "answer": "Yes. Guests share a fully equipped island kitchen. Breakfast is not included."
+      },
+      {
+        "question": "Is laundry available on a longer stay?",
+        "answer": "Yes. For longer stays our team can wash, iron or dry clean your clothes. They will tell you the prices."
+      },
+      {
+        "question": "How many people can stay in one room?",
+        "answer": "Up to two adults and one child."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "Where is Catarina?",
+        "answer": "In a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road."
+      },
+      {
+        "question": "How much does a 15-day stay cost?",
+        "answer": "We do not publish prices. Tell us your dates and whether you need one room or more, and we will send a quote for the whole stay. WhatsApp +91 88262 69690."
+      }
+    ]
+  },
+  {
+    "slug": "short-term-stay-gurgaon",
+    "path": "/catarina/short-term-stay-gurgaon",
+    "metaTitle": "Short-Term Stay in Gurgaon | Catarina Villa, Nights to Weeks",
+    "metaDescription": "A short-term stay in Gurgaon from one night to a few weeks: an ensuite room or the whole 5 BHK villa at Catarina, Sushant Lok 3, near Golf Course Road. Daily housekeeping.",
+    "breadcrumb": "Short-term stay",
+    "formPlan": "room",
+    "formHeading": "Check Availability for a Short Stay",
+    "guides": [
+      [
+        "two-week-stay-gurgaon-hotel-serviced-apartment-or-villa-room",
+        "Hotel, serviced apartment or villa room?"
+      ],
+      [
+        "boutique-hotel-vs-boutique-villa-gurgaon",
+        "Boutique hotel or boutique villa?"
+      ],
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Business trip to Gurgaon: where to stay"
+      ],
+      [
+        "sushant-lok-3-sector-57-gurugram-area-guide",
+        "Sushant Lok 3 (Sector 57): area guide"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Short-Term Stay",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "1",
+      "label": "night minimum"
+    },
+    "heroPhoto": "living-room",
+    "intro": {
+      "eyebrow": "From one night to a few weeks",
+      "title": "A Short Stay that Feels <br /> Like Your Own Home",
+      "paragraphs": [
+        "For a few nights or a few weeks in Gurgaon, most people choose between a hotel and a short-term rental. Catarina by Sandane Homes sits between the two: a furnished 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, run day to day by our own team.",
+        "Book one ensuite room, a few rooms, or the whole villa. The minimum stay is one night, and longer stays are booked by the week.",
+        "Every stay includes daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking. Guests share a fully equipped island kitchen, a living room, a home theatre, a courtyard and a rooftop lawn, and a private lift serves every floor.",
+        "Short stays here suit business visitors, families in town for a wedding or treatment, and guests from abroad who want a quieter place than a large hotel. Foreign guests are registered through Form C, and companies get a GST invoice."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Company visits",
+        "A quiet base for a business trip.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaRing",
+        "Wedding guests",
+        "Five suites for the family.",
+        "/catarina/villa-for-wedding-guests-gurgaon"
+      ],
+      [
+        "FaHome",
+        "Families",
+        "Space, a kitchen and a lift.",
+        "/catarina/family-staycation-gurgaon"
+      ],
+      [
+        "FaMoon",
+        "Two weeks",
+        "A 15-day stay, arranged simply.",
+        "/catarina/15-day-stay-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One room",
+        "A private ensuite suite.",
+        "/catarina/room-in-villa-gurgaon"
+      ],
+      [
+        "FaPaw",
+        "With pets",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "living-room",
+      "bedroom-suite",
+      "kitchen",
+      "tv-lounge-dining",
+      "courtyard",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "What is the minimum stay?",
+        "answer": "One night. Longer stays are booked by the week or the month."
+      },
+      {
+        "question": "Can I book one room instead of the whole villa?",
+        "answer": "Yes. Each of the five ensuite rooms can be booked on its own, or you can book the whole villa."
+      },
+      {
+        "question": "What is included?",
+        "answer": "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup, parking and shared use of the kitchen, dining room, living room, home theatre, courtyard and rooftop lawn. Breakfast and meals are not included."
+      },
+      {
+        "question": "How many people can stay in one room?",
+        "answer": "Up to two adults and one child."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "Where is Catarina?",
+        "answer": "In a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "company-visit-stay-gurgaon",
+    "path": "/catarina/company-visit-stay-gurgaon",
+    "metaTitle": "Company Visit Stay in Gurgaon | Villa for Visiting Teams",
+    "metaDescription": "Hosting visitors from head office or overseas? Catarina, a serviced 5 BHK villa near Golf Course Road, Gurgaon, has five ensuite suites, fast Wi-Fi, a GST invoice and Form C.",
+    "breadcrumb": "Company visits",
+    "formPlan": "staycation",
+    "formHeading": "Plan a Stay for Your Visitors",
+    "guides": [
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Business trip to Gurgaon: a guide for foreign visitors"
+      ],
+      [
+        "corporate-housing-villa-vs-serviced-apartment-vs-hotel-gurgaon",
+        "Villa, serviced apartment or hotel?"
+      ],
+      [
+        "employee-housing-policy-gurgaon-hr-guide",
+        "Setting a housing policy for visitors"
+      ],
+      [
+        "two-week-stay-gurgaon-hotel-serviced-apartment-or-villa-room",
+        "Planning a two-week visit"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Stay for Company Visits",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "300",
+      "label": "Mbps Wi-Fi"
+    },
+    "heroPhoto": "living-foyer",
+    "intro": {
+      "eyebrow": "For head-office visits, audits and client teams",
+      "title": "Look After Your Visitors <br /> the Way You Would at Home",
+      "paragraphs": [
+        "When colleagues fly in from head office, a client team arrives for a project review or a new leader visits the India team, where they stay shapes the trip. Catarina by Sandane Homes is a serviced 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, with five ensuite suites under one roof.",
+        "Book one room for a single visitor or the whole villa for a visiting team. Each visitor gets a private suite with an ensuite bathroom and walk-in closet, 300 Mbps Wi-Fi for calls, and 100% power backup, so work never stops.",
+        "In the evening the team can meet in the living room or bar lounge, put a presentation on the home theatre screen, or unwind on the rooftop lawn. You can also host a small dinner at the house for up to 20 guests.",
+        "The paperwork is handled properly: we register foreign visitors through Form C, the company gets a GST invoice, and our team can help Japanese visitors in Japanese. Daily housekeeping and parking for six cars are included."
+      ]
+    },
+    "occasions": [
+      [
+        "FaCrown",
+        "Visiting leaders",
+        "A private house for senior guests.",
+        "/catarina/executive-guest-house-villa-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Project teams",
+        "Five suites under one roof.",
+        "/catarina/project-team-accommodation-gurgaon"
+      ],
+      [
+        "FaUtensils",
+        "Team dinners",
+        "Host up to 20 at the house.",
+        "/catarina/corporate-event-venue-gurgaon"
+      ],
+      [
+        "FaBriefcase",
+        "Offsites",
+        "A day away from the office.",
+        "/catarina/corporate-offsite-venue-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One visitor",
+        "A single ensuite suite.",
+        "/catarina/single-room-corporate-stay-gurgaon"
+      ],
+      [
+        "FaLeaf",
+        "Foreign guests",
+        "Form C and help in Japanese.",
+        "/catarina/foreign-guests-stay-gurgaon"
+      ]
+    ],
+    "photos": [
+      "living-foyer",
+      "bar-lounge",
+      "dining",
+      "bedroom-suite",
+      "tv-lounge-dining",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we house a visiting team at Catarina?",
+        "answer": "Yes. Book the whole villa and each visitor gets one of the five ensuite suites, with shared living spaces for the team."
+      },
+      {
+        "question": "Can one visitor book a single room?",
+        "answer": "Yes. Each ensuite room can be booked on its own by the night, the week or the month."
+      },
+      {
+        "question": "Can visitors work from the house?",
+        "answer": "Yes. There is 300 Mbps Wi-Fi and 100% power backup, and the living room and bar lounge work well for calls and small meetings."
+      },
+      {
+        "question": "Can we host a dinner for our visitors?",
+        "answer": "Yes, for up to 20 guests. Drinks are bring-your-own with no corkage. Food can be ordered in, or tell us what you need when you enquire."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "Is breakfast included?",
+        "answer": "No. The island kitchen is available to guests, and food can be ordered in."
+      },
+      {
+        "question": "Where is Catarina?",
+        "answer": "In a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "boutique-hotel-room-gurgaon",
+    "path": "/catarina/boutique-hotel-room-gurgaon",
+    "metaTitle": "Boutique Hotel Room in Gurgaon? Try a Boutique Villa Suite",
+    "metaDescription": "Looking for a boutique hotel room in Gurgaon? Catarina is a five-suite boutique villa in Sushant Lok 3, near Golf Course Road: ensuite rooms and daily housekeeping, by the night or month.",
+    "breadcrumb": "Boutique hotel room",
+    "formPlan": "room",
+    "formHeading": "Check Availability for a Suite",
+    "guides": [
+      [
+        "boutique-hotel-vs-boutique-villa-gurgaon",
+        "Boutique hotel or boutique villa?"
+      ],
+      [
+        "room-in-boutique-villa-gurgaon-long-stay-guide",
+        "What a room in a boutique villa includes"
+      ],
+      [
+        "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+        "Catarina by Sandane Homes: the guide"
+      ],
+      [
+        "sushant-lok-3-sector-57-gurugram-area-guide",
+        "Sushant Lok 3 (Sector 57): area guide"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Boutique Hotel Room",
+      "sub": "alternative in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "suites only"
+    },
+    "heroPhoto": "bedroom-lamp",
+    "intro": {
+      "eyebrow": "Smaller than a hotel, more personal than a rental",
+      "title": "The Feel of a Boutique Hotel, <br /> in a Private Villa",
+      "paragraphs": [
+        "People look for a boutique hotel when they want something more personal than a large chain: fewer rooms, a quieter house and staff who know their name. Catarina by Sandane Homes offers that in a different form. It is not a hotel but a boutique villa: a furnished 5 BHK house in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, with just five guest suites.",
+        "Each suite has an ensuite bathroom and a walk-in closet. Guests share the island kitchen, an eight-seat dining room, a living room, a bar lounge, a home theatre, a courtyard and a rooftop lawn, and a private lift serves every floor.",
+        "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking are included. There is no restaurant or room service and breakfast is not included, but the kitchen is yours to use and food can be ordered in.",
+        "Book a suite by the night, the week or the month, or take all five and have the house to yourselves. Foreign guests are registered through Form C, and companies get a GST invoice."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBed",
+        "One suite",
+        "A private ensuite room.",
+        "/catarina/boutique-suite-gurugram"
+      ],
+      [
+        "FaLaptop",
+        "Long stays",
+        "By the week or the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaHeart",
+        "Couples",
+        "A quiet escape in the city.",
+        "/catarina/staycation-gurgaon"
+      ],
+      [
+        "FaBriefcase",
+        "Business trips",
+        "A calm base near Golf Course Road.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaCrown",
+        "The whole villa",
+        "All five suites, just for you.",
+        "/catarina/luxury-villa-stay-gurugram"
+      ],
+      [
+        "FaPaw",
+        "With pets",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "bedroom-lamp",
+      "bedroom-balcony",
+      "ensuite-bathroom",
+      "chandelier-stairwell",
+      "living-lounge",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Is Catarina a boutique hotel?",
+        "answer": "Catarina is a boutique villa rather than a hotel: a private house with five guest suites, run by our team. It has no restaurant or room service."
+      },
+      {
+        "question": "How is a boutique villa different from a boutique hotel?",
+        "answer": "A boutique villa has fewer rooms and shared living spaces such as a kitchen, living room and rooftop, like a private home. A boutique hotel usually has more rooms, a restaurant and room service."
+      },
+      {
+        "question": "Can I book just one room?",
+        "answer": "Yes. Each of the five ensuite suites can be booked on its own by the night, the week or the month."
+      },
+      {
+        "question": "What is included?",
+        "answer": "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup, parking and shared use of the kitchen, dining room, living room, home theatre, courtyard and rooftop lawn. Breakfast and meals are not included."
+      },
+      {
+        "question": "How many people can stay in one room?",
+        "answer": "Up to two adults and one child."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Where is Catarina?",
+        "answer": "In a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "boutique-suite-gurugram",
+    "path": "/catarina/boutique-suite-gurugram",
+    "metaTitle": "Suite Room in a Boutique Villa, Gurugram | Ensuite & Walk-in",
+    "metaDescription": "A suite room in a boutique villa in Gurugram: private ensuite bathroom, walk-in closet and daily housekeeping at Catarina, Sushant Lok 3. By the night, the week or the month.",
+    "breadcrumb": "Boutique suite",
+    "formPlan": "room",
+    "formHeading": "Check Availability for a Suite",
+    "guides": [
+      [
+        "room-in-boutique-villa-gurgaon-long-stay-guide",
+        "What a long stay in a villa suite includes"
+      ],
+      [
+        "boutique-hotel-vs-boutique-villa-gurgaon",
+        "Boutique hotel or boutique villa?"
+      ],
+      [
+        "boutique-villa-room-gurgaon-long-stay-ja",
+        "ブティックヴィラの個室（日本語）"
+      ],
+      [
+        "boutique-villa-room-gurgaon-long-stay-ko",
+        "부티크 빌라 객실 (한국어)"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Boutique Suite",
+      "sub": "in Gurugram"
+    },
+    "stat": {
+      "number": "300",
+      "label": "Mbps Wi-Fi"
+    },
+    "heroPhoto": "bedroom-suite",
+    "intro": {
+      "eyebrow": "Your own suite in a five-suite house",
+      "title": "A Suite with Room to Breathe, <br /> in a Quiet Villa",
+      "paragraphs": [
+        "A suite at Catarina by Sandane Homes is a private ensuite room in a boutique 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurugram, near Golf Course Road. There are only five suites in the house, so it stays calm and personal.",
+        "Every suite has its own bathroom and a walk-in closet, with fresh linen and daily housekeeping. A suite sleeps up to two adults and one child.",
+        "Outside your suite, the house is shared with a few other guests: a fully equipped island kitchen, an eight-seat dining room, a living room, a bar lounge, a home theatre, a courtyard and a rooftop lawn. A private lift serves every floor, and 300 Mbps Wi-Fi and 100% power backup are included.",
+        "Book a suite by the night, the week or the month. It suits business travellers, couples, expats waiting for their home or shipment, and visitors from abroad. Our team can help in Japanese."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Business travel",
+        "A calm base for work trips.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaHeart",
+        "Couples",
+        "A quiet escape in the city.",
+        "/catarina/staycation-gurgaon"
+      ],
+      [
+        "FaLaptop",
+        "Long stays",
+        "By the week or the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaLeaf",
+        "Foreign guests",
+        "Form C and help in Japanese.",
+        "/catarina/foreign-guests-stay-gurgaon"
+      ],
+      [
+        "FaMoon",
+        "Two weeks",
+        "A 15-day stay.",
+        "/catarina/15-day-stay-gurgaon"
+      ],
+      [
+        "FaCrown",
+        "The whole villa",
+        "All five suites together.",
+        "/catarina/luxury-villa-stay-gurugram"
+      ]
+    ],
+    "photos": [
+      "bedroom-suite",
+      "walk-in-closet",
+      "ensuite-bathroom",
+      "bedroom-king",
+      "upstairs-landing",
+      "living-room"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "What is in a suite at Catarina?",
+        "answer": "A private bedroom with an ensuite bathroom and a walk-in closet, fresh linen and daily housekeeping."
+      },
+      {
+        "question": "How many people can stay in one room?",
+        "answer": "Up to two adults and one child."
+      },
+      {
+        "question": "Can I book a suite for a month?",
+        "answer": "Yes. Suites are booked by the night, the week or the month."
+      },
+      {
+        "question": "What do guests share?",
+        "answer": "The island kitchen, dining room, living room, bar lounge, home theatre, courtyard and rooftop lawn. A private lift serves every floor."
+      },
+      {
+        "question": "Is breakfast included?",
+        "answer": "No. Guests can use the kitchen or order food in."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Where is Catarina?",
+        "answer": "In a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "stay-near-offices-gurgaon",
+    "path": "/catarina/stay-near-offices-gurgaon",
+    "metaTitle": "Stay near Offices in Gurgaon | Villa near Golf Course Road",
+    "metaDescription": "A stay near Gurgaon's offices: Catarina, a serviced villa in Sushant Lok 3 (Sector 57) near Golf Course Road, the Extension Road and Sohna Road. Rooms or the whole 5 BHK.",
+    "breadcrumb": "Near offices",
+    "formPlan": "room",
+    "formHeading": "Tell Us Where Your Office Is",
+    "guides": [
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Business trip to Gurgaon: choosing where to stay"
+      ],
+      [
+        "sushant-lok-3-sector-57-gurugram-area-guide",
+        "Sushant Lok 3 (Sector 57): area guide"
+      ],
+      [
+        "corporate-housing-villa-vs-serviced-apartment-vs-hotel-gurgaon",
+        "Villa, serviced apartment or hotel?"
+      ],
+      [
+        "two-week-stay-gurgaon-hotel-serviced-apartment-or-villa-room",
+        "Planning a two-week work trip"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Stay near Offices",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "100%",
+      "label": "power backup"
+    },
+    "heroPhoto": "living-lounge",
+    "intro": {
+      "eyebrow": "Golf Course Road, the Extension Road and Sohna Road",
+      "title": "Close to Where Gurgaon Works, <br /> Away from the Noise",
+      "paragraphs": [
+        "Many of Gurgaon's offices sit along Golf Course Road, Golf Course Extension Road and Sohna Road. Catarina by Sandane Homes is in Sushant Lok 3 (Sector 57), in a gated community near Golf Course Road, so it is well placed for these business areas while staying quiet at night.",
+        "Drive times in Gurgaon change a lot with the hour and the traffic. Tell us where your office is and we will tell you honestly how long the trip usually takes, before you book.",
+        "The house is set up for working days: 300 Mbps Wi-Fi, 100% power backup, parking for six cars and daily housekeeping. Each ensuite suite has a walk-in closet, and the living room and bar lounge work well for a quiet call or an evening meeting.",
+        "Book one room for yourself, several for a team, or the whole villa. Stay by the night, the week or the month, with a GST invoice for your company and Form C registration for foreign guests."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Company visits",
+        "A quiet base for a business trip.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Project teams",
+        "Five suites under one roof.",
+        "/catarina/project-team-accommodation-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One room",
+        "A single suite for work stays.",
+        "/catarina/single-room-corporate-stay-gurgaon"
+      ],
+      [
+        "FaLaptop",
+        "Long stays",
+        "By the week or the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaCrown",
+        "Executives",
+        "A private house for senior guests.",
+        "/catarina/executive-guest-house-villa-gurgaon"
+      ],
+      [
+        "FaUtensils",
+        "Team dinners",
+        "Host up to 20 at the house.",
+        "/catarina/corporate-event-venue-gurgaon"
+      ]
+    ],
+    "photos": [
+      "living-lounge",
+      "sitting-area",
+      "bedroom-suite",
+      "dining",
+      "stilt-parking",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Which offices is Catarina near?",
+        "answer": "Catarina is in Sushant Lok 3 (Sector 57), near Golf Course Road, Golf Course Extension Road and Sohna Road, where many of Gurgaon's offices are. Tell us your office address and we will tell you the usual drive time."
+      },
+      {
+        "question": "Is Catarina near Cyber City?",
+        "answer": "Cyber City is further north. Tell us your office timings and we will tell you honestly whether the commute from Sushant Lok 3 suits you."
+      },
+      {
+        "question": "Is there parking for a car and driver?",
+        "answer": "Yes. There is parking for six cars."
+      },
+      {
+        "question": "Is the Wi-Fi good enough for work?",
+        "answer": "Yes. There is 300 Mbps Wi-Fi and 100% power backup."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "corporate-event-venue-gurgaon",
+    "path": "/catarina/corporate-event-venue-gurgaon",
+    "metaTitle": "Corporate Event Venue in Gurgaon | Private Villa for 20",
+    "metaDescription": "A private corporate event venue in Gurgaon for up to 20 guests: client dinners, team evenings and leadership meetings at Catarina, a 5 BHK villa with a rooftop lawn and theatre.",
+    "breadcrumb": "Corporate events",
+    "formPlan": "offsite",
+    "formHeading": "Plan Your Corporate Event",
+    "guides": [
+      [
+        "corporate-housing-villa-vs-serviced-apartment-vs-hotel-gurgaon",
+        "Villa, serviced apartment or hotel for teams?"
+      ],
+      [
+        "farewell-retirement-party-venue-gurgaon-guide",
+        "Farewell and retirement parties"
+      ],
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Hosting visitors from abroad"
+      ],
+      [
+        "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+        "Catarina by Sandane Homes: the guide"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Corporate Event Venue",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests"
+    },
+    "heroPhoto": "rooftop-lawn",
+    "intro": {
+      "eyebrow": "Client dinners, team evenings and leadership meetings",
+      "title": "A Private House for <br /> Small Company Events",
+      "paragraphs": [
+        "Not every company event needs a banquet hall. For a client dinner, a leadership meeting, a welcome evening for visitors from abroad or a small team celebration, a private house is calmer and more personal. Catarina by Sandane Homes is a 5 BHK villa in Sushant Lok 3 (Sector 57), near Golf Course Road, for up to 20 guests.",
+        "Meet in the living room or the eight-seat dining room, put a presentation on the home theatre screen, and move up to the rooftop lawn for the evening. On winter evenings a bonfire is allowed on the rooftop; tell us when you enquire.",
+        "Drinks are bring-your-own with no corkage. Food can be ordered in from nearby restaurants, or tell us what you need when you enquire. Music and timings are confirmed when you book.",
+        "Guests who are travelling can stay the night in the five ensuite suites. The company gets a GST invoice, and foreign guests staying over are registered through Form C."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Offsites",
+        "A day away from the office.",
+        "/catarina/corporate-offsite-venue-gurgaon"
+      ],
+      [
+        "FaGlassCheers",
+        "Office parties",
+        "A private house for the team.",
+        "/catarina/office-party-venue-gurgaon"
+      ],
+      [
+        "FaGift",
+        "Farewells",
+        "Send a colleague off well.",
+        "/catarina/farewell-party-venue-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Visiting teams",
+        "Stay and meet in one place.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaFire",
+        "Bonfire evenings",
+        "The rooftop in winter.",
+        "/catarina/terrace-bonfire-villa-gurgaon"
+      ],
+      [
+        "FaFilm",
+        "Screenings",
+        "A home theatre for the team.",
+        "/catarina/private-theatre-party-gurgaon"
+      ]
+    ],
+    "photos": [
+      "rooftop-lawn",
+      "living-room",
+      "dining",
+      "bar-lounge",
+      "tv-lounge-dining",
+      "courtyard"
+    ],
+    "highlights": [
+      [
+        "FaUsers",
+        "Up to 20 guests"
+      ],
+      [
+        "FaSun",
+        "Rooftop lawn"
+      ],
+      [
+        "FaFilm",
+        "Home theatre"
+      ],
+      [
+        "FaCocktail",
+        "BYOB, no corkage"
+      ],
+      [
+        "FaFire",
+        "Bonfire allowed in winter"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "How many guests can attend?",
+        "answer": "Up to 20."
+      },
+      {
+        "question": "What kind of corporate events suit the villa?",
+        "answer": "Client dinners, leadership meetings, welcome evenings for visitors, small team celebrations, farewells and offsites."
+      },
+      {
+        "question": "Is catering included?",
+        "answer": "No. Food can be ordered in from nearby restaurants, or tell us what you need when you enquire."
+      },
+      {
+        "question": "Can we serve alcohol?",
+        "answer": "Yes. Drinks are bring-your-own with no corkage."
+      },
+      {
+        "question": "Can we show a presentation?",
+        "answer": "Yes. There is a home theatre screen, plus 300 Mbps Wi-Fi and 100% power backup."
+      },
+      {
+        "question": "Is a bonfire allowed?",
+        "answer": "Yes, on the rooftop lawn on winter evenings. Tell us when you enquire."
+      },
+      {
+        "question": "Can guests stay the night?",
+        "answer": "Yes. The villa has five ensuite suites."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "What are the music and timing rules?",
+        "answer": "They are confirmed when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "long-term-villa-stay-gurgaon",
+    "path": "/catarina/long-term-villa-stay-gurgaon",
+    "metaTitle": "Long-Term Villa Stay in Gurgaon | Whole 5 BHK by the Month",
+    "metaDescription": "A long-term stay in a villa in Gurgaon: book the whole furnished 5 BHK at Catarina, Sushant Lok 3, by the month, or one ensuite room. Daily housekeeping, Wi-Fi and power backup.",
+    "breadcrumb": "Long-term villa stay",
+    "formPlan": "long-stay",
+    "formHeading": "Plan a Long-Term Stay",
+    "guides": [
+      [
+        "furnished-villa-monthly-rental-gurgaon",
+        "Renting a furnished villa by the month"
+      ],
+      [
+        "villa-vs-apartment-gurgaon-long-posting",
+        "Villa or serviced apartment for a long posting?"
+      ],
+      [
+        "catarina-5bhk-villa-gurgaon-ja",
+        "ヴィラ一棟貸し・長期滞在（日本語）"
+      ],
+      [
+        "catarina-5bhk-villa-gurgaon-ko",
+        "빌라 전체 장기 체류 (한국어)"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Long-Term Villa Stay",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "6,000",
+      "label": "sq ft"
+    },
+    "heroPhoto": "chandelier-stairwell",
+    "intro": {
+      "eyebrow": "A whole house, by the month",
+      "title": "Settle into a Furnished Villa, <br /> Without the Lease",
+      "paragraphs": [
+        "For a posting, a long project or a family between homes, a long-term stay in a villa gives you space an apartment cannot. Catarina by Sandane Homes is a furnished 5 BHK villa of about 6,000 sq ft in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, available by the month.",
+        "The whole villa has five ensuite bedrooms with walk-in closets, a modular island kitchen, an eight-seat dining room, a living room, a bar lounge, a home theatre, a courtyard, a rooftop lawn and a private lift. If you need less space, book a single ensuite room by the month instead.",
+        "The house is furnished down to the kitchenware and linen, with daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking for six cars. There is no 11-month lease and nothing to set up, and our team can wash, iron or dry clean your clothes. For a monthly whole-villa stay, ask us for the full list of what is included in your quote.",
+        "It suits expat families, senior executives and companies housing a team. Pets are welcome, foreign guests are registered through Form C, and companies get a GST invoice. Our team can help in Japanese."
+      ]
+    },
+    "occasions": [
+      [
+        "FaHome",
+        "Expat families",
+        "Space, a kitchen and a lift.",
+        "/catarina/foreign-guests-stay-gurgaon"
+      ],
+      [
+        "FaCrown",
+        "Executives",
+        "A private house for a posting.",
+        "/catarina/executive-guest-house-villa-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Project teams",
+        "Five suites under one roof.",
+        "/catarina/project-team-accommodation-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One room",
+        "A suite by the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaBriefcase",
+        "Corporate housing",
+        "Rooms or the whole villa.",
+        "/catarina/corporate-housing-villa-gurgaon"
+      ],
+      [
+        "FaPaw",
+        "With pets",
+        "Pets are welcome.",
+        "/catarina/pet-friendly-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "chandelier-stairwell",
+      "living-room",
+      "island-kitchen",
+      "bedroom-king",
+      "walk-in-closet",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Can we rent the whole villa by the month?",
+        "answer": "Yes. The whole furnished 5 BHK villa can be booked by the month, so the house is yours alone."
+      },
+      {
+        "question": "Is there a lease?",
+        "answer": "No 11-month lease. You book the stay directly with us, by the month."
+      },
+      {
+        "question": "Is the villa fully furnished?",
+        "answer": "Yes, down to the kitchenware and linen."
+      },
+      {
+        "question": "What is included in a monthly whole-villa stay?",
+        "answer": "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking. Ask us for the full list of what is included in your quote."
+      },
+      {
+        "question": "Is laundry available on a longer stay?",
+        "answer": "Yes. For longer stays our team can wash, iron or dry clean your clothes. They will tell you the prices."
+      },
+      {
+        "question": "Are pets allowed?",
+        "answer": "Yes. Pets are welcome."
+      },
+      {
+        "question": "Can foreign guests stay?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires, so please bring your passport and visa. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "foreign-guests-stay-gurgaon",
+    "path": "/catarina/foreign-guests-stay-gurgaon",
+    "metaTitle": "Stay in Gurgaon for Foreign Guests & Expats | Catarina Villa",
+    "metaDescription": "A stay in Gurgaon for foreign guests and expats, including Japanese and Korean visitors: ensuite rooms or a whole villa, Form C registration, fast Wi-Fi and help in Japanese.",
+    "breadcrumb": "Foreign guests",
+    "formPlan": "room",
+    "formHeading": "Plan Your Stay in Gurgaon",
+    "guides": [
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay",
+        "Business trip to Gurgaon: a guide for foreign visitors"
+      ],
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay-ja",
+        "グルガオン出張ガイド（日本語）"
+      ],
+      [
+        "business-trip-gurgaon-foreign-visitors-where-to-stay-ko",
+        "구르가온 출장 가이드 (한국어)"
+      ],
+      [
+        "boutique-villa-room-gurgaon-long-stay-ja",
+        "ブティックヴィラの個室（日本語）"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Stay for Foreign Guests",
+      "sub": "in Gurgaon"
+    },
+    "stat": {
+      "number": "5",
+      "label": "ensuite suites"
+    },
+    "heroPhoto": "sitting-area",
+    "intro": {
+      "eyebrow": "For visitors from Japan, Korea and around the world",
+      "title": "A Quiet, Well-Run Home <br /> for Your Time in India",
+      "paragraphs": [
+        "Arriving in Gurgaon from abroad for a project, an assignment or a visit, you want a place that is clean, safe, quiet and easy to deal with. Catarina by Sandane Homes is a serviced 5 BHK villa in a gated community in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, with five ensuite suites.",
+        "We take care of the things that matter to visitors from overseas. Your stay is registered through Form C, as Indian law requires for foreign guests, so please bring your passport and visa. Daily housekeeping, 300 Mbps Wi-Fi and 100% power backup are included, and the kitchen is fully equipped if you prefer to cook your own food.",
+        "Our team can help Japanese guests in Japanese. Korean guests and visitors from every country are welcome, and our team replies in English. Guides in Japanese and Korean are linked below.",
+        "Book one room by the night, the week or the month, or the whole villa for your family or team. Companies get a GST invoice, and for longer stays our team can wash, iron or dry clean your clothes."
+      ]
+    },
+    "occasions": [
+      [
+        "FaBriefcase",
+        "Business visitors",
+        "A calm base for a work trip.",
+        "/catarina/company-visit-stay-gurgaon"
+      ],
+      [
+        "FaHome",
+        "Expat families",
+        "The whole villa by the month.",
+        "/catarina/long-term-villa-stay-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One suite",
+        "A private ensuite room.",
+        "/catarina/boutique-suite-gurugram"
+      ],
+      [
+        "FaMoon",
+        "Two weeks",
+        "A 15-day stay.",
+        "/catarina/15-day-stay-gurgaon"
+      ],
+      [
+        "FaLaptop",
+        "Long stays",
+        "By the week or the month.",
+        "/catarina/long-stay-room-furnished-villa-gurgaon"
+      ],
+      [
+        "FaUsers",
+        "Project teams",
+        "Five suites under one roof.",
+        "/catarina/project-team-accommodation-gurgaon"
+      ]
+    ],
+    "photos": [
+      "sitting-area",
+      "bedroom-suite",
+      "ensuite-bathroom",
+      "island-kitchen",
+      "living-room",
+      "rooftop-lawn"
+    ],
+    "highlights": [
+      [
+        "FaHome",
+        "Daily housekeeping"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaBolt",
+        "100% power backup"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaHome",
+        "Private lift to every floor"
+      ],
+      [
+        "FaBriefcase",
+        "GST invoice for companies"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Do you accept foreign guests?",
+        "answer": "Yes. Guests from every country are welcome."
+      },
+      {
+        "question": "Do you register foreign guests through Form C?",
+        "answer": "Yes. We register every foreign guest's stay through Form C, as Indian law requires. Please bring your passport and visa."
+      },
+      {
+        "question": "Can your team speak Japanese?",
+        "answer": "Yes. Our team can help Japanese guests in Japanese."
+      },
+      {
+        "question": "Can your team speak Korean?",
+        "answer": "Our team replies to Korean guests in English. Korean guests are very welcome."
+      },
+      {
+        "question": "Can I cook my own food?",
+        "answer": "Yes. Guests share a fully equipped island kitchen. Breakfast is not included."
+      },
+      {
+        "question": "Is the area safe and quiet?",
+        "answer": "Catarina is in a gated community in Sushant Lok 3 (Sector 57), near Golf Course Road, and the house has only five suites."
+      },
+      {
+        "question": "Is laundry available on a longer stay?",
+        "answer": "Yes. For longer stays our team can wash, iron or dry clean your clothes. They will tell you the prices."
+      },
+      {
+        "question": "Can my company pay and get a GST invoice?",
+        "answer": "Yes. Companies get a GST invoice."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
+  {
+    "slug": "terrace-bonfire-villa-gurgaon",
+    "path": "/catarina/terrace-bonfire-villa-gurgaon",
+    "metaTitle": "Villa with Terrace & Bonfire in Gurgaon | Rooftop Lawn Stay",
+    "metaDescription": "A villa in Gurgaon with a rooftop terrace lawn where a bonfire is allowed on winter evenings: stay at Catarina, Sushant Lok 3, or host up to 20 guests. BYOB, no corkage.",
+    "breadcrumb": "Terrace & bonfire",
+    "formPlan": "staycation",
+    "formHeading": "Plan a Terrace Evening",
+    "guides": [
+      [
+        "winter-house-party-gurgaon-bonfire-guide",
+        "Winter staycation and bonfire guide"
+      ],
+      [
+        "catarina-by-sandane-homes-5-bhk-villa-sushant-lok-3-gurgaon",
+        "Catarina by Sandane Homes: the guide"
+      ],
+      [
+        "sushant-lok-3-sector-57-gurugram-area-guide",
+        "Sushant Lok 3 (Sector 57): area guide"
+      ],
+      [
+        "catarina-whole-villa-or-single-room-which-to-book",
+        "Whole villa or a single room?"
+      ]
+    ],
+    "h1": {
+      "top": "Catarina by Sandane Homes",
+      "main": "A Villa with a Terrace",
+      "sub": "and a Bonfire in Gurgaon"
+    },
+    "stat": {
+      "number": "20",
+      "label": "guests"
+    },
+    "heroPhoto": "rooftop-lawn",
+    "intro": {
+      "eyebrow": "Winter evenings under the open sky",
+      "title": "A Rooftop Lawn for <br /> Long Winter Evenings",
+      "paragraphs": [
+        "Catarina by Sandane Homes is a 5 BHK villa in Sushant Lok 3 (Sector 57), Gurgaon, near Golf Course Road, with a rooftop lawn and pergola at the top of the house. On winter evenings a bonfire is allowed there.",
+        "Stay the night in one of the five ensuite suites and spend the evening on the terrace, or book the whole villa for family, friends or your team, up to 20 guests.",
+        "Drinks are bring-your-own with no corkage, the island kitchen is yours to use, and food can be ordered in. Music and timings are confirmed when you book. Tell us what you need for the bonfire when you enquire.",
+        "Daily housekeeping, 300 Mbps Wi-Fi, 100% power backup and parking are included for staying guests."
+      ]
+    },
+    "occasions": [
+      [
+        "FaFire",
+        "Bonfire parties",
+        "Winter evenings for up to 20.",
+        "/catarina/winter-party-villa-gurgaon"
+      ],
+      [
+        "FaUtensils",
+        "Team evenings",
+        "A private corporate evening.",
+        "/catarina/corporate-event-venue-gurgaon"
+      ],
+      [
+        "FaHome",
+        "Families",
+        "The whole villa for a weekend.",
+        "/catarina/family-staycation-gurgaon"
+      ],
+      [
+        "FaHeart",
+        "Couples",
+        "A suite and a quiet terrace.",
+        "/catarina/staycation-gurgaon"
+      ],
+      [
+        "FaSun",
+        "Rooftop parties",
+        "The lawn and pergola.",
+        "/catarina/rooftop-party-venue-gurgaon"
+      ],
+      [
+        "FaBed",
+        "One room",
+        "Stay the night in a suite.",
+        "/catarina/room-in-villa-gurgaon"
+      ]
+    ],
+    "photos": [
+      "rooftop-lawn",
+      "courtyard",
+      "living-room",
+      "bar-lounge",
+      "bedroom-suite",
+      "dining"
+    ],
+    "highlights": [
+      [
+        "FaSun",
+        "Rooftop lawn and pergola"
+      ],
+      [
+        "FaFire",
+        "Bonfire allowed in winter"
+      ],
+      [
+        "FaUsers",
+        "Up to 20 guests"
+      ],
+      [
+        "FaCocktail",
+        "BYOB, no corkage"
+      ],
+      [
+        "FaBed",
+        "Five ensuite suites"
+      ],
+      [
+        "FaUtensils",
+        "Fully equipped island kitchen"
+      ],
+      [
+        "FaWifi",
+        "300 Mbps Wi-Fi"
+      ],
+      [
+        "FaCar",
+        "Parking for six cars"
+      ]
+    ],
+    "faqs": [
+      {
+        "question": "Is a bonfire allowed at Catarina?",
+        "answer": "Yes, on the rooftop lawn on winter evenings. Tell us when you enquire."
+      },
+      {
+        "question": "Do you provide heaters?",
+        "answer": "Please ask us when you enquire."
+      },
+      {
+        "question": "How many guests can come?",
+        "answer": "Up to 20."
+      },
+      {
+        "question": "Can we bring our own drinks?",
+        "answer": "Yes. Drinks are bring-your-own with no corkage."
+      },
+      {
+        "question": "Can we stay the night?",
+        "answer": "Yes. Book one of the five ensuite suites, or the whole villa."
+      },
+      {
+        "question": "What are the music and timing rules?",
+        "answer": "They are confirmed when you book."
+      },
+      {
+        "question": "How much does it cost?",
+        "answer": "We do not publish prices. The rate depends on the dates, the number of rooms or guests and the length of stay. WhatsApp +91 88262 69690 for a quote."
+      }
+    ]
+  },
 ];
 
 
